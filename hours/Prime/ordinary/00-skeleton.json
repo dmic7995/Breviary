@@ -1,0 +1,61 @@
+{
+  "order": 3,
+  "latin_name": "Ad Primam",
+  "ordinary": [
+    {
+      "slot": "opening_secret",
+      "title": "Pater, Ave, Credo (secreto)",
+      "fixed": true
+    },
+    {
+      "slot": "deus_in_adjutorium",
+      "title": "℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.",
+      "fixed": true
+    },
+    {
+      "slot": "hymn",
+      "title": "Hymnus: Jam lucis orto sídere",
+      "fixed": true,
+      "text": "Jam lucis orto sídere, Deum precémur súpplices, ut in diúrnis áctibus nos servet a nocéntibus..."
+    },
+    {
+      "slot": "psalmody",
+      "title": "Antiphona & Psalmi ad Primam (e.g. Deus in nomine tuo, Confitemini / Beati immaculati, Retribue)",
+      "fixed": false,
+      "source": "propers/psalms_and_antiphons"
+    },
+    {
+      "slot": "capitulum",
+      "title": "Capítulum: 'Regi sæculórum' (Dominica/Festa) vel 'Pacem et veritátem' (Feria)",
+      "fixed": false,
+      "source": "propers/capitula"
+    },
+    {
+      "slot": "responsorium_breve",
+      "title": "Responsorium breve: Christe, Fili Dei vivi, miserére nobis",
+      "fixed": true
+    },
+    {
+      "slot": "preces",
+      "title": "Preces Dominicales / Feriales (Kyrie, Pater, Credo, Confiteor, Misereatur)",
+      "fixed": false,
+      "source": "propers/preces"
+    },
+    {
+      "slot": "oratio",
+      "title": "Oratio: Dómine Deus omnípotens, qui ad princípium hujus diéi nos perveníre fecísti...",
+      "fixed": true
+    },
+    {
+      "slot": "martyrologium",
+      "title": "Martyrologium (in Choro / extra Chorum)",
+      "fixed": false,
+      "source": "propers/martyrology"
+    },
+    {
+      "slot": "pretiosa_and_office_of_chapter",
+      "title": "Pretiósa in conspéctu Dómini · Sancta María · Deus in adjutórium (ter) · Respice in servos · Dirígere et sanctificáre · Lectio brevis · Adjutórium nostrum · Benedicite",
+      "fixed": true
+    }
+  ]
+}

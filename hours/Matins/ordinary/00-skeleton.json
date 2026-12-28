@@ -1,0 +1,56 @@
+{
+  "order": 1,
+  "latin_name": "Ad Matutinum",
+  "ordinary": [
+    {
+      "slot": "opening_secret",
+      "title": "Pater, Ave, Credo (secreto)",
+      "fixed": true
+    },
+    {
+      "slot": "domine_labia",
+      "title": "℣. Dómine, lábia mea apéries. ℟. Et os meum annuntiábit laudem tuam.",
+      "fixed": true
+    },
+    {
+      "slot": "deus_in_adjutorium",
+      "title": "℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. Glória Patri...",
+      "fixed": true
+    },
+    {
+      "slot": "invitatory",
+      "title": "Invitatorium & Psalmus 94 (Venite, exsultemus)",
+      "fixed": false,
+      "source": "propers/invitatory"
+    },
+    {
+      "slot": "hymn",
+      "title": "Hymnus",
+      "fixed": false,
+      "source": "propers/hymns"
+    },
+    {
+      "slot": "nocturn_1",
+      "title": "In I. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones I–III",
+      "fixed": false,
+      "source": "propers/nocturns"
+    },
+    {
+      "slot": "nocturn_2",
+      "title": "In II. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones IV–VI",
+      "fixed": false,
+      "source": "propers/nocturns"
+    },
+    {
+      "slot": "nocturn_3",
+      "title": "In III. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones VII–IX",
+      "fixed": false,
+      "source": "propers/nocturns"
+    },
+    {
+      "slot": "te_deum",
+      "title": "Te Deum laudámus (when prescribed)",
+      "fixed": true
+    }
+  ]
+}

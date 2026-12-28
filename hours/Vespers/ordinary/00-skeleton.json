@@ -1,0 +1,63 @@
+{
+  "order": 7,
+  "latin_name": "Ad Vesperas",
+  "ordinary": [
+    {
+      "slot": "opening_secret",
+      "title": "Pater, Ave (secreto)",
+      "fixed": true
+    },
+    {
+      "slot": "deus_in_adjutorium",
+      "title": "℣. Deus, in adjutórium meum inténde.",
+      "fixed": true
+    },
+    {
+      "slot": "psalmody",
+      "title": "5 Antiphonæ et 5 Psalmi",
+      "fixed": false,
+      "source": "propers/psalms_and_antiphons"
+    },
+    {
+      "slot": "capitulum",
+      "title": "Capítulum",
+      "fixed": false,
+      "source": "propers/capitula"
+    },
+    {
+      "slot": "hymn",
+      "title": "Hymnus",
+      "fixed": false,
+      "source": "propers/hymns"
+    },
+    {
+      "slot": "versus",
+      "title": "℣. et ℟.",
+      "fixed": false,
+      "source": "propers/verses"
+    },
+    {
+      "slot": "magnificat",
+      "title": "Antiphona ad Magníficat & Cánticum B. Mariæ Virg. (Luc. i. 46–55)",
+      "fixed": false,
+      "source": "propers/magnificat_antiphon"
+    },
+    {
+      "slot": "preces",
+      "title": "Preces Feriales (when prescribed)",
+      "fixed": false,
+      "source": "propers/preces"
+    },
+    {
+      "slot": "oratio",
+      "title": "Dóminus vobíscum · Oratio (Collecta) & Commemorationes",
+      "fixed": false,
+      "source": "propers/collects"
+    },
+    {
+      "slot": "conclusion",
+      "title": "Benedicámus Dómino · Fidélium ánimæ",
+      "fixed": true
+    }
+  ]
+}

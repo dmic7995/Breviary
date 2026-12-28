@@ -1,0 +1,63 @@
+{
+  "order": 8,
+  "latin_name": "Ad Completorium",
+  "ordinary": [
+    {
+      "slot": "benedictio",
+      "title": "℣. Jube, domne, benedícere. Benedictio: Noctem quiétam...",
+      "fixed": true
+    },
+    {
+      "slot": "lectio_brevis",
+      "title": "Léctio brevis: Fratres, sóbrii estóte, et vigiláte (1 Petr. v. 8–9)",
+      "fixed": true
+    },
+    {
+      "slot": "confiteor",
+      "title": "Adjutórium nostrum · Pater (secreto) · Confíteor · Misereátur · Indulgéntiam · Convérte nos",
+      "fixed": true
+    },
+    {
+      "slot": "deus_in_adjutorium",
+      "title": "℣. Deus, in adjutórium meum inténde.",
+      "fixed": true
+    },
+    {
+      "slot": "psalmody",
+      "title": "Antiphona & Psalmi ad Completorium (Dominical/Ferial)",
+      "fixed": false,
+      "source": "propers/psalms_and_antiphons"
+    },
+    {
+      "slot": "hymn",
+      "title": "Hymnus: Te lucis ante términum",
+      "fixed": true
+    },
+    {
+      "slot": "capitulum",
+      "title": "Capítulum: Tu autem in nobis es, Dómine (Jerem. xiv. 9)",
+      "fixed": true
+    },
+    {
+      "slot": "responsorium_breve",
+      "title": "Responsorium breve: In manus tuas, Dómine · Custódi nos",
+      "fixed": true
+    },
+    {
+      "slot": "nunc_dimittis",
+      "title": "Antiphona Salva nos & Cánticum Simeónis (Nunc dimíttis)",
+      "fixed": true
+    },
+    {
+      "slot": "preces_and_oratio",
+      "title": "Preces Dominicales (when prescribed) · Oratio: Vísita, quǽsumus, Dómine",
+      "fixed": true
+    },
+    {
+      "slot": "marian_antiphon",
+      "title": "Antiphona B.M.V. pro Tempore (Alma Redemptoris / Ave Regina / Regina cæli / Salve Regina)",
+      "fixed": false,
+      "source": "propers/marian_antiphon"
+    }
+  ]
+}

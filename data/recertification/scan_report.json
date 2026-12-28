@@ -1,0 +1,4622 @@
+{
+  "pars-aestiva": {
+    "pages": 1366,
+    "clean": 1202,
+    "minor": 164,
+    "restructure": 0,
+    "flags": 168,
+    "issues": [
+      {
+        "page": 2,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lIubobinHi 1)clu1Llttc DEI ET AP06TOLIC£ SEDlS GRATIA EPISCO"
+      },
+      {
+        "page": 4,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "vms, qui alia quadam ratione Psalterium per hebdomadam dispo"
+      },
+      {
+        "page": 14,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xiv Kalendarium Perdolente die 28 Fcbruarii, ct bis dicitur "
+      },
+      {
+        "page": 16,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xvj Kalendarium C.E.L.D. )).J.\\\\ , 26 d v 2525 e iv 2,l, f 2"
+      },
+      {
+        "page": 18,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xviij Kalendarium C.E. L.J>. U.M. 20 f Non. 7 Ss. Cyrilli et"
+      },
+      {
+        "page": 22,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxij Kalendarium --------------------C,E. L,U. n,M, 13 e v 9"
+      },
+      {
+        "page": 48,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "14 Ordinarium divini Officii ad Primam fuerit . aut Comme- b"
+      },
+      {
+        "page": 57,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Ordinarium divini Officii ad Vesperas Et dicitur Oratio conv"
+      },
+      {
+        "page": 71,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica ad Laudes :',1 Psalmus 62 3 Eus, Deus meus, * ad te"
+      },
+      {
+        "page": 72,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Benedicite, montes et coUes, Domino: * benedicite, universa "
+      },
+      {
+        "page": 79,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "totre tres personre coreternre sibi sunt et corequ,Hes. Ita "
+      },
+      {
+        "page": 86,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fi2 Dominica ad Sex1am Multiplicata est super me Ant. Allelu"
+      },
+      {
+        "page": 87,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica ad Sextam fl3 periissem in humilitate Psalmus 118, "
+      },
+      {
+        "page": 97,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cta, * et benedicite Dominum. Benedicat te Dominus ex Sion, "
+      },
+      {
+        "page": 99,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "gitur : Jubilemus Deo, salutari nostro : Hymnus S omno refec"
+      },
+      {
+        "page": 105,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "dierum in sceculum, et in sceculum sceculi. Magna est gloria"
+      },
+      {
+        "page": 111,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "des omnes, qui loquuntur mendacium. Virum sanguinum et dolos"
+      },
+      {
+        "page": 115,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "potens : Dominus potens in prælio. Attol1ite portas, princip"
+      },
+      {
+        "page": 119,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "bit Dominus ilIorum in perpetuum. Pro Conf. Pont. F Ungi sac"
+      },
+      {
+        "page": 125,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "qua gradieris : * firmabo super te oculos meos. Nolite fieri"
+      },
+      {
+        "page": 135,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "et quemadmodum olera peccatores: * intencterunt herbarum dto"
+      },
+      {
+        "page": 137,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "est, dereliquit me virtus In III Noetupno Ant. Ne in ira tua"
+      },
+      {
+        "page": 144,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "multitudioem miserationum tuarum. Ant. Discerne causam meam."
+      },
+      {
+        "page": 145,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "de mane usque ad vesperam finies me. Spenibam usque ad mane,"
+      },
+      {
+        "page": 151,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sancto ejus. 11'. Benedic, nemus peccatum, sed semanima mea,"
+      },
+      {
+        "page": 161,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Tunc repletum est gau- Sicut sagittre in manu dio os nostrum"
+      },
+      {
+        "page": 166,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "132 Feria quarta ad Matutinum, in I Nocturno Lingua mea c.Ha"
+      },
+      {
+        "page": 171,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "peccatum meum contra me est semper. Tibi soli peccavi, et ma"
+      },
+      {
+        "page": 179,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "bulans in via immaculata, hie mihi ministrabat. Non habitabi"
+      },
+      {
+        "page": 181,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "totum clara voce, usque omnibus, nobis bona faad 1t'. Et ne "
+      },
+      {
+        "page": 187,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fecit illum, et in conspectu Altissimi deprecabitur. Pro plu"
+      },
+      {
+        "page": 203,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "arietum : * offeram tibi Sicut deficit fumus, defiboyes cum "
+      },
+      {
+        "page": 205,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "excludant eos, qui probati Infixus sum in limo prosunt argen"
+      },
+      {
+        "page": 206,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "172 Feria quinta ad Matutinum, in III Nocturno Adversum me I"
+      },
+      {
+        "page": 212,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "exsultabunt ossa humiliata. Averte faciem tuam a peccatis me"
+      },
+      {
+        "page": 215,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "culo tuo quod operatus es, Domine: Sanctuarium tuum, Domine,"
+      },
+      {
+        "page": 217,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tuos, Deus meus, spenin- * Deo Patri sit gloria, res in teo "
+      },
+      {
+        "page": 228,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "faceret omnes mansuetos terne. Quoniam cogitatio homi* nis c"
+      },
+      {
+        "page": 233,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "et comprehendite eum : * Multiplicasti magnificen* quia non "
+      },
+      {
+        "page": 233,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "et comprehendite eum : * Multiplicasti magnificen* quia non "
+      },
+      {
+        "page": 236,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "2U2 Feria sexta ad Matutinum, in I Nocturno Namintes laudes "
+      },
+      {
+        "page": 237,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Quia nOll crediderunt in Deo, * nee speraverunt in salutari "
+      },
+      {
+        "page": 243,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "columna nubis loquebatur ad eos. Custodiebant testimonia eju"
+      },
+      {
+        "page": 245,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ego Dominus loquens justitiam, annuntians recta. Congregamin"
+      },
+      {
+        "page": 250,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "216 Feria sexta ad Laudes II Deus Dominus fortitudo mea : * "
+      },
+      {
+        "page": 251,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria sextll. ad II Ad Bened. Ant. Per viscera misericordi<:"
+      },
+      {
+        "page": 255,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "meis. l\\.. Et omnes iniquitates meas dele. Cor mundum crea i"
+      },
+      {
+        "page": 264,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "230 Feria sexta ad Vesperas Usquequo, Domine, aver℣. Ab occu"
+      },
+      {
+        "page": 267,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rum: * absorpti sunt juncti petrre jUdices eorum. Audient ve"
+      },
+      {
+        "page": 269,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "generatione in generatiopulum tuum, * in manu nem? Aut obliv"
+      },
+      {
+        "page": 274,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "240 Sabhato ad Matutinum. in TI Nocttlrno Posuit pluvias eor"
+      },
+      {
+        "page": 298,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "264 Sabbato ad Sextam Qui fundasti terram super stabilitatem"
+      },
+      {
+        "page": 304,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "270 Sabbato ad Completorium eum: * omnibus invocanSicut fuit"
+      },
+      {
+        "page": 330,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "296 Feria quinta. In Festo Ssmi Corporis Christi Et videas f"
+      },
+      {
+        "page": 344,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria VI infra Oct. Ssmi Corporis Christi Semiduplex In I No"
+      },
+      {
+        "page": 345,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria VI infra Oct. Ssmi Corporis Christi 311 et tabescat an"
+      },
+      {
+        "page": 374,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "340 Feria V. In Octava Ssmi Corporis Christi . ... Iut ita d"
+      },
+      {
+        "page": 385,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Festo Sacratissimi Cordis Jesu 351 dantes divitias gratiæ"
+      },
+      {
+        "page": 405,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "terea Deo justa vindici satisfachimus oportet «pro innumerab"
+      },
+      {
+        "page": 426,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "392 Feria V infra Oct. Sacratissimi Cordis Jesu In III Noetu"
+      },
+      {
+        "page": 448,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "canis ego sum adversum Judam bOdie, qui fecerim misericordia"
+      },
+      {
+        "page": 453,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "in omnibus, ubicumque ambulasti, firmans regnum tuum in rete"
+      },
+      {
+        "page": 460,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "426 Infra Hebdomadam VI post Oct. Pentecostes --------------"
+      },
+      {
+        "page": 472,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "altitudinem ca:li pra: multitUdine iniquit:His mea: : qu6nia"
+      },
+      {
+        "page": 476,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "442 Infra Hebdomadam VII post Oct. Pentecostes ni et taberna"
+      },
+      {
+        "page": 482,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "44R Infra Hebdomadam VIn post Oct. Pentecostes ne sequeretur"
+      },
+      {
+        "page": 483,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam VIII post Oct. Pentecostes 449 redificarem "
+      },
+      {
+        "page": 503,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam X post Oct. Pentecostes 469 in templum Domi"
+      },
+      {
+        "page": 511,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam XI post Oct. Pentecostes 477 tu ejus, visit"
+      },
+      {
+        "page": 518,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "484 Infra Hebdomadam XI post Oct. munitiones, et clausa est "
+      },
+      {
+        "page": 535,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "carentur, ante omnes calles genera vit me Dominus. ;;\". Quan"
+      },
+      {
+        "page": 541,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "accipient regnum decoris et diactema speciei de manu Domini;"
+      },
+      {
+        "page": 550,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "FERIA SECUNDA De libro Ecclesiastici Lectio i Cap. I, 22·40 "
+      },
+      {
+        "page": 567,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica IV post Pentecosten -----exuberantis agnoscas. Pi- "
+      },
+      {
+        "page": 573,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica VII post Pentecosten patio, cum cælestis regni omne"
+      },
+      {
+        "page": 593,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 18 Maji - S. Venantii 559 esse fidei commentum, Idie præ"
+      },
+      {
+        "page": 693,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nie 12 Junii S. Joannis a S. Facundo n15 num, dum Sacrum fac"
+      },
+      {
+        "page": 696,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tilH Die 14 ]unii S. Basil\\i Mag-ni est. Mox sacris ordinibu"
+      },
+      {
+        "page": 702,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tempserunt vitam mundi, et pervenerunt ad pra:mia regni, et "
+      },
+      {
+        "page": 704,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "li:.!h Die I H Junii S. Ephrrem Syri plenus, Ectessre in Mes"
+      },
+      {
+        "page": 709,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 1!oJ JunE S. Jtllian<c de Falconeriis liis, humi nudre c"
+      },
+      {
+        "page": 723,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 24 Junii - In Nativitate S. Joannis Bapt. 645 runt qui, "
+      },
+      {
+        "page": 733,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Nativitate S. Joannis Baptistre 655 Oculi Domini super ju"
+      },
+      {
+        "page": 746,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "668 Die 27 Junii In II Nocturno Sermo sancti Basilii Magni H"
+      },
+      {
+        "page": 748,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "670 Die 28 Junii - S. Irenrei audire, qui Marire salutatione"
+      },
+      {
+        "page": 755,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sunt claves regni cælorum. Oralio Eus, qui hodiernam Ddiem A"
+      },
+      {
+        "page": 766,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "688 Die 3U Junii - In Commem. S. Pauli cui credidi, et certu"
+      },
+      {
+        "page": 767,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "culi : * ut reddam vota mea de die in diem. Ant. Magnus sanc"
+      },
+      {
+        "page": 776,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "698 Die I Julii In II Vesperis Psalmus 147 Auda, Jenlsalem, "
+      },
+      {
+        "page": 777,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Pretiosissimi Sanguinis D. N. J. C. 699 Quo fiat similis pro"
+      },
+      {
+        "page": 779,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Pretiosissimi Sanguinis D. N. J. C. 701 ----Psalmus 3 Imeus "
+      },
+      {
+        "page": 826,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "748 Die 10 ]ulii - Ss. Seplem Fratrum el Soc. tute, et matre"
+      },
+      {
+        "page": 844,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sa tamquam Jerusalem? * Viderunt earn filia: Sion, et beatam"
+      },
+      {
+        "page": 868,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "790 Die 22 Julli - S. Marire Magdalenre in lingua ejus : con"
+      },
+      {
+        "page": 879,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 20 TlIlii - S..\\ R() I ceptum præfigurans. Con- venerand"
+      },
+      {
+        "page": 881,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 28 Julii - Ss. Nazarii et Soc. 803 persecutione, in mare"
+      },
+      {
+        "page": 890,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "inservire et proximorum salMi, quam certum ejtisdem gloria: "
+      },
+      {
+        "page": 903,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nil' 2 Aug'usti - S. Alfonsi Marire de Lig-orio R2[) to Beat"
+      },
+      {
+        "page": 909,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die AUg\"usli - Tn Tnvenlione S. Stephani occidendus esset ab"
+      },
+      {
+        "page": 915,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Dedicatione S. Madre ad Nives 837 petentes, ut in quod pi"
+      },
+      {
+        "page": 948,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "870 Die 10 Augusti - S. Laurentii -----Reges eos in virga fe"
+      },
+      {
+        "page": 971,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 15 Augusti - In Assumptione B. M. V. 893 tione repleta e"
+      },
+      {
+        "page": 976,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "15 Aug. In Assumptione B. Marire Virgo IN I NOCTURNO ster, *"
+      },
+      {
+        "page": 977,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "4 15 Aug. In Assumptione B. Madre Virgo Prrecepta Domini rec"
+      },
+      {
+        "page": 980,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "15 Aug. In Assurnptione B. Marire Virgo Diligis justitiam et"
+      },
+      {
+        "page": 986,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "15 Aug. In Assumptione B. Marire Virgo 13 bus dignum, hoc es"
+      },
+      {
+        "page": 990,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "18 Aug. De IV die infra Oct. Assumptionis 17 Domino: quia pe"
+      },
+      {
+        "page": 992,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "18 Aug. De IV die infra Oct. Assumptionis 19 ascendit per de"
+      },
+      {
+        "page": 1008,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "906 Die 18 Augusti pefacti miraculo, hoc so- vita: principiu"
+      },
+      {
+        "page": 1017,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 21 Aug-. -S. .Toannre Fr. Fremiot de Chantal 915 Oratio "
+      },
+      {
+        "page": 1021,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 22 Aug. -In OctavaAssumptionis B. M. V. 919 -----1\\1. Ex"
+      },
+      {
+        "page": 1030,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Tn Octava Assumptionis B. M. Y. ----cti sunt et humiles cord"
+      },
+      {
+        "page": 1036,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 24 Angnsti - S. Bartholomrei 927 ternirum sortitione ad "
+      },
+      {
+        "page": 1052,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tori quærenti bonas margarftas : inventa una pretiosa, dedit"
+      },
+      {
+        "page": 1059,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "950 Die 30 Augusti - S. Rosre a S. Maria perpeture virginita"
+      },
+      {
+        "page": 1097,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune uniult aut plurlum Summnrum :gantificum Omnia de Com"
+      },
+      {
+        "page": 1099,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "aut plurium Summorum Pontificum [289] vocis imbliitur. Hrec "
+      },
+      {
+        "page": 1100,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l2S<) Commune unius aut plurium Summorum Pont. mus veniat : "
+      },
+      {
+        "page": 1112,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f401 Commune unius Martyris '\\'. Quoniam prævenfsti cum in b"
+      },
+      {
+        "page": 1120,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l4HI Commune unius Martyris revelandum, non timentes eos, qu"
+      },
+      {
+        "page": 1128,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[501 Commune plurimorum Martyrum suam, nee junivit in dolo i"
+      },
+      {
+        "page": 1137,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune plurimorum Martyrum [651 II ALIh: LECTIQNES pro plur"
+      },
+      {
+        "page": 1140,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[68] Commune plurimorum Martyrum veniet tempus,--in cihindo "
+      },
+      {
+        "page": 1144,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f721 Commune Confessoris Pontificis et in cathedra pestilent"
+      },
+      {
+        "page": 1150,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f781 Commune Confessoris Pontificis magis memorire laudem da"
+      },
+      {
+        "page": 1156,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r84J Commune Confessoris Pontificis bus gentis sure gloriam "
+      },
+      {
+        "page": 1157,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris Pontificis [851 e.t. plenam cælestibus d"
+      },
+      {
+        "page": 1162,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[901 Commune Doctorum ctorum scientia, dum mens tempsit vita"
+      },
+      {
+        "page": 1168,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r96] Commune Confessoris non Pontificis fictelis, supra mult"
+      },
+      {
+        "page": 1172,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "IIUOI Commune Confessons non Pontificis Pro Conf. Pont. et n"
+      },
+      {
+        "page": 1190,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rt 181 Commune Virgin urn Adducentur Regi virgivabit earn De"
+      },
+      {
+        "page": 1190,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "rt 181 Commune Virgin urn Adducentur Regi virgivabit earn De"
+      },
+      {
+        "page": 1191,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Virginum r11 9] ____________ 0 -Qu6nlam ecce reges t"
+      },
+      {
+        "page": 1196,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r124J Commune Virginum humanos favores expetunt. Te Deum lau"
+      },
+      {
+        "page": 1198,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[ 126J Commune Virginum Pro Virgine non Martyre De !ibro Ecc"
+      },
+      {
+        "page": 1200,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r1281 Commune Virginum militatis nostrre admodum conscii, al"
+      },
+      {
+        "page": 1202,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rI I Commune non Virgin um tales sunt, ac de illis, qui, gni"
+      },
+      {
+        "page": 1207,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune non Virginum [1351 Homilia sancti Gregorii Papre Hom"
+      },
+      {
+        "page": 1214,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rJ 421 Commune Dedicationis Ecclesire Ut collocet eum cum An"
+      },
+      {
+        "page": 1214,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "rJ 421 Commune Dedicationis Ecclesire Ut collocet eum cum An"
+      },
+      {
+        "page": 1215,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Dedicationis Ecclesire [14:\\] Nat6que Patris unico, "
+      },
+      {
+        "page": 1216,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[1441 Commune Dedieationis Ecclesire Quis ascendet in montem"
+      },
+      {
+        "page": 1218,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r1461 Commune Dedicationis Ecclesire duo millia, arietum cen"
+      },
+      {
+        "page": 1220,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r1481 Commune Ecc1esire Psalmus R6 lEstimatus sum cum dePund"
+      },
+      {
+        "page": 1226,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "11541 Commune Dedicationis Ecclesire Hrec est domus Domini *"
+      },
+      {
+        "page": 1233,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die IV infra Oclavam flB11 bi : Cum esses sub arbore scetis "
+      },
+      {
+        "page": 1234,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fl02] Die IV infra Octavam Dedicaiionis Ecc1esi.e Lectio vi "
+      },
+      {
+        "page": 1240,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r168] Lectio yiii ldit ergo Jesus videntern se, quia elegit "
+      },
+      {
+        "page": 1244,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "reliqua ad divfnum cultum peragendum cOllsecravit; in libro "
+      },
+      {
+        "page": 1248,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[176] Commune Festorum B. Marire Virg. Mittit crystallum sua"
+      },
+      {
+        "page": 1249,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ginis intercessione, a preesenti libeniri tristftia et reter"
+      },
+      {
+        "page": 1254,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rt 821 Commune Festorum B. Marire \"irg', Dominus virtUtum no"
+      },
+      {
+        "page": 1258,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r186] Commune Fes1 arum R. Marice Virgo. ')i). Elegit earn D"
+      },
+      {
+        "page": 1260,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lltl81 Commune Feslorllm B. Marire Virg-. Hymnlls Ad Horas P"
+      },
+      {
+        "page": 1264,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r1921 omCiUffi sanrl re Maria: in Sabbato 1i). Benedicta tu "
+      },
+      {
+        "page": 1268,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ll9ti] Officium parvuJTI B. Marire \\'irg-inis Oratio ISacrat"
+      },
+      {
+        "page": 1276,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l20·1j Officium Defuncloru111: \\d Vl.'speras Fiant ames ture"
+      },
+      {
+        "page": 1282,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l210j Officium Defunctorum Regem, cui omnia vi- cos meos dfr"
+      },
+      {
+        "page": 1286,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r2t4j Oftlcium Defunclorum Virga tua, et b,lculus * ipsa me "
+      },
+      {
+        "page": 1287,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nccessitatibllS meis erue me. Vide humilitatem meam, et labo"
+      },
+      {
+        "page": 1288,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l210J Officium l)efunC!Oflllll Legem pone mihi, Domivestigia"
+      },
+      {
+        "page": 1292,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l220J Officium Defunctorum Dum dicunt mihi per singulos dies"
+      },
+      {
+        "page": 1312,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l240] Ordo Commendationis animre Ab ira tua, libera. A peric"
+      },
+      {
+        "page": 1315,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Ordo Commendationis animre [243] Oratio tibi., D6mme, ammam "
+      },
+      {
+        "page": 1335,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Gratiarum actio post Missam [263] GRATIARUM ACTIO POST MISSA"
+      },
+      {
+        "page": 1339,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro opportunitate Sacerdotis dicendre [267] Plagas, sicut Th"
+      },
+      {
+        "page": 1341,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro opportunitate Sacerdotis dicendre [269J vissimis amplexi"
+      },
+      {
+        "page": 1341,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "pro opportunitate Sacerdotis dicendre [269J vissimis amplexi"
+      }
+    ]
+  },
+  "pars-autumnalis": {
+    "pages": 1208,
+    "clean": 1020,
+    "minor": 188,
+    "restructure": 0,
+    "flags": 196,
+    "issues": [
+      {
+        "page": 2,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lIttbotttcu(i Aldmotte DEI ET APOSTOLICA': SEDlS GRATIA EPIS"
+      },
+      {
+        "page": 4,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "vms, qui alia quadam ratione Psalterium per hebdomadam dispo"
+      },
+      {
+        "page": 12,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "liolcnboriu111 JANUARIUS C.E. L.U. A Kal. 1 CIRCUMCISIO DOMI"
+      },
+      {
+        "page": 14,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xiv Kalendarium Perdolente die 28 Februarii. et bis dicitur "
+      },
+      {
+        "page": 18,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xviij Kalendarium C.E. L.U. D.M. 20 f Non. 7 Ss. Cyrilli et "
+      },
+      {
+        "page": 20,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xx Kalendarium C.F. L.U. 21 A 20 b 19 c 18 d 15 g 14 A 13 b "
+      },
+      {
+        "page": 22,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxij Kalendarium C.E. L.I>. n.M. 13 e v 12 iv dupl. II class"
+      },
+      {
+        "page": 51,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ne, ad adjuvandum me festilla. Et dicltur tee ultimo additur"
+      },
+      {
+        "page": 74,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "40 Dominica ad Laudes sunt, non timentes flammam ignis, dice"
+      },
+      {
+        "page": 75,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l'nestet hoc nobis Deitas beata Patris, ac Nati, pariterque "
+      },
+      {
+        "page": 82,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "48 Dominica ad Primam Preces (si diccndre sint) KYrie, eleis"
+      },
+      {
+        "page": 83,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Kyrie, eleison. Christe, eIeison. Kyrie, eIeison. E Proprio "
+      },
+      {
+        "page": 85,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "quasi myrrha elCcta dedi suavitatem odoris. \"Ii'. Adjutorium"
+      },
+      {
+        "page": 87,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "miserere mei secundum eloquium tuum. Cogitavi vias meas : * "
+      },
+      {
+        "page": 89,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "periissem in humilitate mea. In reternum non obliviscar just"
+      },
+      {
+        "page": 97,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fide. Tu autem, Domine, mine : * dedisti lætitiam miserere n"
+      },
+      {
+        "page": 109,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pter inimicos meos dfrige in conspectu tuo viam meam. Quonia"
+      },
+      {
+        "page": 115,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "esto super servos tuos. iIJ. Fiat misericordia tua, Domine, "
+      },
+      {
+        "page": 117,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mlm fictele, sapientiam Subjecit populos nobis: * pra:stans "
+      },
+      {
+        "page": 127,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "moveantur omnes inhabitantes orbem. Quoniam ipse dixit, et f"
+      },
+      {
+        "page": 133,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mendo. Gloria Patri. In manus. 'Xl. Custodi nos, Domine, ut "
+      },
+      {
+        "page": 144,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lID Hymnus Les diei nuntius HLucem propinquam præcinit : Nos"
+      },
+      {
+        "page": 149,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ribus nostris. R. Retribtiere digmire, Domine, omnibus, nobi"
+      },
+      {
+        "page": 151,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "terribilis est super omnes deos. Quoniam omnes dii gentium d"
+      },
+      {
+        "page": 153,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nemus peccatum, sed semper ad tuam justitiam faciendam nostr"
+      },
+      {
+        "page": 155,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "quasi myrrha electa dedi suavitatem odoris. 10. Adjutorium n"
+      },
+      {
+        "page": 163,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cum loquetur inimicis suis in porta. Ant. Dominus a:dificet "
+      },
+      {
+        "page": 169,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "virtute ejus : * et distriPsalmus 47 ---Agnus Dominus, t et "
+      },
+      {
+        "page": 173,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "et holocausta : * tunc imponent super aIt,he tuum vitulos. A"
+      },
+      {
+        "page": 173,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "et holocausta : * tunc imponent super aIt,he tuum vitulos. A"
+      },
+      {
+        "page": 185,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria quarla ad Primam qui in Laudibus locum non habuit. Psa"
+      },
+      {
+        "page": 189,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "que clamor, neque dolor erit ultra, quia prima abierunt. Et "
+      },
+      {
+        "page": 191,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "enUtriet : * non dabit in reternum fluctuationem justo. Tu v"
+      },
+      {
+        "page": 199,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "gnificat Antiphonam dicun- Ii'. Memento Congregatiotur flexi"
+      },
+      {
+        "page": 199,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "gnificat Antiphonam dicun- Ii'. Memento Congregatiotur flexi"
+      },
+      {
+        "page": 201,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "et ex omnibus tribulationibus eorum liberavit eos. Juxta est"
+      },
+      {
+        "page": 207,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "excludant eos, qui probati Infixus sum in limo prosunt argen"
+      },
+      {
+        "page": 207,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "excludant eos, qui probati Infixus sum in limo prosunt argen"
+      },
+      {
+        "page": 210,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ctu gentium revelavit justitiam suam. Recordatus est miseric"
+      },
+      {
+        "page": 214,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "exsultabunt ossa humiliata. Averte faciem tuam a peccatis me"
+      },
+      {
+        "page": 216,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "182 Feria quinta ad Laudes II ---_. .._------_.__ Ant. Multi"
+      },
+      {
+        "page": 219,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tuos, Deus meus, speranres in te. /tl. Pro afflictis et capt"
+      },
+      {
+        "page": 221,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "br. Christe, Fili Dei vivi, * Miserere nobis. Christe. 1\\). "
+      },
+      {
+        "page": 221,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "br. Christe, Fili Dei vivi, * Miserere nobis. Christe. 1\\). "
+      },
+      {
+        "page": 224,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "bunt nationes, et dominanentes te, et liberas eos de buntur "
+      },
+      {
+        "page": 241,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pulchritudinem eorum in manus inimici. Et conclusit in ghidi"
+      },
+      {
+        "page": 247,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "AnnuntiMe, et venite, et consiliamini simu1 : * Quis auditum"
+      },
+      {
+        "page": 253,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "totum clara voce, usque cientibus propter nomen ad 1\\'. Et n"
+      },
+      {
+        "page": 259,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "minabtintur populis : et regmibit Dominus illorum in perpetu"
+      },
+      {
+        "page": 263,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "in ea * et ipse fundavit eam Altissimus? Dominus narrabit in"
+      },
+      {
+        "page": 265,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Et ponam in mari manum ejus : * et in fluminibus ctexteram e"
+      },
+      {
+        "page": 268,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "hominibus iniquis eripe me. Qui cogitaverunt supplantare gre"
+      },
+      {
+        "page": 269,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "et a scandalis operantium dum nomini tuo : * me iniquitatem."
+      },
+      {
+        "page": 270,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "236 Feria sexta ad Vesperas ._-----Dirigatur, Dómine, ttldin"
+      },
+      {
+        "page": 271,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Domine, exaudi oratiomeis nocte contra eum : * nem meam. Et "
+      },
+      {
+        "page": 273,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "patiens, et multre misericordire, et verax. Respice in me, e"
+      },
+      {
+        "page": 282,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "festum colimus. gAd societatern. (per evangelica dicta.) In "
+      },
+      {
+        "page": 283,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "veritatem tuam per noctem. In decachOrdo, psalterio: * cum c"
+      },
+      {
+        "page": 296,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "262 Sabbato ad Primam mitates tuas. -:.\\1. Qui recti- Deinde"
+      },
+      {
+        "page": 301,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Sabbato ad Sextam Extendens cælum sicut pellem : * qui tegis"
+      },
+      {
+        "page": 306,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "loclitum est vanitatem : * et ctextera eorum, ctextera iniqu"
+      },
+      {
+        "page": 310,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "276 Sabbato ad Completorium Benedicite Domino, omveritatis. "
+      },
+      {
+        "page": 313,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica 1 Septembris enitque vir ille magnus inter omnes Or"
+      },
+      {
+        "page": 319,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam I 5eptembris ditum non subsisterem, vel qui"
+      },
+      {
+        "page": 337,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria IV Quatuor Temporum Septembris 303 quam fuisset pecuni"
+      },
+      {
+        "page": 338,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "terquam in Vesperis et ad Completorium Sabbati. Lectio sanct"
+      },
+      {
+        "page": 344,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "310 Sabbato Quatuor Temporum Septembris eondita, dum in sua "
+      },
+      {
+        "page": 346,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nostram : *Dómine, miserere. IV. Peccavimus cum patribus nos"
+      },
+      {
+        "page": 350,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "316 Infra Hebdomadam IV Septembris et dixit illis : Quod est"
+      },
+      {
+        "page": 361,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam V Septembris 327 intnlret ad regem et denem"
+      },
+      {
+        "page": 368,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica I Octobris sidenintes quod hoc exemplo gens omnis p"
+      },
+      {
+        "page": 383,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam II Octobris civitatem Elymaidem in Perside "
+      },
+      {
+        "page": 435,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nem tabernaculi, et latitudo decem cubitorum erat, et latera"
+      },
+      {
+        "page": 436,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "402 Infra Hebdomadam II Novembris me : Fili hOminis, locus F"
+      },
+      {
+        "page": 437,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam II Noyembris 4U3 fabricam et erubescant ex "
+      },
+      {
+        "page": 438,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "404 Dominica III Novembris Lcctio iii DT dixit ad me : Certe"
+      },
+      {
+        "page": 451,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "perit filium. Et dixit: Voca nomen ejus Non populus meus, qu"
+      },
+      {
+        "page": 455,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam IV Novembris 421 in delubra vestra et filio"
+      },
+      {
+        "page": 459,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica V Novembris tatem suam : animam meam erfpuit de med"
+      },
+      {
+        "page": 498,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "404 Dominica VI quæ superfuit post Epiphaniam fidei facit in"
+      },
+      {
+        "page": 519,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 8 Septembris - In Nativitate B. Madre V. 485 :3 Regali e"
+      },
+      {
+        "page": 539,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 14 Septembris-In Exal1atione S. Crucis :'l05 pto ut more"
+      },
+      {
+        "page": 541,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 14 Septembris - In Exaltatione S. Crucis 507 Inveniatur "
+      },
+      {
+        "page": 542,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "508 Die 14 Septembri '-In Exaltatione S. Crucis raclio impdr"
+      },
+      {
+        "page": 544,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "510 Die 14 Septembris-In Exaltatione S. Crucis Judicabit orb"
+      },
+      {
+        "page": 560,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die ]5 Sepiembris Accectet homo ad cor altum : * et exaltabi"
+      },
+      {
+        "page": 562,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "528 Die 15 Septembris refugisse solem, in para- statuas deor"
+      },
+      {
+        "page": 565,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 16 Septembris - 5s. Cornelii et Cypriani 531 Regina Mart"
+      },
+      {
+        "page": 569,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "in lmpressione Ss. Stigmatum S. Francisci 535 da nostra tui "
+      },
+      {
+        "page": 569,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "in lmpressione Ss. Stigmatum S. Francisci 535 da nostra tui "
+      },
+      {
+        "page": 582,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "548 Die 19 Septembris - Ss. Januarii et Sociorum quit. Duo e"
+      },
+      {
+        "page": 587,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 20 Septembris - Ss. Eustachii et Sociorum 553 ctissit pe"
+      },
+      {
+        "page": 598,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "564 Die 24 Septembris - B. Madre V. de Mercede Sed igne, plu"
+      },
+      {
+        "page": 603,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 27 Septembris - Ss. Cosmre et Damiani 569 tMo et de fide"
+      },
+      {
+        "page": 609,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Dedicatione S. Michaelis Archang-eli 575 Et Sanctus unxit"
+      },
+      {
+        "page": 630,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "est nomen tuum in universa terra! Ant. Dominus, Deus cæli et"
+      },
+      {
+        "page": 638,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "604 Die 2 Octobris - Ss. Angelorum Custodum quoniam ipse cog"
+      },
+      {
+        "page": 639,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 2 Oclobris - Ss. Ang-elorum Custodum 605 speciem humilit"
+      },
+      {
+        "page": 649,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 4 Octobris - S. Francisci fil5 regna. - Quia. Gloria Pat"
+      },
+      {
+        "page": 656,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "n22 Die 7 Octobris Et occursus ejus usque ad summum ejus : *"
+      },
+      {
+        "page": 658,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ad me, omnes qui concupiscitis me, et a generationibus meis "
+      },
+      {
+        "page": 663,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "gaudebunt campi, et omnia quæ in eis sunt. Tunc exsultabunt "
+      },
+      {
+        "page": 664,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "630 Die 7 Octobris mi : * in tubis ductllibus, et voce tuba:"
+      },
+      {
+        "page": 666,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "o3:! Dil' 7 Octobns Ego, quasi rosa plantata super rivos aqu"
+      },
+      {
+        "page": 674,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "t'HO Die q Ortohri<; - S. Joannis Leon:'11'l1i Postea, ut tr"
+      },
+      {
+        "page": 679,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 11 Octobris - Maternitatis B. M. V. 645 Capit. Eceli. 24"
+      },
+      {
+        "page": 706,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "672 Die 19 Octobris - S. Petri de Alcantara Fratres in extre"
+      },
+      {
+        "page": 708,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fl74 Die 20 Octobri-; - S. Joannis Cantii integras, Hymnus G"
+      },
+      {
+        "page": 727,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 24 Octobris - S. Lectio viii (,TED ad propositum jam J.."
+      },
+      {
+        "page": 734,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "700 Dominica ultima Octobris ctos omnes, propter spem dio gn"
+      },
+      {
+        "page": 739,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[11 1>. N. )C'ill Christi Kef.ds 711!i que servarint, iidem "
+      },
+      {
+        "page": 743,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In l·'eslo D. N. ]esu Christi Regis 70Q Misericordiam autem "
+      },
+      {
+        "page": 745,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Festo D. N. Jesu Christi Regis 711 ---gnum meum non est d"
+      },
+      {
+        "page": 746,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "71 I)llm. till ima Ocl. Qure jussa pergit exsequi Edicta mun"
+      },
+      {
+        "page": 751,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nil' 2fl tklohris Ss. SimoniI' l'Iltula' 717 In I Nocturno I"
+      },
+      {
+        "page": 755,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 31 Oct. - In Vigilia Omnium Sanctorum n I IllSl ferveat "
+      },
+      {
+        "page": 768,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "734 Die I Novembris - Omnium Sanctorum dis illius verbis hi "
+      },
+      {
+        "page": 784,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "super me : * et multiplicaU sunt qui oderunt me inique. Qui "
+      },
+      {
+        "page": 794,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "7tiO Die 4 Novembris - S. Caroli etiam offendiculo cruentati"
+      },
+      {
+        "page": 800,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "consummatione, adjuvante Spiritu Sancto, sermonem facere car"
+      },
+      {
+        "page": 823,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 11 Novembris - S. Martini 789 Ant. ° ineffabilem vi- 11'"
+      },
+      {
+        "page": 828,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "quæ in terris est, quæ occidit prophetas, quasi in convalle "
+      },
+      {
+        "page": 840,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "bant semetipsos? nonne greges pascuntur a pastoribus? Sed il"
+      },
+      {
+        "page": 867,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 22 Novembrjs - S. Crecilire 833 Sagittre ture acutre, po"
+      },
+      {
+        "page": 877,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 23 Novembris - S. Clemcntis I 843 ------_._----Oratio li"
+      },
+      {
+        "page": 900,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l':!6ti Die 30 Nonmbris - S. Andrere fines orbis terrre verb"
+      },
+      {
+        "page": 901,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 30 Novembris - S. Andrere 867 Deduxfsti me, quia fa- ram"
+      },
+      {
+        "page": 903,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nil' ::In N()vemhri\" - S. Andrea' RIl9 'lX. 0 bona crux, qme"
+      },
+      {
+        "page": 904,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "1.17U Die 3U l'\\onmbris - S. AndreR' ea : * ego confirmavi c"
+      },
+      {
+        "page": 909,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die :d Decemhris - S. Rihianre R75 FESTUM DECEMBRIS Die 2 De"
+      },
+      {
+        "page": 915,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l4J CommunI: Apustolorum et misenltor Dominus: * lumen recti"
+      },
+      {
+        "page": 922,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Apostolorum [11] A ffnibus terrre ad te cIamavi : * "
+      },
+      {
+        "page": 923,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[121 Commune .\\.postolorum bo -Domini ca:li firmati Sermo sa"
+      },
+      {
+        "page": 927,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "llli] Commune Ap\\lslolortlm rare h6minem a patre suo, et mat"
+      },
+      {
+        "page": 940,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune uniu!l aut phtrium SUll1ll10rum :eolltifirum Omnia d"
+      },
+      {
+        "page": 942,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "aut plurium Summorum Pontificum [28'] vocis imbUitur. Hrec f"
+      },
+      {
+        "page": 954,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune unius Mariyris [39] Quoniam rex sperat in patrem suu"
+      },
+      {
+        "page": 955,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r40] Commune unius Martyris 1\\'. Quoniam prcevenfsti et oste"
+      },
+      {
+        "page": 959,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[44] Commune unius Mal'tYl'is Lectio vi In III Nocturno POne"
+      },
+      {
+        "page": 965,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l50] Commune plurimorum Martyrum Creduntur gladiis more biti"
+      },
+      {
+        "page": 969,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r54J Commune plurimorum ;\\farlyrum Pro uno Mart. non POllt. "
+      },
+      {
+        "page": 971,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[5fi] Commune plurimorum Martyrum suam, nee juravit in dolo "
+      },
+      {
+        "page": 975,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "1601 Commune plurimorum Martyrum ferens bella usque ad fi- m"
+      },
+      {
+        "page": 983,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[68] Commune plurimorum Martyrum veniet profecto tempus, in "
+      },
+      {
+        "page": 987,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[72] Commune Confessoris Pontificis et in cathedra pestilent"
+      },
+      {
+        "page": 991,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f761 Commune Confessoris Pontificis micos meos dirige in con"
+      },
+      {
+        "page": 995,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l8UJ Commune Confessoris Pontificis \"lV. Tu es sacerdos in r"
+      },
+      {
+        "page": 999,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[841 Commune Confessoris Pontificis bus gentis sure gloriam "
+      },
+      {
+        "page": 1000,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris Pontificis [Sfil plenam c::elestibus div"
+      },
+      {
+        "page": 1001,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r861 Commune Confessoris Pontificis Homilfa sancti Hilarii r"
+      },
+      {
+        "page": 1004,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Doctorum fR91 Qui, subductis Martyri- ergo Hyadum ap"
+      },
+      {
+        "page": 1007,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[92] Commune Doctorum Sal, ut arbitror, terrre nullum est. Q"
+      },
+      {
+        "page": 1015,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[100] Commune Confessoris non Pontificis Pro Conf. Pont. et "
+      },
+      {
+        "page": 1019,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[104] Commune Confessoris non Pontificis rum restimabamus in"
+      },
+      {
+        "page": 1021,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "p6tius ob humilitatis devoti6nem n6minat; quia videlicet Ecc"
+      },
+      {
+        "page": 1027,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ll12] Commune Virgin urn Nesdre prorsus 6mnia Corrupti6nis v"
+      },
+      {
+        "page": 1033,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[118] Commune Virginum Adducentur Regi virgines post earn : "
+      },
+      {
+        "page": 1034,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Qu6niam ecce reges terne * congregati sunt : convene"
+      },
+      {
+        "page": 1035,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r120] Commune Virginum ---'-------- ._------toto hausit pect"
+      },
+      {
+        "page": 1041,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[126] Commune Virgin urn Pro Virgine non Martyre Capitulum S"
+      },
+      {
+        "page": 1043,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[128] Commune Virginum militatis nostrre admodum conscii, al"
+      },
+      {
+        "page": 1050,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune non Virg'inum r1351 Homilia sancti Gregorii Papre Ho"
+      },
+      {
+        "page": 1051,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ll36] Commune non Virg-inum Pro non Virgillc Regnum mundi et"
+      },
+      {
+        "page": 1054,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune non Virginum [139] pro Martyre tantum In II Noetul'n"
+      },
+      {
+        "page": 1057,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "P42) Commune Dedirationis Ecclesire Vt collocet eum cum prin"
+      },
+      {
+        "page": 1058,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Dedicationis Ecclesire [143) Nat6que Patris tinico, "
+      },
+      {
+        "page": 1059,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[144] Commune Dedicationis Ecc1esire Quis ascendet in montem"
+      },
+      {
+        "page": 1061,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f1461 Commune Dedicationis Ecdesire duo mfllia, arietum cent"
+      },
+      {
+        "page": 1063,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f(48) Commune Dedicationis Ecclesire Psalmus H6 lEstimatus s"
+      },
+      {
+        "page": 1076,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die IV infra Octavam DedicatJonis F.cclesire rt61l bi : Cum "
+      },
+      {
+        "page": 1078,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "quia non dimidium, sed totum dedit. Nam tolle aliena de medi"
+      },
+      {
+        "page": 1085,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l170] Die VII infra Octavam Dedieationis Eec1esicc per; votu"
+      },
+      {
+        "page": 1087,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fl721 In Octava Dedicationis Eec1esi;:e reliqua ad divfnum c"
+      },
+      {
+        "page": 1091,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r1761 Commune Festorum B. Marire Virgo. Mittit crystallum su"
+      },
+      {
+        "page": 1091,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "r1761 Commune Festorum B. Marire Virgo. Mittit crystallum su"
+      },
+      {
+        "page": 1093,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "univcrsas : insuper et pccora campi. Volucres cc.eli, et pis"
+      },
+      {
+        "page": 1095,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "flROl Commune Festorum B. Mari:e Virgo. possedit me in initi"
+      },
+      {
+        "page": 1098,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "possessionem, palrocinio suo, vobis conservabiL Sicut cedrus"
+      },
+      {
+        "page": 1101,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rl8Gl Commune Fcslorum B. Mari:.e -::\\'. Elegit eam Deus, et"
+      },
+      {
+        "page": 1111,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fl 96] Officium parvum B. Marire Virginis pelle nequitiam; i"
+      },
+      {
+        "page": 1117,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "officium :Ocful1rtorum D1citur in Choro ill die depositionis"
+      },
+      {
+        "page": 1123,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l208J Officium Defunctorum: Ad Vesperas Pro defunctis fratri"
+      },
+      {
+        "page": 1123,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "l208J Officium Defunctorum: Ad Vesperas Pro defunctis fratri"
+      },
+      {
+        "page": 1131,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "L216J Officium Defunct.orum Legem pone mihi, Domine, in via "
+      },
+      {
+        "page": 1157,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l242] Ordo Commendationis animre semper assistens, manife- L"
+      },
+      {
+        "page": 1166,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lJrerel1 ante et post illtu\\i'aut PRJEPARATIO AD MISSAM PRO "
+      },
+      {
+        "page": 1173,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r2581 Prrepara1 io ad Mi!\"sam deum de carne nostra et da nob"
+      },
+      {
+        "page": 1181,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l:llilij OralioJ1l''i ------------------------------------sa"
+      },
+      {
+        "page": 1182,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro opporlLlllitalc Sacerdotis dicendre [2671 Plagas, sieut "
+      },
+      {
+        "page": 1184,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro opporlunilatc Saccl'dotis dicendre f2fl91 vfssimis ample"
+      },
+      {
+        "page": 1184,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "pro opporlunilatc Saccl'dotis dicendre f2fl91 vfssimis ample"
+      },
+      {
+        "page": 1193,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l278J Bencdicliones varice surrectionis ejusdem Domini nostr"
+      },
+      {
+        "page": 1195,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f2ROl futurre vitre pcenas, paradisi portas aperiat et ad ga"
+      },
+      {
+        "page": 1197,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r2i:!21 Inch:.' PSi11nlO1Um nUOlrricus 44, ii Audi, filia . "
+      },
+      {
+        "page": 1201,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r2R lJl Index Psalmorum alphabetictls 150 Laudate Dfim 250 3"
+      },
+      {
+        "page": 1203,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l288J Index Feslorum o gloriosa virginurn . (188] o quot und"
+      }
+    ]
+  },
+  "pars-hiemalis": {
+    "pages": 1347,
+    "clean": 1131,
+    "minor": 216,
+    "restructure": 0,
+    "flags": 222,
+    "issues": [
+      {
+        "page": 2,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "llubobirult :t)e{mottc DEI ET APOSTOLICiE SEDlS GRATIA EPISC"
+      },
+      {
+        "page": 4,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ut ad reliquam cogitationem, Breviarii quoque curam adjunger"
+      },
+      {
+        "page": 8,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "viij Bulla PH Papre X ---------------------Jure igitur optim"
+      },
+      {
+        "page": 12,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xij Anno 1humerus secundus sequenti aceps in infnum, cujuqur"
+      },
+      {
+        "page": 12,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "xij Anno 1humerus secundus sequenti aceps in infnum, cujuqur"
+      },
+      {
+        "page": 13,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "i{11perfectuclus 19 Epita emendrum loco Arum 19 30 numerisqu"
+      },
+      {
+        "page": 14,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "numero 12, et in Kalendario toto Alia Tabella Epactarum resp"
+      },
+      {
+        "page": 16,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xvj De anno et ejus partibus De Indlctione ab 1 usque ad 15,"
+      },
+      {
+        "page": 18,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xviij De anno et ejus partibus in secundo ac tertio exemplo "
+      },
+      {
+        "page": 26,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxvj Kalendarium Perdolente die 28 Februarii, et bis dicitur"
+      },
+      {
+        "page": 28,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxviij Kalendarium C.R. L.D. n.M. 26 ct v 2525 e iv 24 f 23 "
+      },
+      {
+        "page": 30,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxx Kalendarium C.E. L.U. U.M. 20 f Non. 7 Ss. Cyrilli et Me"
+      },
+      {
+        "page": 32,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxxij Kalendarium C.E. L.D. D.M. 21 A iij 3 20 b Prid. 4 19 "
+      },
+      {
+        "page": 34,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxxiv Kalendarium C.E. L.n. n.M. 13 e v 12 iv 11 g iij 10 A "
+      },
+      {
+        "page": 38,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxxviij Rubricæ generales Breviarii niente : quia tunc Festu"
+      },
+      {
+        "page": 40,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "si præcedenti die fuerit Duplex, vel Semiduplex, Officium Fe"
+      },
+      {
+        "page": 42,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xlij Rubricæ generales Breviarii ris Christi fit tantum de D"
+      },
+      {
+        "page": 46,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xlvj Rubrica: generales Breviarii memoratio, Antiphona sumen"
+      },
+      {
+        "page": 48,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xlviij Rubricæ generales Breviarii Quod si Festum post totam"
+      },
+      {
+        "page": 52,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lij Rubricæ generales Breviarii quarta et sexta Quatuor Temp"
+      },
+      {
+        "page": 54,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Lectiones de aliquo Sermone, aut de vita illius Sancti, de q"
+      },
+      {
+        "page": 56,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lvj Rubricæ generales Breviarii 3 Post Orationem Primæ, vel "
+      },
+      {
+        "page": 65,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Rubricæ g-enerales Breviarii Dominicarum a tertia post Penpr"
+      },
+      {
+        "page": 66,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lxvj Rubricæ generales Breviarii 2 In fine Responsorii brevi"
+      },
+      {
+        "page": 68,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lxviij Rubricæ generales Breviarii meam et respondetur Et cl"
+      },
+      {
+        "page": 72,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "et 'Vatiationc!;, IN RUBRICIS BREVIARII TIT I _ De ratione d"
+      },
+      {
+        "page": 74,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "prias item non habeant, su-1 sublata, aut cum Octava. Ratio "
+      },
+      {
+        "page": 76,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lxxvJ Rubricce ad riormam Bullce «Divino afflatu » proximior"
+      },
+      {
+        "page": 78,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lxxviij Rubricæ ad normam Bulla: «Divino affiatu ») Laudibus"
+      },
+      {
+        "page": 80,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "adhibeatur Conclusio alicujus Festi aut diei Octavæ Simplici"
+      },
+      {
+        "page": 110,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "te ad vitam ceternam. 11. Amen. Deinde repetit Confessionem,"
+      },
+      {
+        "page": 144,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "52 Dominica ad Primam Laudate eum, cæli cælorum : * et aqure"
+      },
+      {
+        "page": 147,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nisi aliter suo loco llotetur; Tu mandasti * mandata sed ad "
+      },
+      {
+        "page": 151,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "die magnitudinem tuam. nostra procedant eloquia, ℣. Domine, "
+      },
+      {
+        "page": 153,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cium sine macula enim !'unt ante thronum Dei. Dom infra Oct."
+      },
+      {
+        "page": 155,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mens Dominum, ipsa laudabitur. Pro Dedicatione Ecclesire € T"
+      },
+      {
+        "page": 158,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fin Dominica ad Sextam Splendore mane illtiminas, Et ignibus"
+      },
+      {
+        "page": 163,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "semper, quando fit Officium de Dominica, tam in Dorninicis m"
+      },
+      {
+        "page": 169,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "be. In manus tuas, Domine, *Commendo spiritum meum. In manus"
+      },
+      {
+        "page": 178,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "so Feria secunda ad Laudes I Domine, in voluntate tua, * præ"
+      },
+      {
+        "page": 179,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "semper in Officio feriali et in Festis sive trium sive novem"
+      },
+      {
+        "page": 180,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tUdinem impietatum eorum expelle eos, * quoniam irritaverunt"
+      },
+      {
+        "page": 189,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sæculi : * judicia Domini vera, justificata in semetipsa. De"
+      },
+      {
+        "page": 191,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pitiatur omnibus iniquitatibus tuis. Qui sanat omnes infirmi"
+      },
+      {
+        "page": 194,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ctelium anima: per misericordiam Dei requiescant in pace. :&"
+      },
+      {
+        "page": 203,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "o Domine, quia ego servus tuus : * ego servus tuus, et filiu"
+      },
+      {
+        "page": 205,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "meam, quia peccavi tibi. Domine, et lux perpetua ill. Conver"
+      },
+      {
+        "page": 205,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "meam, quia peccavi tibi. Domine, et lux perpetua ill. Conver"
+      },
+      {
+        "page": 207,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sana me, Domine, quo- Nequando rapiat ut leo niam conturbata"
+      },
+      {
+        "page": 209,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cas in tentationem. 1i. Sed libera nos a malo. Credo in Deum"
+      },
+      {
+        "page": 226,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fnitribus nostris absentibus. 2t. Salvos fac servos tuos, De"
+      },
+      {
+        "page": 233,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "non erit, neque luctus, neque clamor, neque dolor erit ultra"
+      },
+      {
+        "page": 243,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "it>. Ronite, c<eli, desuper, et nubes pluant justum. Aperiat"
+      },
+      {
+        "page": 245,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "veritates a filiis Mminum. Vana locuti sunt unusquisque ad p"
+      },
+      {
+        "page": 247,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cas in tentationem. 'It. Sed libera nos a malo. Credo in Deu"
+      },
+      {
+        "page": 249,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "gratia in labiis tuis : * tuum, et domum patris propterea be"
+      },
+      {
+        "page": 249,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "gratia in labiis tuis : * tuum, et domum patris propterea be"
+      },
+      {
+        "page": 250,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "158 Feria quarta ad Matutinum, in II Nocturno et transferent"
+      },
+      {
+        "page": 251,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fines teme : * justitia Qui confidunt in virtute plena est d"
+      },
+      {
+        "page": 253,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tern tua in conspectu meo Os tuum abundavit ma* sunt semper."
+      },
+      {
+        "page": 265,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cientibus propter nomen Lux intrat, albescit potuum, vitam r"
+      },
+      {
+        "page": 269,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cas in tentati6nem. :a. Sed libera nos a malo. Credo in Deum"
+      },
+      {
+        "page": 270,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "meam. Et clamor meus ad te veniat. Dominus vobiscum. Oremus."
+      },
+      {
+        "page": 271,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nostrum in mane, et salus nostra in tempore tribulationis. T"
+      },
+      {
+        "page": 275,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "gentes nomen tuum, Do- AD SEXTAM mine. Et omnes reges terrre"
+      },
+      {
+        "page": 291,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "arietum : * 6fferam tibi Sicut deficit fumus, defiboyes cum "
+      },
+      {
+        "page": 293,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "excludant eos, qui probati Infixus sum in limo prosunt argen"
+      },
+      {
+        "page": 293,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "excludant eos, qui probati Infixus sum in limo prosunt argen"
+      },
+      {
+        "page": 294,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "202 Feria quinta ad Matutinum, in III Nocturno Adversum me l"
+      },
+      {
+        "page": 302,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "210 Feria quinta ad Laudes II Homines, et jumenta salvabis, "
+      },
+      {
+        "page": 307,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "timebo mala : * quoniam tu mecum es. Virga tua, et baculus t"
+      },
+      {
+        "page": 309,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "adjuva nos. Et litera iniquo !De. Eripe nos propter nomen tu"
+      },
+      {
+        "page": 315,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "verte nos. Et ostende Confer salutem corporum, faciem tuam, "
+      },
+      {
+        "page": 319,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria quinta qui in circuitu ejus affertis munera. Terribili"
+      },
+      {
+        "page": 330,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "238 Feria sexta ad Matutinum, in II Nocturno ----- ---_.. In"
+      },
+      {
+        "page": 333,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lectibus manuum suarum deduxit eos. Ant. A:dificavit Deus sa"
+      },
+      {
+        "page": 335,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "versum te testamentum disposuerunt, tabernacula Idumreorum e"
+      },
+      {
+        "page": 341,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ponent super altare tuum vitulos. Ant. Cor contritum, et hum"
+      },
+      {
+        "page": 345,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ad Et ne nos inducas in tentationem. Sed libera nos a malo. "
+      },
+      {
+        "page": 352,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pedibus ejus, et in capite ejus corona stellarum duodecim. P"
+      },
+      {
+        "page": 353,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mens Dominum, ipsa laudabitur. Pro Dedicatione Ecclesire € T"
+      },
+      {
+        "page": 354,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nobis in hkrimis in mensura? Posufsti nos in contradicti6nem"
+      },
+      {
+        "page": 357,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mus. 'l\\1. Exstirge, Christe, adjuva nos. 'li. Et libera nos"
+      },
+      {
+        "page": 360,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "268 Feria sexta ad Nonam Exaltasti dexteram deprimentium eum"
+      },
+      {
+        "page": 363,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sturn mala capient in interitu. Cognovi quia faciet Dominus "
+      },
+      {
+        "page": 364,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "* Periit fuga a me, et non E Virginis sacnirio est qui requl"
+      },
+      {
+        "page": 365,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tua, Domine, super nos. no. Quemadmodum speravimus in teo Sa"
+      },
+      {
+        "page": 367,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Numquid in reternum projiciet Deus: * aut non apponet ut com"
+      },
+      {
+        "page": 377,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Sabbato ad Matutinum, in III Nocturno 285 * et de necessitat"
+      },
+      {
+        "page": 404,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "faciem tuam, et salvi erimus. ?(). Exstirge, Christe, adjuva"
+      },
+      {
+        "page": 413,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica I Adventus obviam ei, et dicite. :\\>. Qui gnum ejus"
+      },
+      {
+        "page": 421,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam I Adventus Utero de Spiritu Sancto, alleluj"
+      },
+      {
+        "page": 425,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam I Adventus * Et libera nos. It'. Qui regis "
+      },
+      {
+        "page": 430,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "338 Dominica 11 Adventus suis, ait illi : Tu es qui venhirus"
+      },
+      {
+        "page": 433,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam II Adventus 1\\). Rorate, cæli, ctesuper, gr"
+      },
+      {
+        "page": 451,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam III Adventus 359 tice vallis pinguissimre, "
+      },
+      {
+        "page": 455,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam III Adventus 363 Ad Magnif. Ant. Ecce ancfl"
+      },
+      {
+        "page": 461,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica IV Adventus DOMINICA IV Lectio ii ADVE TUS cubilibu"
+      },
+      {
+        "page": 462,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "370 Dominica IV Adventus sicut stipulam vento ra1&. Nascetur"
+      },
+      {
+        "page": 488,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 25 Decembris et in judiciis meis non ambulaverint : Si j"
+      },
+      {
+        "page": 491,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Nativitate Domini Bethlehem, et videamus hoc verbum, quod"
+      },
+      {
+        "page": 501,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "S. Stephani Protomartyris caritatem arguebat emin- dicit: Ec"
+      },
+      {
+        "page": 525,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "S. Thomre Episcopi et Martyris ea die omittuntur. melliflui "
+      },
+      {
+        "page": 529,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "contemptis ovibus; alter, sua contempta, ovium semper salMi "
+      },
+      {
+        "page": 531,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tiee, et longanimitatis contemnis? Ignoras quoniam benfgnita"
+      },
+      {
+        "page": 535,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "S. Silvestri I Papre et Confessoris 443 legis nonjustificabi"
+      },
+      {
+        "page": 543,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cepit circumcisionis, sigmiculum justiti.e fidei, qu.e est i"
+      },
+      {
+        "page": 544,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "452 Die 1 Januarii Dilexistijustitiam, etodisti iniquitatem "
+      },
+      {
+        "page": 559,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Sanctissimi Nominis Jesu Afferentur in lætltia et exsultati6"
+      },
+      {
+        "page": 561,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "c1audi unius corporales plantas solidavit et bases, multosqu"
+      },
+      {
+        "page": 564,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "472 Dominica inter Circumcisionem et Epiphaniam divinis huma"
+      },
+      {
+        "page": 576,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "484 Die 4 Januarii - In Octava Ss. Innocentium tes. Grande m"
+      },
+      {
+        "page": 585,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 6 Januarii - In Epiphania Domini 493 Peccata, quæ non ct"
+      },
+      {
+        "page": 604,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "512 Dominica infra Octavam Epiphanire 3 Pastores venerunt *f"
+      },
+      {
+        "page": 610,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "518 Dominica infra Octavam Epiphanire Audi, filia, et vide, "
+      },
+      {
+        "page": 613,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tis sttidium impertlta priet gratia:. Hujtismodi cultus magn"
+      },
+      {
+        "page": 619,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Sanctre Familire Jesu, Marire, Joseph 527 AD SEXTAM IN II VE"
+      },
+      {
+        "page": 633,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "De V die infra Octavam Epiphanire 541 Lectio iii I N hoc eni"
+      },
+      {
+        "page": 634,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "542 Die 10 Januarii ----------- _._------_._----Lectio vi Ho"
+      },
+      {
+        "page": 643,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "In Octava Epiphanire Oratio DEus, cujus Unigenitus in substa"
+      },
+      {
+        "page": 645,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ptizet, hie est qui baptizat : Paulus baptizet, hie est qui "
+      },
+      {
+        "page": 646,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "554 Dominica I post Epiphaniam quæ est Corinthi, sanctifi- R"
+      },
+      {
+        "page": 687,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam IV post Epiphaniam 595 mini nostri Jesu Chr"
+      },
+      {
+        "page": 702,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "filO Dominica VI post Epiphaniam tuo corrfpias me : * Misere"
+      },
+      {
+        "page": 708,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "li16 Infra Hebdomadam n i'ost F.piphaniam Lce-lio ii Mpossib"
+      },
+      {
+        "page": 712,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fi20 Dar inica in Septuagesima Sicut fuit, sit jugiter dicun"
+      },
+      {
+        "page": 713,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Dominica in Septuagesima ti21 mentum, Crelum : et factum est"
+      },
+      {
+        "page": 723,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "serpens ad mulierem : NeqU<l.quam morte moriemini. Scit enim"
+      },
+      {
+        "page": 732,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ii-tO Dominica in Sexagcsima propenirent ad lesum, dixit per"
+      },
+      {
+        "page": 736,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "644 Infra Hebdomadam Sexagesimre ptena, masculum et feminam "
+      },
+      {
+        "page": 737,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam Sexagesimre FERIA TERTIA De libro Genesis L"
+      },
+      {
+        "page": 739,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam Sexagesimre L r'\" C p 9 1-6 corde bono et o"
+      },
+      {
+        "page": 746,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "654 Dominica in Quinquagesima septem sapientum dicta In III "
+      },
+      {
+        "page": 748,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "656 Dominica in Quinquagesima tmirum, Domine, dele ini- Surg"
+      },
+      {
+        "page": 753,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria IV Cinerum Lectio iii OGressus est autem rex U Sodomor"
+      },
+      {
+        "page": 759,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "clauso ostio, ora Patrem tuum. Oratio Tuere, Domine, populum"
+      },
+      {
+        "page": 772,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "oRO Die 30 Novembrjs S. judicium correctio sedis ejus. Ignis"
+      },
+      {
+        "page": 776,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "FESTA DECEMBRIS Die 2 Decembris S. Bibianre Virginis et Mart"
+      },
+      {
+        "page": 777,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 2 Decembris - S. Bibianre Lectio v quod, in Bibi<ina per"
+      },
+      {
+        "page": 779,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 3 Decembris - S. Francisci Xaverii 687 merita veneramur,"
+      },
+      {
+        "page": 780,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "688 Die 3 Decembris - S. Francisci Xaverii tio, tunc præposi"
+      },
+      {
+        "page": 800,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "708 Die 8 Decembris plena, quæ dedit cælis gloriam, terris D"
+      },
+      {
+        "page": 812,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 10 Decembris piorum non timuit; funda- jus Ecc1esire fac"
+      },
+      {
+        "page": 814,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "722 De III die infra Oct. Concept. immac. B. M. V. cui nomen"
+      },
+      {
+        "page": 822,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "BO De V die infra Oct. Concept. immac. B. M. V. ibit nisi Do"
+      },
+      {
+        "page": 827,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 11 Decembris - S. Lucire amare. Ecce enim cælorum regnum"
+      },
+      {
+        "page": 837,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pto, cunetis superior exstitit : natura form6sior est ipsis "
+      },
+      {
+        "page": 843,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 21 Decembris - S. Thomre 751 post adventum mius, cujus f"
+      },
+      {
+        "page": 871,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 21 Januarii - S. Agnetis dibus pretiosis, tnididit De Ii"
+      },
+      {
+        "page": 874,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "782 Die 21 Januarii - S. Agnetis guis ejus ornavit genas Ant"
+      },
+      {
+        "page": 878,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "786 Die 21 Januarii - S. Agnetis Ant. Christus circumdedit m"
+      },
+      {
+        "page": 881,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 21 Januarii - S. Agnetis Oratio MniPotens sempiterne ODe"
+      },
+      {
+        "page": 882,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 22 Januarii SS. Vincentii et Anastasii Martyrum Semidupl"
+      },
+      {
+        "page": 898,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "806 Die 25 Januarii - In Conversione S. Pauli universe mundo"
+      },
+      {
+        "page": 931,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 2 Februarii - In Purificatione B. M. V. 839 Quando natus"
+      },
+      {
+        "page": 933,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 2 Februarii - In Purificatione B. M. V. 841 infantulus :"
+      },
+      {
+        "page": 946,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "854 Die 5 Februarii - S. Agathre no. * Multi dicunt : Quis V"
+      },
+      {
+        "page": 955,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sima, Conunemoratio S. Dorothere Virgo et Mart. ; Ant. Veni,"
+      },
+      {
+        "page": 996,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "904 Die 22 Febr. - In ('alh. S. Petri Antiochire Et fit Comm"
+      },
+      {
+        "page": 1000,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "QOR Die 22 FellL - In Calh. S. Petri Antiochire lentiam tuam"
+      },
+      {
+        "page": 1009,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "s. Gabrielis a Virgine Perdolentr 917 quanta res est conspic"
+      },
+      {
+        "page": 1019,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "carcerem detrtlsee, quibus ultra adjunctus est Satyrus. Ibi,"
+      },
+      {
+        "page": 1030,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "938 Die 9 MartH - S. Franciscre Romanre mentis ardore tantaq"
+      },
+      {
+        "page": 1046,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "llOJ Commune Apostolorum -------Lectio iii Psalmus 46 nOS st"
+      },
+      {
+        "page": 1056,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f201 Commune Aposlolorum Si sumpsero pennas meas diluculo, *"
+      },
+      {
+        "page": 1064,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l281 Commune Evallgelistarum bet. Bene autem dicltur, quia m"
+      },
+      {
+        "page": 1065,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune uniu!i aut plutlum Summorum :eontificum Omnia de Com"
+      },
+      {
+        "page": 1067,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "aut plurium Summorum Pontificum r28'] vocis imbliitur. Hrec "
+      },
+      {
+        "page": 1086,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "terram : non veni pacem mittere, sed gladium. Et reliqua. Ho"
+      },
+      {
+        "page": 1095,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "usuram, et munera super innocentem non accepit. Qui facit hæ"
+      },
+      {
+        "page": 1096,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[50] Commune plurimorum Martyrum . - -----_.. .----__ suam, "
+      },
+      {
+        "page": 1099,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune plurimorum Martyrum [59] _._----------_._-----------"
+      },
+      {
+        "page": 1120,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l80] Commune Confessoris Pontificis 'W. Tu es sacerdos in re"
+      },
+      {
+        "page": 1122,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f82] Commune Confessoris Pontificis Hujus benignus annue sti"
+      },
+      {
+        "page": 1123,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris Pontificis [83] AD NONAM Capit. Eccli 45"
+      },
+      {
+        "page": 1125,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris Pontificis [85] et plenam divitiis et re"
+      },
+      {
+        "page": 1132,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[92] Commune Doctorum Sal, ut arbitror, terrre nulcrelestium"
+      },
+      {
+        "page": 1140,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[IUUJ Commune Coniessoris non Pontificis Pro Coni. Pont. et "
+      },
+      {
+        "page": 1141,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris uon Pontificis [101J Anni reverso tempor"
+      },
+      {
+        "page": 1158,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[118] Commune Virginum Adducentur Regi virgines post earn: *"
+      },
+      {
+        "page": 1159,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Virginurn [119] Quoniam ecce reges terrre Absolutio "
+      },
+      {
+        "page": 1161,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Virg-inum fl211 afferte Domino gloriam Ignis ante ip"
+      },
+      {
+        "page": 1166,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[1211 1 Commune YirginuIn Pro Virgine non Martyrc Capitulum "
+      },
+      {
+        "page": 1168,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r12Bl Commune Virg'inulll militatis nostrre admodum conscii,"
+      },
+      {
+        "page": 1168,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "r12Bl Commune Virg'inulll militatis nostrre admodum conscii,"
+      },
+      {
+        "page": 1175,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune non Virg·inum [135] -----te Domino, introfvit cum Ho"
+      },
+      {
+        "page": 1179,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro Martyre tantum In II Nocturno Sermo sancti Joannis Chrys"
+      },
+      {
+        "page": 1182,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "11421 Commune Dedicationis Ecc1esire Vt collocet eum cum Ant"
+      },
+      {
+        "page": 1183,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Dedicationis Ecclesire 1143] Natoque Patris (mieo, E"
+      },
+      {
+        "page": 1184,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ll441 Commune Dedicationis Ecclesire Quis ascendet in mOll t"
+      },
+      {
+        "page": 1184,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "ll441 Commune Dedicationis Ecclesire Quis ascendet in mOll t"
+      },
+      {
+        "page": 1188,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r148] Commune Dedicationis EccIesire Psalmus 86 P undamenta "
+      },
+      {
+        "page": 1194,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[1541 Commune Dedicationis Ecc1esire :1 Hrec est domus Domin"
+      },
+      {
+        "page": 1201,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die IV infra Octavam Dedicationis Ecdesire [161] bi : Cum es"
+      },
+      {
+        "page": 1203,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die V infra Octavam Dedicationis Ecclesire [163] Lectio viii"
+      },
+      {
+        "page": 1212,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r172] In Octava Dedicationis Ecclesire rcliqua ad divinum cu"
+      },
+      {
+        "page": 1216,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[176] Commune Festorum B. Marire Virgo Mittit crystallum sua"
+      },
+      {
+        "page": 1221,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Festorum B. Marire Virgo [181J tiam : * et deducet t"
+      },
+      {
+        "page": 1223,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Festorum B. Marire Virg [183] possessionem, patrocin"
+      },
+      {
+        "page": 1230,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[190] Officium sanclre Marire in Sabbato Sumens illud Ave Ga"
+      }
+    ]
+  },
+  "pars-verna": {
+    "pages": 1454,
+    "clean": 1256,
+    "minor": 198,
+    "restructure": 0,
+    "flags": 202,
+    "issues": [
+      {
+        "page": 2,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "1I.ubobinu.t ndmottc nEI ET APOSTOLlCiE SEDIS GRATIA EPISCOP"
+      },
+      {
+        "page": 4,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "viris, qui alia quadam ratione Psalterium per hebdomadam dis"
+      },
+      {
+        "page": 6,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "vj De anno et ejus partibus consueto dies Bissextus intercaJ"
+      },
+      {
+        "page": 12,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lialcnboriull1 29 28 27 26 b iv c iij d Prid. e Non. 2525 f "
+      },
+      {
+        "page": 14,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xiv Kalendarium Perdolente die 28 Februarii, ct bis dicitur "
+      },
+      {
+        "page": 16,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xvj Kalendarium C.E. L.11. 26 d v 2525 e iv 2-1, f 23 0' Pri"
+      },
+      {
+        "page": 18,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xviij Kalendarium C.E. L.ll. LJ.M. 20 f Non. 7 5s. Cyrilli e"
+      },
+      {
+        "page": 20,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xx Kalendarium ---_._-5 S. Laurentii Justiniani Ep. et Conf."
+      },
+      {
+        "page": 22,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "xxij Kalendarium C.E. L.U. n.M. 13 e v 12 iv !l DF-DJCATIO A"
+      },
+      {
+        "page": 52,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "18 Ordinarium divini Officii ad Primam In omnibus autem Feri"
+      },
+      {
+        "page": 72,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "38 Post singulas Horas ----dia tua, Domine, super ii1. Dened"
+      },
+      {
+        "page": 83,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "verunt sagittas suas in pharetra, * ut sagittent in obscuro "
+      },
+      {
+        "page": 85,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "omnes virtutes Domini, Domino. Benedicite, sol et luna, Domi"
+      },
+      {
+        "page": 90,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "56 Dominica ad Primam superlaudabilis, et supergloriosus in "
+      },
+      {
+        "page": 99,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": ":\\'. Adjutorium nostrum Pro Virgine non Martyre in nomine Do"
+      },
+      {
+        "page": 115,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "obdunire corda vestra. Ps. 94 Venite. 3 In quarto Ps. versu "
+      },
+      {
+        "page": 117,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "est : * veloces pedes eorum ad effundendum sanguinem. Contri"
+      },
+      {
+        "page": 119,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "gium meum, et liberator ejus tabermiculum ejus : * meus. ten"
+      },
+      {
+        "page": 139,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro morte defluente deprecata sum. Invocavi Dóminum Patrem D"
+      },
+      {
+        "page": 145,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cas in tentationem. ℟. . Sed libera nos a malo. 1t'. Domine,"
+      },
+      {
+        "page": 149,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "omnes Psalrni usque ad Capitulum a Feria II post Dominicam i"
+      },
+      {
+        "page": 155,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "quentibus me, et libera me. Nequando rapiat ut leo animam me"
+      },
+      {
+        "page": 157,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "eum in scecula. \"1\\). Benedictus es, Domine, in firmamento c"
+      },
+      {
+        "page": 175,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "quo? ℟. Et deprecabilis esto super servos tuos. 'W. Fiat mis"
+      },
+      {
+        "page": 182,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "t48 Feria tertia ad Primam cit illum, et in conspectu Altiss"
+      },
+      {
+        "page": 191,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nem meam. Et clamor Alleitija, alleltija. Gloria meus ad te "
+      },
+      {
+        "page": 203,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Memores erunt nominis auferens bella usque ad tui : * in omn"
+      },
+      {
+        "page": 207,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "adulteris portionem tuam Tibi soli peccavi, et maponebas. lu"
+      },
+      {
+        "page": 219,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "adjuva nos. Et libera Et superni membra Regis nos propter no"
+      },
+      {
+        "page": 223,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "leluja, alleluja. Christe. 'It'. Qui surrexisti a morluis. A"
+      },
+      {
+        "page": 225,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "num, te auxiliante, salvi et liberi esse mereamur, Salvator "
+      },
+      {
+        "page": 233,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "dem per hominem mors, et per hominem resurrectio mortuorum. "
+      },
+      {
+        "page": 235,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "dieris, Deus, in virttHibus cas in tentati6nem. ℟. Sed nostr"
+      },
+      {
+        "page": 237,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mini super vos : * beoedf- Neque ambuhivi in rnaximus vobis "
+      },
+      {
+        "page": 243,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cordiam et veritatem ejus quis requiret? Sic psalmum dicam n"
+      },
+      {
+        "page": 251,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Ant. In ecclesiis benediLabonivi clamans, raucre cite Domino"
+      },
+      {
+        "page": 261,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "eos, descenderunt in proftindum quasi lapis. Dextera tua, Dó"
+      },
+      {
+        "page": 261,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "eos, descenderunt in proftindum quasi lapis. Dextera tua, Dó"
+      },
+      {
+        "page": 271,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "non erit, neque luctus, ne- Flammescat igne caritas, que cla"
+      },
+      {
+        "page": 275,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tus est salUtem in medio terra:. Tu confirmasti in virtUte t"
+      },
+      {
+        "page": 283,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cientibus propter nomen Post transitum Maris Rutuum, vitam r"
+      },
+      {
+        "page": 286,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "252 Feria quinta ad Completorium Hymnus nus. 1\\). Custodi no"
+      },
+      {
+        "page": 290,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "256 Feria sexta ad Matutinum, in I Nocturno Et eduxit aquam "
+      },
+      {
+        "page": 299,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Israel salvatus est in Domino salUte reterna : * non confund"
+      },
+      {
+        "page": 301,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rum, * dele iniquitatem meam. Amplius lava me ab iniquitate "
+      },
+      {
+        "page": 309,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "bellum pedum ejus : * quoniam sanctum est. Moyses et Aaron i"
+      },
+      {
+        "page": 311,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "meam. 11. Et clamor meus ad te venia1. \"1\\'. Dominus vobfscu"
+      },
+      {
+        "page": 313,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nentes te, et liberas eos de manu angustire, Domine, Deus no"
+      },
+      {
+        "page": 315,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "verte nos. Et ostende faciem tuam, et salvi erimus. ll'. Exs"
+      },
+      {
+        "page": 319,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "justitia et judicium præpanitio sedis ture. Misericordia et "
+      },
+      {
+        "page": 327,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Notam fecfsti in populis Quoniam tu, Domine, virtutern tuam "
+      },
+      {
+        "page": 382,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "348 Infra Hebdomadam I Quadragesimre mortua est, promfttat r"
+      },
+      {
+        "page": 385,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria IV Quatuor Temporum Quadragesimre 351 vitia mancipatos"
+      },
+      {
+        "page": 387,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Infra Hebdomadam I Quadragesimre 353 nISI sig'num Jonre Pro-"
+      },
+      {
+        "page": 388,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "354 Infra Hebdomadam I Quadragesim::e quam jUsserat : In via"
+      },
+      {
+        "page": 401,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "FERIA SECUNDA Lectio sancti Evangelii secundum Joannem Lecti"
+      },
+      {
+        "page": 420,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "te ipsum : quanta audivimus facta in Capharnaum, fac et hie "
+      },
+      {
+        "page": 424,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "390 Infra Hebdomadam III Quadragesimre scipuli tui transgred"
+      },
+      {
+        "page": 460,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "FERIA TERTIA Lectio sancti Evangelii secundum Joannem Lectio"
+      },
+      {
+        "page": 470,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": ":Dominica in :ealmirr AD MATUTINUM II timere : * Judicasti c"
+      },
+      {
+        "page": 482,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "448 Feria IV majoris Hebdomadæ diligerent, detrahebant ℟. Di"
+      },
+      {
+        "page": 484,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "AD MATUTINUM Hodie et biduo sequenti, dictis secreta Pater n"
+      },
+      {
+        "page": 485,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria V in Crena Domini Ego vero orationem meam ad te, Domin"
+      },
+      {
+        "page": 496,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "462 Feria V in Crena Domini Ant. In die tribulationis * mere"
+      },
+      {
+        "page": 526,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tenebat primurn hOminem : hOdie portas mortis et seras parit"
+      },
+      {
+        "page": 545,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "semetfpsos intus et amabant, et dubitabant : eis autem Domin"
+      },
+      {
+        "page": 561,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ipse missus est, ad passi6nes in mundum mittit. Quia ergo et"
+      },
+      {
+        "page": 564,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "530 Infra Hebdomadam I post Octavam Paschre cælum? Hic Jesus"
+      },
+      {
+        "page": 570,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "536 Infra Hebdomadam I post Octavam Paschre obumbniret quemq"
+      },
+      {
+        "page": 585,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "essent visuri. Et deducebant eum ad navern. In Officio feria"
+      },
+      {
+        "page": 598,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "564 Infra Hebdomadam III post Octavam Paschre Ius aliquos ex"
+      },
+      {
+        "page": 606,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "572 Infra Hebdomadam III post Octavam Paschre dissem, cecidi"
+      },
+      {
+        "page": 609,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tentatur : Deus enim intentator malorum est : ipse autem nem"
+      },
+      {
+        "page": 614,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "580 Infra Hebdomadam IV post Octavam Paschre sonitus aquarum"
+      },
+      {
+        "page": 618,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "584 Infra Hebdomadam IV post Octavam Paschre feruntur a modi"
+      },
+      {
+        "page": 634,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r 11 Hr!rcIH.i'iouC :Do111ini DUPLEX I CLASSIS CUM OCTAVA PR"
+      },
+      {
+        "page": 637,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sermones, * quorum non audiantur voces eorum. In omnem terra"
+      },
+      {
+        "page": 641,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "a Domino in hoc spatio mora pnesentia: corporalis extenditur"
+      },
+      {
+        "page": 643,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "honor regis judicium diligit. Tu panisti directiones : * jud"
+      },
+      {
+        "page": 650,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "G 16 Feria VI infra Octavam Ascensionis custodiat, alleluja,"
+      },
+      {
+        "page": 677,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria V. In Octava Ascensionis -------------------cursus eju"
+      },
+      {
+        "page": 680,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "646 Feria VI post Octavam Ascensionis habemus in c:elis. Et "
+      },
+      {
+        "page": 684,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "650 Sabbato in Vigilia Pentecostes ritus Sanctus, perhibebit"
+      },
+      {
+        "page": 694,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "660 Dominica Pentecostes in medio juvencularum tympanistriar"
+      },
+      {
+        "page": 715,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Sabbato Ql1atuor Temporum Pentecostes 681 cipitc Spiritum Sa"
+      },
+      {
+        "page": 730,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "ti96 Die 11 Febrl1arii femina pro femina, prudens pro fatua,"
+      },
+      {
+        "page": 763,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 8 MartH - S. Joannis de Deo 729 Et fit Commem. præced.: "
+      },
+      {
+        "page": 768,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "734 Die 9 Martii - S. Frandsca: Romanre Cibum illi semel in "
+      },
+      {
+        "page": 777,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 18 MartH - S. Cyrilli Ep. HierosoJ. 743 tusque est apud "
+      },
+      {
+        "page": 780,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "746 Die 18 MartH - S. Cyrilli Ep. Hierosol. Homilia sancti A"
+      },
+      {
+        "page": 781,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "cectente : te solum verum mur. Per DomiDeum, et quem misisti"
+      },
+      {
+        "page": 785,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "S. Joseph Sponsi B. Marire Virgo . I TO n virum, qui Spintu "
+      },
+      {
+        "page": 789,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "S. Joseph Sponsi B. Marire Virgo Surge, et accipe Puerum et "
+      },
+      {
+        "page": 805,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 24 MartH - S. Gabrielis dextris altaris incensi. Sermo s"
+      },
+      {
+        "page": 809,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nie 24 MarUi - S. Gabrielis 775 Et memores sunt mandatorum i"
+      },
+      {
+        "page": 827,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nit' 2R MarlH - S. Joannis a Capistrano gloriam post mortem "
+      },
+      {
+        "page": 840,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "806 Feria VI post Dominicam Passionis cui post illam similis"
+      },
+      {
+        "page": 847,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "suavem vitam duxit. Sed cum virtUtum ejus fama longius manar"
+      },
+      {
+        "page": 847,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "suavem vitam duxit. Sed cum virtUtum ejus fama longius manar"
+      },
+      {
+        "page": 851,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 4 Aprllis - S. Isidori prænuntiata, postquam et christia"
+      },
+      {
+        "page": 853,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tao In quo etiam hospitalitas ita erit præcipua, ut omnes cu"
+      },
+      {
+        "page": 859,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die J I Aprilis - S. Leonis I 825 sericordia perrnotus; cuju"
+      },
+      {
+        "page": 861,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "los, quem ipsum (mulUs diversa opinantibus) crederent; respo"
+      },
+      {
+        "page": 870,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "836 Die 14 Aprilis - S. Justini divexalltibus, porrexisset, "
+      },
+      {
+        "page": 878,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "844 Die 21 Aprilis - S. Anselmi acceptus, qui tunc magnis cH"
+      },
+      {
+        "page": 881,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 22 Aprilis - S '. Soteris et Caji 847 :&. In servis suis"
+      },
+      {
+        "page": 893,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 27 Aprilis - S. Petri Canisii 859 Moderat?ribus su}s obs"
+      },
+      {
+        "page": 899,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 28 Aprilis - S. Pauli a Cruce 865 invitaverat, veste ill"
+      },
+      {
+        "page": 904,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "870 Die 30 Aprilis - S. Catharinre Senensis mus Dominus nova"
+      },
+      {
+        "page": 927,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Feria II - De VI die infra Octavam S. Joseph 893 et Marfa de"
+      },
+      {
+        "page": 950,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "g16 Die 3 Maji - In Jnventionc S. Crucis tuam, * et possessi"
+      },
+      {
+        "page": 953,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "DIe 3 l\\1aji - In Inventione S. Crucis 910 Quoniam non est i"
+      },
+      {
+        "page": 954,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "920 Die ::I Maji - In Inveniione S. Crucis passionis memoria"
+      },
+      {
+        "page": 980,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "946 Die 8 Maji - In Apparitione S. Michaelis bestia, et peri"
+      },
+      {
+        "page": 986,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "952 Die 8 Maji - In Apparitione S. Michaelis Confundantur om"
+      },
+      {
+        "page": 1001,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 13 Maji - S. Roberti Bellarmino 967 aruerat. Ecce jam mu"
+      },
+      {
+        "page": 1016,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "982 Die 17 Maji - S. Paschalis Baylon rem. Igitur Paschalis "
+      },
+      {
+        "page": 1017,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 17 Maji - S. Paschalis Baylon 983 tesimo nonagesimo secu"
+      },
+      {
+        "page": 1020,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "986 Die 18 Maji - S. Venantii :!t. Lux perpetua lucebit Sanc"
+      },
+      {
+        "page": 1024,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "990 Die 19 Maji - S. Petri Crelestini catholicisque parentib"
+      },
+      {
+        "page": 1033,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Die 25 Maji - S. Gregorii VII cathednlii basilica Salerfunct"
+      },
+      {
+        "page": 1047,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pra multa tP. constituam, dicit Dominus, alleluja. Oratio Eu"
+      },
+      {
+        "page": 1048,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "1014 Die 29 Maji - S. Madre Magdalenre de Pazzis Lectio v pa"
+      },
+      {
+        "page": 1051,
+        "index": 0,
+        "kind": "SHORT_JUNK",
+        "detail": "Ad Ve"
+      },
+      {
+        "page": 1051,
+        "index": 1,
+        "kind": "SHORT_JUNK",
+        "detail": "speras"
+      },
+      {
+        "page": 1135,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [3J ------* Patri, simulque Filio, ter"
+      },
+      {
+        "page": 1140,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r8] Commune Aposlolorum Extra Tempus Paschale Ant. In omnem "
+      },
+      {
+        "page": 1141,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "uibus lribulationibus mels eripuit me. Aeeectite ad eum, et "
+      },
+      {
+        "page": 1142,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "IIUI Commune Apostolorum Specie tua et pulchrltli- nes post "
+      },
+      {
+        "page": 1144,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[12] Commune Apostolorum ffrmi, vos autem fortes : vos nobil"
+      },
+      {
+        "page": 1148,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r161 Commune Apostolorum leluja. . In conspectu tibus: ollte"
+      },
+      {
+        "page": 1158,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r26] Commune Apostolorum ---.---tur hoc redificium ad ChriEx"
+      },
+      {
+        "page": 1162,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[30) Commune Evangelistarum ---dicitur Quatuor facies Matth<"
+      },
+      {
+        "page": 1163,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Tempore Pasrhali [31] simul omnes concorditer suam, in omnem"
+      },
+      {
+        "page": 1167,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "aut plurium Summorurn Pontificum [33'] occurrenti cum suis R"
+      },
+      {
+        "page": 1171,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [35] Pro Martyre non Pontifice 3 - Ora"
+      },
+      {
+        "page": 1173,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale docerem vos publice, et Tempore Pascha"
+      },
+      {
+        "page": 1174,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l38]1 --:-M_a_r_t-;-y-:-ri--;S-:-;-:-:-=---:-:-::==mini, sed"
+      },
+      {
+        "page": 1175,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [39] Tempore Paschali ℟. Pretiosa in c"
+      },
+      {
+        "page": 1177,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [41 ] Tempore Paschali Ant. Ecce quomo"
+      },
+      {
+        "page": 1179,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [43] Oculi ejus in pauperem et non dec"
+      },
+      {
+        "page": 1181,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [45] re, incircumscriptum lumen videre"
+      },
+      {
+        "page": 1183,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [47] Ad Bened. Ant. Qui odit * animam "
+      },
+      {
+        "page": 1185,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [49] meum? Trepidare intirmitatis est,"
+      },
+      {
+        "page": 1186,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[501 Commune unius Martyris homo noverat, nisi sua re- gemus"
+      },
+      {
+        "page": 1187,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [51] terram dcjfcitur, quia habet unde"
+      },
+      {
+        "page": 1191,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [55J beatitUdine de eorum societate ga"
+      },
+      {
+        "page": 1193,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [57] Voce mea ad Dominum clamavi : * e"
+      },
+      {
+        "page": 1194,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r58] Commune plurimorum Martyrum rum non tfmuit : * Fun- qui"
+      },
+      {
+        "page": 1195,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [59] - tifica.mur tota die : resti11'."
+      },
+      {
+        "page": 1197,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [61] Hic accipiet benedictio* Sermo sa"
+      },
+      {
+        "page": 1199,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [63] Verbo Domini cæli firma- tern vir"
+      },
+      {
+        "page": 1200,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[64] Commune plurimorum Martyrum Accectite ad eum, et illumi"
+      },
+      {
+        "page": 1201,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [65] sanctificavit tabernacu- \"Ii? Lre"
+      },
+      {
+        "page": 1203,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [67] litas corporum; erit fames, ecce "
+      },
+      {
+        "page": 1205,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [69] 3 Sanctorum velut aqui- domus Dom"
+      },
+      {
+        "page": 1206,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[70] Commune plurimorum Martyrum Rubri nam fiuido sanguine, "
+      },
+      {
+        "page": 1207,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Paschale [71] tibus suis aut martyrium ctione a"
+      },
+      {
+        "page": 1209,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "extra Tempus Pascbale [73J Homilia sancti Beda: tur ad lucem"
+      },
+      {
+        "page": 1231,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris Pontificis [95] Quoniam rex sperat in Do"
+      },
+      {
+        "page": 1238,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[102] Commune Confessoris Pontificis deretur, repanlvit intu"
+      },
+      {
+        "page": 1240,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rt 041 Commune Doctorum Commune nllrtorum Omnia de Communi C"
+      },
+      {
+        "page": 1246,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r11 OJ Commune Doctorum ----------------malo, el permanens i"
+      },
+      {
+        "page": 1248,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r112) Commune Confessoris non Pontificis Viribus morbi domit"
+      },
+      {
+        "page": 1253,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris non Pontificis [117] cere neqmiquam pote"
+      },
+      {
+        "page": 1254,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r118] Commune Confessoris non Pontificis * Patri pcrennb glo"
+      },
+      {
+        "page": 1257,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Confessoris non Poniificls r1211 gna constantia adve"
+      },
+      {
+        "page": 1258,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r1221 Commune Confessoris non Pon tificis quæ falsa sunt, ve"
+      },
+      {
+        "page": 1270,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[134] Commune Virginum De Eplstola prima beati sanguinem tuu"
+      },
+      {
+        "page": 1272,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fl36] Commune Virginum quibus delectaverunt te filia: regum "
+      },
+      {
+        "page": 1273,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Virginum ll37J Dominus virtutum nobiseum : * suseept"
+      },
+      {
+        "page": 1274,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l138] Commune Virginum pnestrfcta videatur, quæ erunt sicut "
+      },
+      {
+        "page": 1274,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "l138] Commune Virginum pnestrfcta videatur, quæ erunt sicut "
+      },
+      {
+        "page": 1283,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Virginum [147] Christi. Gaudet per illas atque in il"
+      },
+      {
+        "page": 1287,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nuum tu:hum. (T. P. AlIeluja.) Ad Mag-nif. Ant. Istarum est "
+      },
+      {
+        "page": 1291,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune non Virginum [155] conditur, ut servetur : - Quem. G"
+      },
+      {
+        "page": 1296,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "r!fH}1 Cllmmune Dedicat ionis Ecclesire Cummune :Ocbicilthln"
+      },
+      {
+        "page": 1298,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[162] Commune Dedicationis Ecclesire Jerusalem gemmis redifi"
+      },
+      {
+        "page": 1299,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Dedieationis Ecclesire [163] naculum suum : quia hæc"
+      },
+      {
+        "page": 1300,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[164] Commune Dedicationis Ecclesire accepit in vano alllmam"
+      },
+      {
+        "page": 1308,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fl72] Commune Dedicationis Ecclesire Lretentur cæli, et exsu"
+      },
+      {
+        "page": 1311,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Dedicationis Ecclesire [175] (T. P. Alleluja.) li. B"
+      },
+      {
+        "page": 1314,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[178] Die II infra Oclavam Dedicationis Ecc1esire plam surre"
+      },
+      {
+        "page": 1328,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[192] In Octava Dedicationis Ecclesire muri ejus. - Et turre"
+      },
+      {
+        "page": 1330,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[194] In Oetava Dedicationis Eeclesire eonfundat sapientes. "
+      },
+      {
+        "page": 1332,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[196J Commune Festorum B. Marire Virgo ideo dilexit me Rex, "
+      },
+      {
+        "page": 1333,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Festorum B. Marire Virg. [197] Qui emittit e16quium "
+      },
+      {
+        "page": 1339,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Commune Festorum B. Marire Virgo [203] Ant. Specie tua et pu"
+      },
+      {
+        "page": 1340,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[204] Commune Festorum B. Marire Virgo Tempore Paschali cypr"
+      },
+      {
+        "page": 1348,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[212] Officium sanctre Marire in Sabbato rentibus, reliqua d"
+      },
+      {
+        "page": 1367,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Officium Defunctorum : Ad Vesperas [231] ----positione connu"
+      },
+      {
+        "page": 1368,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "[232] Officium Defunctorum : Ad Vesperas Pro defunctis fratr"
+      },
+      {
+        "page": 1392,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "f256) Septem Psalmi Prenitentiales que : * holocaustis non s"
+      },
+      {
+        "page": 1396,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "fLoU! Litanire Sanctorum Perbaptismum et sanctum Ut omnes er"
+      },
+      {
+        "page": 1398,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l262\" Litanire Sanclorum ---------, IDEus, a quo sancta desi"
+      },
+      {
+        "page": 1402,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "l266] Ordo anima: assistens, manifestissimam becltis oculis "
+      },
+      {
+        "page": 1403,
+        "index": 0,
+        "kind": "OCR_ARTIFACT",
+        "detail": "Ordo Commendationis animre r267] Oralio piat eum (earn) sanc"
+      },
+      {
+        "page": 1404,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "j2nHI Ordo Commendationis animre interventu, terr6res mortis"
+      },
+      {
+        "page": 1409,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "lklleuictiu llu:n1>re Quando semel comeditur, omnia dicuntur"
+      },
+      {
+        "page": 1427,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "pro opportunitate Sacerdotis dicendre [291] sanctissima cari"
+      }
+    ]
+  }
+}

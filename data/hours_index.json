@@ -1,0 +1,74 @@
+[
+  {
+    "hour": "Matins",
+    "order": 1,
+    "latin_name": "Ad Matutinum",
+    "ordinary_slots": 9,
+    "fixed_slots": 4,
+    "variable_slots": 5,
+    "propers_pages": 2445
+  },
+  {
+    "hour": "Lauds",
+    "order": 2,
+    "latin_name": "Ad Laudes",
+    "ordinary_slots": 9,
+    "fixed_slots": 2,
+    "variable_slots": 7,
+    "propers_pages": 1101
+  },
+  {
+    "hour": "Prime",
+    "order": 3,
+    "latin_name": "Ad Primam",
+    "ordinary_slots": 10,
+    "fixed_slots": 6,
+    "variable_slots": 4,
+    "propers_pages": 519
+  },
+  {
+    "hour": "Terce",
+    "order": 4,
+    "latin_name": "Ad Tertiam",
+    "ordinary_slots": 7,
+    "fixed_slots": 4,
+    "variable_slots": 3,
+    "propers_pages": 111
+  },
+  {
+    "hour": "Sext",
+    "order": 5,
+    "latin_name": "Ad Sextam",
+    "ordinary_slots": 7,
+    "fixed_slots": 4,
+    "variable_slots": 3,
+    "propers_pages": 126
+  },
+  {
+    "hour": "None",
+    "order": 6,
+    "latin_name": "Ad Nonam",
+    "ordinary_slots": 7,
+    "fixed_slots": 4,
+    "variable_slots": 3,
+    "propers_pages": 181
+  },
+  {
+    "hour": "Vespers",
+    "order": 7,
+    "latin_name": "Ad Vesperas",
+    "ordinary_slots": 10,
+    "fixed_slots": 3,
+    "variable_slots": 7,
+    "propers_pages": 416
+  },
+  {
+    "hour": "Compline",
+    "order": 8,
+    "latin_name": "Ad Completorium",
+    "ordinary_slots": 11,
+    "fixed_slots": 9,
+    "variable_slots": 2,
+    "propers_pages": 148
+  }
+]

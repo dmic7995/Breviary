@@ -1,0 +1,44 @@
+{
+  "order": 4,
+  "latin_name": "Ad Tertiam",
+  "ordinary": [
+    {
+      "slot": "opening_secret",
+      "title": "Pater, Ave (secreto)",
+      "fixed": true
+    },
+    {
+      "slot": "deus_in_adjutorium",
+      "title": "℣. Deus, in adjutórium meum inténde.",
+      "fixed": true
+    },
+    {
+      "slot": "hymn",
+      "title": "Hymnus: Nunc Sancte nobis Spíritus",
+      "fixed": true
+    },
+    {
+      "slot": "psalmody",
+      "title": "Antiphona & 3 Divisiones Psalmorum",
+      "fixed": false,
+      "source": "propers/psalms_and_antiphons"
+    },
+    {
+      "slot": "capitulum_resp",
+      "title": "Capítulum, Responsorium breve & ℣.",
+      "fixed": false,
+      "source": "propers/capitula"
+    },
+    {
+      "slot": "oratio",
+      "title": "Oratio (Collecta diei)",
+      "fixed": false,
+      "source": "propers/collects"
+    },
+    {
+      "slot": "conclusion",
+      "title": "Benedicámus Dómino · Fidélium ánimæ",
+      "fixed": true
+    }
+  ]
+}

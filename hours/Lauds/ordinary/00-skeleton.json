@@ -1,0 +1,58 @@
+{
+  "order": 2,
+  "latin_name": "Ad Laudes",
+  "ordinary": [
+    {
+      "slot": "deus_in_adjutorium",
+      "title": "℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.",
+      "fixed": true
+    },
+    {
+      "slot": "psalmody",
+      "title": "5 Antiphonæ et 5 Psalmi / Canticum V.T.",
+      "fixed": false,
+      "source": "propers/psalms_and_antiphons"
+    },
+    {
+      "slot": "capitulum",
+      "title": "Capítulum",
+      "fixed": false,
+      "source": "propers/capitula"
+    },
+    {
+      "slot": "hymn",
+      "title": "Hymnus",
+      "fixed": false,
+      "source": "propers/hymns"
+    },
+    {
+      "slot": "versus",
+      "title": "℣. et ℟.",
+      "fixed": false,
+      "source": "propers/verses"
+    },
+    {
+      "slot": "benedictus",
+      "title": "Antiphona ad Benedíctus & Cánticum Zachariæ (Luc. i. 68–79)",
+      "fixed": false,
+      "source": "propers/benedictus_antiphon"
+    },
+    {
+      "slot": "preces",
+      "title": "Preces Feriales (when prescribed)",
+      "fixed": false,
+      "source": "propers/preces"
+    },
+    {
+      "slot": "oratio",
+      "title": "Dóminus vobíscum · Oratio (Collecta) & Commemorationes",
+      "fixed": false,
+      "source": "propers/collects"
+    },
+    {
+      "slot": "conclusion",
+      "title": "Benedicámus Dómino · Fidélium ánimæ",
+      "fixed": true
+    }
+  ]
+}
