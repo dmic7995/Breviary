@@ -6,12 +6,37 @@ linking fixed Ordinary parts with variable daily/seasonal slots for ordotools.
 """
 
 import json
+import re
+from collections import defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 HOURS_DIR = ROOT / "hours"
 DATA_DIR = ROOT / "data"
 CONTENT_DIR = DATA_DIR / "content"
+
+SEASON_PATTERNS = [
+    ("Adventus", re.compile(r"\b(Adventus|Dominica [I1V]+ Adventus|Rorate)\b", re.I)),
+    ("Nativitas", re.compile(r"\b(Nativitate|Natale Domini|Circumcisione|SS\. Nominis Jesu|Sanctæ Familiæ)\b", re.I)),
+    ("Epiphania", re.compile(r"\b(Epiphania|post Epiphaniam)\b", re.I)),
+    ("Septuagesima_Quadragesima", re.compile(r"\b(Septuagesim|Sexagesim|Quinquagesim|Quadragesim|Cinerum|Passionis|Hebdomada Sancta|Palmarum)\b", re.I)),
+    ("Pascha", re.compile(r"\b(Pasch|Resurrectione|Ascensione|post Pascha|In Albis)\b", re.I)),
+    ("Pentecoste_Post_Pentecosten", re.compile(r"\b(Pentecost|Trinitatis|Corporis Christi|Sacratissimi Cordis)\b", re.I)),
+]
+
+
+def detect_season(division: str, items: list) -> str:
+    if division == "Ordinary & Psalter":
+        return "Psalterium_Per_Hebdomadam"
+    if division == "Proprium Sanctorum":
+        return "Proprium_Sanctorum"
+    if division == "Commune Sanctorum":
+        return "Commune_Sanctorum"
+    text = " ".join(it.get("text", "") for it in items[:6])
+    for season, pat in SEASON_PATTERNS:
+        if pat.search(text):
+            return season
+    return "Proprium_De_Tempore_Generale"
 
 # Canonical Pre-1955 Roman Breviary skeleton per hour
 HOUR_SKELETONS = {
@@ -214,6 +239,40 @@ def main():
         if cur_shard:
             (prop_dir / f"propers-{shard_idx:02d}.json").write_text(json.dumps(cur_shard, ensure_ascii=False), encoding="utf-8")
 
+        # Organize propers by liturgical season under hours/<Hour>/seasons/<Season>/
+        seasons_dir = h_dir / "seasons"
+        seasons_dir.mkdir(parents=True, exist_ok=True)
+        by_season = defaultdict(list)
+        for ent in entries:
+            s_name = detect_season(ent.get("division", ""), ent.get("items", []))
+            by_season[s_name].append(ent)
+
+        season_counts = {}
+        for s_name, s_entries in sorted(by_season.items()):
+            s_dir = seasons_dir / s_name
+            s_dir.mkdir(parents=True, exist_ok=True)
+            for old in s_dir.glob("propers-*.json"):
+                old.unlink()
+            s_idx = 1
+            s_cur = []
+            s_bytes = 2
+            for ent in s_entries:
+                b = len(json.dumps(ent, ensure_ascii=False).encode("utf-8")) + 2
+                if s_bytes + b > MAX_SHARD and s_cur:
+                    (s_dir / f"propers-{s_idx:02d}.json").write_text(json.dumps(s_cur, ensure_ascii=False), encoding="utf-8")
+                    s_idx += 1
+                    s_cur = []
+                    s_bytes = 2
+                s_cur.append(ent)
+                s_bytes += b
+            if s_cur:
+                (s_dir / f"propers-{s_idx:02d}.json").write_text(json.dumps(s_cur, ensure_ascii=False), encoding="utf-8")
+            (s_dir / "README.md").write_text(
+                f"# {hour} — {s_name}\n\n`{len(s_entries)}` liturgical pages in `{s_idx}` shard(s).\n",
+                encoding="utf-8",
+            )
+            season_counts[s_name] = len(s_entries)
+
         (prop_dir / "README.md").write_text(
             f"# {hour} — Variable Propers\n\nIndexed `{len(entries)}` liturgical pages across all 4 volumes in `{shard_idx}` shard(s) for `ordotools` daily assembly.\n",
             encoding="utf-8",
@@ -228,6 +287,7 @@ def main():
             "variable_slots": sum(1 for s in spec["ordinary"] if not s["fixed"]),
             "ordinary_pages": len(ord_pages),
             "propers_pages": len(entries),
+            "seasons": season_counts,
         })
 
     (DATA_DIR / "hours_index.json").write_text(json.dumps(hours_index, ensure_ascii=False, indent=2), encoding="utf-8")

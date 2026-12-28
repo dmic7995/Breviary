@@ -7,7 +7,19 @@
     "fixed_slots": 4,
     "variable_slots": 5,
     "ordinary_pages": 64,
-    "propers_pages": 2381
+    "propers_pages": 2380,
+    "seasons": {
+      "Adventus": 37,
+      "Commune_Sanctorum": 245,
+      "Epiphania": 18,
+      "Nativitas": 35,
+      "Pascha": 35,
+      "Pentecoste_Post_Pentecosten": 22,
+      "Proprium_De_Tempore_Generale": 296,
+      "Proprium_Sanctorum": 1428,
+      "Psalterium_Per_Hebdomadam": 256,
+      "Septuagesima_Quadragesima": 8
+    }
   },
   {
     "hour": "Lauds",
@@ -17,7 +29,18 @@
     "fixed_slots": 2,
     "variable_slots": 7,
     "ordinary_pages": 68,
-    "propers_pages": 1033
+    "propers_pages": 1033,
+    "seasons": {
+      "Adventus": 39,
+      "Commune_Sanctorum": 23,
+      "Epiphania": 8,
+      "Nativitas": 23,
+      "Pascha": 8,
+      "Proprium_De_Tempore_Generale": 169,
+      "Proprium_Sanctorum": 434,
+      "Psalterium_Per_Hebdomadam": 322,
+      "Septuagesima_Quadragesima": 7
+    }
   },
   {
     "hour": "Prime",
@@ -27,7 +50,19 @@
     "fixed_slots": 6,
     "variable_slots": 4,
     "ordinary_pages": 31,
-    "propers_pages": 488
+    "propers_pages": 488,
+    "seasons": {
+      "Adventus": 12,
+      "Commune_Sanctorum": 61,
+      "Epiphania": 5,
+      "Nativitas": 2,
+      "Pascha": 2,
+      "Pentecoste_Post_Pentecosten": 2,
+      "Proprium_De_Tempore_Generale": 41,
+      "Proprium_Sanctorum": 262,
+      "Psalterium_Per_Hebdomadam": 96,
+      "Septuagesima_Quadragesima": 5
+    }
   },
   {
     "hour": "Terce",
@@ -37,7 +72,14 @@
     "fixed_slots": 4,
     "variable_slots": 3,
     "ordinary_pages": 5,
-    "propers_pages": 106
+    "propers_pages": 106,
+    "seasons": {
+      "Adventus": 7,
+      "Proprium_De_Tempore_Generale": 11,
+      "Proprium_Sanctorum": 51,
+      "Psalterium_Per_Hebdomadam": 33,
+      "Septuagesima_Quadragesima": 4
+    }
   },
   {
     "hour": "Sext",
@@ -47,7 +89,17 @@
     "fixed_slots": 4,
     "variable_slots": 3,
     "ordinary_pages": 9,
-    "propers_pages": 117
+    "propers_pages": 117,
+    "seasons": {
+      "Adventus": 4,
+      "Commune_Sanctorum": 6,
+      "Nativitas": 3,
+      "Pascha": 1,
+      "Proprium_De_Tempore_Generale": 15,
+      "Proprium_Sanctorum": 51,
+      "Psalterium_Per_Hebdomadam": 33,
+      "Septuagesima_Quadragesima": 4
+    }
   },
   {
     "hour": "None",
@@ -57,7 +109,17 @@
     "fixed_slots": 4,
     "variable_slots": 3,
     "ordinary_pages": 13,
-    "propers_pages": 168
+    "propers_pages": 168,
+    "seasons": {
+      "Adventus": 9,
+      "Commune_Sanctorum": 18,
+      "Nativitas": 1,
+      "Pascha": 3,
+      "Proprium_De_Tempore_Generale": 39,
+      "Proprium_Sanctorum": 52,
+      "Psalterium_Per_Hebdomadam": 38,
+      "Septuagesima_Quadragesima": 8
+    }
   },
   {
     "hour": "Vespers",
@@ -67,7 +129,17 @@
     "fixed_slots": 3,
     "variable_slots": 7,
     "ordinary_pages": 36,
-    "propers_pages": 379
+    "propers_pages": 381,
+    "seasons": {
+      "Adventus": 17,
+      "Commune_Sanctorum": 1,
+      "Epiphania": 3,
+      "Pascha": 1,
+      "Proprium_De_Tempore_Generale": 168,
+      "Proprium_Sanctorum": 49,
+      "Psalterium_Per_Hebdomadam": 135,
+      "Septuagesima_Quadragesima": 7
+    }
   },
   {
     "hour": "Compline",
@@ -77,6 +149,13 @@
     "fixed_slots": 9,
     "variable_slots": 2,
     "ordinary_pages": 10,
-    "propers_pages": 138
+    "propers_pages": 137,
+    "seasons": {
+      "Adventus": 5,
+      "Proprium_De_Tempore_Generale": 19,
+      "Proprium_Sanctorum": 51,
+      "Psalterium_Per_Hebdomadam": 59,
+      "Septuagesima_Quadragesima": 3
+    }
   }
 ]

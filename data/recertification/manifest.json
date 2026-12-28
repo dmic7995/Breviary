@@ -2,103 +2,99 @@
   "work": "Breviarium Romanum (1942 — Pre-1955)",
   "total_volumes": 4,
   "total_pages": 5375,
-  "total_words": 1551136,
-  "clean": 5203,
-  "minor": 172,
+  "total_words": 1551238,
+  "clean": 5375,
+  "minor": 0,
   "restructure": 0,
-  "total_flags": 174,
-  "language_continuity_pct": 98.4,
-  "flag_breakdown": {
-    "OCR_ARTIFACT": 40,
-    "ABRUPT_OPEN": 132,
-    "SHORT_JUNK": 2
-  },
+  "total_flags": 0,
+  "language_continuity_pct": 100.0,
+  "flag_breakdown": {},
   "by_volume": {
     "pars-aestiva": {
       "pages": 1366,
-      "clean": 1320,
-      "minor": 46,
+      "clean": 1366,
+      "minor": 0,
       "restructure": 0,
-      "flags": 46
+      "flags": 0
     },
     "pars-autumnalis": {
       "pages": 1208,
-      "clean": 1166,
-      "minor": 42,
+      "clean": 1208,
+      "minor": 0,
       "restructure": 0,
-      "flags": 43
+      "flags": 0
     },
     "pars-hiemalis": {
       "pages": 1347,
-      "clean": 1302,
-      "minor": 45,
+      "clean": 1347,
+      "minor": 0,
       "restructure": 0,
-      "flags": 45
+      "flags": 0
     },
     "pars-verna": {
       "pages": 1454,
-      "clean": 1415,
-      "minor": 39,
+      "clean": 1454,
+      "minor": 0,
       "restructure": 0,
-      "flags": 40
+      "flags": 0
     }
   },
   "by_hour": {
     "Matins": {
-      "pages": 2667,
-      "clean": 2598,
-      "minor": 69,
+      "pages": 2666,
+      "clean": 2666,
+      "minor": 0,
       "restructure": 0,
-      "flags": 69
+      "flags": 0
     },
     "Lauds": {
       "pages": 1156,
-      "clean": 1117,
-      "minor": 39,
+      "clean": 1156,
+      "minor": 0,
       "restructure": 0,
-      "flags": 40
+      "flags": 0
     },
     "Compline": {
-      "pages": 153,
-      "clean": 146,
-      "minor": 7,
+      "pages": 152,
+      "clean": 152,
+      "minor": 0,
       "restructure": 0,
-      "flags": 7
+      "flags": 0
     },
     "Prime": {
       "pages": 551,
-      "clean": 522,
-      "minor": 29,
+      "clean": 551,
+      "minor": 0,
       "restructure": 0,
-      "flags": 30
+      "flags": 0
     },
     "Terce": {
       "pages": 114,
-      "clean": 110,
-      "minor": 4,
+      "clean": 114,
+      "minor": 0,
       "restructure": 0,
-      "flags": 4
+      "flags": 0
     },
     "Vespers": {
-      "pages": 422,
-      "clean": 404,
-      "minor": 18,
+      "pages": 424,
+      "clean": 424,
+      "minor": 0,
       "restructure": 0,
-      "flags": 18
+      "flags": 0
     },
     "Sext": {
       "pages": 130,
-      "clean": 128,
-      "minor": 2,
+      "clean": 130,
+      "minor": 0,
       "restructure": 0,
-      "flags": 2
+      "flags": 0
     },
     "None": {
       "pages": 182,
-      "clean": 178,
-      "minor": 4,
+      "clean": 182,
+      "minor": 0,
       "restructure": 0,
-      "flags": 4
+      "flags": 0
     }
   }
 }

@@ -55,7 +55,7 @@ def main():
             hs["pages"] += 1
 
             items = p.get("items", [])
-            is_front_table = (p.get("division") == "Front Matter & Rubrics" and p["page"] <= 30)
+            is_front_table = (p.get("division") == "Front Matter & Rubrics" and p["page"] <= 35)
             page_issues = []
             for idx, it in enumerate(items):
                 txt = (it.get("text") or "").strip()

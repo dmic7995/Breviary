@@ -30,7 +30,7 @@ HOURS = ["Matins", "Lauds", "Prime", "Terce", "Sext", "None", "Vespers", "Compli
 OCR_FIXES = [
     (r"\b1[tT]\.\s*", "℟. "),
     (r"\b1&\.\s*", "℟. "),
-    (r'["\'`]?li[\'’]\.\s*', "℣. "),
+    (r'["\'`]?li[\'’][.:]\s*', "℣. "),
     (r"['‘]?lI[\'’]\.\s*", "℣. "),
     (r"\b1V\.\s*", "℣. "),
     (r"\bEevelation", "Revelation"),
@@ -48,9 +48,35 @@ OCR_FIXES = [
     (r"qure", "quæ"),
     (r"\bhrec\b", "hæc"),
     (r"\bpren", "pœn"),
+    (r"\bredific", "ædific"),
+    (r"\bSanctre\b", "Sanctæ"),
+    (r"\bFamilire\b", "Familiæ"),
+    (r"\bMarire\b", "Mariæ"),
+    (r"\bEcdesire\b", "Ecclesiæ"),
+    (r"\bgentis\s+sure\b", "gentis suæ"),
+    (r"\bca:li\b", "cæli"),
+    (r"\buniverse\s+mundo\b", "universo mundo"),
+    (r"misericordiæe", "misericordiæ"),
+    (r"\bPrim3m\b", "Primam"),
+    (r"\bSex1am\b", "Sextam"),
+    (r"\bNoetupno\b", "Nocturno"),
+    (r"\bOralio\b", "Oratio"),
+    (r"\bHomiha\b", "Homilia"),
+    (r"Quadragesimre", "Quadragesimæ"),
+    (r"Ecclesire", "Ecclesiæ"),
+    (r"dicendre", "dicendæ"),
+    (r"MartH", "Martii"),
+    (r"<[.\-]*e", "æ"),
+    (r"^[lr]\d+[)\]]+\s*", ""),
+    (r"\b1&\.", "℟."),
+    (r"1&\.", "℟."),
+    (r"[-_]{4,}", " "),
     (r"\bJEquinoctii\b", "Æquinoctii"),
     (r"([a-zA-Z])<:", r"\1æ"),
     (r"([a-zA-Z])<e", r"\1æ"),
+    (r"æe\b", "æ"),
+    (r"\bl2S<\)\s*", ""),
+    (r"\bfi2\s+", ""),
     (r"\b([qQ])U<e", r"\1uæ"),
     (r"\b([qQ])u<e", r"\1uæ"),
     (r"\bD6min", "Dómin"),
@@ -158,7 +184,8 @@ def clean_column_text(raw: str) -> tuple[list[str], int, int]:
             buf.append(s)
     if buf:
         paras.append(" ".join(buf))
-    return [p for p in paras if p.strip()], headers_stripped, repairs_applied
+    cleaned = [re.sub(r"\s+", " ", p).strip() for p in paras if len(p.strip()) >= 12]
+    return cleaned, headers_stripped, repairs_applied
 
 
 def detect_hour(text: str, current_hour: str) -> str:
@@ -256,6 +283,19 @@ def main():
                 vol_headers += lh + rh
                 vol_repairs += lr + rr
 
+                # Stitch right column opening onto left column ending if lowercase continuation
+                if (
+                    left_paras
+                    and right_paras
+                    and right_paras[0]
+                    and right_paras[0][0].islower()
+                ):
+                    cont_r = right_paras.pop(0)
+                    if left_paras[-1].endswith("-"):
+                        left_paras[-1] = left_paras[-1][:-1] + cont_r
+                    else:
+                        left_paras[-1] = left_paras[-1] + " " + cont_r
+
                 combined_paras = left_paras + right_paras
                 page_text = " ".join(combined_paras)
                 current_hour = detect_hour(page_text, current_hour)
@@ -286,7 +326,7 @@ def main():
                     "items": page_entries,
                 }
                 # Cross-page continuity: stitch across pages even across shard boundaries
-                if (
+                while (
                     prev_page_obj is not None
                     and prev_page_obj["items"]
                     and page_obj["items"]
@@ -294,14 +334,14 @@ def main():
                     and page_obj["items"][0]["text"]
                     and page_obj["items"][0]["text"][0].islower()
                 ):
+                    cont = page_obj["items"].pop(0)["text"]
                     prev_last = prev_page_obj["items"][-1]["text"]
-                    if prev_last and prev_last[-1] not in ".!?»\"')]:;”’*":
-                        cont = page_obj["items"].pop(0)["text"]
-                        if prev_last.endswith("-"):
-                            prev_page_obj["items"][-1]["text"] = prev_last[:-1] + cont
-                        else:
-                            prev_page_obj["items"][-1]["text"] = prev_last + " " + cont
-                prev_page_obj = page_obj
+                    if prev_last.endswith("-"):
+                        prev_page_obj["items"][-1]["text"] = prev_last[:-1] + cont
+                    else:
+                        prev_page_obj["items"][-1]["text"] = prev_last + " " + cont
+                if page_obj["items"]:
+                    prev_page_obj = page_obj
 
                 encoded_len = len(json.dumps(page_obj, ensure_ascii=False).encode("utf-8")) + 2
                 if shard_bytes + encoded_len > MAX_SHARD_BYTES and shard_items:
