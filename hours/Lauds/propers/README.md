@@ -1,3 +1,3 @@
-# Lauds — Variable Propers Index
+# Lauds — Variable Propers
 
-Indexed `1101` liturgical pages across all 4 volumes for `ordotools` daily assembly.
+Indexed `1032` liturgical pages across all 4 volumes in `6` shard(s) for `ordotools` daily assembly.

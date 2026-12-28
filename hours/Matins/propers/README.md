@@ -1,3 +1,3 @@
-# Matins — Variable Propers Index
+# Matins — Variable Propers
 
-Indexed `2445` liturgical pages across all 4 volumes for `ordotools` daily assembly.
+Indexed `2380` liturgical pages across all 4 volumes in `13` shard(s) for `ordotools` daily assembly.

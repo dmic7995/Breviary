@@ -1,3 +1,3 @@
-# Vespers — Variable Propers Index
+# Vespers — Variable Propers
 
-Indexed `416` liturgical pages across all 4 volumes for `ordotools` daily assembly.
+Indexed `379` liturgical pages across all 4 volumes in `3` shard(s) for `ordotools` daily assembly.

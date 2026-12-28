@@ -1,3 +1,3 @@
-# Terce — Variable Propers Index
+# Terce — Variable Propers
 
-Indexed `111` liturgical pages across all 4 volumes for `ordotools` daily assembly.
+Indexed `106` liturgical pages across all 4 volumes in `1` shard(s) for `ordotools` daily assembly.

@@ -6,7 +6,8 @@
     "ordinary_slots": 9,
     "fixed_slots": 4,
     "variable_slots": 5,
-    "propers_pages": 2445
+    "ordinary_pages": 65,
+    "propers_pages": 2380
   },
   {
     "hour": "Lauds",
@@ -15,7 +16,8 @@
     "ordinary_slots": 9,
     "fixed_slots": 2,
     "variable_slots": 7,
-    "propers_pages": 1101
+    "ordinary_pages": 69,
+    "propers_pages": 1032
   },
   {
     "hour": "Prime",
@@ -24,7 +26,8 @@
     "ordinary_slots": 10,
     "fixed_slots": 6,
     "variable_slots": 4,
-    "propers_pages": 519
+    "ordinary_pages": 33,
+    "propers_pages": 486
   },
   {
     "hour": "Terce",
@@ -33,7 +36,8 @@
     "ordinary_slots": 7,
     "fixed_slots": 4,
     "variable_slots": 3,
-    "propers_pages": 111
+    "ordinary_pages": 5,
+    "propers_pages": 106
   },
   {
     "hour": "Sext",
@@ -42,7 +46,8 @@
     "ordinary_slots": 7,
     "fixed_slots": 4,
     "variable_slots": 3,
-    "propers_pages": 126
+    "ordinary_pages": 9,
+    "propers_pages": 117
   },
   {
     "hour": "None",
@@ -51,7 +56,8 @@
     "ordinary_slots": 7,
     "fixed_slots": 4,
     "variable_slots": 3,
-    "propers_pages": 181
+    "ordinary_pages": 13,
+    "propers_pages": 168
   },
   {
     "hour": "Vespers",
@@ -60,7 +66,8 @@
     "ordinary_slots": 10,
     "fixed_slots": 3,
     "variable_slots": 7,
-    "propers_pages": 416
+    "ordinary_pages": 37,
+    "propers_pages": 379
   },
   {
     "hour": "Compline",
@@ -69,6 +76,7 @@
     "ordinary_slots": 11,
     "fixed_slots": 9,
     "variable_slots": 2,
-    "propers_pages": 148
+    "ordinary_pages": 10,
+    "propers_pages": 138
   }
 ]

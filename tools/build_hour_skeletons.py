@@ -138,21 +138,30 @@ HOUR_SKELETONS = {
 
 def main():
     propers_by_hour = {h: [] for h in HOUR_SKELETONS}
+    ordinary_by_hour = {h: [] for h in HOUR_SKELETONS}
     for shard in sorted(CONTENT_DIR.glob("*.json")):
         pages = json.loads(shard.read_text(encoding="utf-8"))
         for p in pages:
             h = p.get("hour", "Matins")
             if h not in propers_by_hour:
                 continue
-            if p.get("division") != "Front Matter & Rubrics":
+            div = p.get("division", "")
+            full_items = p.get("items", [])
+            if div == "Ordinary & Psalter" and p["volume"] == "pars-hiemalis":
+                ordinary_by_hour[h].append({
+                    "page": p["page"],
+                    "items": full_items,
+                })
+            elif div != "Front Matter & Rubrics":
                 propers_by_hour[h].append({
                     "volume": p["volume"],
                     "page": p["page"],
-                    "division": p["division"],
-                    "excerpt": " ".join(it["text"] for it in p["items"][:4])[:280],
+                    "division": div,
+                    "items": full_items,
                 })
 
     hours_index = []
+    MAX_SHARD = 360 * 1024
     for hour, spec in HOUR_SKELETONS.items():
         h_dir = HOURS_DIR / hour
         ord_dir = h_dir / "ordinary"
@@ -175,11 +184,38 @@ def main():
                 md.append(f"   > {slot['text']}")
         (ord_dir / "00-skeleton.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
-        # Write propers index (capped < 350 KB)
+        # Write extracted Ordinary & Psalter texts for this hour
+        ord_pages = ordinary_by_hour[hour]
+        (ord_dir / "ordinary-texts.json").write_text(json.dumps(ord_pages, ensure_ascii=False, indent=2), encoding="utf-8")
+        ord_md = [f"# {hour} — Extracted Ordinary & Psalter Texts ({spec['latin_name']})", ""]
+        for op in ord_pages:
+            ord_md.append(f"## Page {op['page']}")
+            for it in op["items"]:
+                ord_md.append(f"*{it['text']}*" if it["k"] == "rubric" else it["text"])
+                ord_md.append("")
+        (ord_dir / "ordinary-texts.md").write_text("\n".join(ord_md), encoding="utf-8")
+
+        # Write sharded full propers JSON (< 360 KB per shard) + index
         entries = propers_by_hour[hour]
-        (prop_dir / "propers-index.json").write_text(json.dumps(entries[:1200], ensure_ascii=False, indent=2), encoding="utf-8")
+        for old in prop_dir.glob("propers-*.json"):
+            old.unlink()
+        shard_idx = 1
+        cur_shard = []
+        cur_bytes = 2
+        for ent in entries:
+            b = len(json.dumps(ent, ensure_ascii=False).encode("utf-8")) + 2
+            if cur_bytes + b > MAX_SHARD and cur_shard:
+                (prop_dir / f"propers-{shard_idx:02d}.json").write_text(json.dumps(cur_shard, ensure_ascii=False), encoding="utf-8")
+                shard_idx += 1
+                cur_shard = []
+                cur_bytes = 2
+            cur_shard.append(ent)
+            cur_bytes += b
+        if cur_shard:
+            (prop_dir / f"propers-{shard_idx:02d}.json").write_text(json.dumps(cur_shard, ensure_ascii=False), encoding="utf-8")
+
         (prop_dir / "README.md").write_text(
-            f"# {hour} — Variable Propers Index\n\nIndexed `{len(entries)}` liturgical pages across all 4 volumes for `ordotools` daily assembly.\n",
+            f"# {hour} — Variable Propers\n\nIndexed `{len(entries)}` liturgical pages across all 4 volumes in `{shard_idx}` shard(s) for `ordotools` daily assembly.\n",
             encoding="utf-8",
         )
 
@@ -190,11 +226,12 @@ def main():
             "ordinary_slots": len(spec["ordinary"]),
             "fixed_slots": sum(1 for s in spec["ordinary"] if s["fixed"]),
             "variable_slots": sum(1 for s in spec["ordinary"] if not s["fixed"]),
+            "ordinary_pages": len(ord_pages),
             "propers_pages": len(entries),
         })
 
     (DATA_DIR / "hours_index.json").write_text(json.dumps(hours_index, ensure_ascii=False, indent=2), encoding="utf-8")
-    print("Built 8 Pre-1955 Hour skeletons and data/hours_index.json")
+    print("Built 8 Pre-1955 Hour skeletons, ordinary-texts, sharded propers, and data/hours_index.json")
 
 
 if __name__ == "__main__":

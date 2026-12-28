@@ -1,3 +1,3 @@
-# Prime — Variable Propers Index
+# Prime — Variable Propers
 
-Indexed `519` liturgical pages across all 4 volumes for `ordotools` daily assembly.
+Indexed `486` liturgical pages across all 4 volumes in `3` shard(s) for `ordotools` daily assembly.

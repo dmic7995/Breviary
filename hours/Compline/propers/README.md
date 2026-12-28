@@ -1,3 +1,3 @@
-# Compline — Variable Propers Index
+# Compline — Variable Propers
 
-Indexed `148` liturgical pages across all 4 volumes for `ordotools` daily assembly.
+Indexed `138` liturgical pages across all 4 volumes in `1` shard(s) for `ordotools` daily assembly.

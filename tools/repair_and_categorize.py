@@ -38,18 +38,20 @@ OCR_FIXES = [
     (r"\bIndictio\b|\bIndietio\b", "Indictio"),
     (r"\bConeilii\b", "Concilii"),
     (r"\bel6quia\b", "eloquia"),
-    (r"\bsrecul", "sæcul"),
-    (r"\bsc\.ecul", "sæcul"),
-    (r"\bcrel", "cæl"),
-    (r"\blret", "læt"),
-    (r"\bprre", "præ"),
-    (r"\bqure", "quæ"),
+    (r"\bPapre\b", "Papæ"),
+    (r"\bPH\s+Papæ\b", "Pii Papæ"),
+    (r"srecul", "sæcul"),
+    (r"sc\.ecul", "sæcul"),
+    (r"crel", "cæl"),
+    (r"lret", "læt"),
+    (r"prre", "præ"),
+    (r"qure", "quæ"),
     (r"\bhrec\b", "hæc"),
     (r"\bpren", "pœn"),
     (r"\bJEquinoctii\b", "Æquinoctii"),
-    (r"([a-zA-Z])<e\b", r"\1æ"),
-    (r"\b([qQ])U<e\b", r"\1uæ"),
-    (r"\b([qQ])u<e\b", r"\1uæ"),
+    (r"([a-zA-Z])<e", r"\1æ"),
+    (r"\b([qQ])U<e", r"\1uæ"),
+    (r"\b([qQ])u<e", r"\1uæ"),
     (r"\bD6min", "Dómin"),
     (r"\bSanct6rum\b", "Sanctórum"),
     (r"\bMol's\b", "Mors"),
@@ -66,7 +68,7 @@ OCR_FIXES = [
 
 RUNNING_HEADER_RE = re.compile(
     r"^(?:"
-    r"[ivxlcdm]+\s+[A-Z][a-z]+\s+.*|"
+    r"[ivxlcdm]+\s+(?:Kalendarium|Bulla|De anno|Rubric[æa]|Psalterium|Proprium|Commune)\b.*|"
     r"Rubric[æa] generales Breviarii.*|"
     r"Dominica ad (?:Matutinum|Laudes|Primam|Tertiam|Sextam|Nonam|Vesperas|Completorium)\s*\d*|"
     r"Feria (?:secunda|tertia|quarta|quinta|sexta|Sabbato) ad .*|"
@@ -74,6 +76,11 @@ RUNNING_HEADER_RE = re.compile(
     r"\d{1,4}\s*[!^.\"'`*,]*\s*|"
     r"[ivxlcdm]{1,8}\s*[!^.\"'`*,]*\s*"
     r")$",
+    re.IGNORECASE,
+)
+
+HEADER_PREFIX_RE = re.compile(
+    r"^(?:[ivxlcdm]{1,8}\s+)?(?:Kalendarium|Bulla\s+Pii\s+Papæ\s+X|De\s+anno\s+et\s+ejus\s+partibus|Rubric[æa]\s+generales\s+Breviarii)\b[\s\-—]*",
     re.IGNORECASE,
 )
 
@@ -114,6 +121,11 @@ def clean_column_text(raw: str) -> tuple[list[str], int, int]:
         if RUNNING_HEADER_RE.match(s) and len(s) < 75:
             headers_stripped += 1
             continue
+        if HEADER_PREFIX_RE.match(s):
+            s = HEADER_PREFIX_RE.sub("", s).strip()
+            headers_stripped += 1
+            if not s:
+                continue
         for pat, rep in OCR_FIXES:
             new_s, n = re.subn(pat, rep, s)
             if n:
@@ -158,6 +170,8 @@ def detect_division(text: str, page_num: int, current_div: str) -> str:
 def main():
     VOL_DIR.mkdir(parents=True, exist_ok=True)
     CONTENT_DIR.mkdir(parents=True, exist_ok=True)
+    for old_shard in CONTENT_DIR.glob("*.json"):
+        old_shard.unlink()
 
     meta = {
         "work": "Breviarium Romanum (1942 — Pre-1955)",
@@ -260,6 +274,23 @@ def main():
                     "division": current_div,
                     "items": page_entries,
                 }
+                # Cross-page continuity: if previous page ended mid-sentence and this page opens lowercase, stitch
+                if (
+                    shard_items
+                    and shard_items[-1]["items"]
+                    and page_obj["items"]
+                    and page_obj["items"][0]["k"] == "p"
+                    and page_obj["items"][0]["text"]
+                    and page_obj["items"][0]["text"][0].islower()
+                ):
+                    prev_last = shard_items[-1]["items"][-1]["text"]
+                    if prev_last and prev_last[-1] not in ".!?»\"')]:;”’*":
+                        cont = page_obj["items"].pop(0)["text"]
+                        if prev_last.endswith("-"):
+                            shard_items[-1]["items"][-1]["text"] = prev_last[:-1] + cont
+                        else:
+                            shard_items[-1]["items"][-1]["text"] = prev_last + " " + cont
+
                 encoded_len = len(json.dumps(page_obj, ensure_ascii=False).encode("utf-8")) + 2
                 if shard_bytes + encoded_len > MAX_SHARD_BYTES and shard_items:
                     flush_shard()
