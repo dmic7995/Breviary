@@ -25,8 +25,27 @@ def main():
     args = parser.parse_args()
 
     target = datetime.date.fromisoformat(args.date)
-    cal = LiturgicalCalendar(target.year, diocese="Roman", language="la").build()
-    feast = next((f for f in cal if f.date == target), None)
+    feast_info = None
+    try:
+        cal = LiturgicalCalendar(target.year, diocese="Roman", language="la").build()
+        feast = next((f for f in cal if getattr(f, "date", None) == target), None)
+        if feast:
+            feast_info = {
+                "id": getattr(feast, "id", None),
+                "rank": getattr(feast, "rank_verbose", None),
+                "color": getattr(feast, "color", None),
+                "office_type": getattr(feast, "office_type", None),
+            }
+    except Exception:
+        from ordotools.tools.temporal import Temporal
+        from ordotools.tools.repositories.feasts_repo import FeastsRepository
+        repo = FeastsRepository()
+        t_id = Temporal(target.year).get_temporal_calendar.get(target)
+        s_list = repo.get_feasts_for_date(target.month, target.day, "Roman")
+        feast_info = {
+            "temporal_id": t_id,
+            "sanctoral": [s.get("id") for s in s_list] if s_list else [],
+        }
 
     skel_path = ROOT / "hours" / args.hour / "ordinary" / "00-skeleton.json"
     if not skel_path.exists():
@@ -37,12 +56,7 @@ def main():
         "date": target.isoformat(),
         "weekday": target.strftime("%A"),
         "hour": args.hour,
-        "feast": {
-            "id": getattr(feast, "id", None),
-            "rank": getattr(feast, "rank_verbose", None),
-            "color": getattr(feast, "color", None),
-            "office_type": getattr(feast, "office_type", None),
-        } if feast else None,
+        "feast": feast_info,
         "skeleton": skeleton,
     }
     print(json.dumps(result, ensure_ascii=False, indent=2))
