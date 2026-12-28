@@ -1,58 +1,16 @@
 {
   "pars-aestiva": {
     "pages": 1366,
-    "clean": 1319,
-    "minor": 47,
+    "clean": 1320,
+    "minor": 46,
     "restructure": 0,
-    "flags": 47,
+    "flags": 46,
     "issues": [
       {
-        "page": 13,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xiij C.E. L.D. 5 e vij 4 f vj 3 g v 2 A iv iij Prid. 29 28 2"
-      },
-      {
-        "page": 16,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xvj Kalendarium C.E.L.D. )).J.\\\\ , 26 d v 2525 e iv 2,l, f 2"
-      },
-      {
-        "page": 18,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xviij Kalendarium C.E. L.J>. U.M. 20 f Non. 7 Ss. Cyrilli et"
-      },
-      {
-        "page": 19,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xix C.E.I .. t). 19 A viij 6 TRANSFIGURATJO D. N. J. C. dllp"
-      },
-      {
-        "page": 21,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxj C.E. L.D. n.M. 16 g Non. 7 SSMI ROSARII B. M. V., dup!. "
-      },
-      {
-        "page": 22,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxij Kalendarium --------------------C,E. L,U. n,M, 13 e v 9"
-      },
-      {
-        "page": 23,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxiij [\"D. n.M. 10 b liij 11 S. Damasi I Papac et Conf., sef"
-      },
-      {
-        "page": 48,
+        "page": 47,
         "index": 0,
         "kind": "OCR_ARTIFACT",
-        "detail": "14 Ordinarium divini Officii ad Primam fuerit . aut Comme- b"
+        "detail": "Ordinarium divini Officii ad Prim3m In Officio dominicali In"
       },
       {
         "page": 86,
@@ -88,25 +46,49 @@
         "page": 251,
         "index": 0,
         "kind": "OCR_ARTIFACT",
-        "detail": "Feria sextll. ad II Ad Bened. Ant. Per viscera misericordi<:"
+        "detail": "Feria sextll. ad II Ad Bened. Ant. Per viscera misericordiæe"
+      },
+      {
+        "page": 436,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "de Record.he, Domine, Homiha DOmlnICre IV post testamenti tu"
+      },
+      {
+        "page": 454,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "plicata sunt peccata mea; et Israel et ]uda habitant et non "
       },
       {
         "page": 460,
         "index": 0,
         "kind": "OCR_ARTIFACT",
-        "detail": "426 Infra Hebdomadam VI post Oct. Pentecostes --------------"
+        "detail": "-------------------------tre, * Super domum istam tuum : * T"
       },
       {
-        "page": 476,
+        "page": 475,
         "index": 0,
         "kind": "OCR_ARTIFACT",
-        "detail": "442 Infra Hebdomadam VII post Oct. Pentecostes ni et taberna"
+        "detail": "Lectio iii C UM ergo audlsset Hiram verba Salomonis, lcetMus"
       },
       {
         "page": 483,
         "index": 0,
         "kind": "OCR_ARTIFACT",
         "detail": "Infra Hebdomadam VIII post Oct. Pentecostes 449 redificarem "
+      },
+      {
+        "page": 486,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nomen Domini mei; et SABBATO Deus, qui exalldierit per De li"
+      },
+      {
+        "page": 502,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "tuo, et de excelso cælorum habitaculo. - Super. Gloria Patri"
       },
       {
         "page": 503,
@@ -121,10 +103,22 @@
         "detail": "Infra Hebdomadam XI post Oct. Pentecostes 477 tu ejus, visit"
       },
       {
-        "page": 518,
+        "page": 517,
         "index": 0,
         "kind": "OCR_ARTIFACT",
-        "detail": "484 Infra Hebdomadam XI post Oct. munitiones, et clausa est "
+        "detail": "Infra Hebdomadam XI post Oct. Pentecostes 483 --------------"
+      },
+      {
+        "page": 535,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "carentur, ante omnes calles genera vit me Dominus. ;;\". Quan"
+      },
+      {
+        "page": 542,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "mino potestas vobis, et virtus ab Altissimo, qui interrogabi"
       },
       {
         "page": 567,
@@ -292,52 +286,16 @@
   },
   "pars-autumnalis": {
     "pages": 1208,
-    "clean": 1165,
-    "minor": 43,
+    "clean": 1166,
+    "minor": 42,
     "restructure": 0,
-    "flags": 44,
+    "flags": 43,
     "issues": [
       {
-        "page": 13,
+        "page": 51,
         "index": 0,
         "kind": "ABRUPT_OPEN",
-        "detail": "xiij C,l'. L.ll. n 5 e \\'ij 40 f \\'j g v b II) c Prid. 2 <\\ "
-      },
-      {
-        "page": 17,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xvij g A e.g. J.,O. 22 b Non. 21 c viij 20 d dJ 19 e vj 18 f"
-      },
-      {
-        "page": 18,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xviij Kalendarium C.E. L.U. D.M. 20 f Non. 7 Ss. Cyrilli et "
-      },
-      {
-        "page": 19,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xix C.I>. L.I>. 19 A viij n.M. 6 TRANSFIGURATIO D. N. J, C. "
-      },
-      {
-        "page": 21,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxj C.P:. L.Il. In g Non. In A viij 14­ b vij 1a c vj 12 d v"
-      },
-      {
-        "page": 22,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxij Kalendarium C.E. L.I>. n.M. 13 e v 12 iv Il DEDTCATIO A"
-      },
-      {
-        "page": 23,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxiij Vigilia. S. THOM.+: ApOSTOLI, dllpl. II class. C.R. L."
+        "detail": "ne, ad adjuvandum me festilla. Et dicltur tee ultimo additur"
       },
       {
         "page": 75,
@@ -434,6 +392,36 @@
         "index": 0,
         "kind": "ABRUPT_OPEN",
         "detail": "terquam in Vesperis et ad Completorium Sabbati. Lectio sanct"
+      },
+      {
+        "page": 354,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "defunctus est Manasses SABBATO vir ejus. Erat autem, dieDe l"
+      },
+      {
+        "page": 360,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "rum, qui erant in regno Assueri, perdere nationem. Mense pri"
+      },
+      {
+        "page": 424,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "non ex eis et non ex populo neque ex sonitu eorum, et non er"
+      },
+      {
+        "page": 435,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "nem tabernaculi, et latitudo decem cubitorum erat, et latera"
+      },
+      {
+        "page": 436,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "me : Fili hOminis, locus FERIA SEXTA solii mei et locus vest"
       },
       {
         "page": 656,
@@ -565,59 +553,11 @@
   },
   "pars-hiemalis": {
     "pages": 1347,
-    "clean": 1296,
-    "minor": 51,
+    "clean": 1302,
+    "minor": 45,
     "restructure": 0,
-    "flags": 51,
+    "flags": 45,
     "issues": [
-      {
-        "page": 8,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "viij Bulla Pii Papæ X ---------------------Jure igitur optim"
-      },
-      {
-        "page": 12,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xij Anno 1humerus secundus sequenti aceps in infnum, cujuquæ"
-      },
-      {
-        "page": 13,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "s etiam erit hie cyactarum. Quamobrem atus est, ut in posteu"
-      },
-      {
-        "page": 14,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "numero 12, et in Kalendario toto Alia Tabella Epactarum resp"
-      },
-      {
-        "page": 16,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xvj De anno et ejus partibus De Indlctione I Ndietio est rev"
-      },
-      {
-        "page": 25,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxv C.R.L.n, n e vij f vj 3 g v 2 .\\ iv 1 b iij Prid. n.M. 2"
-      },
-      {
-        "page": 28,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxviij Kalendarium C.R. L.D. n.M. 26 ct v 2525 e iv 24 f 23 "
-      },
-      {
-        "page": 29,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxix C.E.I...u. O.M. 22-1 b Non. 5 S. Bonifatii Ep. et Mart."
-      },
       {
         "page": 31,
         "index": 0,
@@ -653,12 +593,6 @@
         "index": 0,
         "kind": "ABRUPT_OPEN",
         "detail": "lvj Rubricæ generales Breviarii 3 Post Orationem Primæ, vel "
-      },
-      {
-        "page": 64,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "lxiv Rubricæ generales Breviarii .--------leguntur cum titul"
       },
       {
         "page": 66,
@@ -733,6 +667,12 @@
         "detail": "370 Dominica IV Adventus sicut stipulam vento ra1&. Nascetur"
       },
       {
+        "page": 466,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "sed neque meipsum judico. br. Ostende nobis, Domine, * Miser"
+      },
+      {
         "page": 491,
         "index": 0,
         "kind": "OCR_ARTIFACT",
@@ -757,10 +697,22 @@
         "detail": "Infra Hebdomadam IV post Epiphaniam 595 mini nostri Jesu Chr"
       },
       {
+        "page": 698,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "esse, sicut Dei dispensaFERIA QUINTA Incipit Epistola beati "
+      },
+      {
         "page": 708,
         "index": 0,
         "kind": "ABRUPT_OPEN",
         "detail": "li16 Infra Hebdomadam n i'ost F.piphaniam Lce-lio ii Mpossib"
+      },
+      {
+        "page": 723,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "serpens ad mulierem : NeqU<l.quam morte moriemini. Scit enim"
       },
       {
         "page": 881,
@@ -880,53 +832,11 @@
   },
   "pars-verna": {
     "pages": 1454,
-    "clean": 1410,
-    "minor": 44,
+    "clean": 1415,
+    "minor": 39,
     "restructure": 0,
-    "flags": 45,
+    "flags": 40,
     "issues": [
-      {
-        "page": 13,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xiij r..E. L.O. 0.'1. 5 e vij 4 f vj a g 2 A 1 b '\" c iij Pr"
-      },
-      {
-        "page": 16,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xvj Kalendarium C.E. L.11. 26 d v 2525 e iv 2-1, f 23 0' Pri"
-      },
-      {
-        "page": 17,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xvij C.E. L.ll. 22 b Non. 21 c viij 20 d dJ 19 e vj 18 f v 1"
-      },
-      {
-        "page": 18,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xviij Kalendarium C.E. L.ll. LJ.M. 20 f Non. 7 5s. Cyrilli e"
-      },
-      {
-        "page": 19,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xix C.h. 1.. 0. 19 A viij D.1\\!. 6 TRANSFIGURATIO D. N. J. C"
-      },
-      {
-        "page": 21,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxj C.E. L.II. n.M. Hi g Non. 7 SSMI ROSARlI B. M. V., dup\\."
-      },
-      {
-        "page": 22,
-        "index": 0,
-        "kind": "ABRUPT_OPEN",
-        "detail": "xxij Kalendarium C.E. L.U. n.M. 13 e v 12 iv !l DF-DJCATIO A"
-      },
       {
         "page": 243,
         "index": 0,
@@ -952,16 +862,28 @@
         "detail": "Feria IV Quatuor Temporum Quadragesimre 351 vitia mancipatos"
       },
       {
-        "page": 388,
+        "page": 387,
         "index": 0,
         "kind": "OCR_ARTIFACT",
-        "detail": "354 Infra Hebdomadam I Quadragesim::e quam jUsserat : In via"
+        "detail": "Infra Hebdomadam I Quadragesimre 353 nISI sig'num Jonre Pro-"
       },
       {
         "page": 401,
         "index": 0,
         "kind": "OCR_ARTIFACT",
         "detail": "FERIA SECUNDA Lectio sancti Evangelii secundum Joannem Lecti"
+      },
+      {
+        "page": 584,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "stificari Evangelium graFERIA QUARTA ti::e Dei. De Actibus A"
+      },
+      {
+        "page": 586,
+        "index": 0,
+        "kind": "ABRUPT_OPEN",
+        "detail": "dies quam duOdecim, ex quo ascendi adonire in Jerusalem : et"
       },
       {
         "page": 677,

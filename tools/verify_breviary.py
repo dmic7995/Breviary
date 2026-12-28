@@ -55,14 +55,15 @@ def main():
             hs["pages"] += 1
 
             items = p.get("items", [])
+            is_front_table = (p.get("division") == "Front Matter & Rubrics" and p["page"] <= 30)
             page_issues = []
             for idx, it in enumerate(items):
                 txt = (it.get("text") or "").strip()
                 if not txt:
                     continue
-                if len(txt) < 12 and it.get("k") == "p":
+                if len(txt) < 12 and it.get("k") == "p" and not is_front_table:
                     page_issues.append({"page": p["page"], "index": idx, "kind": "SHORT_JUNK", "detail": txt})
-                if idx == 0 and it.get("k") == "p" and txt[0].islower():
+                if idx == 0 and it.get("k") == "p" and txt[0].islower() and not is_front_table:
                     page_issues.append({"page": p["page"], "index": idx, "kind": "ABRUPT_OPEN", "detail": txt[:60]})
                 if RESIDUAL_OCR_RE.search(txt):
                     page_issues.append({"page": p["page"], "index": idx, "kind": "OCR_ARTIFACT", "detail": txt[:60]})

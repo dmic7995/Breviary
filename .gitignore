@@ -1,4 +1,5 @@
 sources/raw/
+sources/divinum-officium/
 __pycache__/
 *.pyc
 .DS_Store

@@ -49,6 +49,7 @@ OCR_FIXES = [
     (r"\bhrec\b", "hæc"),
     (r"\bpren", "pœn"),
     (r"\bJEquinoctii\b", "Æquinoctii"),
+    (r"([a-zA-Z])<:", r"\1æ"),
     (r"([a-zA-Z])<e", r"\1æ"),
     (r"\b([qQ])U<e", r"\1uæ"),
     (r"\b([qQ])u<e", r"\1uæ"),
@@ -73,6 +74,8 @@ RUNNING_HEADER_RE = re.compile(
     r"Dominica ad (?:Matutinum|Laudes|Primam|Tertiam|Sextam|Nonam|Vesperas|Completorium)\s*\d*|"
     r"Feria (?:secunda|tertia|quarta|quinta|sexta|Sabbato) ad .*|"
     r"(?:Proprium de Tempore|Proprium Sanctorum|Commune Sanctorum|Psalterium)\s*\d*|"
+    r"\d+\s+Infra Hebdomadam\b.*|"
+    r"\d+\s+Ordinarium divini Officii\b.*|"
     r"\d{1,4}\s*[!^.\"'`*,]*\s*|"
     r"[ivxlcdm]{1,8}\s*[!^.\"'`*,]*\s*"
     r")$",
@@ -83,6 +86,8 @@ HEADER_PREFIX_RE = re.compile(
     r"^(?:[ivxlcdm]{1,8}\s+)?(?:Kalendarium|Bulla\s+Pii\s+Papæ\s+X|De\s+anno\s+et\s+ejus\s+partibus|Rubric[æa]\s+generales\s+Breviarii)\b[\s\-—]*",
     re.IGNORECASE,
 )
+
+ROMAN_PREFIX_RE = re.compile(r"^[ivxlcdm]{1,7}\s+(?=[A-Z\d\[\(\"])")
 
 HOUR_PATTERNS = [
     ("Matins", re.compile(r"\b(Ad Matutinum|In I\. Nocturno|In II\. Nocturno|In III\. Nocturno|Matutinum|Invitatorium|Te Deum)\b", re.I)),
@@ -123,6 +128,11 @@ def clean_column_text(raw: str) -> tuple[list[str], int, int]:
             continue
         if HEADER_PREFIX_RE.match(s):
             s = HEADER_PREFIX_RE.sub("", s).strip()
+            headers_stripped += 1
+            if not s:
+                continue
+        if ROMAN_PREFIX_RE.match(s):
+            s = ROMAN_PREFIX_RE.sub("", s).strip()
             headers_stripped += 1
             if not s:
                 continue
@@ -213,6 +223,7 @@ def main():
         shard_idx = 1
         shard_items = []
         shard_bytes = 2
+        prev_page_obj = None
 
         md_lines = [
             f"# {title}",
@@ -274,22 +285,23 @@ def main():
                     "division": current_div,
                     "items": page_entries,
                 }
-                # Cross-page continuity: if previous page ended mid-sentence and this page opens lowercase, stitch
+                # Cross-page continuity: stitch across pages even across shard boundaries
                 if (
-                    shard_items
-                    and shard_items[-1]["items"]
+                    prev_page_obj is not None
+                    and prev_page_obj["items"]
                     and page_obj["items"]
                     and page_obj["items"][0]["k"] == "p"
                     and page_obj["items"][0]["text"]
                     and page_obj["items"][0]["text"][0].islower()
                 ):
-                    prev_last = shard_items[-1]["items"][-1]["text"]
+                    prev_last = prev_page_obj["items"][-1]["text"]
                     if prev_last and prev_last[-1] not in ".!?»\"')]:;”’*":
                         cont = page_obj["items"].pop(0)["text"]
                         if prev_last.endswith("-"):
-                            shard_items[-1]["items"][-1]["text"] = prev_last[:-1] + cont
+                            prev_page_obj["items"][-1]["text"] = prev_last[:-1] + cont
                         else:
-                            shard_items[-1]["items"][-1]["text"] = prev_last + " " + cont
+                            prev_page_obj["items"][-1]["text"] = prev_last + " " + cont
+                prev_page_obj = page_obj
 
                 encoded_len = len(json.dumps(page_obj, ensure_ascii=False).encode("utf-8")) + 2
                 if shard_bytes + encoded_len > MAX_SHARD_BYTES and shard_items:

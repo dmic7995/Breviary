@@ -6,8 +6,8 @@
     "ordinary_slots": 9,
     "fixed_slots": 4,
     "variable_slots": 5,
-    "ordinary_pages": 65,
-    "propers_pages": 2380
+    "ordinary_pages": 64,
+    "propers_pages": 2381
   },
   {
     "hour": "Lauds",
@@ -16,8 +16,8 @@
     "ordinary_slots": 9,
     "fixed_slots": 2,
     "variable_slots": 7,
-    "ordinary_pages": 69,
-    "propers_pages": 1032
+    "ordinary_pages": 68,
+    "propers_pages": 1033
   },
   {
     "hour": "Prime",
@@ -26,8 +26,8 @@
     "ordinary_slots": 10,
     "fixed_slots": 6,
     "variable_slots": 4,
-    "ordinary_pages": 33,
-    "propers_pages": 486
+    "ordinary_pages": 31,
+    "propers_pages": 488
   },
   {
     "hour": "Terce",
@@ -66,7 +66,7 @@
     "ordinary_slots": 10,
     "fixed_slots": 3,
     "variable_slots": 7,
-    "ordinary_pages": 37,
+    "ordinary_pages": 36,
     "propers_pages": 379
   },
   {
