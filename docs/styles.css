@@ -1,66 +1,116 @@
+/* Rubricated Liturgical Printing + Liquid-Glass Modular Housing
+ * Synthesized from Cursus, Tempus, and apple-design / impeccable */
+
 :root,
 [data-theme="vellum"] {
   --bg: #15110d;
-  --surface: #1e1812;
+  --panel: #1e1812;
   --tint: #272017;
   --ink: #efe6d5;
-  --muted: #afa08b;
+  --mute: #afa08b;
   --dim: #7c6f5f;
-  --border: #3e3226;
+  --line: #3e3226;
   --rubric: #e05a5d;
   --gilt: #d4ae5a;
   --sage: #6eb884;
-  --info: #71add6;
+  --lg-rim-top: rgba(255, 244, 224, 0.14);
+  --lg-rim-inner: rgba(255, 244, 224, 0.06);
   --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
-  --reader-size: 16.5px;
+  --reader-size: clamp(16.5px, calc(14.5px + 0.3vw), 20px);
 }
 
 [data-theme="parchment"] {
   --bg: #f7f0de;
-  --surface: #fbf7ed;
+  --panel: #fbf7ed;
   --tint: #f0e6cf;
   --ink: #22190f;
-  --muted: #6b5d4e;
+  --mute: #6b5d4e;
   --dim: #8b7b69;
-  --border: #d9cbae;
+  --line: #d9cbae;
   --rubric: #a11a1e;
   --gilt: #866a2a;
   --sage: #2b633c;
-  --info: #2e6b94;
+  --lg-rim-top: rgba(255, 255, 255, 0.78);
+  --lg-rim-inner: rgba(134, 106, 42, 0.12);
 }
 
-* {
-  box-sizing: border-box;
+[data-theme="nocturne"] {
+  --bg: #0d1524;
+  --panel: #131e33;
+  --tint: #192742;
+  --ink: #eef2f8;
+  --mute: #9fb0cc;
+  --dim: #6d7f9e;
+  --line: #273754;
+  --rubric: #e06d6d;
+  --gilt: #dfb668;
+  --sage: #6eb884;
+  --lg-rim-top: rgba(223, 182, 104, 0.18);
+  --lg-rim-inner: rgba(223, 182, 104, 0.08);
 }
+
+[data-theme="pustet"] {
+  --bg: #faf6ee;
+  --panel: #ffffff;
+  --tint: #f3ece0;
+  --ink: #1c1612;
+  --mute: #5e5248;
+  --dim: #85776b;
+  --line: #dfd4c3;
+  --rubric: #8b1a1a;
+  --gilt: #7a5c22;
+  --sage: #285e38;
+  --lg-rim-top: rgba(255, 255, 255, 0.9);
+  --lg-rim-inner: rgba(139, 26, 26, 0.10);
+}
+
+* { box-sizing: border-box; }
 
 html, body {
   margin: 0;
   padding: 0;
   background: var(--bg);
   color: var(--ink);
-  font-family: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   -webkit-font-smoothing: antialiased;
   touch-action: manipulation;
   transition: background-color 280ms var(--ease-fluid), color 280ms var(--ease-fluid);
 }
 
+.tabular { font-variant-numeric: tabular-nums; }
+.spacer { flex: 1; }
+
+/* Focus accessibility floor */
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+summary:focus-visible,
+a:focus-visible {
+  outline: 2px solid var(--rubric);
+  outline-offset: 2px;
+}
+
+/* Liquid-glass sticky topbar */
 .topbar {
   position: sticky;
   top: 0;
   z-index: 20;
-  background: color-mix(in srgb, var(--surface) 92%, transparent);
-  backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
+  padding-top: env(safe-area-inset-top);
+  background: color-mix(in srgb, var(--panel) 88%, transparent);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid var(--line);
+  box-shadow: inset 0 1px 0 var(--lg-rim-top);
 }
 
 .topbar-inner {
-  max-width: 960px;
+  max-width: 1020px;
   margin: 0 auto;
-  padding: 14px 20px 10px;
+  padding: 12px 20px 8px;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 14px;
   flex-wrap: wrap;
 }
 
@@ -72,51 +122,54 @@ html, body {
 
 .brand-cross {
   color: var(--rubric);
-  font-size: 22px;
+  font-size: 24px;
   line-height: 1;
 }
 
 .brand h1 {
   margin: 0;
-  font-family: "Bitter", Georgia, serif;
-  font-size: 18px;
-  font-weight: 600;
-  letter-spacing: -0.01em;
+  font-family: "UnifrakturMaguntia", "EB Garamond", Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0.01em;
 }
 
 .subtitle {
   margin: 2px 0 0;
   font-size: 12px;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
+  color: var(--mute);
 }
 
 .controls {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
-.mode-switch {
+.mode-switch,
+.date-nav,
+.font-controls {
   display: inline-flex;
+  align-items: center;
   background: var(--bg);
-  border: 1px solid var(--border);
+  border: 1px solid var(--line);
   border-radius: 8px;
-  padding: 3px;
-  gap: 3px;
+  padding: 2px;
+  gap: 2px;
 }
 
 .mode-btn {
   background: transparent;
-  color: var(--muted);
+  color: var(--mute);
   border: none;
   border-radius: 6px;
   padding: 5px 11px;
+  min-height: 32px;
   font-size: 12.5px;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition: background-color 180ms var(--ease-fluid), color 180ms var(--ease-fluid);
 }
 
 .mode-btn.active {
@@ -124,59 +177,64 @@ html, body {
   color: var(--gilt);
 }
 
-.date-nav {
-  display: inline-flex;
-  align-items: center;
-  gap: 4px;
+input[type="date"],
+.theme-select {
   background: var(--bg);
-  border: 1px solid var(--border);
+  color: var(--ink);
+  border: 1px solid var(--line);
   border-radius: 8px;
-  padding: 3px;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 12.5px;
+  min-height: 34px;
+  padding: 4px 9px;
 }
 
 input[type="date"] {
-  background: transparent;
   border: none;
-  color: var(--ink);
   font-family: "Fira Mono", monospace;
-  font-size: 12.5px;
-  padding: 4px 6px;
-  outline: none;
 }
 
 .btn-quiet,
-.btn-icon {
+.btn-icon,
+.btn-prayed {
   background: var(--tint);
   color: var(--ink);
-  border: 1px solid var(--border);
+  border: 1px solid var(--line);
   border-radius: 7px;
-  padding: 5px 10px;
+  min-height: 32px;
+  padding: 4px 10px;
   font-size: 12.5px;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color 180ms ease, transform 160ms ease, border-color 180ms ease;
+  transition: background-color 180ms var(--ease-fluid), border-color 180ms var(--ease-fluid), color 180ms var(--ease-fluid), transform 90ms ease-out;
 }
 
-.btn-icon {
-  padding: 4px 9px;
-  font-size: 15px;
+.btn-prayed.is-prayed {
+  background: color-mix(in srgb, var(--sage) 18%, var(--tint));
+  border-color: var(--sage);
+  color: var(--sage);
 }
 
-.btn-quiet:hover,
-.btn-icon:hover {
-  border-color: var(--gilt);
+.btn-prayed.pulse {
+  animation: confirm-pulse 260ms var(--ease-fluid);
+}
+
+@keyframes confirm-pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
 }
 
 .btn-quiet:active,
 .btn-icon:active,
+.btn-prayed:active,
 .hour-pill:active,
 .mode-btn:active {
   transform: scale(0.97);
-  transition: transform 90ms ease-out;
 }
 
 .feast-banner {
-  max-width: 960px;
+  max-width: 1020px;
   margin: 0 auto;
   padding: 6px 20px 10px;
   display: flex;
@@ -187,28 +245,29 @@ input[type="date"] {
 }
 
 .color-dot {
-  width: 9px;
-  height: 9px;
+  width: 10px;
+  height: 10px;
   border-radius: 999px;
   background: var(--gilt);
-  border: 1px solid var(--border);
+  border: 1px solid var(--line);
   flex-shrink: 0;
 }
 
 .feast-title {
-  font-family: "Bitter", Georgia, serif;
-  font-weight: 500;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 16px;
+  font-weight: 600;
   color: var(--ink);
 }
 
 .feast-meta {
   font-family: "Fira Mono", monospace;
   font-size: 11.5px;
-  color: var(--muted);
+  color: var(--mute);
 }
 
 .hours-rail {
-  max-width: 960px;
+  max-width: 1020px;
   margin: 0 auto;
   padding: 0 20px 12px;
   display: flex;
@@ -216,27 +275,30 @@ input[type="date"] {
   overflow-x: auto;
   scrollbar-width: none;
 }
-
-.hours-rail::-webkit-scrollbar {
-  display: none;
-}
+.hours-rail::-webkit-scrollbar { display: none; }
 
 .hour-pill {
   background: var(--bg);
-  color: var(--muted);
-  border: 1px solid var(--border);
+  color: var(--mute);
+  border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 6px 14px;
+  min-height: 32px;
+  padding: 5px 14px;
   font-size: 12.5px;
   font-weight: 500;
   cursor: pointer;
   white-space: nowrap;
-  transition: color 200ms ease, background-color 200ms ease, border-color 200ms ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 180ms var(--ease-fluid), background-color 180ms var(--ease-fluid), border-color 180ms var(--ease-fluid);
 }
 
-.hour-pill:hover {
-  color: var(--ink);
-  border-color: var(--gilt);
+.hour-pill .check-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: var(--sage);
 }
 
 .hour-pill.active {
@@ -245,31 +307,39 @@ input[type="date"] {
   border-color: var(--gilt);
 }
 
+@media (hover: hover) {
+  .btn-quiet:hover,
+  .btn-icon:hover,
+  .btn-prayed:hover,
+  .hour-pill:hover {
+    border-color: var(--gilt);
+    color: var(--ink);
+  }
+}
+
+/* Reading column */
 .reader-shell {
-  max-width: 960px;
+  max-width: 1020px;
   margin: 0 auto;
-  padding: 28px 20px 64px;
+  padding: 28px 20px 72px;
 }
 
 .reading-column {
-  max-width: 64ch;
+  max-width: 66ch;
   margin: 0 auto;
   view-transition-name: reading-column;
 }
 
 ::view-transition-old(reading-column) {
-  animation: 170ms var(--ease-fluid) both vt-fade-out;
+  animation: 160ms var(--ease-fluid) both vt-fade-out;
 }
-
 ::view-transition-new(reading-column) {
   animation: 220ms var(--ease-fluid) both vt-fade-in;
 }
-
 @keyframes vt-fade-out {
   from { opacity: 1; transform: translateY(0); }
   to { opacity: 0; transform: translateY(-3px); }
 }
-
 @keyframes vt-fade-in {
   from { opacity: 0; transform: translateY(5px); }
   to { opacity: 1; transform: translateY(0); }
@@ -278,84 +348,147 @@ input[type="date"] {
 .hour-header {
   margin-bottom: 24px;
   padding-bottom: 14px;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 2px solid var(--line);
 }
 
 .hour-header h2 {
   margin: 0;
-  font-family: "Bitter", Georgia, serif;
-  font-size: 26px;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 30px;
   font-weight: 600;
 }
 
 .hour-header .latin-sub {
   margin: 4px 0 0;
-  font-family: "Bitter", Georgia, serif;
+  font-family: "EB Garamond", Georgia, serif;
   font-style: italic;
   color: var(--rubric);
-  font-size: 15px;
+  font-size: 17px;
 }
 
-.slot-card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 16px 18px;
-  margin-bottom: 14px;
+/* Liturgical Reading Cards (>=92% opacity vellum tint + specular rim) */
+.office-card {
+  background: color-mix(in srgb, var(--panel) 94%, transparent);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--line);
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 16px;
+  box-shadow: inset 0 1px 0 var(--lg-rim-top), inset 0 0 0 1px var(--lg-rim-inner);
 }
 
-.slot-head {
+.office-card.is-ordinary { border-left-color: var(--sage); }
+.office-card.is-proper { border-left-color: var(--gilt); }
+.office-card.is-rubric { border-left-color: var(--rubric); }
+
+.card-head {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 6px;
+  margin-bottom: 10px;
 }
 
-.slot-title {
-  font-family: "Bitter", Georgia, serif;
-  font-size: 16px;
-  font-weight: 500;
-  color: var(--ink);
+.card-title {
   margin: 0;
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
 }
 
 .badge {
   font-family: "Fira Mono", monospace;
-  font-size: 10.5px;
-  padding: 2px 7px;
+  font-size: 11px;
+  padding: 2px 8px;
   border-radius: 999px;
-  border: 1px solid var(--border);
+  border: 1px solid var(--line);
   flex-shrink: 0;
 }
 
-.badge-fixed {
-  color: var(--sage);
-}
+.badge-ordinary { color: var(--sage); }
+.badge-proper { color: var(--gilt); }
+.badge-rubric { color: var(--rubric); }
 
-.badge-proper {
-  color: var(--gilt);
-}
-
-.slot-body {
-  font-family: "Bitter", Georgia, serif;
+.office-text {
+  font-family: "EB Garamond", Georgia, serif;
   font-size: var(--reader-size);
-  line-height: 1.68;
+  line-height: 1.64;
   color: var(--ink);
-  margin: 8px 0 0;
 }
 
-.rubric {
+.office-text p {
+  margin: 0 0 10px;
+}
+.office-text p:last-child { margin-bottom: 0; }
+
+/* Drop-cap rubricated initial for Collects, Hymns, Chapters */
+.drop-cap p:first-of-type::first-letter {
+  float: left;
+  font-size: 2.7em;
+  line-height: 0.84;
+  padding-right: 7px;
+  padding-top: 3px;
+  font-weight: 600;
+  color: var(--rubric);
+}
+
+.antiphon {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: var(--reader-size);
+  font-style: italic;
+  color: var(--mute);
+  padding: 8px 12px;
+  background: var(--tint);
+  border-left: 2px solid var(--rubric);
+  border-radius: 4px;
+  margin: 10px 0;
+}
+
+.antiphon strong {
+  color: var(--rubric);
+  font-style: normal;
+}
+
+.psalm-block {
+  margin: 14px 0 18px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+
+.psalm-heading {
+  font-family: "Fira Mono", monospace;
+  font-size: 12px;
+  color: var(--gilt);
+  margin: 0 0 8px;
+  letter-spacing: 0.03em;
+}
+
+.psalm-verse {
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: var(--reader-size);
+  line-height: 1.62;
+  margin: 0 0 6px;
+  padding-left: 1.2em;
+  text-indent: -1.2em;
+}
+
+.rubric-mark {
+  color: var(--rubric);
+  font-weight: 600;
+}
+
+.rubric-line {
   color: var(--rubric);
   font-style: italic;
 }
 
 details.drawer {
-  margin-top: 18px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: 12px;
-  padding: 12px 16px;
+  margin-top: 16px;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 18px;
 }
 
 details.drawer summary {
@@ -363,28 +496,27 @@ details.drawer summary {
   font-size: 13px;
   font-weight: 500;
   color: var(--gilt);
-  list-style: none;
 }
 
 details.drawer .drawer-body {
   margin-top: 12px;
-  font-family: "Bitter", Georgia, serif;
-  font-size: 15px;
-  line-height: 1.65;
-  color: var(--muted);
+  font-family: "EB Garamond", Georgia, serif;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--mute);
   white-space: pre-wrap;
 }
 
 .site-footer {
-  border-top: 1px solid var(--border);
-  background: var(--surface);
-  padding: 14px 20px;
+  border-top: 1px solid var(--line);
+  background: var(--panel);
+  padding: 14px 20px calc(14px + env(safe-area-inset-bottom));
   font-size: 12px;
-  color: var(--muted);
+  color: var(--mute);
 }
 
 .footer-inner {
-  max-width: 960px;
+  max-width: 1020px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -397,10 +529,21 @@ details.drawer .drawer-body {
   text-decoration: none;
 }
 
+/* Coarse pointer (iPad / iPhone) Apple HIG floor */
+@media (pointer: coarse) {
+  .btn-quiet, .btn-icon, .btn-prayed, .hour-pill, .mode-btn, .theme-select {
+    min-height: 44px;
+  }
+  input[type="date"], .theme-select {
+    font-size: 16px;
+  }
+}
+
 @media (prefers-reduced-transparency: reduce) {
   .topbar {
-    background: var(--surface);
+    background: var(--panel);
     backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
 }
 
@@ -408,5 +551,22 @@ details.drawer .drawer-body {
   *, *::before, *::after {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+/* Priest-ready Print CSS */
+@media print {
+  .topbar, .site-footer, .drawer { display: none !important; }
+  body { background: #fff; color: #000; }
+  .reading-column { max-width: 100%; }
+  .office-card {
+    background: #fff;
+    border: none;
+    border-left: 2px solid #8b1a1a;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  .rubric-mark, .rubric-line, .drop-cap p:first-of-type::first-letter {
+    color: #8b1a1a !important;
   }
 }

@@ -9,31 +9,96 @@ const COLOR_MAP = {
   rose: "#e898a8",
 };
 
+const WEEKDAY_KEYS = ["Dominica", "Feria II", "Feria III", "Feria IV", "Feria V", "Feria VI", "Sabbato"];
+
 const state = {
-  mode: "hours", // "hours" | "sections"
+  mode: "hours",
   calendar: {},
   sections: [],
+  psalter: null,
+  ordinary: null,
   currentDate: "2026-12-28",
   currentHour: "Prime",
   currentSectionId: "bulls",
   theme: localStorage.getItem("breviary-theme") || "vellum",
-  fontSize: parseFloat(localStorage.getItem("breviary-font-size") || "16.5"),
+  fontSize: parseFloat(localStorage.getItem("breviary-font-size") || "17.5"),
+  prayedMap: JSON.parse(localStorage.getItem("breviary-prayed") || "{}"),
 };
 
 const el = (id) => document.getElementById(id);
+
+function esc(s) {
+  return (s || "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+}
+
+function formatLiturgicalText(raw) {
+  return esc(raw)
+    .split(/\n{2,}/)
+    .map((para) => {
+      const lines = para.split("\n").map((ln) => {
+        let out = ln.replace(/(℣\.|℟\.|Ant\.|Capítulum|Orémus\.|Amen\.)/g, '<span class="rubric-mark">$1</span>');
+        out = out.replace(/\*/g, '<span class="rubric-mark">*</span>');
+        return out;
+      });
+      return `<p>${lines.join("<br>")}</p>`;
+    })
+    .join("");
+}
 
 function applyTheme(theme) {
   state.theme = theme;
   document.documentElement.setAttribute("data-theme", theme);
   localStorage.setItem("breviary-theme", theme);
-  el("theme-label").textContent = theme === "vellum" ? "Parchment" : "Vellum";
+  const sel = el("theme-select");
+  if (sel) sel.value = theme;
 }
 
 function applyFontSize(px) {
-  const clamped = Math.min(21, Math.max(14, px));
+  const clamped = Math.min(22, Math.max(14, px));
   state.fontSize = clamped;
   document.documentElement.style.setProperty("--reader-size", `${clamped}px`);
   localStorage.setItem("breviary-font-size", String(clamped));
+}
+
+function shiftDate(iso, delta) {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + delta);
+  return d.toISOString().slice(0, 10);
+}
+
+function getWeekdayKey(iso) {
+  const d = new Date(`${iso}T12:00:00Z`);
+  return WEEKDAY_KEYS[d.getUTCDay()];
+}
+
+function isHourPrayed(date, hour) {
+  return Boolean(state.prayedMap[date]?.[hour]);
+}
+
+function toggleHourPrayed() {
+  const d = state.currentDate;
+  const h = state.currentHour;
+  if (!state.prayedMap[d]) state.prayedMap[d] = {};
+  state.prayedMap[d][h] = !state.prayedMap[d][h];
+  localStorage.setItem("breviary-prayed", JSON.stringify(state.prayedMap));
+
+  const btn = el("mark-prayed-btn");
+  btn.classList.remove("pulse");
+  void btn.offsetWidth;
+  btn.classList.add("pulse");
+  updatePrayedUI();
+  renderRail();
+}
+
+function updatePrayedUI() {
+  const d = state.currentDate;
+  const count = HOURS.filter((h) => isHourPrayed(d, h)).length;
+  el("prayed-counter").textContent = `${count}/8 Hours`;
+  const prayed = isHourPrayed(d, state.currentHour);
+  const btn = el("mark-prayed-btn");
+  btn.classList.toggle("is-prayed", prayed);
+  btn.setAttribute("aria-pressed", String(prayed));
+  btn.textContent = prayed ? "✓ Hour Prayed" : "Mark Hour Prayed";
 }
 
 function swapReadingHTML(html) {
@@ -56,11 +121,6 @@ function swapReadingHTML(html) {
     );
   }
 }
-function shiftDate(iso, delta) {
-  const d = new Date(`${iso}T12:00:00Z`);
-  d.setUTCDate(d.getUTCDate() + delta);
-  return d.toISOString().slice(0, 10);
-}
 
 function setMode(mode) {
   state.mode = mode;
@@ -71,11 +131,8 @@ function setMode(mode) {
   el("date-nav").style.display = mode === "hours" ? "inline-flex" : "none";
   el("feast-banner").style.display = mode === "hours" ? "flex" : "none";
   renderRail();
-  if (mode === "hours") {
-    renderOffice();
-  } else {
-    renderSection();
-  }
+  if (mode === "hours") renderOffice();
+  else renderSection();
 }
 
 function renderRail() {
@@ -84,12 +141,15 @@ function renderRail() {
   if (state.mode === "hours") {
     for (const h of HOURS) {
       const btn = document.createElement("button");
-      btn.className = `hour-pill${h === state.currentHour ? " active" : ""}`;
-      btn.textContent = h;
+      const active = h === state.currentHour;
+      const done = isHourPrayed(state.currentDate, h);
+      btn.className = `hour-pill${active ? " active" : ""}`;
+      btn.innerHTML = done ? `<span class="check-dot" aria-hidden="true"></span>${h}` : h;
       btn.onclick = () => {
         if (state.currentHour === h) return;
         state.currentHour = h;
         renderRail();
+        updatePrayedUI();
         renderOffice();
       };
       rail.appendChild(btn);
@@ -113,8 +173,8 @@ function renderRail() {
 function renderFeastBanner() {
   const day = state.calendar[state.currentDate];
   if (!day) {
-    el("feast-title").textContent = `${state.currentDate} (Outside 65-day pre-indexed window — showing Ordinary & Seasonal Skeleton)`;
-    el("feast-meta").textContent = "";
+    el("feast-title").textContent = `${state.currentDate} · Feria (${getWeekdayKey(state.currentDate)})`;
+    el("feast-meta").textContent = "Pre-1955 Psalter & Seasonal Skeleton";
     el("color-dot").style.background = "var(--gilt)";
     return;
   }
@@ -128,67 +188,130 @@ function renderFeastBanner() {
 
 async function fetchJSON(path) {
   const res = await fetch(path);
-  if (!res.ok) return null;
-  return res.json();
+  return res.ok ? res.json() : null;
 }
 
 async function fetchText(path) {
   const res = await fetch(path);
-  if (!res.ok) return "";
-  return res.text();
+  return res.ok ? res.text() : "";
+}
+
+function buildPsalmsHTML(hour, weekdayKey) {
+  const sched = state.psalter?.schedule?.[hour]?.[weekdayKey];
+  if (!sched) return "";
+  const psalmsMap = state.psalter?.psalms || {};
+  let html = `<div class="antiphon"><strong>Ant.</strong> ${esc(sched.antiphon)}</div>`;
+  for (const pref of sched.psalms || []) {
+    const key = pref.range ? `${pref.num}(${pref.range})` : pref.num;
+    const verses = psalmsMap[key] || [];
+    const label = pref.range ? `Psalmus ${pref.num} (${pref.range})` : `Psalmus ${pref.num}`;
+    html += `<div class="psalm-block"><h4 class="psalm-heading">${label}</h4>`;
+    for (const v of verses) {
+      html += `<p class="psalm-verse">${esc(v).replace(/\*/g, '<span class="rubric-mark">*</span>')}</p>`;
+    }
+    html += `<p class="psalm-verse rubric-line">Glória Patri, et Fílio, * et Spirítui Sancto. Sicut erat in princípio...</p></div>`;
+  }
+  html += `<div class="antiphon"><strong>Ant.</strong> ${esc(sched.antiphon)}</div>`;
+  return html;
+}
+
+function cardHTML(title, badgeText, kindClass, bodyHTML, dropCap = false) {
+  return `
+    <section class="office-card is-${kindClass}">
+      <div class="card-head">
+        <h3 class="card-title">${title}</h3>
+        <span class="badge badge-${kindClass}">${badgeText}</span>
+      </div>
+      <div class="office-text${dropCap ? " drop-cap" : ""}">${bodyHTML}</div>
+    </section>
+  `;
 }
 
 async function renderOffice() {
   const hour = state.currentHour;
   const day = state.calendar[state.currentDate];
   const season = day ? day.season : "Nativitas";
+  const weekdayKey = getWeekdayKey(state.currentDate);
+  const ord = state.ordinary || {};
+  const cp = ord.common_prayers || {};
 
-  const [skel, doRef, seasonalPropers, psalterPropers] = await Promise.all([
+  const [skel, doRef, seasonalPropers, psalterPropers, ordinaryTexts] = await Promise.all([
     fetchJSON(`data/hours/${hour}/ordinary/00-skeleton.json`),
     fetchText(`data/hours/${hour}/ordinary/divinum_officium_ref.txt`),
     fetchJSON(`data/hours/${hour}/seasons/${season}/propers-01.json`),
     fetchJSON(`data/hours/${hour}/seasons/Psalterium_Per_Hebdomadam/propers-01.json`),
+    fetchJSON(`data/hours/${hour}/ordinary/ordinary-texts.json`),
   ]);
-
-  const propersPool = (seasonalPropers && seasonalPropers.length ? seasonalPropers : psalterPropers) || [];
-  const sampleExcerpts = propersPool.slice(0, 3);
 
   let html = `
     <div class="hour-header">
       <h2>${hour}</h2>
-      <p class="latin-sub">${skel?.latin_name || ""} · ${season.replaceAll("_", " ")}</p>
+      <p class="latin-sub">${skel?.latin_name || ""} · ${weekdayKey} · ${season.replaceAll("_", " ")}</p>
     </div>
   `;
 
-  if (skel?.ordinary) {
-    for (const slot of skel.ordinary) {
-      const badgeClass = slot.fixed ? "badge-fixed" : "badge-proper";
-      const badgeText = slot.fixed ? "Ordinary" : `Proper · ${season.split("_")[0]}`;
-      const bodyText = slot.text
-        ? `<p class="slot-body">${slot.text}</p>`
-        : slot.fixed
-          ? ""
-          : `<p class="slot-body rubric">Variable proper routed from ${hour}/seasons/${season}/ (${propersPool.length} indexed pages).</p>`;
-      html += `
-        <section class="slot-card">
-          <div class="slot-head">
-            <h3 class="slot-title">${slot.title}</h3>
-            <span class="badge ${badgeClass}">${badgeText}</span>
-          </div>
-          ${bodyText}
-        </section>
-      `;
+  // 1. Opening Prayers
+  if (hour === "Matins") {
+    html += cardHTML("Incipit", "Ordinary", "ordinary",
+      formatLiturgicalText(`Secreto: Pater noster · Ave María · Credo\n\n℣. Dómine, lábia mea apéries.\n℟. Et os meum annuntiábit laudem tuam.\n\n${cp.deus_in_adjutorium || ""}`));
+  } else if (hour === "Compline") {
+    html += cardHTML("Benedictio & Lectio Brevis", "Ordinary", "ordinary",
+      formatLiturgicalText(`℣. Jube, domne, benedícere.\nBenedíctio: Noctem quiétam et finem perféctum concédat nobis Dóminus omnípotens. ℟. Amen.\n\nLéctio brevis (1 Petr. v. 8–9): Fratres: Sóbrii estóte, et vigiláte: quia adversárius vester diábolus tamquam leo rúgiens círcuit, quǽrens quem dévoret: cui resístite fortes in fide. Tu autem, Dómine, miserére nobis. ℟. Deo grátias.\n\n℣. Adjutórium nostrum in nómine Dómini. ℟. Qui fecit cælum et terram.\n\nSecreto: Pater noster · Confíteor · Misereátur · Indulgéntiam\n\n℣. Convérte nos, Deus, salutáris noster. ℟. Et avérte iram tuam a nobis.\n\n${cp.deus_in_adjutorium || ""}`));
+  } else {
+    html += cardHTML("Incipit", "Ordinary", "ordinary",
+      formatLiturgicalText(`Secreto: Pater noster · Ave María${hour === "Prime" ? " · Credo" : ""}\n\n${cp.deus_in_adjutorium || ""}`));
+  }
+
+  // 2. Hymn (for Prime, Terce, Sext, None, Compline)
+  if (ord.hymns?.[hour]) {
+    html += cardHTML("Hymnus", "Ordinary", "ordinary", formatLiturgicalText(ord.hymns[hour]), true);
+  }
+
+  // 3. Full Daily Psalmody + Antiphons
+  const psalmsHTML = buildPsalmsHTML(hour, weekdayKey);
+  if (psalmsHTML) {
+    html += cardHTML(`Psalmodia (${weekdayKey})`, "Daily Psalter", "proper", psalmsHTML);
+  }
+
+  // 4. Hour-specific Capitulum, Responsory, Canticle, Collect
+  if (hour === "Prime") {
+    const isSundayOrFeast = weekdayKey === "Dominica" || (day?.primary?.kind !== "Feria");
+    const chap = isSundayOrFeast ? ord.prime_chapter_sunday : ord.prime_chapter_feria;
+    html += cardHTML("Capítulum & Responsorium Breve", isSundayOrFeast ? "Festal / Sunday" : "Ferial", "proper",
+      formatLiturgicalText(`${chap}\n\n${ord.prime_short_resp}`), true);
+    html += cardHTML("Oratio & Conclusio", "Ordinary", "ordinary",
+      formatLiturgicalText(`${ord.prime_collect}\n\n${cp.dominus_vobiscum}\n${cp.benedicamus}\n\nPretiósa in conspéctu Dómini. ℟. Mors Sanctórum ejus.\nSancta María, et omnes Sancti intercédat pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum. ℟. Amen.`), true);
+  } else if (hour === "Compline") {
+    html += cardHTML("Capítulum, Responsorium & Cánticum Simeónis", "Ordinary", "ordinary",
+      formatLiturgicalText(`Capítulum (Jerem. xiv. 9): Tu autem in nobis es, Dómine, et nomen sanctum tuum invocátum est super nos: ne derelínquas nos, Dómine Deus noster. ℟. Deo grátias.\n\n${ord.compline_short_resp}\n\n${ord.nunc_dimittis}`), true);
+    html += cardHTML("Oratio & Conclusio", "Ordinary", "ordinary",
+      formatLiturgicalText(`${ord.compline_collect}\n\n${cp.dominus_vobiscum}\n${cp.benedicamus}\nBenedíctio: Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. ℟. Amen.`), true);
+    const marianKey = season === "Pascha" ? "Pascha" : (season.includes("Quadragesima") ? "Septuagesima_Quadragesima" : (season.includes("Pentecost") ? "Pentecoste_Post_Pentecosten" : "Adventus_Nativitas_Epiphania"));
+    const marian = ord.marian_antiphons?.[marianKey] || "";
+    if (marian) {
+      html += cardHTML("Antiphona Finalis B.M.V.", season.replaceAll("_", " "), "proper", formatLiturgicalText(marian), true);
     }
   }
 
-  if (sampleExcerpts.length) {
-    const excerptText = sampleExcerpts
-      .map((p) => `[${p.volume} · p.${p.page}]\n` + p.items.slice(0, 5).map((i) => i.text).join("\n"))
-      .join("\n\n");
+  // 5. Full Digitized 1942 Breviary Seasonal Propers (rendered directly in the Office!)
+  const propersPool = (seasonalPropers && seasonalPropers.length ? seasonalPropers : psalterPropers) || [];
+  if (propersPool.length) {
+    const pagesHTML = propersPool.slice(0, 6).map((p) => {
+      const body = p.items.map((it) => it.k === "rubric" ? `<p class="rubric-line">${esc(it.text)}</p>` : `<p>${esc(it.text)}</p>`).join("");
+      return `<div class="psalm-block"><h4 class="psalm-heading">1942 BREVIARY · ${p.volume.toUpperCase()} · P. ${p.page}</h4>${body}</div>`;
+    }).join("");
+    html += cardHTML(`Propers of the Season (${season.replaceAll("_", " ")})`, "1942 Breviary", "proper", pagesHTML);
+  }
+
+  if (ordinaryTexts && ordinaryTexts.length) {
+    const ordHTML = ordinaryTexts.slice(0, 4).map((p) => {
+      const body = p.items.map((it) => it.k === "rubric" ? `<p class="rubric-line">${esc(it.text)}</p>` : `<p>${esc(it.text)}</p>`).join("");
+      return `<div class="psalm-block"><h4 class="psalm-heading">PARS HIEMALIS · ORDINARIUM · P. ${p.page}</h4>${body}</div>`;
+    }).join("");
     html += `
       <details class="drawer">
-        <summary>Seasonal Propers Extract (${season.replaceAll("_", " ")})</summary>
-        <div class="drawer-body">${excerptText.replaceAll("<", "&lt;")}</div>
+        <summary>1942 Breviary Ordinary Pages (${ordinaryTexts.length} pages)</summary>
+        <div class="drawer-body">${ordHTML}</div>
       </details>
     `;
   }
@@ -196,8 +319,8 @@ async function renderOffice() {
   if (doRef) {
     html += `
       <details class="drawer">
-        <summary>Divinum Officium Reference (${hour})</summary>
-        <div class="drawer-body">${doRef.replaceAll("<", "&lt;")}</div>
+        <summary>Divinum Officium Rubrical Reference (${hour})</summary>
+        <div class="drawer-body">${esc(doRef)}</div>
       </details>
     `;
   }
@@ -214,23 +337,15 @@ function renderSection() {
 
   let html = `
     <div class="hour-header">
-      <h2>${sec.title}</h2>
-      <p class="latin-sub">${sec.latin_title} · ${sec.pages_range}</p>
-      <p class="subtitle" style="margin-top:8px;">${sec.description}</p>
+      <h2>${esc(sec.title)}</h2>
+      <p class="latin-sub">${esc(sec.latin_title)} · ${esc(sec.pages_range)}</p>
+      <p class="subtitle" style="margin-top:8px;">${esc(sec.description)}</p>
     </div>
   `;
 
   for (const ent of sec.entries || []) {
     const loc = ent.volume ? `${ent.volume} · p. ${ent.page} (${ent.hour})` : `Pars Hiemalis · p. ${ent.page}`;
-    html += `
-      <section class="slot-card">
-        <div class="slot-head">
-          <h3 class="slot-title">${loc}</h3>
-          <span class="badge badge-fixed">Verified</span>
-        </div>
-        <p class="slot-body">${ent.text.replaceAll("<", "&lt;").replaceAll("\n\n", "</p><p class=\"slot-body\">")}</p>
-      </section>
-    `;
+    html += cardHTML(loc, "Verified", "ordinary", formatLiturgicalText(ent.text), false);
   }
 
   swapReadingHTML(html);
@@ -239,19 +354,26 @@ function renderSection() {
 async function init() {
   applyTheme(state.theme);
   applyFontSize(state.fontSize);
-  el("theme-toggle").onclick = () => applyTheme(state.theme === "vellum" ? "parchment" : "vellum");
+
+  el("theme-select").onchange = (e) => applyTheme(e.target.value);
   el("font-dec").onclick = () => applyFontSize(state.fontSize - 1);
   el("font-inc").onclick = () => applyFontSize(state.fontSize + 1);
+  el("print-btn").onclick = () => window.print();
+  el("mark-prayed-btn").onclick = toggleHourPrayed;
   el("mode-hours").onclick = () => setMode("hours");
   el("mode-sections").onclick = () => setMode("sections");
 
-  const [cal, manifest, sections] = await Promise.all([
+  const [cal, manifest, sections, psalter, ordinary] = await Promise.all([
     fetchJSON("data/calendar.json"),
     fetchJSON("data/manifest.json"),
     fetchJSON("data/sections.json"),
+    fetchJSON("data/psalter_full.json"),
+    fetchJSON("data/ordinary_prayers.json"),
   ]);
   state.calendar = cal || {};
   state.sections = sections || [];
+  state.psalter = psalter;
+  state.ordinary = ordinary;
 
   if (manifest) {
     el("continuity-badge").textContent = `${manifest.language_continuity_pct}% Continuity`;
@@ -260,34 +382,37 @@ async function init() {
 
   const picker = el("date-picker");
   picker.value = state.currentDate;
-  picker.onchange = () => {
-    if (!picker.value) return;
-    state.currentDate = picker.value;
+  const goDate = (iso) => {
+    state.currentDate = iso;
+    picker.value = iso;
     renderFeastBanner();
+    updatePrayedUI();
+    renderRail();
     renderOffice();
   };
 
-  el("prev-day").onclick = () => {
-    state.currentDate = shiftDate(state.currentDate, -1);
-    picker.value = state.currentDate;
-    renderFeastBanner();
-    renderOffice();
-  };
-  el("next-day").onclick = () => {
-    state.currentDate = shiftDate(state.currentDate, 1);
-    picker.value = state.currentDate;
-    renderFeastBanner();
-    renderOffice();
-  };
-  el("today-btn").onclick = () => {
-    state.currentDate = "2026-12-28";
-    picker.value = state.currentDate;
-    renderFeastBanner();
-    renderOffice();
-  };
+  picker.onchange = () => { if (picker.value) goDate(picker.value); };
+  el("prev-day").onclick = () => goDate(shiftDate(state.currentDate, -1));
+  el("next-day").onclick = () => goDate(shiftDate(state.currentDate, 1));
+  el("today-btn").onclick = () => goDate("2026-12-28");
+
+  // Keyboard shortcuts for priests on desktop/iPad keyboards
+  document.addEventListener("keydown", (e) => {
+    if (["INPUT", "SELECT", "TEXTAREA"].includes(e.target?.tagName)) return;
+    if (e.key === "ArrowLeft" && state.mode === "hours") goDate(shiftDate(state.currentDate, -1));
+    else if (e.key === "ArrowRight" && state.mode === "hours") goDate(shiftDate(state.currentDate, 1));
+    else if (e.key.toLowerCase() === "p" && state.mode === "hours") toggleHourPrayed();
+    else if (e.key >= "1" && e.key <= "8" && state.mode === "hours") {
+      state.currentHour = HOURS[parseInt(e.key, 10) - 1];
+      renderRail();
+      updatePrayedUI();
+      renderOffice();
+    }
+  });
 
   renderRail();
   renderFeastBanner();
+  updatePrayedUI();
   renderOffice();
 }
 
