@@ -122,7 +122,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   const cloudCanvas = root.querySelector(".hz-cloud");
   const cloud = createCloud({ canvas: cloudCanvas, asterisms: ASTERISMS, reduced });
   root.classList.toggle("cloud-gpu", cloud.gpu);
-  let cloudKey = null, cloudT = 0, cloudBusy = false;
+  let cloudKey = null, cloudPending = false;
   let emblem = ["cross"], emblemKey = "cross";   // the day's emblem(s), for the daylight cloud
   const dayOf = (t) => smooth(4.6, 7.2, t) * (1 - smooth(16.8, 19.6, t));
   const POLE_Y = -0.18;
@@ -442,11 +442,17 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     // the point cloud: re-aimed when the Hour or the day's emblem changes
     const key = hovered || selected;
     const skyRot = -(t / 24) * TAU, nowMs = performance.now();
-    if (key !== cloudKey || emblem.join("+") !== emblemKey) {
-      const th = LAYOUT.find((L) => L.key === key).t % 24;
-      cloud.retarget({ t: th, phi: angleOfKey(key), night: 1 - dayOf(th), emblem, lightSky: dayOf(th) > 0.5, skyRot,
-        instant: reduced.matches || cloudKey === null, now: nowMs });
-      cloudKey = key; emblemKey = emblem.join("+");
+    if ((key !== cloudKey || emblem.join("+") !== emblemKey) && !cloudPending) {
+      // the first figure forms just after the page appears, never inside its first frame
+      const aim = () => {
+        cloudPending = false;
+        const k2 = hovered || selected, th = LAYOUT.find((L) => L.key === k2).t % 24;
+        cloud.retarget({ t: th, phi: angleOfKey(k2), night: 1 - dayOf(th), emblem, lightSky: dayOf(th) > 0.5, skyRot: -(timeOf(theta) / 24) * TAU,
+          instant: reduced.matches, now: performance.now() });
+        cloudKey = k2; emblemKey = emblem.join("+"); kick();
+      };
+      if (cloudKey === null) { cloudPending = true; (window.requestIdleCallback || ((f) => setTimeout(f, 120)))(aim, { timeout: 350 }); }
+      else aim();
     }
     // constellation lines, between their nodes while those are stars
     const NP = cloud.nodePositions(nowMs, skyRot);
