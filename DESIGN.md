@@ -17,7 +17,7 @@ The site is a reader for the 1942 Roman Breviary. Its frame is the cloister's di
 - **Stations.** The open Hour carries the glass lens and a red initial. A prayed Hour fills with ink: the disc floods from its centre and the ink then ripples outward. The Hour due now has a small red point above it.
 - **The page.** Each Hour opens under a red double rule, with a small cross, the Latin title in spaced red capitals (AD PRIMAM) and an English line beneath. Parts (Incipit, Hymnus, Psalmi, Capitulum, Oratio) are headed in red small capitals. There are no cards and no side bars.
 
-## 2. Grounds
+## 2. Colors
 
 | Token | Dies (limestone, day) | Nox (slate, night) |
 |---|---|---|
@@ -34,7 +34,7 @@ The site is a reader for the 1942 Roman Breviary. Its frame is the cloister's di
 - **Contrast.** Body and rubrics pass WCAG 2.2 AA on both grounds. `prefers-contrast: more` darkens the secondary text and the rules.
 - **Liturgical colour.** It shows as a dot beside the day's line (white, red, green, violet, rose, black). The calendar's `purple` maps to violet.
 
-## 3. Type
+## 3. Typography
 
 | Role | Face | Use |
 |---|---|---|
@@ -48,7 +48,7 @@ The site is a reader for the 1942 Roman Breviary. Its frame is the cloister's di
 - **Hymns.** Set in stanzas; the hymn and the Marian antiphon open with a three-line rubricated initial.
 - **Psalms.** Each verse hangs at 1.1em; every psalm closes with the full Gloria Patri.
 
-## 4. Layout
+## 4. Components
 
 - **Bar.** 56px plus the safe area: seal, title and settings. Once the dial scrolls away, the title gives way to a running head in red italic (Hour and feast), as in the printed book. A 2px red line under the bar shows progress through the Hour.
 - **Column.** Measure 34em. From 1100px a margin index of the Hour's parts sits on the left and follows the reading.
@@ -74,4 +74,4 @@ The site is a reader for the 1942 Roman Breviary. Its frame is the cloister's di
 
 ## 7. Known data issues (not design)
 
-`data/calendar.json` mislabels several days in this range: Christmas Day appears as a feria, 22–24 December as white "Proprium De Tempore" ferias, 20 December (a Sunday) as the Vigil of St Thomas, and 28–29 December as ferias. The design shows whatever the calendar says; fix the data in `tools/` separately.
+`docs/data/calendar.json` mislabels several days in this range: Christmas Day appears as a feria, 22–24 December as white "Proprium De Tempore" ferias, 20 December (a Sunday) as the Vigil of St Thomas, and 28–29 December as ferias. The design shows whatever the calendar says; fix the data in `tools/` separately.

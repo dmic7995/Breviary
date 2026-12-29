@@ -232,7 +232,7 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
   content: ""; position: absolute; top: -1px; left: 50%; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%;
   background: var(--rubric); box-shadow: 0 0 0 2px var(--ground);
 }
-.st-l { position: absolute; top: 46px; left: 50%; transform: translateX(-50%); white-space: nowrap; font: 500 12px var(--ui); color: var(--mute); display: none; }
+.st-l { position: absolute; top: 44px; left: 50%; transform: translateX(-50%); white-space: nowrap; font: 500 12px/18px var(--ui); color: var(--mute); display: none; padding: 0 6px; border-radius: 9px; background: color-mix(in srgb, var(--face-1) 88%, transparent); }
 .st[aria-current="true"] .st-l { color: var(--rubric); }
 .st .rip { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--rubric); opacity: .45; transform: translate(-50%, -50%) scale(0); animation: rip .9s var(--ease-out) forwards; pointer-events: none; }
 @keyframes rip { to { transform: translate(-50%, -50%) scale(9); opacity: 0; } }
