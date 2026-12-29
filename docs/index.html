@@ -21,7 +21,12 @@
       </div>
 
       <div class="controls">
-        <div class="date-nav" role="group" aria-label="Liturgical Date Navigation">
+        <div class="mode-switch" role="tablist" aria-label="Browse Mode">
+          <button id="mode-hours" class="mode-btn active" role="tab" aria-selected="true">Hours to Pray</button>
+          <button id="mode-sections" class="mode-btn" role="tab" aria-selected="false">Breviary Sections</button>
+        </div>
+
+        <div class="date-nav" id="date-nav" role="group" aria-label="Liturgical Date Navigation">
           <button id="prev-day" class="btn-icon" title="Previous Day" aria-label="Previous Day">‹</button>
           <input id="date-picker" type="date" aria-label="Select Date" />
           <button id="today-btn" class="btn-quiet">Today</button>
@@ -40,7 +45,7 @@
       <span class="feast-meta" id="feast-meta"></span>
     </div>
 
-    <nav class="hours-rail" id="hours-rail" aria-label="Canonical Hours"></nav>
+    <nav class="hours-rail" id="hours-rail" aria-label="Canonical Hours or Breviary Sections"></nav>
   </header>
 
   <main class="reader-shell">

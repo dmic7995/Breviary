@@ -10,10 +10,12 @@ const COLOR_MAP = {
 };
 
 const state = {
+  mode: "hours", // "hours" | "sections"
   calendar: {},
-  hoursIndex: [],
+  sections: [],
   currentDate: "2026-12-28",
   currentHour: "Prime",
+  currentSectionId: "bulls",
   theme: localStorage.getItem("breviary-theme") || "vellum",
 };
 
@@ -32,20 +34,51 @@ function shiftDate(iso, delta) {
   return d.toISOString().slice(0, 10);
 }
 
-function renderHoursRail() {
+function setMode(mode) {
+  state.mode = mode;
+  el("mode-hours").classList.toggle("active", mode === "hours");
+  el("mode-hours").setAttribute("aria-selected", String(mode === "hours"));
+  el("mode-sections").classList.toggle("active", mode === "sections");
+  el("mode-sections").setAttribute("aria-selected", String(mode === "sections"));
+  el("date-nav").style.display = mode === "hours" ? "inline-flex" : "none";
+  el("feast-banner").style.display = mode === "hours" ? "flex" : "none";
+  renderRail();
+  if (mode === "hours") {
+    renderOffice();
+  } else {
+    renderSection();
+  }
+}
+
+function renderRail() {
   const rail = el("hours-rail");
   rail.innerHTML = "";
-  for (const h of HOURS) {
-    const btn = document.createElement("button");
-    btn.className = `hour-pill${h === state.currentHour ? " active" : ""}`;
-    btn.textContent = h;
-    btn.onclick = () => {
-      if (state.currentHour === h) return;
-      state.currentHour = h;
-      renderHoursRail();
-      renderOffice();
-    };
-    rail.appendChild(btn);
+  if (state.mode === "hours") {
+    for (const h of HOURS) {
+      const btn = document.createElement("button");
+      btn.className = `hour-pill${h === state.currentHour ? " active" : ""}`;
+      btn.textContent = h;
+      btn.onclick = () => {
+        if (state.currentHour === h) return;
+        state.currentHour = h;
+        renderRail();
+        renderOffice();
+      };
+      rail.appendChild(btn);
+    }
+  } else {
+    for (const sec of state.sections) {
+      const btn = document.createElement("button");
+      btn.className = `hour-pill${sec.id === state.currentSectionId ? " active" : ""}`;
+      btn.textContent = sec.title;
+      btn.onclick = () => {
+        if (state.currentSectionId === sec.id) return;
+        state.currentSectionId = sec.id;
+        renderRail();
+        renderSection();
+      };
+      rail.appendChild(btn);
+    }
   }
 }
 
@@ -150,15 +183,57 @@ async function renderOffice() {
   }, 110);
 }
 
+function renderSection() {
+  const col = el("reading-column");
+  col.classList.add("fading");
+
+  const sec = state.sections.find((s) => s.id === state.currentSectionId) || state.sections[0];
+  if (!sec) {
+    col.innerHTML = `<div class="loading-state">No sections loaded.</div>`;
+    col.classList.remove("fading");
+    return;
+  }
+
+  let html = `
+    <div class="hour-header">
+      <h2>${sec.title}</h2>
+      <p class="latin-sub">${sec.latin_title} · ${sec.pages_range}</p>
+      <p class="subtitle" style="margin-top:8px;">${sec.description}</p>
+    </div>
+  `;
+
+  for (const ent of sec.entries || []) {
+    const loc = ent.volume ? `${ent.volume} · p. ${ent.page} (${ent.hour})` : `Pars Hiemalis · p. ${ent.page}`;
+    html += `
+      <section class="slot-card">
+        <div class="slot-head">
+          <h3 class="slot-title">${loc}</h3>
+          <span class="badge badge-fixed">Verified</span>
+        </div>
+        <p class="slot-body">${ent.text.replaceAll("<", "&lt;").replaceAll("\n\n", "</p><p class=\"slot-body\">")}</p>
+      </section>
+    `;
+  }
+
+  setTimeout(() => {
+    col.innerHTML = html;
+    col.classList.remove("fading");
+  }, 110);
+}
+
 async function init() {
   applyTheme(state.theme);
   el("theme-toggle").onclick = () => applyTheme(state.theme === "vellum" ? "parchment" : "vellum");
+  el("mode-hours").onclick = () => setMode("hours");
+  el("mode-sections").onclick = () => setMode("sections");
 
-  const [cal, manifest] = await Promise.all([
+  const [cal, manifest, sections] = await Promise.all([
     fetchJSON("data/calendar.json"),
     fetchJSON("data/manifest.json"),
+    fetchJSON("data/sections.json"),
   ]);
   state.calendar = cal || {};
+  state.sections = sections || [];
 
   if (manifest) {
     el("continuity-badge").textContent = `${manifest.language_continuity_pct}% Continuity`;
@@ -193,7 +268,7 @@ async function init() {
     renderOffice();
   };
 
-  renderHoursRail();
+  renderRail();
   renderFeastBanner();
   renderOffice();
 }

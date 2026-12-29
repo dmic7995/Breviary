@@ -116,7 +116,107 @@ def main():
 
     (DOCS_DATA / "calendar.json").write_text(json.dumps(days, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    # 3. Copy per-hour skeletons, ordinary-texts, divinum_officium_ref, and seasonal propers (first shard per season for fast web load)
+    # 3. Export Breviary Sections (Bulls, Calendar & Computus, Instructionals, Psalter, Tempora, Sancti, Commune, Appendix)
+    hiemalis_pages = []
+    for shard in sorted((ROOT / "data" / "content").glob("pars-hiemalis-*.json")):
+        hiemalis_pages.extend(json.loads(shard.read_text(encoding="utf-8")))
+
+    def slice_pages(lo: int, hi: int, limit: int = 30) -> list:
+        out = []
+        for p in hiemalis_pages:
+            if lo <= p["page"] <= hi and p.get("items"):
+                out.append({
+                    "page": p["page"],
+                    "text": "\n\n".join(it["text"] for it in p["items"]),
+                })
+                if len(out) >= limit:
+                    break
+        return out
+
+    def slice_division(div_name: str, limit: int = 20) -> list:
+        out = []
+        for shard in sorted((ROOT / "data" / "content").glob("*.json")):
+            for p in json.loads(shard.read_text(encoding="utf-8")):
+                if p.get("division") == div_name and p.get("items"):
+                    out.append({
+                        "volume": p["volume"],
+                        "page": p["page"],
+                        "hour": p["hour"],
+                        "text": "\n\n".join(it["text"] for it in p["items"][:6]),
+                    })
+                    if len(out) >= limit:
+                        return out
+        return out
+
+    sections = [
+        {
+            "id": "bulls",
+            "title": "Bulls & Apostolic Constitutions",
+            "latin_title": "Bullæ Apostolicæ (S. Pius V · S. Pius X)",
+            "pages_range": "pp. 3–10 (Pars Hiemalis)",
+            "description": "Papal Bulls and Apostolic Constitutions promulgating and reforming the Roman Breviary (Quod a nobis, Divino afflatu).",
+            "entries": slice_pages(3, 10),
+        },
+        {
+            "id": "calendar",
+            "title": "Liturgical Calendar & Computus",
+            "latin_title": "De Anno, Tabulæ Paschales & Kalendarium",
+            "pages_range": "pp. 11–35 (Pars Hiemalis)",
+            "description": "Epacts, Dominical Letters, Paschal Tables, Movable Feasts, and the Twelve-Month Roman Kalendarium.",
+            "entries": slice_pages(11, 35),
+        },
+        {
+            "id": "instructionals",
+            "title": "General Rubrics & Instructionals",
+            "latin_title": "Rubricæ Generales Breviarii & Rubricæ «Divino Afflatu»",
+            "pages_range": "pp. 36–78 (Pars Hiemalis)",
+            "description": "Canonical rules for Office rank, occurrence, concurrence, commemorations, lessons, absolutions, and blessings.",
+            "entries": slice_pages(36, 78, limit=45),
+        },
+        {
+            "id": "psalter",
+            "title": "Ordinary & Weekly Psalter",
+            "latin_title": "Ordinarium Divini Officii & Psalterium per Hebdomadam",
+            "pages_range": "Ordinary & Psalter",
+            "description": "Fixed Ordinary prayers and the weekly distribution of the 150 Psalms across the 8 Canonical Hours.",
+            "entries": slice_division("Ordinary & Psalter", limit=24),
+        },
+        {
+            "id": "tempora",
+            "title": "Proper of the Season",
+            "latin_title": "Proprium de Tempore",
+            "pages_range": "All 4 Volumes",
+            "description": "Advent, Christmastide, Epiphany, Septuagesima, Lent, Passiontide, Eastertide, and Sundays after Pentecost.",
+            "entries": slice_division("Proprium de Tempore", limit=24),
+        },
+        {
+            "id": "sancti",
+            "title": "Proper of Saints",
+            "latin_title": "Proprium Sanctorum",
+            "pages_range": "All 4 Volumes",
+            "description": "Fixed-date feasts of the Saints across the liturgical year.",
+            "entries": slice_division("Proprium Sanctorum", limit=24),
+        },
+        {
+            "id": "commune",
+            "title": "Common of Saints",
+            "latin_title": "Commune Sanctorum",
+            "pages_range": "All 4 Volumes",
+            "description": "Common Offices for Apostles, Martyrs, Confessors, Virgins, Holy Women, and Dedication of a Church.",
+            "entries": slice_division("Commune Sanctorum", limit=24),
+        },
+        {
+            "id": "appendix",
+            "title": "Appendix & Votive Offices",
+            "latin_title": "Officium Parvum B.M.V. · Defunctorum · Itinerarium",
+            "pages_range": "pp. 1220–1347 (Pars Hiemalis)",
+            "description": "Little Office of the Blessed Virgin Mary, Office of the Dead, Penitential Psalms, Gradual Psalms, and Itinerary.",
+            "entries": slice_pages(1220, 1347, limit=24),
+        },
+    ]
+    (DOCS_DATA / "sections.json").write_text(json.dumps(sections, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    # 4. Copy per-hour skeletons, ordinary-texts, divinum_officium_ref, and seasonal propers (first shard per season for fast web load)
     for h in HOURS:
         h_src = ROOT / "hours" / h
         h_dst = DOCS_DATA / "hours" / h
