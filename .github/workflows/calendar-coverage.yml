@@ -19,6 +19,7 @@ on:
       - "tools/correlate_calendar.py"
       - "tools/check_ordo_calendar.py"
       - "docs/data/calendar/**"
+      - "tools/build_office_texts.py"
 
 permissions:
   contents: write
@@ -26,6 +27,7 @@ permissions:
 
 env:
   ORDOTOOLS_REF: 2559559ca8581002cc4029a6a30510c9da24391c   # ordotools v0.0.48; bump deliberately
+  DO_REF: 1425293e5f6872e6d2245fea1fc647dfc11ec54b          # Divinum Officium engine and texts (MIT); bump deliberately
 
 jobs:
   calendar:
@@ -68,6 +70,20 @@ jobs:
       - name: Check known days and coverage
         run: python3 tools/check_ordo_calendar.py
 
+      - name: Install the Divinum Officium engine (pinned, sparse)
+        if: github.event_name != 'pull_request'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libcgi-pm-perl
+          git clone --filter=blob:none --no-checkout https://github.com/DivinumOfficium/divinum-officium.git "$RUNNER_TEMP/do"
+          git -C "$RUNNER_TEMP/do" sparse-checkout set web/cgi-bin web/www/Tabulae web/www/horas/Latin web/www/horas/Ordinarium web/www/horas/Ordo web/www/horas/Help web/www/horas/English
+          git -C "$RUNNER_TEMP/do" checkout "$DO_REF"
+
+      - name: Set the whole Office thirteen months ahead
+        if: github.event_name != 'pull_request'
+        run: |
+          to=$(python3 -c "import datetime as d; t=d.date.today().replace(day=1)+d.timedelta(days=400); print(f'{t.year}-{t.month:02d}')")
+          python3 tools/build_office_texts.py --do "$RUNNER_TEMP/do" --to "$to" --jobs 4
+
       - name: Open a pull request with the refreshed calendar
         if: github.event_name != 'pull_request'
         env:
@@ -81,7 +97,7 @@ jobs:
           git config user.email "41898+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
           git add docs/data data/recertification
-          git commit -m "data(calendar): rolling coverage ${{ steps.window.outputs.from }}-${{ steps.window.outputs.to }} from ordotools"
+          git commit -m "data(calendar): rolling coverage ${{ steps.window.outputs.from }}-${{ steps.window.outputs.to }} from ordotools; Office texts"
           git push -f origin "$branch"
           gh pr view "$branch" >/dev/null 2>&1 || gh pr create --base main --head "$branch" \
             --title "data(calendar): rolling coverage $(date +%B\ %Y)" \

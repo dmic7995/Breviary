@@ -145,6 +145,13 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Correlation.** `tools/correlate_calendar.py` compares that computation with ordotools day by day over 25 years. It requires 100% on Easter and the Tabula anchors and on the movable feasts, and reports Sundays and season colours. The report is in `data/recertification/calendar_correlation.md`.
 - **Workflow.** `.github/workflows/calendar-coverage.yml` runs monthly: it correlates, builds, checks and opens a pull request, from a pinned ordotools commit.
 
+### The whole Office
+
+- **Source.** Every Hour, Matins to Compline, is set in full from Divinum Officium's own engine (`officium.pl`, MIT) under the rubrics *Divino Afflatu – 1954*: incipit, hymn with its seasonal doxology, psalms of the day with their antiphons, chapter, responsories, Preces, prayer, commemorations, Suffrage, the Martyrology at Prime, the nine lessons of Matins with absolutions and blessings, the *Te Deum*, and the conclusion to the last blessing and the final antiphon of Our Lady.
+- **Build.** `tools/build_office_texts.py --do <clone>` runs the engine for each day and Hour, turns the page into typed blocks (part, rubric, ℣/℟, psalm heading, numbered verse, line, break) and keeps each repeated line once per month: `docs/data/office/<YYYY-MM>.json`, about 1.3 MB a month, about 0.3 MB over the wire. The monthly workflow keeps thirteen months ahead, from a pinned engine commit.
+- **Check.** `data/recertification/office_vs_ordotools.json` compares each day's office in the engine with ordotools' calendar: 396 of 396 days agree from December 2026 to December 2027 (two differ only in spelling: Zephrini/Zephyrini, Sylvestri/Silvestri).
+- **Reader.** The Ordo block stays at the head. Parts follow the engine's own divisions; Matins adds its Nocturns and the *Te Deum* to the margin index. Rubrics are small red italic; lesson titles centred red italic with the reference beneath; verse numbers sit quietly in the margin (hidden under 520px); hymn lines are set as stanzas. Only `<i>`/`<b>` with known classes survive from the shards; everything else is shown as text. Where no shard exists the Hour is assembled from the Ordinary and Psalter as before, and says so.
+
 ## 9. Known data issues
 
-Fixed: the old `calendar.json` mislabelled feasts because the builder picked raw entries without ordotools' occurrence rules. Still open: proper psalms and antiphons of feasts, the Preces texts, and Matins texts are not yet in this edition, and the Office says so where they fall.
+Fixed: the old `calendar.json` mislabelled feasts because the builder picked raw entries without ordotools' occurrence rules. Fixed: proper psalms, antiphons, Preces and Matins are now in the whole Office (see above). Still open: an English column alongside the Latin.

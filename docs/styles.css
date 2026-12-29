@@ -563,6 +563,37 @@ body[data-scene="hour"] .reader { min-height: calc(100svh - var(--bar-h) - var(-
 }
 .initial > .stanza:first-of-type { margin-left: 0 !important; }
 
+/* the whole Office, as Divinum Officium sets it: red for what is done, black for what is said */
+.whole .part-note { margin: -.45em 0 1em; text-align: center; font: italic 400 .78em/1.4 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); }
+.whole .gap { display: block; height: .55em; }
+.whole .ini { color: var(--rubric); font-weight: 600; font-size: 1.12em; line-height: 1; }
+.whole i.rb { color: var(--rubric); }
+.whole i.x { color: var(--rubric); font-style: normal; font-size: 1.1em; }
+.whole i.ast { color: var(--rubric); font-style: normal; font-weight: 600; padding: 0 .08em; }
+.whole .rub-line { font-size: .84em; line-height: 1.5; color: color-mix(in srgb, var(--rubric) 86%, var(--ink)); margin: .1em 0 .55em; }
+.whole .rub-line + .rub-line { margin-top: -.25em; }
+.whole .stanza { margin: 0 0 .9em 1.1em !important; white-space: normal; }
+.whole .stanza:first-of-type .ini, .whole .stanza .ini { font-size: 1em; }
+.whole .v { position: relative; }
+.whole .vn {
+  position: absolute; left: -2.1em; width: 1.6em; top: .32em; text-align: right;
+  font: 500 .62em/1 var(--ui); font-variant-numeric: tabular-nums; color: color-mix(in srgb, var(--ink-2) 78%, transparent); opacity: .75;
+}
+.whole .sub {
+  margin: 2.2em 0 1em; text-align: center; font: 500 .95em/1.3 var(--display); color: var(--rubric);
+  font-variant: small-caps; text-transform: lowercase; letter-spacing: .1em;
+  scroll-margin-top: calc(var(--bar-h) + var(--safe-t) + 16px);
+}
+.whole .sub::before, .whole .sub::after { content: ""; display: inline-block; width: 2.2em; height: 1px; background: var(--rule); vertical-align: middle; margin: 0 .7em; }
+.whole .lab-h { margin: 1.5em 0 .1em !important; text-align: center; font: italic 500 .9em/1.3 var(--display); color: var(--rubric); }
+.whole .lab-ref { margin: 0 0 .6em !important; text-align: center; font: 400 .76em/1.3 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); letter-spacing: .02em; }
+.whole .ant { margin: .3em 0 .7em; }
+.whole-src, .whole-missing { margin: 2.2em 0 0; text-align: center; font: 400 13px/1.5 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); }
+.whole-src a { color: inherit; }
+#parts ol { list-style: none; margin: 2px 0 6px; padding: 0 0 0 12px; }
+#parts ol a { font-size: .92em; opacity: .85; }
+@media (max-width: 520px) { .whole .vn { display: none; } }
+
 .sources { margin-top: 2.6em; border-top: 1px solid var(--rule); }
 .src {
   border-bottom: 1px solid var(--rule);
