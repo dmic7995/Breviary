@@ -1,4 +1,5 @@
 import { createHorarium } from "./horarium.js";
+import { emblemFor } from "./emblems.js";
 
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office
@@ -532,7 +533,7 @@ function paintStations() {
   const day = state.calendar[state.date], today = state.date === todayISO();
   document.documentElement.dataset.lit = SCHEME[day?.primary?.color] || "cognac";
   tint();
-  hz.setDay({ prayedSet: prayedSet(state.date), dueKey: today ? dueHour() : null, today, scheme: SCHEME[day?.primary?.color] || "cognac" });
+  hz.setDay({ prayedSet: prayedSet(state.date), dueKey: today ? dueHour() : null, today, scheme: SCHEME[day?.primary?.color] || "cognac", emblem: emblemFor(day) });
   document.documentElement.dataset.lit = SCHEME[day?.primary?.color] || "cognac";
   paintPray();
 }
