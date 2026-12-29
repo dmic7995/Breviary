@@ -17,6 +17,7 @@ const state = {
   currentHour: "Prime",
   currentSectionId: "bulls",
   theme: localStorage.getItem("breviary-theme") || "vellum",
+  fontSize: parseFloat(localStorage.getItem("breviary-font-size") || "16.5"),
 };
 
 const el = (id) => document.getElementById(id);
@@ -28,6 +29,33 @@ function applyTheme(theme) {
   el("theme-label").textContent = theme === "vellum" ? "Parchment" : "Vellum";
 }
 
+function applyFontSize(px) {
+  const clamped = Math.min(21, Math.max(14, px));
+  state.fontSize = clamped;
+  document.documentElement.style.setProperty("--reader-size", `${clamped}px`);
+  localStorage.setItem("breviary-font-size", String(clamped));
+}
+
+function swapReadingHTML(html) {
+  const col = el("reading-column");
+  const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduced && document.startViewTransition) {
+    document.startViewTransition(() => {
+      col.innerHTML = html;
+    });
+    return;
+  }
+  col.innerHTML = html;
+  if (!reduced && col.animate) {
+    col.animate(
+      [
+        { opacity: 0, transform: "translateY(4px)" },
+        { opacity: 1, transform: "translateY(0)" },
+      ],
+      { duration: 200, easing: "cubic-bezier(0.22, 1, 0.36, 1)" }
+    );
+  }
+}
 function shiftDate(iso, delta) {
   const d = new Date(`${iso}T12:00:00Z`);
   d.setUTCDate(d.getUTCDate() + delta);
@@ -111,9 +139,6 @@ async function fetchText(path) {
 }
 
 async function renderOffice() {
-  const col = el("reading-column");
-  col.classList.add("fading");
-
   const hour = state.currentHour;
   const day = state.calendar[state.currentDate];
   const season = day ? day.season : "Nativitas";
@@ -177,20 +202,13 @@ async function renderOffice() {
     `;
   }
 
-  setTimeout(() => {
-    col.innerHTML = html;
-    col.classList.remove("fading");
-  }, 110);
+  swapReadingHTML(html);
 }
 
 function renderSection() {
-  const col = el("reading-column");
-  col.classList.add("fading");
-
   const sec = state.sections.find((s) => s.id === state.currentSectionId) || state.sections[0];
   if (!sec) {
-    col.innerHTML = `<div class="loading-state">No sections loaded.</div>`;
-    col.classList.remove("fading");
+    swapReadingHTML(`<div class="loading-state">No sections loaded.</div>`);
     return;
   }
 
@@ -215,15 +233,15 @@ function renderSection() {
     `;
   }
 
-  setTimeout(() => {
-    col.innerHTML = html;
-    col.classList.remove("fading");
-  }, 110);
+  swapReadingHTML(html);
 }
 
 async function init() {
   applyTheme(state.theme);
+  applyFontSize(state.fontSize);
   el("theme-toggle").onclick = () => applyTheme(state.theme === "vellum" ? "parchment" : "vellum");
+  el("font-dec").onclick = () => applyFontSize(state.fontSize - 1);
+  el("font-inc").onclick = () => applyFontSize(state.fontSize + 1);
   el("mode-hours").onclick = () => setMode("hours");
   el("mode-sections").onclick = () => setMode("sections");
 

@@ -11,6 +11,8 @@
   --gilt: #d4ae5a;
   --sage: #6eb884;
   --info: #71add6;
+  --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
+  --reader-size: 16.5px;
 }
 
 [data-theme="parchment"] {
@@ -37,7 +39,9 @@ html, body {
   background: var(--bg);
   color: var(--ink);
   font-family: "Roboto", -apple-system, BlinkMacSystemFont, sans-serif;
-  transition: background-color 260ms ease, color 260ms ease;
+  -webkit-font-smoothing: antialiased;
+  touch-action: manipulation;
+  transition: background-color 280ms var(--ease-fluid), color 280ms var(--ease-fluid);
 }
 
 .topbar {
@@ -164,8 +168,11 @@ input[type="date"] {
 }
 
 .btn-quiet:active,
-.btn-icon:active {
+.btn-icon:active,
+.hour-pill:active,
+.mode-btn:active {
   transform: scale(0.97);
+  transition: transform 90ms ease-out;
 }
 
 .feast-banner {
@@ -247,13 +254,25 @@ input[type="date"] {
 .reading-column {
   max-width: 64ch;
   margin: 0 auto;
-  opacity: 1;
-  transition: opacity 220ms ease, transform 220ms ease;
+  view-transition-name: reading-column;
 }
 
-.reading-column.fading {
-  opacity: 0;
-  transform: translateY(4px);
+::view-transition-old(reading-column) {
+  animation: 170ms var(--ease-fluid) both vt-fade-out;
+}
+
+::view-transition-new(reading-column) {
+  animation: 220ms var(--ease-fluid) both vt-fade-in;
+}
+
+@keyframes vt-fade-out {
+  from { opacity: 1; transform: translateY(0); }
+  to { opacity: 0; transform: translateY(-3px); }
+}
+
+@keyframes vt-fade-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .hour-header {
@@ -320,8 +339,8 @@ input[type="date"] {
 
 .slot-body {
   font-family: "Bitter", Georgia, serif;
-  font-size: 16.5px;
-  line-height: 1.65;
+  font-size: var(--reader-size);
+  line-height: 1.68;
   color: var(--ink);
   margin: 8px 0 0;
 }
@@ -376,6 +395,13 @@ details.drawer .drawer-body {
 .footer-inner a {
   color: var(--gilt);
   text-decoration: none;
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  .topbar {
+    background: var(--surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
