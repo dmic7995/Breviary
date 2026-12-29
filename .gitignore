@@ -3,3 +3,6 @@ sources/divinum-officium/
 __pycache__/
 *.pyc
 .DS_Store
+.impeccable/review/
+.impeccable/config.local.json
+.claude/settings.local.json
