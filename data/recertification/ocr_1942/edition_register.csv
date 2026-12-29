@@ -1,0 +1,131 @@
+date,hour,part,overlap_1939_vs_1954,found_in_1942_as_1939,found_in_1942_as_1954,office_1939,office_1954
+2026-12-11,Matins,Oratio,0.51,0.318,0.406,S. Damasi Papæ et Confessoris Semiduplex,S. Damasi Papæ et Confessoris Semiduplex
+2026-12-11,Terce,Oratio,0.51,0.318,0.406,S. Damasi Papæ et Confessoris Semiduplex,S. Damasi Papæ et Confessoris Semiduplex
+2026-12-11,Sext,Oratio,0.51,0.318,0.406,S. Damasi Papæ et Confessoris Semiduplex,S. Damasi Papæ et Confessoris Semiduplex
+2026-12-11,None,Oratio,0.51,0.318,0.406,S. Damasi Papæ et Confessoris Semiduplex,S. Damasi Papæ et Confessoris Semiduplex
+2027-04-22,Matins,Oratio,0.47,0.267,0.527,SS. Soteris et Caji Summorum Pontificum ,SS. Soteris et Caji Summorum Pontificum 
+2027-04-22,Lauds,Oratio,0.47,0.267,0.527,SS. Soteris et Caji Summorum Pontificum ,SS. Soteris et Caji Summorum Pontificum 
+2027-04-22,Terce,Oratio,0.47,0.267,0.527,SS. Soteris et Caji Summorum Pontificum ,SS. Soteris et Caji Summorum Pontificum 
+2027-04-22,Sext,Oratio,0.47,0.267,0.527,SS. Soteris et Caji Summorum Pontificum ,SS. Soteris et Caji Summorum Pontificum 
+2027-04-22,None,Oratio,0.47,0.267,0.527,SS. Soteris et Caji Summorum Pontificum ,SS. Soteris et Caji Summorum Pontificum 
+2027-04-26,Matins,Oratio,0.47,0.267,0.486,SS. Cleti et Marcellini Summorum Pontifi,SS. Cleti et Marcellini Summorum Pontifi
+2027-04-26,Lauds,Oratio,0.47,0.267,0.486,SS. Cleti et Marcellini Summorum Pontifi,SS. Cleti et Marcellini Summorum Pontifi
+2027-04-26,Terce,Oratio,0.47,0.267,0.486,SS. Cleti et Marcellini Summorum Pontifi,SS. Cleti et Marcellini Summorum Pontifi
+2027-04-26,Sext,Oratio,0.47,0.267,0.486,SS. Cleti et Marcellini Summorum Pontifi,SS. Cleti et Marcellini Summorum Pontifi
+2027-04-26,None,Oratio,0.47,0.267,0.486,SS. Cleti et Marcellini Summorum Pontifi,SS. Cleti et Marcellini Summorum Pontifi
+2027-06-01,Lauds,Oratio,0.49,0.514,0.414,Feria Tertia infra Octavam Corporis Chri,Feria Tertia infra Octavam Corporis Chri
+2027-06-05,Matins,Hymnus,0.15,0.521,0.191,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Matins,Psalmi cum lectionibus,0.22,0.611,0.489,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Matins,Oratio,0.44,0.52,0.315,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Lauds,Psalmi,0.15,0.618,0.578,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Lauds,Capitulum Hymnus Versus,0.13,0.505,0.478,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Prime,Psalmi,0.15,0.58,0.571,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Prime,Lectio brevis,0.47,0.372,0.364,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Terce,Psalmi,0.14,0.59,0.608,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Terce,Capitulum Responsorium Versus,0.13,0.583,0.177,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Terce,Oratio,0.44,0.52,0.315,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Sext,Psalmi,0.12,0.579,0.597,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Sext,Capitulum Responsorium Versus,0.17,0.457,0.367,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Sext,Oratio,0.44,0.52,0.315,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,None,Psalmi,0.15,0.62,0.578,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,None,Capitulum Responsorium Versus,0.2,0.279,0.364,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,None,Oratio,0.44,0.52,0.315,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Vespers,Psalmi,0.24,0.558,0.55,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Vespers,Capitulum Hymnus Versus,0.07,0.469,0.484,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-06-05,Compline,Psalmi,0.15,0.606,0.578,S. Bonifatii Episcopi et Martyris Duplex,Beatæ Mariæ Virginis Reginæ Duplex II. c
+2027-07-03,Matins,Oratio,0.53,0.304,0.435,S. Leonis Papæ et Confessoris Semiduplex,S. Leonis Papæ et Confessoris Semiduplex
+2027-07-03,Terce,Oratio,0.53,0.304,0.435,S. Leonis Papæ et Confessoris Semiduplex,S. Leonis Papæ et Confessoris Semiduplex
+2027-07-03,Sext,Oratio,0.53,0.304,0.435,S. Leonis Papæ et Confessoris Semiduplex,S. Leonis Papæ et Confessoris Semiduplex
+2027-07-03,None,Oratio,0.53,0.304,0.435,S. Leonis Papæ et Confessoris Semiduplex,S. Leonis Papæ et Confessoris Semiduplex
+2027-07-13,Matins,Oratio,0.47,0.451,0.5,S. Anacleti Papæ et Martyris Semiduplex,S. Anacleti Papæ et Martyris Semiduplex
+2027-07-13,Lauds,Oratio,0.47,0.451,0.5,S. Anacleti Papæ et Martyris Semiduplex,S. Anacleti Papæ et Martyris Semiduplex
+2027-07-13,Terce,Oratio,0.47,0.451,0.5,S. Anacleti Papæ et Martyris Semiduplex,S. Anacleti Papæ et Martyris Semiduplex
+2027-07-13,Sext,Oratio,0.47,0.451,0.5,S. Anacleti Papæ et Martyris Semiduplex,S. Anacleti Papæ et Martyris Semiduplex
+2027-07-13,None,Oratio,0.47,0.451,0.5,S. Anacleti Papæ et Martyris Semiduplex,S. Anacleti Papæ et Martyris Semiduplex
+2027-08-14,Vespers,Capitulum Hymnus Versus,0.14,0.518,0.409,In Vigilia Assumptionis B.M.V. Simplex,In Vigilia Assumptionis B.M.V. Simplex
+2027-08-14,Vespers,Oratio,0.38,0.35,0.577,In Vigilia Assumptionis B.M.V. Simplex,In Vigilia Assumptionis B.M.V. Simplex
+2027-08-15,Matins,Hymnus,0.02,0.536,0.591,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Matins,Oratio,0.38,0.35,0.577,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Lauds,Capitulum Hymnus Versus,0.12,0.7,0.474,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Lauds,Oratio,0.38,0.35,0.577,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Prime,Lectio brevis,0.49,0.39,0.306,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Terce,Capitulum Responsorium Versus,0.42,0.409,0.44,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Terce,Oratio,0.38,0.35,0.577,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Sext,Capitulum Responsorium Versus,0.41,0.514,0.512,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Sext,Oratio,0.38,0.35,0.577,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,None,Oratio,0.38,0.35,0.577,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-15,Vespers,Oratio,0.38,0.35,0.577,In Assumptione Beatæ Mariæ Virginis Dupl,In Assumptione Beatæ Mariæ Virginis Dupl
+2027-08-18,Matins,Hymnus,0.02,0.536,0.591,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Matins,Oratio,0.38,0.35,0.577,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Lauds,Capitulum Hymnus Versus,0.12,0.7,0.474,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Prime,Lectio brevis,0.54,0.641,0.306,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Terce,Capitulum Responsorium Versus,0.42,0.409,0.44,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Terce,Oratio,0.38,0.35,0.577,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Sext,Capitulum Responsorium Versus,0.41,0.514,0.512,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,Sext,Oratio,0.38,0.35,0.577,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-18,None,Oratio,0.38,0.35,0.577,Quarta die infra Octavam S. Assumptionis,Quarta die infra Octavam S. Assumptionis
+2027-08-21,Vespers,Psalmi,0.13,0.559,0.55,S. Joannæ Franciscæ Frémiot de Chantal V,S. Joannæ Franciscæ Frémiot de Chantal V
+2027-08-21,Vespers,Capitulum Hymnus Versus,0.07,0.717,0.679,S. Joannæ Franciscæ Frémiot de Chantal V,S. Joannæ Franciscæ Frémiot de Chantal V
+2027-08-21,Vespers,Oratio,0.5,0.416,0.423,S. Joannæ Franciscæ Frémiot de Chantal V,S. Joannæ Franciscæ Frémiot de Chantal V
+2027-08-21,Compline,Psalmi,0.15,0.606,0.578,S. Joannæ Franciscæ Frémiot de Chantal V,S. Joannæ Franciscæ Frémiot de Chantal V
+2027-08-22,Matins,Hymnus,0.08,0.2,0.536,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Matins,Psalmi cum lectionibus,0.26,0.608,0.605,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Matins,Oratio,0.44,0.452,0.346,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Lauds,Capitulum Hymnus Versus,0.07,0.673,0.567,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Lauds,Oratio,0.51,0.401,0.308,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Prime,Psalmi,0.56,0.608,0.571,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Prime,Lectio brevis,0.48,0.641,0.39,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Terce,Capitulum Responsorium Versus,0.16,0.593,0.518,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Terce,Oratio,0.44,0.452,0.346,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Sext,Capitulum Responsorium Versus,0.15,0.308,0.535,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Sext,Oratio,0.44,0.452,0.346,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,None,Capitulum Responsorium Versus,0.14,0.357,0.333,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,None,Oratio,0.44,0.452,0.346,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Vespers,Psalmi,0.3,0.596,0.55,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Vespers,Capitulum Hymnus Versus,0.06,0.421,0.679,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-22,Vespers,Oratio,0.55,0.341,0.279,Dominica XIV Post Pentecosten IV. August,Immaculati Cordis Beatæ Mariæ Virginis D
+2027-08-26,Matins,Oratio,0.51,0.283,0.486,S. Zephyrini Papæ et Martyris Simplex,S. Zephyrini Papæ et Martyris Simplex
+2027-08-26,Lauds,Oratio,0.51,0.283,0.486,S. Zephyrini Papæ et Martyris Simplex,S. Zephyrini Papæ et Martyris Simplex
+2027-08-26,Terce,Oratio,0.51,0.283,0.486,S. Zephyrini Papæ et Martyris Simplex,S. Zephyrini Papæ et Martyris Simplex
+2027-08-26,Sext,Oratio,0.51,0.283,0.486,S. Zephyrini Papæ et Martyris Simplex,S. Zephyrini Papæ et Martyris Simplex
+2027-08-26,None,Oratio,0.51,0.283,0.486,S. Zephyrini Papæ et Martyris Simplex,S. Zephyrini Papæ et Martyris Simplex
+2027-09-02,Vespers,Oratio,0.53,0.423,0.315,S. Stephani Hungariæ Regis Confessoris S,S. Stephani Hungariæ Regis Confessoris S
+2027-09-02,Vespers,Suffragium,0.0,0.652,,S. Stephani Hungariæ Regis Confessoris S,S. Stephani Hungariæ Regis Confessoris S
+2027-09-02,Compline,Preces Dominicales,0.0,0.767,,S. Stephani Hungariæ Regis Confessoris S,S. Stephani Hungariæ Regis Confessoris S
+2027-09-03,Matins,Hymnus,0.06,0.688,0.67,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Matins,Psalmi cum lectionibus,0.59,0.602,0.515,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Matins,Oratio,0.43,0.368,0.383,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Lauds,Capitulum Hymnus Versus,0.09,0.619,0.477,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Lauds,Oratio,0.43,0.368,0.383,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Lauds,Suffragium,0.0,0.652,,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Prime,Preces Dominicales et Feriales,0.0,0.767,,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Prime,Lectio brevis,0.49,0.641,0.357,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Terce,Capitulum Responsorium Versus,0.12,0.321,0.412,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Terce,Oratio,0.43,0.368,0.383,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Sext,Capitulum Responsorium Versus,0.19,0.475,0.321,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Sext,Oratio,0.43,0.368,0.383,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,None,Capitulum Responsorium Versus,0.12,0.62,0.338,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,None,Oratio,0.43,0.368,0.383,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Vespers,Capitulum Hymnus Versus,0.08,0.63,0.578,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Vespers,Oratio,0.56,0.539,0.326,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Vespers,Suffragium,0.0,0.636,,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-03,Compline,Preces Dominicales,0.0,0.767,,Feria Sexta infra Hebdomadam XV post Oct,S. Pii X Papæ Confessoris Duplex
+2027-09-23,Matins,Oratio,0.47,0.451,0.486,S. Lini Papæ et Martyris Semiduplex,S. Lini Papæ et Martyris Semiduplex
+2027-09-23,Terce,Oratio,0.47,0.451,0.486,S. Lini Papæ et Martyris Semiduplex,S. Lini Papæ et Martyris Semiduplex
+2027-09-23,Sext,Oratio,0.47,0.451,0.486,S. Lini Papæ et Martyris Semiduplex,S. Lini Papæ et Martyris Semiduplex
+2027-09-23,None,Oratio,0.47,0.451,0.486,S. Lini Papæ et Martyris Semiduplex,S. Lini Papæ et Martyris Semiduplex
+2027-10-25,Vespers,Oratio,0.47,0.391,0.486,Ss. Chrysanthi et Dariæ Martyrum Simplex,Ss. Chrysanthi et Dariæ Martyrum Simplex
+2027-10-26,Matins,Oratio,0.47,0.391,0.486,S. Evaristi Papæ et Martyris Simplex,S. Evaristi Papæ et Martyris Simplex
+2027-10-26,Lauds,Oratio,0.47,0.391,0.486,S. Evaristi Papæ et Martyris Simplex,S. Evaristi Papæ et Martyris Simplex
+2027-10-26,Terce,Oratio,0.47,0.391,0.486,S. Evaristi Papæ et Martyris Simplex,S. Evaristi Papæ et Martyris Simplex
+2027-10-26,Sext,Oratio,0.47,0.391,0.486,S. Evaristi Papæ et Martyris Simplex,S. Evaristi Papæ et Martyris Simplex
+2027-10-26,None,Oratio,0.47,0.391,0.486,S. Evaristi Papæ et Martyris Simplex,S. Evaristi Papæ et Martyris Simplex
+2027-11-12,Matins,Oratio,0.47,0.451,0.486,S. Martini I Papæ et Martyris Semiduplex,S. Martini I Papæ et Martyris Semiduplex
+2027-11-12,Lauds,Oratio,0.47,0.451,0.486,S. Martini I Papæ et Martyris Semiduplex,S. Martini I Papæ et Martyris Semiduplex
+2027-11-12,Terce,Oratio,0.47,0.451,0.486,S. Martini I Papæ et Martyris Semiduplex,S. Martini I Papæ et Martyris Semiduplex
+2027-11-12,Sext,Oratio,0.47,0.451,0.486,S. Martini I Papæ et Martyris Semiduplex,S. Martini I Papæ et Martyris Semiduplex
+2027-11-12,None,Oratio,0.47,0.451,0.486,S. Martini I Papæ et Martyris Semiduplex,S. Martini I Papæ et Martyris Semiduplex
+2027-11-23,Matins,Oratio,0.46,0.3,0.486,S. Clementis Papæ et Martyris Duplex,S. Clementis Papæ et Martyris Duplex
+2027-11-23,Terce,Oratio,0.46,0.3,0.486,S. Clementis Papæ et Martyris Duplex,S. Clementis Papæ et Martyris Duplex
+2027-11-23,Sext,Oratio,0.46,0.3,0.486,S. Clementis Papæ et Martyris Duplex,S. Clementis Papæ et Martyris Duplex
+2027-11-23,None,Oratio,0.46,0.3,0.486,S. Clementis Papæ et Martyris Duplex,S. Clementis Papæ et Martyris Duplex
