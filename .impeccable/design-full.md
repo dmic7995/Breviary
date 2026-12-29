@@ -152,6 +152,15 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Check.** `data/recertification/office_vs_ordotools.json` compares each day's office in the engine with ordotools' calendar: 396 of 396 days agree from December 2026 to December 2027 (two differ only in spelling: Zephrini/Zephyrini, Sylvestri/Silvestri).
 - **Reader.** The Ordo block stays at the head. Parts follow the engine's own divisions; Matins adds its Nocturns and the *Te Deum* to the margin index. Rubrics are small red italic; lesson titles centred red italic with the reference beneath; verse numbers sit quietly in the margin (hidden under 520px); hymn lines are set as stanzas. Only `<i>`/`<b>` with known classes survive from the shards; everything else is shown as text. Where no shard exists the Hour is assembled from the Ordinary and Psalter as before, and says so.
 
+### Filling the screen, whatever the device
+
+- **Reading size follows the screen:** `--read-fluid: clamp(18px, 11.5px + .56vw + .62vh, 48px)`. That is about 19px on a phone, 23–24px on an iPad, 25px on a laptop, 35px at 2560 and 46px at 4K. The text-size buttons are now a step from that (−4 to +8, "Auto" at 0, stored as `brv-size-step`).
+- **Reader columns:** no fixed maximum. The text column is `34 × --read` wide. The index columns and gutters grow with the window (`clamp(200px, 15vw, 360px)`), and the side padding follows the viewport.
+- **Dashboard:** on tall screens (phones, iPads upright) the clock takes the width and the day sits below it. On wide screens (≥640px, aspect ≥5:4) the clock and the day sit side by side, under the date strip, and the clock fills the height (up to 1600px). Short landscape screens get a slimmer layout.
+- **The clock** is a size container: its lettering and discs use `cqi`, and under 340px it keeps only the initials.
+- **Big displays:** `--uiz` (1.3 at ≥1900px, 1.75 at ≥2800px) zooms the bar, the sheet, the strip, the buttons and the index, and scales the interface text in the reader, so the chrome keeps pace with the text.
+- **Checked** at 390×844, 844×390, 820×1180, 1180×820, 1440×900, 2560×1440 and 3840×2160: no overflow, and the dashboard fits on every screen.
+
 ## 9. Known data issues
 
 Fixed: the old `calendar.json` mislabelled feasts because the builder picked raw entries without ordotools' occurrence rules. Fixed: proper psalms, antiphons, Preces and Matins are now in the whole Office (see above). Still open: an English column alongside the Latin.

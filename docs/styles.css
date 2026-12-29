@@ -11,9 +11,14 @@
   --ease-out: cubic-bezier(.16, 1, .3, 1);
   --ease-glide: cubic-bezier(.32, .72, 0, 1);
 
-  --read: 19px;
+  /* the reading size follows the screen (phone ~19px, iPad ~24px, laptop ~25px, large displays up to 40px);
+     the reader's own setting is a step up or down from it (--read-adj) */
+  --read-fluid: clamp(18px, calc(11.5px + .56vw + .62vh), 48px);
+  --read-adj: 0px;
+  --read: calc(var(--read-fluid) + var(--read-adj));
   --measure: 34em;
-  --bar-h: 56px;
+  --uiz: 1;                      /* interface scale: 1 up to 1900px wide, larger on big displays */
+  --bar-h: calc(56px * var(--uiz));
   --safe-t: env(safe-area-inset-top, 0px);
   --safe-b: env(safe-area-inset-bottom, 0px);
   --lc: #efe6d0;
@@ -504,11 +509,11 @@ body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
 
 /* ——— The Hour, filling the screen ——— */
 body[data-scene="hour"] .reader { min-height: calc(100svh - var(--bar-h) - var(--safe-t)); }
-@media (min-width: 1400px) { :root { --read: 22px; } .reader { max-width: 1400px; } }
+
 .back-dash svg { stroke-width: 1.5; }
 
 /* ——— The reader ——— */
-.reader { position: relative; max-width: 1180px; margin: 0 auto; padding: 18px max(20px, env(safe-area-inset-left)) 40px; }
+.reader { position: relative; margin: 0 auto; padding: clamp(18px, 2.4vh, 40px) max(clamp(20px, 4.2vw, 72px), env(safe-area-inset-left)) 40px; }
 .margin { display: none; }
 .office {
   max-width: var(--measure); margin: 0 auto;
@@ -763,7 +768,6 @@ body.focus .focus-exit { display: inline-grid; }
 
 /* ——— Larger screens ——— */
 @media (min-width: 700px) {
-  :root { --read: 20px; }
   .st-l { display: block; }
   .dial { margin-top: 14px; }
   .sheet {
@@ -779,12 +783,12 @@ body.focus .focus-exit { display: inline-grid; }
   .sheet-grip { display: none; }
 }
 @media (min-width: 1100px) {
-  .reader { display: grid; grid-template-columns: 220px minmax(0, var(--measure)) 220px; justify-content: center; gap: 0 48px; }
+  .reader { display: grid; grid-template-columns: clamp(200px, 15vw, 360px) minmax(0, calc(var(--read) * 34)) clamp(200px, 15vw, 360px); justify-content: center; gap: 0 clamp(40px, 3.6vw, 96px); }
   .margin { display: block; position: sticky; top: calc(var(--bar-h) + var(--safe-t) + 28px); align-self: start; padding-top: 30px; }
   .margin ol { list-style: none; margin: 0; padding: 0; }
   .margin a {
     display: flex; align-items: center; gap: 10px; min-height: 34px; padding: 0 6px; border-radius: 8px;
-    font: 500 13.5px var(--ui); color: var(--mute); text-decoration: none; transition: color .3s;
+    font: 500 clamp(13.5px, calc(var(--read) * .62), 20px) var(--ui); color: var(--mute); text-decoration: none; transition: color .3s;
   }
   .margin a::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--rule); transition: background-color .3s, transform .3s var(--ease-out); }
   .margin a:hover { color: var(--ink); }
@@ -793,6 +797,61 @@ body.focus .focus-exit { display: inline-grid; }
   .office { margin: 0; }
   .keys { display: block; }
 }
+
+/* ——— Filling the screen, whatever the device ——— */
+.office .hour-open h2 { font-size: clamp(30px, calc(var(--read) * 1.75), 72px); }
+.colophon { max-width: none; font-size: clamp(13px, calc(var(--read) * .62), 18px); }
+/* the clock sizes its own lettering (container units), so it reads the same at any size */
+.hz { container-type: inline-size; }
+/* on a small clock the names would crowd the centre: the initials alone remain */
+@container (max-width: 340px) { .hz-l { display: none !important; } .hz-en { display: none; } }
+.hz-la { font-size: clamp(22px, 7.4cqi, 76px); }
+.hz-en { font-size: clamp(12px, 2.3cqi, 22px); }
+.hz-count { font-size: clamp(14px, 2.6cqi, 26px); }
+.hz-l { font-size: clamp(11px, 2.05cqi, 19px) !important; }
+.hz-disc { width: clamp(34px, 6.6cqi, 64px) !important; height: clamp(34px, 6.6cqi, 64px) !important; font-size: clamp(16px, 3.2cqi, 30px) !important; }
+.day-title { font-size: clamp(24px, calc(14px + 1.6vw + .8vh), 64px); max-width: 24em; }
+.day-meta, .date-roll { font-size: clamp(14px, calc(9px + .4vw + .4vh), 21px); }
+.day-en { font-size: clamp(15px, calc(10px + .4vw + .45vh), 23px); }
+.day-coms li { font-size: clamp(14.5px, calc(9.5px + .4vw + .45vh), 22px); }
+.dash { --hz-cap: 1600px; }
+.hz { --hz-size: min(calc(100vw - 32px), calc(100svh - var(--bar-h) - var(--safe-t) - 380px), var(--hz-cap)); }
+/* tall screens (phones, iPads upright): the clock takes the width */
+@media (max-aspect-ratio: 4/5) { .hz { --hz-size: min(calc(100vw - 32px), calc(100svh - var(--bar-h) - var(--safe-t) - 390px), var(--hz-cap)); } }
+/* wide screens: the clock and the day side by side, filling the height */
+@media (min-width: 640px) and (min-aspect-ratio: 5/4) {
+  .dash {
+    grid-template-columns: minmax(0, auto) minmax(18em, 1fr);
+    grid-template-areas: "strip strip" "hz day";
+    align-content: center; justify-content: center; column-gap: clamp(32px, 5vw, 120px);
+    padding-inline: max(clamp(24px, 4vw, 80px), env(safe-area-inset-left));
+  }
+  .dash > .dstrip { grid-area: strip; width: 100%; }
+  .dash > .hz { grid-area: hz; --hz-size: min(calc(100svh - var(--bar-h) - var(--safe-t) - 150px * var(--uiz)), 52vw, var(--hz-cap)); width: max(var(--hz-size), 210px); }
+  .dash > .day { grid-area: day; justify-self: start; justify-items: start; text-align: left; max-width: 30em; align-self: center; align-content: center; }
+  .dash > .day .day-title, .dash > .day .day-coms { margin-inline: 0; }
+  .dash > .day .day-meta { justify-content: flex-start; }
+}
+
+/* short landscape screens (a phone on its side): a slimmer strip, so the clock keeps its height */
+@media (min-aspect-ratio: 5/4) and (max-height: 520px) {
+  .dash { gap: 6px; }
+  .dash > .hz { --hz-size: min(calc(100svh - var(--bar-h) - var(--safe-t) - 124px), 48vw); }
+  .dash .day-title { font-size: clamp(20px, 3vw, 28px); }
+}
+
+/* big displays: the interface grows with the text */
+@media (min-width: 1900px) { :root { --uiz: 1.3; } }
+@media (min-width: 2800px) { :root { --uiz: 1.75; } }
+.bar { zoom: var(--uiz); height: calc((var(--bar-h) + var(--safe-t)) / var(--uiz)); }
+.sheet { zoom: var(--uiz); }
+.dstrip { zoom: var(--uiz); }
+.gloss { font-size: calc(13.5px * var(--uiz)); }
+.ordo-by { font-size: calc(12.5px * var(--uiz)); }
+.hour-open p { font-size: calc(14px * var(--uiz)); }
+.finis-note, .whole-src, .whole-missing { font-size: calc(13px * var(--uiz)); }
+.act, .cite, .ordo-src > summary, .margin { zoom: var(--uiz); }
+.src { font-size: calc(15px * var(--uiz)); }
 
 /* ——— Comfort ——— */
 @media (prefers-reduced-motion: reduce) {

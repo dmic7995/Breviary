@@ -58,7 +58,7 @@ const state = {
   section: null,
   filter: "",
   prayed: JSON.parse(store.get("brv-prayed", "{}") || "{}"),
-  size: parseFloat(store.get("brv-size", "0")) || 0,
+  size: parseFloat(store.get("brv-size-step", "0")) || 0,
   pref: document.documentElement.dataset.pref || "auto",
   geo: null,
 };
@@ -744,14 +744,15 @@ function paintMode() {
   $("mode-btn").setAttribute("aria-label", night ? "Switch to day" : "Switch to night");
   $("mode-btn").title = night ? "Day" : "Night";
 }
-function setSize(px) {
-  px = Math.max(16, Math.min(25, Math.round(px)));
-  state.size = px;
-  store.set("brv-size", String(px));
-  document.documentElement.style.setProperty("--read", `${px}px`);
-  $("size-out").textContent = px;
-  $("size-dec").disabled = px <= 16;
-  $("size-inc").disabled = px >= 25;
+function setSize(step) {
+  // a step up or down from the size the screen chooses
+  step = Math.max(-4, Math.min(8, Math.round(step)));
+  state.size = step;
+  store.set("brv-size-step", String(step));
+  document.documentElement.style.setProperty("--read-adj", `${step}px`);
+  $("size-out").textContent = step === 0 ? "Auto" : step > 0 ? `+${step}` : `−${-step}`;
+  $("size-dec").disabled = step <= -4;
+  $("size-inc").disabled = step >= 8;
 }
 function toggleFocus(force) {
   const on = typeof force === "boolean" ? force : !document.body.classList.contains("focus");
@@ -940,7 +941,7 @@ async function init() {
   segSet($("ground-seg"), state.pref);
   wireSeg($("ground-seg"), (v, b) => setGround(v, b));
   wireSeg($("view-seg"), (v) => { if (v !== state.view) { setView(v); $("sheet").hidePopover?.(); } });
-  setSize(state.size || parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--read")) || 19);
+  setSize(state.size);
   $("size-dec").addEventListener("click", () => setSize(state.size - 1));
   $("size-inc").addEventListener("click", () => setSize(state.size + 1));
   $("focus-btn").addEventListener("click", () => toggleFocus());
