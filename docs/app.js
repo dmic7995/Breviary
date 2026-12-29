@@ -184,6 +184,7 @@ async function buildOffice() {
   const html = `
     <header class="hour-open">
       <svg class="cross" viewBox="0 0 32 32" aria-hidden="true"><path d="M13.4 4h5.2l-.9 7.1 7.2-.9v5.6l-7.2-.9.9 11.1h-5.2l.9-11.1-7.2.9v-5.6l7.2.9z"/></svg>
+      <span class="rci print-seal" aria-hidden="true"></span>
       <h2 lang="la">${H.la}</h2>
       <p>${H.key} · ${fmtDate(state.date)}</p>
     </header>
@@ -303,6 +304,10 @@ function drawDial(animate) {
   svg.innerHTML = parts.join("");
   svg.classList.toggle("drawn", !!animate && !reduced.matches);
   placeStations(g);
+  const seal = $("dial-seal");
+  seal.style.setProperty("--ss", `${Math.round(g.R * 0.56)}px`);
+  seal.style.setProperty("--sx", `${g.cx.toFixed(1)}px`);
+  seal.style.setProperty("--sy", `${(g.cy - g.R * 0.31).toFixed(1)}px`);
 }
 
 function buildStations() {
@@ -383,11 +388,11 @@ function paintDay(dir) {
 
 /* ——— Rendering ——— */
 function transition(fn) {
-  if (!document.startViewTransition || reduced.matches) return Promise.resolve(fn());
+  if (!document.startViewTransition) return Promise.resolve(fn());
   return document.startViewTransition(fn).updateCallbackDone;
 }
 let renderToken = 0;
-async function renderOffice({ animate = true, scroll = false } = {}) {
+async function renderOffice({ animate = true, scroll = false, instant = false } = {}) {
   const tok = ++renderToken;
   const { html, parts } = await buildOffice();
   if (tok !== renderToken) return;
@@ -404,31 +409,32 @@ async function renderOffice({ animate = true, scroll = false } = {}) {
   await (animate ? transition(apply) : apply());
   if (scroll) {
     const top = $("reader").getBoundingClientRect().top + scrollY - (barH() + 6);
-    if (scrollY > top) scrollTo({ top, behavior: reduced.matches ? "auto" : "smooth" });
+    if (scrollY > top) scrollTo({ top, behavior: instant || reduced.matches ? "auto" : "smooth" });
   }
+  offerResume();
   progress();
 }
 
-function openHour(key, { scroll = false } = {}) {
+function openHour(key, { scroll = false, animate = true, instant = false } = {}) {
   if (state.view !== "office") setView("office", false);
-  if (key === state.hour && !scroll) return;
+  if (key === state.hour && !scroll) return Promise.resolve();
   state.hour = key;
   store.set("brv-hour", key);
-  paintStations(); moveLens(false); paintCentre(true);
+  paintStations(); moveLens(!animate); paintCentre(animate);
   $("run-head").textContent = `${HOURS.find((h) => h.key === key).la} · ${$("day-title").textContent}`;
-  renderOffice({ scroll });
   updateHash();
+  return renderOffice({ scroll, animate, instant });
 }
 
-function goDate(s) {
+function goDate(s, { animate = true } = {}) {
   s = clampDate(s);
   if (s === state.date) return;
   const dir = s > state.date ? 1 : -1;
   state.date = s;
-  transition(() => paintDay(dir));
+  if (animate) transition(() => paintDay(dir)); else paintDay();
   drawDial(false);
-  paintStations(); paintCentre(true);
-  if (state.view === "office") renderOffice();
+  paintStations(); paintCentre(animate);
+  if (state.view === "office") renderOffice({ animate });
   updateHash();
 }
 
@@ -519,8 +525,8 @@ function setGround(pref, from) {
   const root = document.documentElement;
   root.dataset.pref = pref;
   if (root.dataset.ground === next) return;
-  const swap = () => { root.dataset.ground = next; };
-  if (!document.startViewTransition || reduced.matches) return swap();
+  const swap = () => { root.dataset.ground = next; tint(); };
+  if (!document.startViewTransition) return swap();
   if (from) {
     const r = from.getBoundingClientRect();
     root.style.setProperty("--vx", `${r.left + r.width / 2}px`);
@@ -528,6 +534,10 @@ function setGround(pref, from) {
   }
   root.classList.add("vt-ground");
   document.startViewTransition(swap).finished.finally(() => root.classList.remove("vt-ground"));
+}
+function tint() {
+  const bg = getComputedStyle(document.documentElement).getPropertyValue("--ground").trim();
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", bg));
 }
 function setSize(px) {
   px = Math.max(16, Math.min(25, Math.round(px)));
@@ -576,6 +586,141 @@ function watchParts() {
   document.querySelectorAll(".office .part").forEach((s) => partsObs.observe(s));
 }
 
+/* ——— Gestures: the finger moves the page 1:1, physics finishes it ——— */
+const hourIdx = () => HOURS.findIndex((h) => h.key === state.hour);
+function velocity(hist) {
+  if (hist.length < 2) return 0;
+  const [t0, v0] = hist[0], [t1, v1] = hist.at(-1);
+  return t1 > t0 ? (v1 - v0) / (t1 - t0) : 0;
+}
+function wireSwipe() {
+  const el = $("office");
+  let g = null;
+  const clear = () => { el.style.transition = ""; el.style.transform = ""; el.style.opacity = ""; };
+  el.addEventListener("pointerdown", (e) => {
+    if (e.pointerType !== "touch" || state.view !== "office" || e.target.closest("button, a, summary, input")) return;
+    g = { id: e.pointerId, x: e.clientX, y: e.clientY, dir: null, dx: 0, hist: [[e.timeStamp, e.clientX]] };
+  });
+  el.addEventListener("pointermove", (e) => {
+    if (!g || e.pointerId !== g.id) return;
+    const dx = e.clientX - g.x, dy = e.clientY - g.y;
+    if (!g.dir) {
+      if (Math.hypot(dx, dy) < 10) return;
+      g.dir = Math.abs(dx) > Math.abs(dy) * 1.4 ? "x" : "y";
+      if (g.dir === "x") { try { el.setPointerCapture(e.pointerId); } catch { /* released */ } el.style.transition = "none"; }
+    }
+    if (g.dir !== "x") return;
+    const i = hourIdx();
+    const blocked = (dx > 0 && i === 0) || (dx < 0 && i === HOURS.length - 1);
+    const d = blocked ? dx * 0.2 : dx; // rubber-band past the first and last Hour
+    g.dx = dx; g.blocked = blocked;
+    g.hist.push([e.timeStamp, e.clientX]); if (g.hist.length > 6) g.hist.shift();
+    el.style.transform = `translate3d(${d.toFixed(1)}px,0,0)`;
+    el.style.opacity = String(1 - Math.min(Math.abs(d) / 700, 0.3));
+  });
+  const end = async (e) => {
+    if (!g || e.pointerId !== g.id) return;
+    const s = g; g = null;
+    if (s.dir !== "x") return;
+    const v = velocity(s.hist);
+    const go = !s.blocked && (Math.abs(s.dx) > Math.min(110, innerWidth * 0.28) || (Math.abs(v) > 0.45 && Math.abs(s.dx) > 24));
+    if (!go) { // snap back quickly
+      el.style.transition = "transform .26s var(--ease-out), opacity .26s var(--ease-out)";
+      el.style.transform = ""; el.style.opacity = "";
+      setTimeout(clear, 280);
+      return;
+    }
+    const dir = s.dx < 0 ? 1 : -1;
+    const ms = Math.max(120, Math.min(220, 160 / Math.max(Math.abs(v), 0.4)));
+    el.style.transition = `transform ${ms}ms var(--ease-out), opacity ${ms}ms var(--ease-out)`;
+    el.style.transform = `translate3d(${-dir * innerWidth * 0.45}px,0,0)`; el.style.opacity = "0";
+    await new Promise((r) => setTimeout(r, ms));
+    await openHour(HOURS[hourIdx() + dir].key, { animate: false, scroll: true, instant: true });
+    el.style.transition = "none";
+    el.style.transform = `translate3d(${dir * 36}px,0,0)`;
+    void el.offsetWidth;
+    el.style.transition = "transform .32s var(--ease-out), opacity .32s var(--ease-out)";
+    el.style.transform = ""; el.style.opacity = "";
+    setTimeout(clear, 340);
+  };
+  el.addEventListener("pointerup", end);
+  el.addEventListener("pointercancel", (e) => { if (g && e.pointerId === g.id) { g = null; clear(); } });
+}
+function wireSheetDrag() {
+  const sh = $("sheet");
+  const phone = matchMedia("(max-width: 699px)");
+  let g = null;
+  sh.addEventListener("pointerdown", (e) => {
+    if (!phone.matches || !e.target.closest(".sheet-grip, .sheet-h")) return;
+    g = { id: e.pointerId, y: e.clientY, dy: 0, hist: [[e.timeStamp, e.clientY]] };
+    try { sh.setPointerCapture(e.pointerId); } catch { /* released */ }
+    sh.classList.add("dragging");
+  });
+  sh.addEventListener("pointermove", (e) => {
+    if (!g || e.pointerId !== g.id) return;
+    const dy = e.clientY - g.y;
+    g.dy = dy; g.hist.push([e.timeStamp, e.clientY]); if (g.hist.length > 6) g.hist.shift();
+    sh.style.transform = `translateY(${(dy < 0 ? dy * 0.2 : dy).toFixed(1)}px)`;
+  });
+  const end = (e) => {
+    if (!g || e.pointerId !== g.id) return;
+    const s = g; g = null;
+    sh.classList.remove("dragging");
+    const v = velocity(s.hist);
+    const ease = "cubic-bezier(.32,.72,0,1)";
+    if (s.dy > sh.offsetHeight * 0.32 || (v > 0.5 && s.dy > 16)) {
+      sh.style.transition = `transform .28s ${ease}`;
+      sh.style.transform = "translateY(105%)";
+      setTimeout(() => { sh.hidePopover?.(); sh.style.transition = ""; sh.style.transform = ""; }, 290);
+    } else {
+      sh.style.transition = `transform .26s ${ease}`;
+      sh.style.transform = "";
+      setTimeout(() => { sh.style.transition = ""; }, 280);
+    }
+  };
+  sh.addEventListener("pointerup", end);
+  sh.addEventListener("pointercancel", end);
+}
+
+/* ——— Comfort: keep the screen awake, pick up where you stopped ——— */
+let wake = null;
+async function setAwake(on) {
+  const btn = $("awake-btn");
+  if (on) {
+    try {
+      wake = await navigator.wakeLock.request("screen");
+      wake.addEventListener("release", () => { wake = null; });
+    } catch { on = false; }
+  } else if (wake) { await wake.release().catch(() => {}); wake = null; }
+  store.set("brv-awake", on ? "1" : "0");
+  btn.setAttribute("aria-pressed", String(on));
+}
+const placeKey = () => `${state.date}/${state.hour}`;
+function readPlaces() { try { return JSON.parse(store.get("brv-place", "{}")) || {}; } catch { return {}; } }
+function savePlace() {
+  if (state.view !== "office") return;
+  const top = $("office").getBoundingClientRect().top;
+  const y = Math.round(-top + barH() + 20);
+  const p = readPlaces();
+  if (y > 300) p[placeKey()] = { y, t: Date.now() }; else delete p[placeKey()];
+  const keep = Object.entries(p).sort((a, b) => b[1].t - a[1].t).slice(0, 24);
+  store.set("brv-place", JSON.stringify(Object.fromEntries(keep)));
+}
+function offerResume() {
+  const p = readPlaces()[placeKey()];
+  const head = document.querySelector(".hour-open");
+  if (!p || !head || isPrayed(state.date, state.hour)) return;
+  const b = document.createElement("button");
+  b.className = "pill resume";
+  b.textContent = "Continue where you stopped";
+  b.addEventListener("click", () => {
+    const top = $("office").getBoundingClientRect().top + scrollY + p.y - barH() - 20;
+    scrollTo({ top, behavior: reduced.matches ? "auto" : "smooth" });
+    b.remove();
+  });
+  head.appendChild(b);
+}
+
 /* ——— Start ——— */
 async function init() {
   buildStations();
@@ -586,6 +731,16 @@ async function init() {
   $("size-dec").addEventListener("click", () => setSize(state.size - 1));
   $("size-inc").addEventListener("click", () => setSize(state.size + 1));
   $("focus-btn").addEventListener("click", () => toggleFocus());
+  if ("wakeLock" in navigator) {
+    $("awake-btn").hidden = false;
+    $("awake-btn").addEventListener("click", () => setAwake($("awake-btn").getAttribute("aria-pressed") !== "true"));
+    if (store.get("brv-awake", "0") === "1") setAwake(true);
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible" && store.get("brv-awake", "0") === "1" && !wake) setAwake(true);
+    });
+  }
+  wireSwipe();
+  wireSheetDrag();
   $("print-btn").addEventListener("click", () => { $("sheet").hidePopover?.(); setTimeout(() => print(), 350); });
   const sheet = $("sheet");
   sheet.addEventListener("toggle", (e) => {
@@ -619,9 +774,10 @@ async function init() {
   if (manifest) {
     const n = (x) => Number(x).toLocaleString("en-GB");
     $("colophon-text").textContent = `Breviarium Romanum, 1942, in ${manifest.total_volumes} volumes: ${n(manifest.total_pages)} pages and ${n(manifest.total_words)} words, each page checked against the scan.`;
-    $("sheet-note").textContent = `Texts from the 1942 Roman Breviary. The calendar covers ${fmtDate(state.dates[0])} to ${fmtDate(state.dates.at(-1))}. Prayed Hours are kept on this device only.`;
+    $("sheet-note").textContent = `Texts from the 1942 Roman Breviary. The calendar covers ${fmtDate(state.dates[0])} to ${fmtDate(state.dates.at(-1))}. Swipe the text sideways to move between Hours. Prayed Hours are kept on this device only.`;
   }
 
+  tint();
   paintDay();
   drawDial(true);
   paintStations(); paintCentre(false); moveLens(true);
@@ -639,6 +795,7 @@ async function init() {
     if (raf) return;
     raf = requestAnimationFrame(() => {
       raf = 0; progress();
+      clearTimeout(savePlace.t); savePlace.t = setTimeout(savePlace, 500);
       if (document.body.classList.contains("focus")) $("bar").classList.toggle("peek", scrollY < lastY - 4);
       lastY = scrollY;
     });
@@ -649,9 +806,9 @@ async function init() {
 
   addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey || ["INPUT", "SELECT", "TEXTAREA"].includes(e.target?.tagName)) return;
-    if (e.key === "ArrowLeft") goDate(shift(state.date, -1));
-    else if (e.key === "ArrowRight") goDate(shift(state.date, 1));
-    else if (e.key >= "1" && e.key <= "8") openHour(HOURS[+e.key - 1].key);
+    if (e.key === "ArrowLeft") goDate(shift(state.date, -1), { animate: false });
+    else if (e.key === "ArrowRight") goDate(shift(state.date, 1), { animate: false });
+    else if (e.key >= "1" && e.key <= "8") openHour(HOURS[+e.key - 1].key, { animate: false });
     else if (e.key.toLowerCase() === "p" && state.view === "office") togglePrayed();
     else if (e.key.toLowerCase() === "f") toggleFocus();
     else if (e.key === "Escape" && document.body.classList.contains("focus")) toggleFocus(false);
