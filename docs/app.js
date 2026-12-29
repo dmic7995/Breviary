@@ -46,6 +46,8 @@ const state = {
   psalter: null,
   ordinary: null,
   manifest: null,
+  texts: null,
+  rubrics: {},
   sections: null,
   date: null,
   hour: "Prime",
@@ -104,13 +106,16 @@ function setText(raw, { hymn = false } = {}) {
 
 const part = (id, title, body, cls = "") => ({ id, title, html: `<section class="part ${cls}" id="${id}" lang="la"><h3>${esc(title)}</h3>${body}</section>` });
 
-function psalmody(hour, wk) {
+function psalmody(hour, wk, ownAntiphons = false) {
   const sched = state.psalter?.schedule?.[hour]?.[wk];
   if (!sched) return null;
   const P = state.psalter.psalms || {};
   const gloria = (state.ordinary?.common_prayers?.gloria_patri || "").split("\n")
     .map((l, i) => `<p class="v gloria">${esc(l).replace(/^(Glória Patri, et Fílio,)/, "$1 <span class=\"ast\">*</span>").replace(/(et semper,)/, "$1 <span class=\"ast\">*</span>")}</p>`).join("");
-  let h = `<p class="ant"><span class="lab">Ant.</span>${marks(esc(sched.antiphon))}</p>`;
+  const ant = ownAntiphons
+    ? `<p class="rub-line">Antiphonæ de Officio diei, ut in Proprio vel Communi. <span class="gloss">The antiphons are the feast's own.</span></p>`
+    : `<p class="ant"><span class="lab">Ant.</span>${marks(esc(sched.antiphon))}</p>`;
+  let h = ant;
   for (const ps of sched.psalms || []) {
     const key = ps.range ? `${ps.num}(${ps.range})` : ps.num;
     const label = ps.range ? `Psalmus ${ps.num} (${String(ps.range).replaceAll("'", "")})` : `Psalmus ${ps.num}`;
@@ -118,8 +123,93 @@ function psalmody(hour, wk) {
     h += (P[key] || []).map((v) => `<p class="v">${marks(esc(v))}</p>`).join("");
     h += gloria;
   }
-  h += `<p class="ant"><span class="lab">Ant.</span>${marks(esc(sched.antiphon))}</p>`;
+  if (hour === "Prime" && state.office?.prime?.athanasian && state.texts?.quicumque) {
+    h += `<h4 class="ps-h">Symbolum Athanasianum</h4>` + state.texts.quicumque.map((v) => `<p class="v">${marks(esc(v))}</p>`).join("") + gloria;
+  }
+  if (!ownAntiphons) h += ant;
   return h;
+}
+
+/* ——— The ordo of the day (ordotools, Divino Afflatu rubrics) ——— */
+const DOW_EN = { Dominica: "Sunday", "Feria II": "Monday", "Feria III": "Tuesday", "Feria IV": "Wednesday", "Feria V": "Thursday", "Feria VI": "Friday", Sabbato: "Saturday" };
+const NUM_LA = { 1: "unus", 3: "tres", 9: "novem", 12: "duodecim", 18: "duodeviginti" };
+function psalterLine(key) {
+  if (key === "festum") return { la: "Psalmi de Festo, ut in Proprio vel Communi.", en: "Psalms of the feast, from the Proper or the Common." };
+  if (!key) return { la: "Psalmi suo loco notantur.", en: "The psalms are given in their own place." };
+  if (key === "Dominica") return { la: "Psalmi de Dominica, ut in Psalterio.", en: "Sunday psalms, as in the Psalter." };
+  if (key === "Sabbato") return { la: "Psalmi de Sabbato, ut in Psalterio.", en: "Saturday's psalms, as in the Psalter." };
+  return { la: `Psalmi de ${key} currenti, ut in Psalterio.`, en: `The psalms of ${DOW_EN[key] || key}, as in the Psalter.` };
+}
+const comLine = (list) => list.map((c) => c.la).join("; ");
+function doxKey(hour) {
+  const d = state.office?.doxology || {};
+  return hour === "Vespers" || hour === "Compline" ? d.evening : d.day;
+}
+function ordoLines(hour) {
+  const o = state.office; if (!o) return [];
+  const c = o.cite || {}, L = [];
+  const add = (la, en, cite = []) => L.push({ la, en, cite });
+  if (hour === "Matins") {
+    const m = o.matins;
+    if (m) add(`${m.nocturns === 1 ? "Unus Nocturnus" : `${NUM_LA[m.nocturns] || m.nocturns} Nocturni`}, ${NUM_LA[m.psalms] || m.psalms} Psalmi, ${NUM_LA[m.lessons] || m.lessons} Lectiones.`,
+      `${m.nocturns} nocturn${m.nocturns > 1 ? "s" : ""}, ${m.psalms} psalms, ${m.lessons} lessons.`, c.matins);
+    else add("Matutinum suo loco notatur.", "Matins are given in their own place.", c.matins);
+  } else if (hour !== "Vespers" && hour !== "Compline") {
+    const p = psalterLine(o.psalter?.[hour]); add(p.la, p.en, c.scheme);
+  }
+  if (hour === "Lauds") {
+    if (o.lauds_coms?.length) add(`Commemoratio: ${comLine(o.lauds_coms)}.`, "With the commemoration" + (o.lauds_coms.length > 1 ? "s" : "") + " noted.", c.lauds);
+    if (o.suffrage) add(o.suffrage === "cruce" ? "Suffragium: Commemoratio de Cruce." : "Suffragium de omnibus Sanctis.", o.suffrage === "cruce" ? "The Suffrage: commemoration of the Cross." : "The Suffrage of All Saints.", c.suffrages);
+  }
+  if (hour === "Prime") {
+    if (o.prime?.athanasian) add("Dicitur Symbolum Athanasianum, Quicúmque.", "The Athanasian Creed is said, after the psalms.", c.prime);
+    if (o.mtv && state.texts?.mtv?.[o.mtv]) add(`In Responsorio brevi mutatur tertius versus: ${state.texts.mtv[o.mtv]}`, "In the short responsory the third versicle changes.", c.doxology);
+    if (o.prime?.preces) add(`Preces ${o.prime.preces}, ut in Psalterio.`, o.prime.preces === "dominicales" ? "The Sunday Preces are said, as in the Psalter." : "The ferial Preces are said, as in the Psalter.", c.prime);
+  }
+  if (hour === "Vespers") {
+    const v = o.vespers;
+    add(`${v.n === 2 ? "II" : "I"} Vesperæ de ${v.of.la}${v.coms?.length ? `; commemoratio: ${comLine(v.coms)}` : ""}.`,
+      `${v.n === 2 ? "Second" : "First"} Vespers of ${v.of.en && v.of.en !== v.of.la ? v.of.en : "this office"}${v.coms?.length ? ", with commemoration" : ""}.`, c.vespers);
+    const p = psalterLine(v.psalter); add(p.la, p.en, c.scheme);
+    if (o.suffrage) add(o.suffrage === "cruce" ? "Suffragium: Commemoratio de Cruce." : "Suffragium de omnibus Sanctis.", "The Suffrage, as at Lauds.", c.suffrages);
+  }
+  if (hour === "Compline") {
+    if (o.compline) add(o.compline === "A" ? "Completorium de Dominica." : "Completorium de Feria currenti.", o.compline === "A" ? "Compline of Sunday." : "Compline of the day of the week.", c.compline);
+    else add("Completorium suo loco notatur.", "Compline is given in its own place.", c.compline);
+    if (o.prime?.preces === "dominicales") add("Preces dominicales, ut in Psalterio.", "The Sunday Preces, as in the Psalter.", c.prime);
+  }
+  const dk = doxKey(hour);
+  if (dk && ["Prime", "Terce", "Sext", "None", "Compline"].includes(hour)) add("In fine Hymni: " + (state.texts?.doxology?.[dk] || "").split("\n").slice(0, 2).join(" ") + " …", "The hymn ends with the seasonal doxology.", c.doxology);
+  return L;
+}
+function ordoHTML(hour) {
+  const L = ordoLines(hour);
+  if (!L.length) return "";
+  const keys = [...new Set(L.flatMap((l) => l.cite || []))];
+  const ref = (k) => {
+    const r = state.rubrics[k]; const i = keys.indexOf(k) + 1;
+    return `<a class="cite" href="#rub-${k.replaceAll(".", "-")}" data-k="${k}" aria-label="${esc(r?.ref || k)}">${i}</a>`;
+  };
+  const rows = L.map((l) => `<li><span lang="la">${esc(l.la)}</span>${(l.cite || []).map(ref).join("")}<span class="gloss">${esc(l.en)}</span></li>`).join("");
+  const srcs = keys.map((k, i) => {
+    const r = state.rubrics[k] || { ref: k };
+    // Chicago style: work in italics, Latin verbatim, English gloss in brackets, canonical ID, page pinpoint
+    const cite = r.work
+      ? `<i lang="la">${esc(r.work)}</i>${r.year ? ` (${esc(r.year)})` : ""}, ${esc(r.pin)}${r.title ? ` [${esc(r.title)}]` : ""}`
+      : esc(r.ref);
+    const where = [r.id ? `Divinum Officium ID ${esc(r.id)}` : "", r.page_no ? `<i lang="la">Breviarium Romanum</i> (1942), Pars Hiemalis, p. ${esc(r.page_no)}` : ""].filter(Boolean).join("; ");
+    return `<li id="rub-${k.replaceAll(".", "-")}"><b>${i + 1}</b> ${cite}.${where ? `<br><span class="pg">${where}.</span>` : ""}${r.la ? `<p lang="la">${esc(r.la)}</p>` : ""}${r.en ? `<p class="en">[${esc(r.en)}]</p>` : ""}</li>`;
+  }).join("");
+  const open = store.get("brv-ordo", "open") === "open" ? " open" : "";
+  return `<details class="ordo"${open}><summary><h3>Ordo</h3><span class="ordo-peek">${esc(L[0].la)}</span></summary><ul>${rows}</ul>${keys.length ? `<details class="ordo-src"><summary>Rubrics cited</summary><ol>${srcs}</ol></details>` : ""}<p class="ordo-by">Ordered by <a href="https://github.com/ordotools/ordotools">ordotools</a>, after the rubrics of Divino Afflatu.</p></details>`;
+}
+function withDoxology(raw, hour) {
+  const dk = doxKey(hour);
+  const t = dk && state.texts?.doxology?.[dk];
+  if (!t) return raw;
+  const stanzas = raw.trim().split(/\n{2,}/);
+  stanzas[stanzas.length - 1] = t.replace(/\nAmen\.$/, " Amen.");
+  return stanzas.join("\n\n");
 }
 
 async function getJSON(p) { try { const r = await fetch(p); return r.ok ? await r.json() : null; } catch { return null; } }
@@ -138,6 +228,10 @@ async function buildOffice() {
   const day = state.calendar[state.date];
   const season = day?.season || "Nativitas";
   const wk = WEEKDAY_LA[parseISO(state.date).getDay()];
+  state.office = day?.office || null;
+  const pkey = state.office ? state.office.psalter?.[H.key] : wk;
+  const isFeast = day?.primary && !/^(Feria|Simplex|Vigilia)/.test(day.primary.rank || "") && !/^Dominica/.test(day.primary.title || "");
+  const ownAnt = isFeast && state.office?.scheme === "A";
   const ord = state.ordinary || {};
   const cp = ord.common_prayers || {};
   const base = `data/hours/${H.key}`;
@@ -157,18 +251,27 @@ async function buildOffice() {
   } else {
     parts.push(part("incipit", "Incipit", setText(`Secreto: Pater noster · Ave María${H.key === "Prime" ? " · Credo" : ""}\n\n${deus}`)));
   }
-  if (ord.hymns?.[H.key]) parts.push(part("hymnus", "Hymnus", setText(ord.hymns[H.key], { hymn: true }), "initial"));
-  const ps = psalmody(H.key, wk);
-  if (ps) parts.push(part("psalmi", "Psalmi", ps));
+  if (ord.hymns?.[H.key]) parts.push(part("hymnus", "Hymnus", setText(withDoxology(ord.hymns[H.key], H.key), { hymn: true }), "initial"));
+  if (pkey === "festum" || (state.office && !pkey && H.key !== "Matins")) {
+    const p = psalterLine(pkey);
+    parts.push(part("psalmi", "Psalmi", `<p class="rub-line">${esc(p.la)} <span class="gloss">${esc(p.en)} This edition does not yet hold them; see the pages from the 1942 volumes below.</span></p>`));
+  } else {
+    const ps = psalmody(H.key, pkey || wk, ownAnt && H.key !== "Compline");
+    if (ps) parts.push(part("psalmi", "Psalmi", ps));
+  }
 
   if (H.key === "Prime") {
-    const festal = wk === "Dominica" || (day?.primary?.kind && day.primary.kind !== "Feria");
-    parts.push(part("capitulum", "Capitulum", setText(`${festal ? ord.prime_chapter_sunday : ord.prime_chapter_feria}\n\n${ord.prime_short_resp}`)));
+    const festal = !/^Feria/.test(day?.primary?.rank || "");
+    let resp = ord.prime_short_resp || "";
+    if (state.office?.mtv && state.texts?.mtv?.[state.office.mtv]) resp = resp.replace("Qui sedes ad déxteram Patris.", state.texts.mtv[state.office.mtv]);
+    parts.push(part("capitulum", "Capitulum", setText(`${festal ? ord.prime_chapter_sunday : ord.prime_chapter_feria}\n\n${resp}`)));
+    if (state.office?.prime?.preces) parts.push(part("preces", "Preces", `<p class="rub-line">Preces ${esc(state.office.prime.preces)}, ut in Psalterio. <span class="gloss">${state.office.prime.preces === "dominicales" ? "The Sunday Preces" : "The ferial Preces"} are said here, kneeling, before the prayer. This edition does not yet hold their text.</span></p>`));
     parts.push(part("oratio", "Oratio", setText(`${ord.prime_collect}\n\n${cp.dominus_vobiscum}\n${cp.benedicamus}\n\n℣. Pretiósa in conspéctu Dómini.\n℟. Mors Sanctórum ejus.\n\nSancta María, et omnes Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum.\n℟. Amen.`)));
   } else if (H.key === "Compline") {
     parts.push(part("capitulum", "Capitulum", setText(`Capítulum (Jer. 14, 9): Tu autem in nobis es, Dómine, et nomen sanctum tuum invocátum est super nos: ne derelínquas nos, Dómine, Deus noster.\n℟. Deo grátias.\n\n${ord.compline_short_resp}`)));
     parts.push(part("canticum", "Canticum Simeonis", setText(ord.nunc_dimittis || "")));
     parts.push(part("oratio", "Oratio", setText(`${ord.compline_collect}\n\n${cp.dominus_vobiscum}\n${cp.benedicamus}\n\nBenedíctio: Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus.\n℟. Amen.`)));
+    if (state.office?.prime?.preces === "dominicales") parts.push(part("preces", "Preces", `<p class="rub-line">Preces dominicales, ut in Psalterio. <span class="gloss">The Sunday Preces are said before the prayer. This edition does not yet hold their text.</span></p>`));
     const mk = season === "Pascha" ? "Pascha" : season.includes("Quadragesima") ? "Septuagesima_Quadragesima" : season.includes("Pentecost") ? "Pentecoste_Post_Pentecosten" : "Adventus_Nativitas_Epiphania";
     if (ord.marian_antiphons?.[mk]) parts.push(part("antiphona", "Antiphona finalis B. M. V.", setText(ord.marian_antiphons[mk]), "initial"));
   }
@@ -188,6 +291,7 @@ async function buildOffice() {
       <h2 lang="la">${H.la}</h2>
       <p>${H.key} · ${fmtDate(state.date)}</p>
     </header>
+    ${ordoHTML(H.key)}
     ${parts.map((p) => p.html).join("")}
     <div class="finis">
       <svg class="rule-orn" viewBox="0 0 120 10" aria-hidden="true"><path d="M0 3h52M68 3h52M0 7h52M68 7h52"/><path d="m60 1 4 4-4 4-4-4z"/></svg>
@@ -375,7 +479,11 @@ function paintDay(dir) {
   document.documentElement.style.setProperty("--lc", col);
   document.documentElement.style.setProperty("--lc-edge", edge);
   const season = SEASON_EN[day?.season] || (day?.season || "").replaceAll("_", " ");
-  $("day-meta-text").textContent = [name, season, wk].filter(Boolean).join(" · ");
+  $("day-meta-text").textContent = [day?.primary?.rank, name, season].filter(Boolean).join(" · ");
+  const en = day?.primary?.title_en;
+  $("day-en").textContent = en && en !== title ? en : "";
+  const coms = (day?.commemorations || []).map((c) => c.title === "De ea" ? "Feria currens" : c.title);
+  $("day-coms").textContent = coms.length ? `Com. ${coms.join("; ")}` : "";
   const roll = $("date-roll");
   $("date-text").textContent = fmtDate(state.date);
   if (dir && !reduced.matches) { roll.className = "date-roll"; void roll.offsetWidth; roll.classList.add(dir > 0 ? "in-next" : "in-prev"); }
@@ -405,6 +513,13 @@ async function renderOffice({ animate = true, scroll = false, instant = false } 
       openHour(HOURS[i + 1].key, { scroll: true });
     });
     watchParts();
+    $("office").querySelector("details.ordo")?.addEventListener("toggle", (e) => store.set("brv-ordo", e.target.open ? "open" : "closed"));
+    $("office").querySelectorAll(".cite").forEach((a) => a.addEventListener("click", (e) => {
+      const d = a.closest(".ordo")?.querySelector(".ordo-src");
+      if (d) d.open = true;
+      const t = document.getElementById(a.getAttribute("href").slice(1));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: reduced.matches ? "auto" : "smooth", block: "center" }); t.classList.remove("flash"); void t.offsetWidth; t.classList.add("flash"); }
+    }));
   };
   await (animate ? transition(apply) : apply());
   if (scroll) {
@@ -749,10 +864,12 @@ async function init() {
   });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (state.pref === "auto") setGround("auto"); });
 
-  const [cal, psalter, ordinary, manifest] = await Promise.all([
+  const [cal, psalter, ordinary, manifest, texts, rubrics] = await Promise.all([
     getJSON("data/calendar.json"), getJSON("data/psalter_full.json"),
     getJSON("data/ordinary_prayers.json"), getJSON("data/manifest.json"),
+    getJSON("data/office_texts.json"), getJSON("data/rubrics.json"),
   ]);
+  state.texts = texts; state.rubrics = rubrics || {};
   state.calendar = cal || {};
   state.dates = Object.keys(state.calendar).sort();
   state.psalter = psalter; state.ordinary = ordinary; state.manifest = manifest;
@@ -784,6 +901,16 @@ async function init() {
   if (state.view === "front") { segSet($("view-seg"), "front"); await renderFront(false); }
   else await renderOffice({ animate: false });
   updateHash();
+
+  // follow the address: shared links, back and forward
+  addEventListener("hashchange", () => {
+    const [d2, h2] = decodeURIComponent(location.hash.slice(1)).split("/");
+    if (d2 === "front") { if (state.view !== "front") setView("front"); return; }
+    if (/^\d{4}-\d{2}-\d{2}$/.test(d2 || "") && clampDate(d2) !== state.date) {
+      if (HOURS.some((h) => h.key === h2)) { state.hour = h2; paintStations(); moveLens(true); }
+      goDate(d2);
+    } else if (HOURS.some((h) => h.key === h2) && h2 !== state.hour) openHour(h2);
+  });
 
   // running head once the dial has scrolled away
   new IntersectionObserver(([en]) => {

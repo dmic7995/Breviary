@@ -308,6 +308,48 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
 .dial-centre.swap .dc-en { animation-delay: .04s; }
 @keyframes settle { from { opacity: 0; transform: translateY(5px); filter: blur(3px); } }
 
+.day-en { margin: 4px 0 0; font: italic 400 15px/1.3 var(--text); color: var(--ink-2); }
+.day-en:empty, .day-coms:empty { display: none; }
+.day-coms { margin: 4px auto 0; max-width: 30em; font: italic 400 14px/1.4 var(--text); color: var(--rubric); text-wrap: balance; }
+.day-meta { flex-wrap: wrap; justify-content: center; max-width: 34em; }
+
+/* The ordo: what the day's office requires of this Hour, with its rubrics */
+.ordo { margin: 0 0 2em; padding: 14px 0 12px; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); font: 400 .82em/1.5 var(--text); }
+.ordo > summary { display: grid; justify-items: center; gap: 2px; min-height: 44px; cursor: pointer; list-style: none; padding-bottom: 6px; }
+.ordo > summary::-webkit-details-marker { display: none; }
+.ordo-peek { display: none; font: italic 400 13.5px/1.4 var(--text); color: var(--mute); max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ordo:not([open]) .ordo-peek { display: block; }
+.ordo:not([open]) { padding-bottom: 6px; }
+.ordo h3 { margin: 0; font: 500 .95em/1.3 var(--display); color: var(--rubric); font-variant: small-caps; text-transform: lowercase; letter-spacing: .08em; text-align: center; }
+.ordo > ul { list-style: none; margin: 0; padding: 0; }
+.ordo > ul > li { margin: 0 0 .55em; color: var(--rubric); font-style: italic; }
+.ordo > ul > li [lang="la"] { color: var(--rubric); }
+.gloss { display: block; font: 400 13.5px/1.45 var(--ui); font-style: normal; color: var(--mute); }
+.rub-line .gloss { margin-top: 4px; }
+.cite {
+  display: inline-grid; place-items: center; min-width: 24px; height: 24px; margin-left: 4px; padding: 0 6px; border-radius: 12px;
+  font: 600 11px/1 var(--ui); font-style: normal; color: var(--rubric); text-decoration: none; vertical-align: 1px;
+  border: 1px solid color-mix(in srgb, var(--rubric) 40%, transparent); background: var(--rubric-soft);
+  position: relative;
+}
+.cite::after { content: ""; position: absolute; inset: -11px -6px; }
+.ordo-src { margin-top: 8px; }
+.ordo-src summary { min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer; list-style: none; font: 500 14px var(--ui); color: var(--ink-2); }
+.ordo-src summary::-webkit-details-marker { display: none; }
+.ordo-src summary::after { content: ""; width: 16px; height: 16px; background: currentColor; transition: transform .3s var(--ease-out);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9.5 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9.5 6 6 6-6'/%3E%3C/svg%3E") center/contain no-repeat; }
+.ordo-src[open] summary::after { transform: rotate(180deg); }
+.ordo-src ol { list-style: none; margin: 4px 0 0; padding: 0; font: 400 13.5px/1.55 var(--ui); color: var(--ink-2); }
+.ordo-src li { padding: 10px 0; border-top: 1px solid var(--hair); scroll-margin-top: calc(var(--bar-h) + var(--safe-t) + 20px); border-radius: 6px; transition: background-color 1.2s var(--ease-out); }
+.ordo-src li.flash { background: var(--rubric-soft); transition-duration: 0s; }
+.ordo-src li b { color: var(--rubric); margin-right: 4px; }
+.ordo-src li .pg { color: var(--mute); font-size: 12.5px; }
+.ordo-src li p { margin: 6px 0 0; }
+.ordo-src li p[lang="la"] { font: italic 400 14.5px/1.5 var(--text); color: var(--ink); }
+.ordo-by { margin: 8px 0 0; font: 400 12.5px var(--ui); color: var(--mute); text-align: center; }
+.ordo-by a { color: inherit; text-underline-offset: 3px; }
+
 /* ——— The reader ——— */
 .reader { position: relative; max-width: 1180px; margin: 0 auto; padding: 18px max(20px, env(safe-area-inset-left)) 40px; }
 .margin { display: none; }

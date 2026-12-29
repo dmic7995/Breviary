@@ -16,4 +16,5 @@ Map: docs/fonts.css
 Map: docs/assets/rci-seal-640.webp
 Map: docs/data/calendar.json
 Map: tools/
+Map: tools/build_ordo_calendar.py (ordotools dictates the Office: see design-full §8)
 Full: .impeccable/design-full.md (read a section when you need its detail)
