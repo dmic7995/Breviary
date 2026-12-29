@@ -374,6 +374,8 @@ html, body { transition: background-color .9s var(--ease-out); }
 .day-acts .pray { margin-top: 0; }
 .now-chip { min-height: 50px; }
 .now-chip svg { width: 18px; height: 18px; }
+/* while the clock keeps the present, the hand shows the time; the glass appears only when an Hour is chosen by hand */
+.hz.is-live.has-hand .hz-lens { opacity: 0; }
 .hz.is-live .hz-lens { border-style: solid; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 0 26px color-mix(in srgb, var(--sk-acc) 50%, transparent); }
 
 /* ——— Loading: the seal breathes ——— */
@@ -447,8 +449,25 @@ body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
 :root[data-ground="nox"] .hz-seg.on, :root[data-ground="lamp"] .hz-seg.on { stroke: var(--sk-acc); }
 .hz-tick { stroke: var(--mute); stroke-width: 1; opacity: .55; stroke-linecap: round; }
 .hz-tick.maj { opacity: .9; stroke-width: 1.4; }
-.hz-now path { fill: var(--rubric); }
-.hz-now.off { display: none; }
+/* the baroque hand: gilt, with a hairline edge that reads on day and night skies */
+.hz-hand { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none;
+  --hh-g0: color-mix(in srgb, #f6dc9a 82%, var(--sk-acc));
+  --hh-g1: color-mix(in srgb, #d4a24c 86%, var(--sk-acc));
+  --hh-g2: color-mix(in srgb, #8e6422 88%, var(--sk-sig));
+  --hh-edge: rgba(40, 26, 8, .55);
+}
+.hh-g, .hh-rays, .hh-tip { fill: url(#hh-gilt); stroke: var(--hh-edge); stroke-width: .75; stroke-linejoin: round; }
+.hh-ring, .hh-scr { fill: none; stroke: url(#hh-gilt); stroke-linecap: round; }
+.hh-ring { filter: drop-shadow(0 0 .5px var(--hh-edge)); }
+.hh-scr { filter: drop-shadow(0 0 .6px var(--hh-edge)); }
+.hh-pierce { fill: var(--hz-halo, rgba(0,0,0,.4)); stroke: var(--hh-edge); stroke-width: .6; }
+.hh-bubble { fill: url(#hh-bub); stroke: var(--hh-g1); stroke-width: 1.4; }
+.hh-rays { fill: var(--hh-g1); }
+.hh-face { fill: none; stroke: var(--hh-g2); stroke-width: .8; opacity: .8; }
+.hh-luna { fill: color-mix(in srgb, #eef0f2 70%, var(--hh-g0)); }
+.hh-crater { fill: color-mix(in srgb, var(--hh-g2) 50%, transparent); }
+.hh-pin { fill: var(--hh-g2); stroke: var(--hh-edge); stroke-width: .5; }
+.hh-boss { filter: drop-shadow(0 1px 2px rgba(0, 0, 0, .35)); }
 .hz-stations { position: absolute; inset: 0; display: flex; }
 .hz-st {
   position: absolute; left: 0; top: 0; width: 48px; height: 48px; margin: -24px 0 0 -24px; padding: 0;
@@ -485,13 +504,18 @@ body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
   background: radial-gradient(circle at 35% 28%, rgba(255, 255, 255, .34), rgba(255, 255, 255, .04) 60%);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 0 22px color-mix(in srgb, var(--sk-acc) 40%, transparent);
   -webkit-backdrop-filter: blur(1.5px) saturate(170%); backdrop-filter: blur(1.5px) saturate(170%);
+  transition: opacity .6s var(--ease-out);
 }
 .hz-centre {
-  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52%; margin: 0;
-  display: grid; justify-items: center; gap: 4px; text-align: center; pointer-events: none; color: var(--hz-ink);
+  position: absolute; inset: 0; margin: 0; --boss: max(18px, 6.4cqi);
+  text-align: center; pointer-events: none; color: var(--hz-ink);
+  text-shadow: 0 0 6px var(--hz-halo, transparent), 0 0 14px var(--hz-halo, transparent);
 }
+.hz-top, .hz-bot { position: absolute; left: 50%; width: 52%; transform: translateX(-50%); display: grid; justify-items: center; gap: 4px; }
+.hz-top { bottom: calc(50% + var(--boss)); }
+.hz-bot { top: calc(50% + var(--boss)); }
 .hz-centre::before { /* the RCI seal, a 7% watermark inside the dial (house rule) */
-  content: ""; position: absolute; left: 50%; top: 50%; width: 110%; aspect-ratio: 1; transform: translate(-50%, -50%);
+  content: ""; position: absolute; left: 50%; top: 50%; width: 57%; aspect-ratio: 1; transform: translate(-50%, -50%);
   background: currentColor; opacity: .05;
   -webkit-mask: url("assets/rci-seal-640.webp") center / contain no-repeat; mask: url("assets/rci-seal-640.webp") center / contain no-repeat;
 }
@@ -542,7 +566,7 @@ body[data-scene="hour"] .reader { min-height: calc(100svh - var(--bar-h) - var(-
 
 .part { margin: 0; padding-top: .2em; scroll-margin-top: calc(var(--bar-h) + var(--safe-t) + 16px); }
 .part + .part { margin-top: 1.9em; }
-.part > h3 {
+.part > h3, .part > summary > h3 {
   margin: 0 0 .7em; text-align: center;
   font: 500 .92em/1.3 var(--display); color: var(--rubric);
   font-variant: small-caps; text-transform: lowercase; letter-spacing: .08em;
@@ -593,6 +617,31 @@ body[data-scene="hour"] .reader { min-height: calc(100svh - var(--bar-h) - var(-
 .whole .lab-h { margin: 1.5em 0 .1em !important; text-align: center; font: italic 500 .9em/1.3 var(--display); color: var(--rubric); }
 .whole .lab-ref { margin: 0 0 .6em !important; text-align: center; font: 400 .76em/1.3 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); letter-spacing: .02em; }
 .whole .ant { margin: .3em 0 .7em; }
+/* the common prayers, only signified */
+.whole .sig { margin: 0 0 .35em; font-style: italic; color: var(--ink-2); }
+.whole .sig .ini { font-style: normal; }
+/* a versicle and response said several times: written once, with a red bracket and the count */
+.whole .rep { position: relative; margin: .2em 0 .6em; padding-right: 4.2em; }
+.whole .rep::after { content: ""; position: absolute; right: 2.9em; top: .35em; bottom: .35em; width: .45em; border: 1.5px solid color-mix(in srgb, var(--rubric) 70%, transparent); border-left: 0; border-radius: 0 .5em .5em 0; }
+.whole .rep .vr { margin-bottom: .2em; }
+.whole .rep-n { position: absolute; right: 0; top: 50%; transform: translateY(-50%); margin: 0 !important; width: 2.6em; display: grid; justify-items: start; line-height: 1.05; }
+.whole .rep-n i { color: var(--rubric); font-size: .95em; }
+.whole .rep-n span { font: 500 .6em/1.2 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); letter-spacing: .02em; }
+/* the Martyrology folds away */
+.whole.mart > summary { list-style: none; cursor: pointer; display: grid; justify-items: center; gap: .1em; padding: .3em 0 .2em; border-radius: 12px; -webkit-tap-highlight-color: transparent; }
+.whole.mart > summary::-webkit-details-marker { display: none; }
+.whole.mart > summary h3 { margin: 0; }
+.whole.mart > summary .part-note { margin: 0; }
+.whole.mart > summary:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.mart-tog { display: grid; place-items: center; width: 44px; height: 30px; color: var(--rubric); }
+.mart-tog svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; transition: transform .45s var(--ease-out); }
+.whole.mart[open] .mart-tog svg { transform: rotate(180deg); }
+.whole.mart:not([open]) > summary::after { content: "Tap to read the Martyrology"; font: 400 .72em/1.3 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); }
+.whole.mart .mart-body { padding-top: .6em; }
+.whole.mart[open] .mart-body { animation: mart-in .5s var(--ease-out); }
+@keyframes mart-in { from { opacity: 0; transform: translateY(-6px); } }
+@media (prefers-reduced-motion: reduce) { .whole.mart[open] .mart-body { animation: none; } }
+
 .whole-src, .whole-missing { margin: 2.2em 0 0; text-align: center; font: 400 13px/1.5 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); }
 .whole-src a { color: inherit; }
 #parts ol { list-style: none; margin: 2px 0 6px; padding: 0 0 0 12px; }
