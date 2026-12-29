@@ -89,6 +89,35 @@ The seal of the Institutum Catholicum Romanum follows the house rule from `scan-
 - **Continue where you stopped.** The reading position is saved per date and Hour (the last 24). On returning to an unprayed Hour, a quiet pill under its title offers to jump back.
 - **Layout stability.** The dial reserves its height in CSS before the script runs, and the loading state holds 70vh.
 
+## 7b. Home: the clock of the Hours (`docs/horarium.js`)
+
+- **Opening.** The RCI seal breathes in the centre of the ground (3 s cycle, scale .965–1.02) until the data and fonts are in, for at least 1.3 s. It then fades over 1.2 s, the clock comes in from blur over 1.6 s, and the day's lines rise in turn. With reduced motion there is no breathing and the change is a plain fade.
+- **Dashboard question.** "Which Hour is due, and how much of today is done?" (`dashboard-design`).
+- **Dashboard layout.** One screen: the clock, then the date (‹ date ›, Today), then the office of the day by rank: the feast in Bodoni with its rank, colour and season, then each commemoration in red italic. Below them is *Pray ⟨Hour⟩*. Words are names and numbers only.
+- **The clock.** The eight Hours sit evenly round a full dial: Sext at the top (noon), Vespers at the right horizon (sunset), Matins at the foot (midnight), Prime at the left horizon (sunrise). The angle maps piecewise to the time each Hour is typically prayed: Lauds 4:30, Prime 6:30, Terce 9, Sext 12, None 15, Vespers 18, Compline 21, Matins 0.
+- **Rings.** The double frame and a ring of eight segments, one filled per Hour prayed. 48 chapter ticks, and a red mark at the present time when today is shown. The centre shows the Hour's Latin name, its English name with "due" or "prayed", and *n*/8. Behind the centre, the RCI seal at 5%.
+- **The sky** (canvas). The zenith and horizon follow the selector's time: night, dawn, day and dusk, from the day's liturgical scheme. The sun rides with the selector by day and a crescent moon by night, on a track outside the centre words. About 170 seeded stars twinkle, and seven stylised asterisms (Cygnus, Lyra, Cassiopeia, Orion, Ursa Major, Corona, Crux) wheel about a pole, each brightest near its own hour. The words on the dial switch between dark and light ink by the sky's luminance.
+- **Selector.**
+  - A glass lens on the station ring, driven by a critically damped spring (ω 11 for the mouse, 22 for a finger, 7.5 at rest), so it settles without overshoot and can always be interrupted.
+  - It leans into the nearest Hour within about 42% of a slot.
+  - A mouse anywhere on the page steers it, and a click inside the dial opens that Hour. After 2.6 s without movement it returns to the chosen Hour.
+  - A finger drags it round the dial, and on release it snaps to an Hour. A tap on a station opens that Hour.
+  - Tab follows the order of the day, Matins to Compline.
+  - The idle sky redraws at about 20 fps.
+- **Liturgical schemes** (`data-lit`, from `ai-skills-library/docs/color-schemes.md`):
+
+  | Liturgical colour | Scheme |
+  |---|---|
+  | Green | Emerald Nocturne, with Green / Bordeaux / Beige by day |
+  | Red | Ruby |
+  | Violet | Amethyst |
+  | White | Cognac / Cabinet |
+  | Rose | Ruby, softened (derived) |
+  | Black | Ruby's matte black, silver (derived) |
+
+  The day zenith colours are derived. A faint wash of the scheme's signature colour lies behind the clock.
+- **Scenes.** `body[data-scene]` is loading, dash or hour. Opening an Hour pushes `#date/Hour`, and Back returns to the dial. The page turns with a View Transition: the dial lifts and blurs away as the Hour rises, and reverses on the way back. The Hour fills the screen, with a back-to-clock button and a full-screen toggle wherever the Fullscreen API exists. Escape returns to the dial.
+
 ## 8. The ordo: ordotools dictates the Office
 
 The calendar and each day's Office come from [ordotools](https://github.com/ordotools/ordotools) (Divino Afflatu rubrics, before 1955), built by `tools/build_ordo_calendar.py` into `docs/data/calendar.json`. The liturgical year runs from Advent I 2026 to the Saturday before Advent 2027. `tools/check_ordo_calendar.py` pins known days.

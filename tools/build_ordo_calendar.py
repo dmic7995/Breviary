@@ -83,6 +83,10 @@ def tidy_name(s: str) -> str:
     s = re.sub(r"\bMm\b", "Martyrum", s)
     s = re.sub(r"\bEC\b", "Episcopi et Confessoris", s)
     s = re.sub(r"\bEcD\b", "Ecclesiæ Doctoris", s)
+    s = re.sub(r"\binfra Oct\.?\s", "infra Octavam ", s)
+    s = re.sub(r"\bOct\.?\s", "Octava ", s)
+    s = re.sub(r"\bConcept Immac\b", "Conceptionis Immaculatæ", s)
+    s = re.sub(r"\bImmac\b", "Immaculatæ", s)
     if re.match(r"(S\.|SS\.|B\.)\s", s):  # a trailing C, M or V on a saint's title
         s = re.sub(r"\sC$", " Confessoris", s)
         s = re.sub(r"\sM$", " Martyris", s)
@@ -254,7 +258,7 @@ def main():
             "primary": {
                 "id": str(f.id),
                 "title": tidy_name(f.name) if (f.name or "").strip() not in ("", "De ea") else wk,
-                "title_en": tidy_name(fe.name) if (f.name or "").strip() not in ("", "De ea")
+                "title_en": "" if re.match(r"(De |Diei |Dominica |Feria |Sabbato )", fe.name or "") else tidy_name(fe.name) if (f.name or "").strip() not in ("", "De ea")
                 else f"{d.strftime('%A')} in {SEASON_EN.get(season, season)}",
                 "rank": rank_la(f.rank_verbose), "rank_code": f.rank_verbose, "rank_num": f.rank_numeric,
                 "color": colour(f.color),
