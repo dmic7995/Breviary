@@ -10,7 +10,7 @@
 // shader evaluates the spring in closed form. The CPU only re-aims the points when the Hour or the
 // day changes. Without WebGL2 the same points are drawn, fewer of them, on the 2D sky.
 
-import { emblemPoints, FULL } from "./emblems.js";
+import { emblemPoints, FULL } from "./emblems.js?v=e0481cac34";
 
 const TAU = Math.PI * 2;
 const W = 8.5;                    // spring: settles in about 0.7 s, no overshoot
@@ -204,7 +204,7 @@ export function createCloud({ canvas, asterisms, reduced }) {
   // —— WebGL2 ——
   let gl = null, prog = null, bufs = {}, U = {};
   function initGL() {
-    gl = canvas.getContext("webgl2", { premultipliedAlpha: true, antialias: false, alpha: true });
+    gl = canvas?.getContext("webgl2", { premultipliedAlpha: true, antialias: false, alpha: true });
     if (!gl) return false;
     const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(s)); return s; };
     prog = gl.createProgram();
@@ -233,8 +233,8 @@ export function createCloud({ canvas, asterisms, reduced }) {
   }
   let ok = false;
   try { ok = initGL(); } catch (e) { console.warn("cloud: WebGL2 unavailable, drawing on the 2D sky", e); ok = false; gl = null; }
-  canvas.addEventListener("webglcontextlost", (e) => { e.preventDefault(); ok = false; gl = null; });
-  canvas.addEventListener("webglcontextrestored", () => { try { ok = initGL(); upload(); } catch { ok = false; } });
+  canvas?.addEventListener("webglcontextlost", (e) => { e.preventDefault(); ok = false; gl = null; });
+  canvas?.addEventListener("webglcontextrestored", () => { try { ok = initGL(); upload(); } catch { ok = false; } });
 
   // —— drawing ——
   // px: CSS px per unit-radius-size step times dpr; starCol, nodeCol: [0..1]; additive by night

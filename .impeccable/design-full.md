@@ -201,6 +201,12 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Big displays:** `--uiz` (1.3 at ≥1900px, 1.75 at ≥2800px) zooms the bar, the sheet, the strip, the buttons and the index, and scales the interface text in the reader, so the chrome keeps pace with the text.
 - **Checked** at 390×844, 844×390, 820×1180, 1180×820, 1440×900, 2560×1440 and 3840×2160: no overflow, and the dashboard fits on every screen.
 
+### Loading safely
+
+- **Versioned assets:** every script and stylesheet is versioned (`?v=<hash>`, written by `tools/stamp_assets.py`) on the `<link>`/`<script>` tags and on the module imports, so a page the browser cached always loads the scripts that belong to it. **Run `python3 tools/stamp_assets.py` after changing any script or style, before committing.**
+- **Older cached pages:** the clock creates the layers it needs (`.hz-hand`, `.hz-cloud`) if an older page lacks them.
+- **Watchdog:** an inline script in `index.html` turns the seal into a message with **Reload** (a fresh, cache-bypassing load) and **Open anyway** if the breviary has not opened after 8 s or start-up throws.
+
 ## 9. Known data issues
 
 Fixed: the old `calendar.json` mislabelled feasts because the builder picked raw entries without ordotools' occurrence rules. Fixed: proper psalms, antiphons, Preces and Matins are now in the whole Office (see above). Still open: an English column alongside the Latin.

@@ -8,7 +8,7 @@
 // The selector follows a mouse anywhere on the page and a finger on the dial, on a
 // critically damped spring, and leans gently into the Hour it nears.
 
-import { createCloud } from "./cloud.js";
+import { createCloud } from "./cloud.js?v=e0481cac34";
 
 const TAU = Math.PI * 2;
 // clockwise from the top; typical hour of prayer (Divino Afflatu horarium, as kept in choir)
@@ -93,7 +93,9 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   const stationsEl = root.querySelector(".hz-stations");
   const lens = root.querySelector(".hz-lens");
   const centre = root.querySelector(".hz-centre");
-  const handSvg = root.querySelector(".hz-hand");
+  // layers added in later versions are made here if the page (perhaps an older cached copy) lacks them
+  const ensure = (sel, html, after) => root.querySelector(sel) || (root.querySelector(after).insertAdjacentHTML("afterend", html), root.querySelector(sel));
+  const handSvg = ensure(".hz-hand", '<svg class="hz-hand" aria-hidden="true" focusable="false"></svg>', ".hz-ring");
   let H = null;                 // the hand's parts
   let handKey = "";             // last drawn state
   const ctx = face.getContext("2d");
@@ -119,7 +121,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   // Each Hour has its own figure: by night its stars and constellations, by day the emblem of the
   // day's saint or feast. Changing the Hour, the points fly between figures in a wave from the
   // chosen Hour, dimming in flight (ui-motion-catalog S11; choreograph: the cloud leads).
-  const cloudCanvas = root.querySelector(".hz-cloud");
+  const cloudCanvas = ensure(".hz-cloud", '<canvas class="hz-cloud" aria-hidden="true"></canvas>', ".hz-sky");
   const cloud = createCloud({ canvas: cloudCanvas, asterisms: ASTERISMS, reduced });
   root.classList.toggle("cloud-gpu", cloud.gpu);
   let cloudKey = null, cloudPending = false;
