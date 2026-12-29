@@ -177,14 +177,6 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
 }
 .rci-sm { width: 32px; height: 32px; -webkit-mask-image: url("assets/rci-seal-160.webp"); mask-image: url("assets/rci-seal-160.webp"); opacity: .88; transition: opacity .2s; }
 @media (hover: hover) and (pointer: fine) { .seal:hover .rci-sm { opacity: 1; } }
-/* Watermark: faint, inside the dial's frame, behind the Hour's name (house rule: 6–8%) */
-.dial-seal {
-  position: absolute; left: 0; top: 0; pointer-events: none;
-  width: var(--ss, 80px); height: var(--ss, 80px); margin: calc(var(--ss, 80px) / -2) 0 0 calc(var(--ss, 80px) / -2);
-  transform: translate(var(--sx, 50%), var(--sy, 50%));
-  color: var(--ink); opacity: .07;
-}
-:root[data-ground="nox"] .dial-seal, :root[data-ground="lamp"] .dial-seal { opacity: .085; }
 .rci-device { width: 64px; height: 64px; margin: 0 auto 10px; color: var(--ink-2); opacity: .75; }
 .print-seal { display: none; }
 .bar-title { position: relative; flex: 1; height: 24px; overflow: hidden; }
@@ -204,12 +196,7 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
 .bar .ib { background: transparent; border-color: transparent; box-shadow: none; }
 .bar .ib:hover { border-color: var(--ge); }
 
-/* ——— The Horarium ——— */
-.horarium {
-  max-width: 760px; margin: 0 auto;
-  padding: 10px max(16px, env(safe-area-inset-left)) 0;
-  text-align: center;
-}
+/* ——— The day, below the clock ——— */
 .day-nav { display: flex; align-items: center; justify-content: center; gap: 6px; flex-wrap: wrap; }
 .date-win { position: relative; display: block; min-width: 13.5em; height: 44px; overflow: hidden; cursor: pointer; border-radius: 999px; }
 .date-roll { display: block; font: 500 15px/44px var(--ui); color: var(--ink-2); font-variant-numeric: lining-nums; }
@@ -222,91 +209,14 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
 .day-nav .pill { margin-left: 4px; }
 
 .day-title {
-  margin: 6px auto 0; max-width: 22em;
-  font: 500 clamp(26px, 6.2vw, 40px)/1.1 var(--display);
+  margin: 4px auto 0; max-width: 22em;
+  font: 500 clamp(24px, 5.4vw, 36px)/1.1 var(--display);
   letter-spacing: -.01em; text-wrap: balance;
   view-transition-name: day-title;
 }
 .day-meta { margin: 8px 0 0; display: inline-flex; align-items: center; gap: 8px; color: var(--mute); font-size: 14px; }
 .lc { width: 10px; height: 10px; border-radius: 50%; background: var(--lc); box-shadow: 0 0 0 1px var(--lc-edge), 0 1px 3px var(--gs); transition: background-color .8s var(--ease-out); }
 
-.dial { position: relative; width: 100%; max-width: 680px; margin: 10px auto 0; height: var(--dial-h, calc(min(100vw - 32px, 680px) / 2 + 8px)); }
-.dial-face { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
-.dial-face .face { fill: url(#enamel); }
-.dial-face .horizon { stroke: var(--hair); stroke-width: 1; }
-.dial-face .frame { fill: none; stroke: var(--rubric); stroke-width: 1.1; opacity: .85; }
-.dial-face .ring { fill: none; stroke: var(--hair); stroke-width: 1; }
-.dial-face .sub { fill: none; stroke: var(--rule); stroke-width: 1; }
-.dial-face .tick { stroke: var(--face-ink); stroke-width: 1; opacity: .45; stroke-linecap: round; }
-.dial-face .tick.maj { opacity: .8; stroke-width: 1.4; }
-.dial-face .done { fill: none; stroke: var(--rubric); stroke-width: 2.4; stroke-linecap: round; }
-.dial-face .shadow { stroke: var(--face-ink); stroke-width: 1.2; stroke-linecap: round; opacity: .55; }
-.dial-face .star { fill: var(--ink); opacity: calc(var(--star) * var(--o, .5)); }
-.dial-face.drawn .done { animation: draw 1.4s var(--ease-out) both .15s; }
-.dial-face.drawn .frame { animation: draw 1.6s var(--ease-out) both; }
-@keyframes draw { from { stroke-dashoffset: var(--len); } }
-.dial-face .star.tw { animation: twinkle var(--t, 7s) ease-in-out infinite alternate; }
-@keyframes twinkle { to { opacity: calc(var(--star) * var(--o, .5) * .25); } }
-
-.stations { position: absolute; inset: 0; }
-.st {
-  touch-action: manipulation;
-  position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px;
-  display: grid; place-items: center; padding: 0; border: 0; background: none; cursor: pointer;
-  transform: translate(var(--x), var(--y));
-  border-radius: 50%;
-}
-.st-disc {
-  position: relative; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 50%; overflow: hidden;
-  background: radial-gradient(circle at 38% 30%, var(--face-1), var(--face-2));
-  border: 1px solid var(--rule);
-  box-shadow: 0 2px 6px -2px var(--gs), inset 0 1px 0 var(--gh);
-  font: 500 17px/1 var(--display); color: var(--ink-2);
-  transition: color .3s, border-color .3s, transform .16s var(--ease-out);
-  -webkit-touch-callout: none;
-}
-.st-disc::before {
-  content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--press);
-  clip-path: circle(0% at 50% 50%); transition: clip-path .22s var(--ease-out);
-}
-.st-disc b { position: relative; font-weight: 500; }
-@media (hover: hover) and (pointer: fine) { .st:hover .st-disc { border-color: var(--face-ink); } }
-.st:active .st-disc { transform: scale(.92); transition-duration: .08s; }
-.st[aria-current="true"] .st-disc { color: var(--rubric); border-color: var(--rubric); }
-.st.prayed .st-disc { color: var(--on-press); border-color: var(--press); }
-.st.prayed .st-disc::before { clip-path: circle(75% at 50% 50%); transition-duration: .75s; }
-.st.prayed[aria-current="true"] .st-disc { color: var(--on-press); box-shadow: 0 0 0 2px var(--ground), 0 0 0 3.5px var(--rubric); }
-.st.due::after {
-  content: ""; position: absolute; top: -1px; left: 50%; width: 6px; height: 6px; margin-left: -3px; border-radius: 50%;
-  background: var(--rubric); box-shadow: 0 0 0 2px var(--ground);
-}
-.st-l { position: absolute; top: 44px; left: 50%; transform: translateX(-50%); white-space: nowrap; font: 500 12px/18px var(--ui); color: var(--mute); display: none; padding: 0 6px; border-radius: 9px; background: color-mix(in srgb, var(--face-1) 88%, transparent); }
-.st[aria-current="true"] .st-l { color: var(--rubric); }
-.st .rip { position: absolute; left: 50%; top: 50%; width: 10px; height: 10px; border-radius: 50%; background: var(--rubric); opacity: .45; transform: translate(-50%, -50%) scale(0); animation: rip .9s var(--ease-out) forwards; pointer-events: none; }
-@keyframes rip { to { transform: translate(-50%, -50%) scale(9); opacity: 0; } }
-
-.lens {
-  position: absolute; left: 0; top: 0; width: 52px; height: 52px; margin: -26px 0 0 -26px; border-radius: 50%; pointer-events: none;
-  border: 1px solid color-mix(in srgb, var(--rubric) 55%, transparent);
-  background: linear-gradient(180deg, color-mix(in srgb, var(--rubric) 14%, transparent), color-mix(in srgb, var(--rubric) 3%, transparent));
-  box-shadow: inset 0 1px 0 var(--gh), 0 10px 24px -8px color-mix(in srgb, var(--rubric) 45%, transparent);
-  -webkit-backdrop-filter: blur(3px) saturate(160%); backdrop-filter: blur(3px) saturate(160%);
-  transform: translate(var(--x, -200px), var(--y, -200px));
-  transition: transform .42s var(--ease-out), opacity .3s;
-  opacity: 0;
-}
-.lens.on { opacity: 1; }
-.lens.instant { transition: opacity .4s; }
-
-.dial-centre {
-  position: absolute; left: 50%; bottom: 16px; transform: translateX(-50%);
-  margin: 0; width: min(64%, 360px); pointer-events: none;
-}
-.dc-la { display: block; font: italic 500 clamp(22px, 5.6vw, 34px)/1.05 var(--display); color: var(--ink); letter-spacing: -.01em; }
-.dc-en { display: block; margin-top: 4px; font: 500 13px var(--ui); color: var(--mute); }
-.dial-centre.swap .dc-la, .dial-centre.swap .dc-en { animation: settle .34s var(--ease-out) both; }
-.dial-centre.swap .dc-en { animation-delay: .04s; }
-@keyframes settle { from { opacity: 0; transform: translateY(5px); filter: blur(3px); } }
 
 .day-en { margin: 4px 0 0; font: italic 400 15px/1.3 var(--text); color: var(--ink-2); }
 .day-en:empty, .day-coms:empty { display: none; }
@@ -349,6 +259,169 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
 .ordo-src li p[lang="la"] { font: italic 400 14.5px/1.5 var(--text); color: var(--ink); }
 .ordo-by { margin: 8px 0 0; font: 400 12.5px var(--ui); color: var(--mute); text-align: center; }
 .ordo-by a { color: inherit; text-underline-offset: 3px; }
+
+/* ——— Liturgical colour schemes for the clock (ai-skills-library docs/color-schemes.md) ———
+   night0/night1/sig/acc are each scheme's ground, surface, signature and accent; day0 is its
+   light ground; day1 (the day zenith) and the rose and black schemes are derived, as noted. */
+:root, :root[data-lit="cognac"] {                 /* white feasts: Cognac / Cabinet, gilt */
+  --sk-night0: #1A120D; --sk-night1: #2D1F16; --sk-sig: #E08A52; --sk-acc: #F2AE3D;
+  --sk-day0: #F5ECE1; --sk-day1: #EBD9BF; --sk-main: #9A4A1E; --sk-warm: #F2AE3D; --sk-light: #FBF3E6; --sk-text: #9A4A1E;
+}
+:root[data-lit="emerald"] {                       /* green: Emerald Nocturne, day Green / Bordeaux / Beige */
+  --sk-night0: #06120D; --sk-night1: #0C1E16; --sk-sig: #1C6B4A; --sk-acc: #3EE6B0;
+  --sk-day0: #EFE6D3; --sk-day1: #CFE0D6; --sk-main: #1F4D3A; --sk-warm: #F2AE3D; --sk-light: #EAF7F1; --sk-text: #1F4D3A;
+}
+:root[data-lit="ruby"] {                          /* red: Ruby */
+  --sk-night0: #0E0B0B; --sk-night1: #161111; --sk-sig: #8B1A1A; --sk-acc: #FF4D5A;
+  --sk-day0: #F7EDEC; --sk-day1: #EFD5D2; --sk-main: #6B1F2E; --sk-warm: #FF9A72; --sk-light: #F7EDEC; --sk-text: #8B1A1A;
+}
+:root[data-lit="amethyst"] {                      /* violet: Amethyst */
+  --sk-night0: #0D0818; --sk-night1: #160D28; --sk-sig: #5B2A9E; --sk-acc: #BD6BFF;
+  --sk-day0: #F2EDFB; --sk-day1: #DED2F3; --sk-main: #5B2A9E; --sk-warm: #E2A0A4; --sk-light: #F2EDFB; --sk-text: #5B2A9E;
+}
+:root[data-lit="rose"] {                          /* rose (Gaudete, Laetare): Ruby, softened (derived) */
+  --sk-night0: #0E0B0B; --sk-night1: #1A1214; --sk-sig: #A8485F; --sk-acc: #F0A3B5;
+  --sk-day0: #F7EDEC; --sk-day1: #F3DCE2; --sk-main: #8A3550; --sk-warm: #FF9A72; --sk-light: #F7EDEC; --sk-text: #8A3550;
+}
+:root[data-lit="black"] {                         /* black (Good Friday, Requiems): Ruby's matte black, silver (derived) */
+  --sk-night0: #0E0B0B; --sk-night1: #161111; --sk-sig: #3A3333; --sk-acc: #F7EDEC;
+  --sk-day0: #E9E6E3; --sk-day1: #D6D2CE; --sk-main: #2A2724; --sk-warm: #C9B79C; --sk-light: #F7EDEC; --sk-text: #2A2724;
+}
+:root[data-ground="nox"], :root[data-ground="lamp"] { --sk-text: var(--sk-acc); }
+
+/* ——— Loading: the seal breathes ——— */
+.loader {
+  position: fixed; inset: 0; z-index: 60; display: grid; place-items: center;
+  background: var(--ground);
+  transition: opacity 1.2s var(--ease-out), visibility 0s linear 1.2s;
+}
+.loader.out { opacity: 0; visibility: hidden; }
+.loader-seal { width: min(38vw, 168px); height: min(38vw, 168px); color: var(--ink); animation: breathe 3s ease-in-out infinite; }
+.loader.out .loader-seal { animation-play-state: paused; transform: scale(1.04); transition: transform 1.2s var(--ease-out); }
+@keyframes breathe { 0%, 100% { transform: scale(.965); opacity: .5; } 50% { transform: scale(1.02); opacity: .88; } }
+
+/* ——— Scenes ——— */
+body[data-scene="loading"] .dash, body[data-scene="loading"] .reader, body[data-scene="loading"] .colophon { visibility: hidden; }
+body[data-scene="dash"] .reader, body[data-scene="dash"] .colophon, body[data-scene="dash"] .back-dash, body[data-scene="dash"] #fs-btn { display: none !important; }
+body[data-scene="hour"] .dash { display: none; }
+body[data-scene="dash"] .bar { background: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
+body[data-scene="dash"] .bt-name { opacity: 0; }
+body[data-scene="dash"] {
+  background:
+    radial-gradient(70% 46% at 50% 36%, color-mix(in srgb, var(--sk-sig) 14%, transparent), transparent 72%),
+    var(--ground);
+}
+body.revealing .hz { animation: hz-in 1.6s var(--ease-out) both .1s; }
+body.revealing .day > * { animation: day-in 1.1s var(--ease-out) both; }
+body.revealing .day > :nth-child(1) { animation-delay: .7s; }
+body.revealing .day > :nth-child(2) { animation-delay: .82s; }
+body.revealing .day > :nth-child(3) { animation-delay: .94s; }
+body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
+@keyframes hz-in { from { opacity: 0; transform: scale(.93); filter: blur(8px); } }
+@keyframes day-in { from { opacity: 0; transform: translateY(10px); } }
+.vt-fwd::view-transition-old(root) { animation: scene-out .42s var(--ease-out) both; }
+.vt-fwd::view-transition-new(root) { animation: scene-in .6s var(--ease-out) both .06s; }
+.vt-back::view-transition-old(root) { animation: scene-down .36s var(--ease-out) both; }
+.vt-back::view-transition-new(root) { animation: scene-up .6s var(--ease-out) both; }
+@keyframes scene-out { to { opacity: 0; transform: scale(1.04); filter: blur(6px); } }
+@keyframes scene-in { from { opacity: 0; transform: translateY(16px); } }
+@keyframes scene-down { to { opacity: 0; transform: translateY(16px); } }
+@keyframes scene-up { from { opacity: 0; transform: scale(1.04); filter: blur(6px); } }
+
+/* ——— The dashboard ——— */
+.dash {
+  min-height: calc(100svh - var(--bar-h) - var(--safe-t));
+  display: grid; align-content: center; justify-items: center; gap: clamp(12px, 2.6vh, 26px);
+  padding: 0 max(16px, env(safe-area-inset-left)) calc(20px + var(--safe-b));
+  margin-top: calc(-1 * clamp(0px, 2vh, 16px));
+}
+.day { text-align: center; max-width: 36em; display: grid; justify-items: center; gap: 6px; }
+.feasts, .day-coms { list-style: none; margin: 0; padding: 0; }
+.day-coms li { font: italic 400 14.5px/1.45 var(--text); color: var(--rubric); text-wrap: balance; }
+.com-lab { font-style: normal; font-variant: small-caps; text-transform: lowercase; letter-spacing: .04em; }
+.pray { margin-top: 8px; min-width: 12em; justify-content: center; }
+.pray svg { width: 18px; height: 18px; }
+
+/* ——— The clock of the Hours ——— */
+.hz {
+  --hz-size: min(calc(100vw - 32px), calc(100svh - 330px), 640px);
+  position: relative; width: max(var(--hz-size), 280px); aspect-ratio: 1; touch-action: none;
+  -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
+  --hz-ink: #f6f1e6; --hz-ink2: rgba(246, 241, 230, .74);
+}
+.hz-sky { position: absolute; border-radius: 50%; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--sk-sig) 40%, transparent), 0 30px 60px -30px var(--gs); }
+.hz-ring { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; pointer-events: none; }
+.hz-frame { fill: none; stroke: var(--sk-sig); stroke-width: 1.1; opacity: .9; }
+.hz-rim { fill: none; stroke: color-mix(in srgb, var(--sk-sig) 55%, transparent); stroke-width: 1; }
+.hz-seg { fill: none; stroke: var(--rule); stroke-width: 3; stroke-linecap: round; transition: stroke .7s var(--ease-out); }
+.hz-seg.on { stroke: var(--sk-sig); }
+:root[data-ground="nox"] .hz-seg.on, :root[data-ground="lamp"] .hz-seg.on { stroke: var(--sk-acc); }
+.hz-tick { stroke: var(--mute); stroke-width: 1; opacity: .55; stroke-linecap: round; }
+.hz-tick.maj { opacity: .9; stroke-width: 1.4; }
+.hz-now path { fill: var(--rubric); }
+.hz-now.off { display: none; }
+.hz-stations { position: absolute; inset: 0; display: flex; }
+.hz-st {
+  position: absolute; left: 0; top: 0; width: 48px; height: 48px; margin: -24px 0 0 -24px; padding: 0;
+  transform: translate(var(--x), var(--y)); border: 0; background: none; cursor: pointer;
+  display: grid; place-items: center; border-radius: 50%; touch-action: none;
+}
+.hz-disc {
+  position: relative; display: grid; place-items: center; width: 36px; height: 36px; border-radius: 50%; overflow: hidden;
+  background: color-mix(in srgb, var(--ground) 74%, transparent);
+  -webkit-backdrop-filter: blur(6px) saturate(140%); backdrop-filter: blur(6px) saturate(140%);
+  border: 1px solid color-mix(in srgb, var(--sk-sig) 45%, var(--ge));
+  box-shadow: inset 0 1px 0 var(--gh), 0 4px 12px -6px var(--gs);
+  font: 500 17px/1 var(--display); color: var(--ink-2);
+  transition: transform .35s var(--ease-out), color .3s, border-color .3s;
+}
+.hz-disc::before { content: ""; position: absolute; inset: 0; border-radius: 50%; background: var(--sk-sig); clip-path: circle(0% at 50% 50%); transition: clip-path .22s var(--ease-out); }
+.hz-disc b { position: relative; font-weight: 500; }
+.hz-st.near .hz-disc { transform: scale(1.1); color: var(--ink); border-color: var(--sk-sig); }
+.hz-st:active .hz-disc { transform: scale(.92); transition-duration: .08s; }
+.hz-st.prayed .hz-disc { color: #fff; border-color: var(--sk-sig); }
+.hz-st.prayed .hz-disc::before { clip-path: circle(75% at 50% 50%); transition-duration: .8s; }
+.hz-st.due::after { content: ""; position: absolute; top: 0; left: 50%; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%; background: var(--rubric); box-shadow: 0 0 0 2px var(--ground); }
+.hz-l {
+  position: absolute; left: 50%; top: 50%; transform: translate(calc(-50% + var(--lx)), calc(-50% + var(--ly)));
+  font: 500 11.5px/1 var(--ui); letter-spacing: .01em; color: var(--hz-ink2); white-space: nowrap; pointer-events: none;
+  transition: color .4s, opacity .3s;
+}
+.hz-st.near .hz-l { color: var(--hz-ink); }
+.hz-st.cur .hz-l { opacity: 0; } /* the centre already names it, and the sun rides over it */
+.hz-lens {
+  position: absolute; left: 0; top: 0; width: 56px; height: 56px; margin: -28px 0 0 -28px; border-radius: 50%; pointer-events: none;
+  transform: translate(var(--x, -200px), var(--y, -200px));
+  border: 1.5px solid color-mix(in srgb, var(--sk-acc) 80%, transparent);
+  background: radial-gradient(circle at 35% 28%, rgba(255, 255, 255, .34), rgba(255, 255, 255, .04) 60%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 0 22px color-mix(in srgb, var(--sk-acc) 40%, transparent);
+  -webkit-backdrop-filter: blur(1.5px) saturate(170%); backdrop-filter: blur(1.5px) saturate(170%);
+}
+.hz-centre {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 52%; margin: 0;
+  display: grid; justify-items: center; gap: 4px; text-align: center; pointer-events: none; color: var(--hz-ink);
+}
+.hz-centre::before { /* the RCI seal, a 7% watermark inside the dial (house rule) */
+  content: ""; position: absolute; left: 50%; top: 50%; width: 110%; aspect-ratio: 1; transform: translate(-50%, -50%);
+  background: currentColor; opacity: .05;
+  -webkit-mask: url("assets/rci-seal-640.webp") center / contain no-repeat; mask: url("assets/rci-seal-640.webp") center / contain no-repeat;
+}
+.hz-la { font: italic 500 clamp(22px, 5.8vw, 40px)/1.05 var(--display); letter-spacing: -.01em; }
+.hz-en { font: 500 13px/1.3 var(--ui); color: var(--hz-ink2); }
+.hz-count { margin-top: 4px; font: 400 15px/1 var(--display); color: var(--hz-ink2); font-variant-numeric: lining-nums tabular-nums; }
+.hz-count b { font-weight: 500; font-size: 1.5em; color: var(--hz-ink); }
+.hz-centre.swap .hz-la, .hz-centre.swap .hz-en { animation: hz-settle .32s var(--ease-out) both; }
+@keyframes day-fade { from { opacity: 0; } }
+@keyframes hz-settle { from { opacity: 0; transform: translateY(4px); filter: blur(2px); } }
+@media (min-width: 700px) {
+  .hz-l { font-size: 12.5px; }
+  .hz-disc { width: 40px; height: 40px; font-size: 19px; }
+}
+
+/* ——— The Hour, filling the screen ——— */
+body[data-scene="hour"] .reader { min-height: calc(100svh - var(--bar-h) - var(--safe-t)); }
+@media (min-width: 1400px) { :root { --read: 22px; } .reader { max-width: 1400px; } }
+.back-dash svg { stroke-width: 1.5; }
 
 /* ——— The reader ——— */
 .reader { position: relative; max-width: 1180px; margin: 0 auto; padding: 18px max(20px, env(safe-area-inset-left)) 40px; }
@@ -609,8 +682,12 @@ body.focus .focus-exit { display: inline-grid; }
 /* ——— Comfort ——— */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .ib, .pill, .act, .st-disc, .lens, .seg-lens, .bt, .bar, .sheet, .st-disc::before { transition-property: opacity, color, background-color, border-color !important; }
-  .date-roll, .dial-centre.swap *, .dial-face.drawn *, .rip, .star.tw, .act.pulse { animation: none !important; }
+  .loader-seal { animation: none; opacity: .8; }
+  body.revealing .hz, body.revealing .day > * { animation: day-fade .6s ease-out both !important; }
+  .vt-fwd::view-transition-old(root), .vt-back::view-transition-old(root) { animation: vt-fade-out .2s ease-out both; }
+  .vt-fwd::view-transition-new(root), .vt-back::view-transition-new(root) { animation: vt-fade-in .3s ease-out both; }
+  .ib, .pill, .act, .hz-disc, .seg-lens, .bt, .bar, .sheet, .hz-disc::before { transition-property: opacity, color, background-color, border-color !important; }
+  .date-roll, .hz-centre.swap *, .act.pulse { animation: none !important; }
   ::view-transition-old(office), ::view-transition-old(day-title) { animation: vt-fade-out .15s ease-out both; }
   ::view-transition-new(office), ::view-transition-new(day-title) { animation: vt-fade-in .25s ease-out both; }
   .vt-ground::view-transition-new(root) { animation: vt-fade-in .3s ease-out both; }

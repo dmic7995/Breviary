@@ -1,3 +1,5 @@
+import { createHorarium } from "./horarium.js";
+
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office
 // in red and black under a dial of the eight Hours.
@@ -342,145 +344,53 @@ function togglePrayed() {
   if (now) ripple(h);
 }
 
-/* ——— The dial ——— */
-const SVGNS = "http://www.w3.org/2000/svg";
-function geometry() {
-  const W = $("dial").clientWidth;
-  const R = Math.max(118, Math.min(W / 2 - (W < 700 ? 30 : 56), 280));
-  const cy = R + 30;
-  const H = cy + 8;
-  return { W, R, cx: W / 2, cy, H };
-}
-const A0 = 163, SPAN = 146;
-const angleOf = (i) => Math.PI * (A0 - i * (SPAN / 7)) / 180;
-const pt = (g, a, r) => [g.cx + r * Math.cos(a), g.cy - r * Math.sin(a)];
-function arcPath(g, r, a0, a1) {
-  const [x0, y0] = pt(g, a0, r), [x1, y1] = pt(g, a1, r);
-  return `M${x0.toFixed(1)} ${y0.toFixed(1)}A${r} ${r} 0 ${a0 - a1 > Math.PI ? 1 : 0} 1 ${x1.toFixed(1)} ${y1.toFixed(1)}`;
-}
-function nowAngle(t = nowHours()) {
-  const A = HOURS.map((_, i) => angleOf(i));
-  if (t < HOURS[0].at) return Math.PI - (Math.PI - A[0]) * (t / HOURS[0].at);
-  for (let i = 0; i < HOURS.length - 1; i++) {
-    if (t < HOURS[i + 1].at) return A[i] + (A[i + 1] - A[i]) * ((t - HOURS[i].at) / (HOURS[i + 1].at - HOURS[i].at));
-  }
-  const last = HOURS.at(-1).at;
-  return A.at(-1) * (1 - (t - last) / (24 - last));
-}
-
-function drawDial(animate) {
-  const g = geometry(); state.geo = g;
-  $("dial").style.setProperty("--dial-h", `${g.H}px`);
-  const svg = $("dial-face");
-  svg.setAttribute("viewBox", `0 0 ${g.W} ${g.H}`);
-  const isToday = state.date === todayISO();
-  const t = nowHours();
-  const na = nowAngle(t);
-  const night = t < 6 || t >= 18;
-  const parts = [];
-  parts.push(`<defs><radialGradient id="enamel" cx="50%" cy="100%" r="100%"><stop offset="0" stop-color="var(--face-1)"/><stop offset="1" stop-color="var(--face-2)"/></radialGradient>
-    <radialGradient id="sun" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="var(--sun-1)"/><stop offset="1" stop-color="var(--sun-2)"/></radialGradient></defs>`);
-  parts.push(`<path class="face" d="M${g.cx - g.R - 14} ${g.cy}A${g.R + 14} ${g.R + 14} 0 0 1 ${g.cx + g.R + 14} ${g.cy}Z"/>`);
-  // stars: a fixed, seeded sky (visible only on the night ground)
-  let seed = 7;
-  const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  for (let i = 0; i < 42; i++) {
-    const a = Math.PI * (0.03 + rnd() * 0.94), r = g.R * (0.66 + rnd() * 0.28);
-    const [x, y] = pt(g, a, r);
-    const tw = rnd() < 0.4 ? " tw" : "";
-    parts.push(`<circle class="star${tw}" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(0.5 + rnd() * 0.9).toFixed(2)}" style="--o:${(0.25 + rnd() * 0.55).toFixed(2)};--t:${(5 + rnd() * 6).toFixed(1)}s"/>`);
-  }
-  const outer = 2 * Math.PI * (g.R + 22) / 2;
-  parts.push(`<path class="frame" d="${arcPath(g, g.R + 18, Math.PI, 0)}" style="stroke-dasharray:${outer};--len:${outer}"/>`);
-  parts.push(`<path class="frame" d="${arcPath(g, g.R + 22, Math.PI, 0)}" style="stroke-dasharray:${outer};--len:${outer}"/>`);
-  parts.push(`<line class="horizon" x1="0" y1="${g.cy}" x2="${g.W}" y2="${g.cy}"/>`);
-  parts.push(`<path class="ring" d="${arcPath(g, g.R, Math.PI, 0)}"/>`);
-  parts.push(`<path class="sub" d="${arcPath(g, g.R * 0.6, Math.PI, 0)}"/>`);
-  // chapter ticks: three between each pair of Hours
-  for (let i = 0; i < HOURS.length; i++) {
-    for (let k = 0; k < 4; k++) {
-      if (i === HOURS.length - 1 && k) break;
-      const a = angleOf(i) - k * (SPAN / 7) * Math.PI / 180 / 4;
-      if (k === 0) continue;
-      const [x0, y0] = pt(g, a, g.R + 8), [x1, y1] = pt(g, a, g.R + 12);
-      parts.push(`<line class="tick" x1="${x0.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}"/>`);
-    }
-  }
-  if (isToday) {
-    const done = arcPath(g, g.R, Math.PI, Math.max(na, 0.0001));
-    const len = g.R * (Math.PI - na);
-    parts.push(`<path class="done" d="${done}" style="stroke-dasharray:${len + 2};--len:${len + 2}"/>`);
-    const track = g.R * 0.79;
-    const [sx, sy] = pt(g, na, g.R * 0.6);
-    const [bx, by] = pt(g, na, track - 10);
-    parts.push(`<line class="shadow" x1="${sx.toFixed(1)}" y1="${sy.toFixed(1)}" x2="${bx.toFixed(1)}" y2="${by.toFixed(1)}"/>`);
-    const [ox, oy] = pt(g, na, track);
-    parts.push(night
-      ? `<g class="bead"><circle cx="${ox.toFixed(1)}" cy="${oy.toFixed(1)}" r="7.5" fill="url(#sun)"/><circle cx="${(ox + 3).toFixed(1)}" cy="${(oy - 2).toFixed(1)}" r="6.4" fill="var(--face-2)"/></g>`
-      : `<g class="bead"><circle cx="${ox.toFixed(1)}" cy="${oy.toFixed(1)}" r="8" fill="url(#sun)"/></g>`);
-  }
-  svg.innerHTML = parts.join("");
-  svg.classList.toggle("drawn", !!animate && !reduced.matches);
-  placeStations(g);
-  const seal = $("dial-seal");
-  seal.style.setProperty("--ss", `${Math.round(g.R * 0.56)}px`);
-  seal.style.setProperty("--sx", `${g.cx.toFixed(1)}px`);
-  seal.style.setProperty("--sy", `${(g.cy - g.R * 0.31).toFixed(1)}px`);
-}
-
-function buildStations() {
-  const wrap = $("stations");
-  wrap.innerHTML = HOURS.map((h, i) => `<button class="st" data-h="${h.key}" data-i="${i}" title="${h.key}"><span class="st-disc"><b>${h.init}</b></span><span class="st-l">${h.key}</span></button>`).join("");
-  wrap.addEventListener("click", (e) => {
-    const b = e.target.closest(".st");
-    if (b) openHour(b.dataset.h);
-  });
-}
-function placeStations(g) {
-  document.querySelectorAll(".st").forEach((b) => {
-    const [x, y] = pt(g, angleOf(+b.dataset.i), g.R);
-    b.style.setProperty("--x", `${x.toFixed(1)}px`);
-    b.style.setProperty("--y", `${y.toFixed(1)}px`);
-  });
-  moveLens(true);
-}
+/* ——— The clock of the Hours (horarium.js) ——— */
+// the day's liturgical colour chooses the dial's colour scheme (ai-skills-library docs/color-schemes.md)
+const SCHEME = { green: "emerald", red: "ruby", violet: "amethyst", white: "cognac", rose: "rose", black: "black" };
+let hz = null;
+const prayedSet = (d) => new Set(Object.keys(state.prayed[d] || {}));
 function paintStations() {
-  const isToday = state.date === todayISO();
-  const due = isToday ? dueHour() : null;
-  document.querySelectorAll(".st").forEach((b) => {
-    const h = b.dataset.h;
-    const cur = h === state.hour, pr = isPrayed(state.date, h), du = h === due;
-    b.setAttribute("aria-current", cur ? "true" : "false");
-    b.classList.toggle("prayed", pr);
-    b.classList.toggle("due", du && !pr);
-    b.setAttribute("aria-label", `${h}${pr ? ", prayed" : ""}${du ? ", due now" : ""}${cur ? ", open" : ""}`);
-  });
+  if (!hz) return;
+  const day = state.calendar[state.date], today = state.date === todayISO();
+  hz.setDay({ prayedSet: prayedSet(state.date), dueKey: today ? dueHour() : null, today, scheme: SCHEME[day?.primary?.color] || "cognac" });
+  document.documentElement.dataset.lit = SCHEME[day?.primary?.color] || "cognac";
+  paintPray();
 }
-function moveLens(instant) {
-  const g = state.geo; if (!g) return;
-  const i = HOURS.findIndex((h) => h.key === state.hour);
-  const [x, y] = pt(g, angleOf(i), g.R);
-  const lens = $("lens");
-  lens.classList.toggle("instant", !!instant);
-  lens.style.setProperty("--x", `${x.toFixed(1)}px`);
-  lens.style.setProperty("--y", `${y.toFixed(1)}px`);
-  lens.classList.add("on");
+function paintPray() { $("pray-label").textContent = `Pray ${hz?.selected() || state.hour}`; }
+function moveLens(instant) { hz?.select(state.hour, { instant }); }
+function paintCentre() {}
+function drawDial() { hz?.refresh(); }
+function ripple() {}
+
+/* ——— Scenes: the dashboard, and the Hour filling the screen ——— */
+function setScene(sc, { animate = true, back = false } = {}) {
+  const root = document.documentElement;
+  const apply = () => {
+    document.body.dataset.scene = sc;
+    $("bar").classList.toggle("run", sc === "hour");
+    $("run-head").setAttribute("aria-hidden", String(sc !== "hour"));
+    if (sc === "dash") { hz?.start(); paintStations(); } else hz?.stop();
+    scrollTo(0, 0);
+  };
+  if (!animate || !document.startViewTransition) return apply();
+  root.classList.add(back ? "vt-back" : "vt-fwd");
+  const vt = document.startViewTransition(apply);
+  vt.finished.finally(() => root.classList.remove("vt-back", "vt-fwd"));
 }
-function ripple(h) {
-  if (reduced.matches) return;
-  const b = document.querySelector(`.st[data-h="${h}"]`);
-  if (!b) return;
-  const r = document.createElement("span");
-  r.className = "rip";
-  b.appendChild(r);
-  r.addEventListener("animationend", () => r.remove());
+async function enterHour(key, { push = true } = {}) {
+  const fresh = key !== state.hour || state.view !== "office" || !$("office").querySelector(".hour-open");
+  state.hour = key; store.set("brv-hour", key);
+  hz?.select(key, { instant: true });
+  if (state.view !== "office") setView("office", false);
+  if (fresh) await renderOffice({ animate: false });
+  $("run-head").textContent = `${HOURS.find((h) => h.key === key).la} · ${$("day-title").textContent}`;
+  if (push) history.pushState({ fromDash: true }, "", `#${state.date}/${key}`);
+  setScene("hour");
 }
-function paintCentre(animate) {
-  const H = HOURS.find((h) => h.key === state.hour);
-  const due = state.date === todayISO() && dueHour() === H.key;
-  const c = $("dial-centre");
-  c.innerHTML = `<span class="dc-la" lang="la">${H.la}</span><span class="dc-en">${H.key}${due ? " · due now" : ""}</span>`;
-  if (animate && !reduced.matches) { c.classList.remove("swap"); void c.offsetWidth; c.classList.add("swap"); }
+function leaveHour() {
+  if (history.state?.fromDash) { history.back(); return; }
+  history.replaceState(null, "", `#${state.date}`);
+  setScene("dash", { back: true });
 }
 
 /* ——— Day header ——— */
@@ -497,7 +407,7 @@ function paintDay(dir) {
   const en = day?.primary?.title_en;
   $("day-en").textContent = en && en !== title ? en : "";
   const coms = (day?.commemorations || []).map((c) => c.title === "De ea" ? "Feria currens" : c.title);
-  $("day-coms").textContent = coms.length ? `Com. ${coms.join("; ")}` : "";
+  $("day-coms").innerHTML = coms.map((c) => `<li><span class="com-lab">Com.</span> ${esc(c)}</li>`).join("");
   const roll = $("date-roll");
   $("date-text").textContent = fmtDate(state.date);
   if (dir && !reduced.matches) { roll.className = "date-roll"; void roll.offsetWidth; roll.classList.add(dir > 0 ? "in-next" : "in-prev"); }
@@ -563,15 +473,16 @@ async function goDate(s, { animate = true } = {}) {
   state.date = s;
   // the next year's file is fetched quietly when the end of a year draws near
   ensureYear(shift(s, 21));
-  if (animate) transition(() => paintDay(dir)); else paintDay();
-  drawDial(false);
-  paintStations(); paintCentre(animate);
-  if (state.view === "office") renderOffice({ animate });
+  if (animate && document.body.dataset.scene === "dash") transition(() => paintDay(dir)); else paintDay();
+  paintStations();
+  if (state.view === "office" && document.body.dataset.scene === "hour") renderOffice({ animate });
+  else $("office").innerHTML = "";
   updateHash();
 }
 
 function updateHash() {
-  const h = state.view === "office" ? `#${state.date}/${state.hour}` : "#front";
+  const sc = document.body.dataset.scene;
+  const h = state.view !== "office" && sc === "hour" ? "#front" : sc === "hour" ? `#${state.date}/${state.hour}` : `#${state.date}`;
   if (location.hash !== h) history.replaceState(null, "", h);
 }
 
@@ -623,6 +534,7 @@ function setView(v, render = true) {
   $("run-head").textContent = v === "front" ? "Front matter of the 1942 breviary" : `${HOURS.find((h) => h.key === state.hour).la} · ${$("day-title").textContent}`;
   if (render) (v === "office" ? renderOffice() : renderFront());
   if (render) scrollTo({ top: 0, behavior: "auto" });
+  if (render && v === "front" && document.body.dataset.scene !== "hour") setScene("hour");
   updateHash();
 }
 
@@ -855,7 +767,15 @@ function offerResume() {
 
 /* ——— Start ——— */
 async function init() {
-  buildStations();
+  const t0 = performance.now();
+  hz = createHorarium({ root: $("hz"), hours: HOURS, reduced, onOpen: (k) => enterHour(k), onHover: () => paintPray() });
+  $("pray-btn").addEventListener("click", () => enterHour(hz.selected()));
+  $("back-dash").addEventListener("click", leaveHour);
+  if (document.fullscreenEnabled) {
+    const fs = $("fs-btn"); fs.hidden = false;
+    fs.addEventListener("click", () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}));
+    document.addEventListener("fullscreenchange", () => fs.setAttribute("aria-pressed", String(!!document.fullscreenElement)));
+  }
   segSet($("ground-seg"), state.pref);
   wireSeg($("ground-seg"), (v, b) => setGround(v, b));
   wireSeg($("view-seg"), (v) => { if (v !== state.view) { setView(v); $("sheet").hidePopover?.(); } });
@@ -905,7 +825,7 @@ async function init() {
   di.addEventListener("click", () => { try { di.showPicker?.(); } catch { /* not allowed here */ } });
   $("prev-day").addEventListener("click", () => goDate(shift(state.date, -1)));
   $("next-day").addEventListener("click", () => goDate(shift(state.date, 1)));
-  $("today-btn").addEventListener("click", () => { goDate(today); if (state.date === today) openHour(dueHour()); });
+  $("today-btn").addEventListener("click", async () => { await goDate(today); hz.select(dueHour()); paintPray(); });
 
   if (manifest) {
     const n = (x) => Number(x).toLocaleString("en-GB");
@@ -915,27 +835,38 @@ async function init() {
 
   tint();
   paintDay();
-  drawDial(true);
-  paintStations(); paintCentre(false); moveLens(true);
+  const startScene = hh || hd === "front" ? "hour" : "dash";
   if (state.view === "front") { segSet($("view-seg"), "front"); await renderFront(false); }
-  else await renderOffice({ animate: false });
+  else if (startScene === "hour") await renderOffice({ animate: false });
+  // the seal breathes until the breviary is open, then the dashboard fades in slowly
+  await Promise.race([document.fonts?.ready, new Promise((r) => setTimeout(r, 1500))]);
+  const wait = Math.max(0, (reduced.matches ? 300 : 1300) - (performance.now() - t0));
+  await new Promise((r) => setTimeout(r, wait));
+  document.body.dataset.scene = startScene;
+  $("bar").classList.toggle("run", startScene === "hour");
+  if (startScene === "dash") {
+    document.body.classList.add("revealing");
+    setTimeout(() => document.body.classList.remove("revealing"), 2600);
+    hz.start(); paintStations(); hz.reveal(state.hour); paintPray();
+  }
+  $("loader").classList.add("out");
+  setTimeout(() => $("loader").remove(), 1400);
   updateHash();
 
   // follow the address: shared links, back and forward
   addEventListener("hashchange", () => {
     const [d2, h2] = decodeURIComponent(location.hash.slice(1)).split("/");
-    if (d2 === "front") { if (state.view !== "front") setView("front"); return; }
-    if (/^\d{4}-\d{2}-\d{2}$/.test(d2 || "") && clampDate(d2) !== state.date) {
-      if (HOURS.some((h) => h.key === h2)) { state.hour = h2; paintStations(); moveLens(true); }
-      goDate(d2);
-    } else if (HOURS.some((h) => h.key === h2) && h2 !== state.hour) openHour(h2);
+    if (d2 === "front") { if (state.view !== "front") setView("front"); if (document.body.dataset.scene !== "hour") setScene("hour"); return; }
+    const scene = document.body.dataset.scene;
+    (async () => {
+      if (/^\d{4}-\d{2}-\d{2}$/.test(d2 || "") && clampDate(d2) !== state.date) await goDate(d2);
+      if (HOURS.some((h) => h.key === h2)) {
+        if (scene === "hour" && h2 !== state.hour) openHour(h2);
+        else if (scene !== "hour") enterHour(h2, { push: false });
+      } else if (scene === "hour") setScene("dash", { back: true });
+    })();
   });
 
-  // running head once the dial has scrolled away
-  new IntersectionObserver(([en]) => {
-    $("bar").classList.toggle("run", !en.isIntersecting);
-    $("run-head").setAttribute("aria-hidden", String(en.isIntersecting));
-  }, { rootMargin: `-${Math.round(barH())}px 0px 0px 0px` }).observe($("dial"));
   let raf = 0, lastY = scrollY;
   addEventListener("scroll", () => {
     if (raf) return;
@@ -946,16 +877,19 @@ async function init() {
       lastY = scrollY;
     });
   }, { passive: true });
-  new ResizeObserver(() => drawDial(false)).observe($("dial"));
-  // keep the sun honest: redraw every minute while today is open
-  setInterval(() => { if (state.date === todayISO()) { drawDial(false); paintStations(); } }, 60000);
+  // keep the clock honest: the due Hour and the mark of now, every minute
+  setInterval(() => { if (state.date === todayISO() && document.body.dataset.scene === "dash") paintStations(); }, 60000);
 
   addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey || ["INPUT", "SELECT", "TEXTAREA"].includes(e.target?.tagName)) return;
     if (e.key === "ArrowLeft") goDate(shift(state.date, -1), { animate: false });
     else if (e.key === "ArrowRight") goDate(shift(state.date, 1), { animate: false });
-    else if (e.key >= "1" && e.key <= "8") openHour(HOURS[+e.key - 1].key, { animate: false });
-    else if (e.key.toLowerCase() === "p" && state.view === "office") togglePrayed();
+    else if (e.key >= "1" && e.key <= "8") {
+      const k = HOURS[+e.key - 1].key;
+      if (document.body.dataset.scene === "hour") openHour(k, { animate: false }); else enterHour(k);
+    }
+    else if (e.key === "Escape" && document.body.dataset.scene === "hour" && !document.body.classList.contains("focus")) leaveHour();
+    else if (e.key.toLowerCase() === "p" && state.view === "office" && document.body.dataset.scene === "hour") togglePrayed();
     else if (e.key.toLowerCase() === "f") toggleFocus();
     else if (e.key === "Escape" && document.body.classList.contains("focus")) toggleFocus(false);
   });
