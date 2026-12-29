@@ -1,5 +1,5 @@
-import { createHorarium } from "./horarium.js?v=e0481cac34";
-import { emblemFor } from "./emblems.js?v=e0481cac34";
+import { createHorarium } from "./horarium.js?v=77ad8ecdbb";
+import { emblemFor } from "./emblems.js?v=77ad8ecdbb";
 
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office
@@ -693,7 +693,7 @@ async function renderFront(animate = true) {
       <ol class="index">${state.sections.map((s) => `<li><button data-sec="${esc(s.id)}"><span class="ix-t">${esc(s.title)}</span><span class="ix-p">${esc(s.pages_range)}</span><span class="ix-la" lang="la">${esc(s.latin_title)}</span></button></li>`).join("")}</ol>`;
   } else {
     const q = state.filter.trim().toLowerCase();
-    const ents = (sec.entries || []).filter((e) => !q || e.text.toLowerCase().includes(q));
+    const ents = (sec.entries || []).filter((e) => !q || entryText(e).toLowerCase().includes(q));
     html = `<button class="back" id="back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg>Index</button>
       <header class="hour-open small"><h2 lang="la">${esc(sec.latin_title)}</h2><p>${esc(sec.title)} · ${esc(sec.pages_range)}</p></header>
       <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m20 20-4.5-4.5"/></svg>
@@ -710,14 +710,49 @@ async function renderFront(animate = true) {
     if (f) f.addEventListener("input", () => {
       state.filter = f.value;
       const q = f.value.trim().toLowerCase();
-      $("entries").innerHTML = entriesHTML((sec.entries || []).filter((e) => !q || e.text.toLowerCase().includes(q)));
+      $("entries").innerHTML = entriesHTML((sec.entries || []).filter((e) => !q || entryText(e).toLowerCase().includes(q)));
     });
   };
   await (animate ? transition(apply) : apply());
 }
+/* Structured pages (data/front_matter): {r:…} printed in red, {c:…} small capitals, {h:…} heading for screen readers */
+const inl = (s) => esc(s).replace(/\{([rch]):([^{}]*)\}/g, (m, k, t) => `<span class="${{ r: "rub", c: "sc", h: "vh" }[k]}">${t}</span>`)
+  .replace(/^(»|—) /, '<span class="ditto">$1</span> ').replace(/ ([:;!?])/g, "\u00a0$1");
+const bare = (s) => s.replace(/\{[rch]:|\}/g, "");
+function tableHTML(b, page) {
+  const sep = new Set(b.sep || []);
+  const rh = b.cal ? 3 : 0;                      /* the column that names the row */
+  const cell = (c, i, row, r) => {
+    if (c === "^") return "";
+    let span = 1;
+    while (i === 0 && b.rows[r + span]?.[0] === "^") span++;
+    const at = span > 1 ? ` rowspan="${span}"` : "";
+    return i === rh && c && !b.grid ? `<th scope="row"${at}>${inl(c)}</th>` : `<td${at}>${inl(c)}</td>`;
+  };
+  const head = (b.head || []).map((h) => `<tr>${h.map((c) => (c ? `<th scope="col"><span>${inl(c)}</span></th>` : "<td></td>")).join("")}</tr>`).join("");
+  const cls = ["cal", "idx", "grid", "matrix", "wide"].filter((k) => b[k]).map((k) => ` t-${k}`).join("");
+  return `<div class="fm-scroll" tabindex="0" role="region" aria-label="${esc(bare(b.cap))}, p. ${page}"><table class="fm-t${cls}"><caption><span>${inl(b.cap)}</span></caption>${head ? `<thead>${head}</thead>` : ""}<tbody>${b.rows.map((row, r) => `<tr${sep.has(r) ? ' class="sep"' : ""}>${row.map((c, i) => cell(c, i, row, r)).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+function blocksHTML(bs, page) {
+  let out = "", ol = false;
+  for (const b of bs) {
+    const num = b.k === "n" && /^\d+$/.test(b.n);
+    if (ol && !num) { out += "</ol>"; ol = false; }
+    if (num) out += `${ol ? "" : (ol = true, '<ol class="fm-n">')}<li value="${b.n}">${inl(b.t)}</li>`;
+    else if (b.k === "n") out += `<p class="fm-sub">${esc(b.n)} ${inl(b.t)}</p>`;
+    else if (b.k === "h") out += b.l === 4 ? `<p class="fm-h4">${inl(b.t)}</p>` : `<h${b.l === 1 ? 3 : 4} class="fm-h${b.l}">${inl(b.t)}</h${b.l === 1 ? 3 : 4}>`;
+    else if (b.k === "table") out += tableHTML(b, page);
+    else if (b.k === "list") out += b.num ? `<ol class="fm-key">${b.items.map((t) => `<li>${inl(t)}</li>`).join("")}</ol>` : `<ul class="fm-l">${b.items.map((t) => `<li>${inl(t)}</li>`).join("")}</ul>`;
+    else if (b.k === "sig") out += `<div class="fm-sig">${b.rows.map((r) => `<p>${r.map((t) => `<span>${inl(t)}</span>`).join(" ")}</p>`).join("")}</div>`;
+    else if (b.k === "ed") out += `<p class="fm-ed" lang="en">Editor’s note. ${esc(b.t)}</p>`;
+    else out += `<p>${inl(b.t)}</p>`;
+  }
+  return out + (ol ? "</ol>" : "");
+}
+const entryText = (e) => (e.text ??= bare(e.blocks.map((b) => [b.n, b.t, b.cap, ...(b.items || []), ...(b.rows || []).map((r) => r.join(" "))].filter(Boolean).join(" ")).join("\n")));
 function entriesHTML(ents) {
   if (!ents.length) return `<p class="empty">No page matches “${esc(state.filter)}”. Try a shorter word.</p>`;
-  return ents.map((e) => `<p class="entry-loc">${e.volume ? `${esc(e.volume)} · page ${e.page}` : `Pars Hiemalis · page ${e.page}`}</p><div lang="la">${setText(e.text)}</div>`).join("");
+  return ents.map((e) => `<p class="entry-loc">${esc(e.volume || "Pars Hiemalis")} · ${e.to ? `pages ${e.page}–${e.to}` : `page ${e.page}`}</p><div lang="la">${e.blocks ? blocksHTML(e.blocks, e.page) : setText(e.text)}</div>`).join("");
 }
 
 function setView(v, render = true) {

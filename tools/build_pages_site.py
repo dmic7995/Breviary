@@ -14,6 +14,7 @@ import json
 import shutil
 import sys
 from pathlib import Path
+import front_matter
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -99,6 +100,7 @@ def main():
                         return out
         return out
 
+    front = front_matter.load()
     sections = [
         {
             "id": "bulls",
@@ -106,23 +108,23 @@ def main():
             "latin_title": "Bullæ Apostolicæ (S. Pius V · S. Pius X)",
             "pages_range": "pp. 3–10 (Pars Hiemalis)",
             "description": "Papal Bulls and Apostolic Constitutions promulgating and reforming the Roman Breviary (Quod a nobis, Divino afflatu).",
-            "entries": slice_pages(3, 10),
+            "entries": front["bulls"],
         },
         {
             "id": "calendar",
             "title": "Liturgical Calendar & Computus",
             "latin_title": "De Anno, Tabulæ Paschales & Kalendarium",
-            "pages_range": "pp. 11–35 (Pars Hiemalis)",
+            "pages_range": "pp. 10–35 (Pars Hiemalis)",
             "description": "Epacts, Dominical Letters, Paschal Tables, Movable Feasts, and the Twelve-Month Roman Kalendarium.",
-            "entries": slice_pages(11, 35),
+            "entries": front["calendar"],
         },
         {
             "id": "instructionals",
             "title": "General Rubrics & Instructionals",
             "latin_title": "Rubricæ Generales Breviarii & Rubricæ «Divino Afflatu»",
-            "pages_range": "pp. 36–78 (Pars Hiemalis)",
-            "description": "Canonical rules for Office rank, occurrence, concurrence, commemorations, lessons, absolutions, and blessings.",
-            "entries": slice_pages(36, 78, limit=45),
+            "pages_range": "pp. 36–92 (Pars Hiemalis)",
+            "description": "Canonical rules for Office rank, occurrence, concurrence, commemorations, lessons, absolutions, and blessings, with the feasts by rank and the two tables of precedence.",
+            "entries": front["instructionals"],
         },
         {
             "id": "psalter",
@@ -164,8 +166,16 @@ def main():
             "description": "Little Office of the Blessed Virgin Mary, Office of the Dead, Penitential Psalms, Gradual Psalms, and Itinerary.",
             "entries": slice_pages(1220, 1347, limit=24),
         },
+        {
+            "id": "indices",
+            "title": "Indices",
+            "latin_title": "Indices Psalmorum, Canticorum, Hymnorum & Festorum",
+            "pages_range": "pp. 1336–1347 (Pars Hiemalis)",
+            "description": "Psalms by number and by first words, canticles, hymns, feasts, the Common and the Appendix, with the page numbers of the print.",
+            "entries": front["indices"],
+        },
     ]
-    (DOCS_DATA / "sections.json").write_text(json.dumps(sections, ensure_ascii=False, indent=2), encoding="utf-8")
+    (DOCS_DATA / "sections.json").write_text(json.dumps(sections, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 
     # 4. Copy per-hour skeletons, ordinary-texts, divinum_officium_ref, and seasonal propers (first shard per season for fast web load)
     for h in HOURS:
