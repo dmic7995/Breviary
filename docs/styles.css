@@ -387,6 +387,12 @@ html, body { transition: background-color .9s var(--ease-out); }
 .loader.out { opacity: 0; visibility: hidden; }
 .loader-seal { width: min(38vw, 168px); height: min(38vw, 168px); color: var(--ink); animation: breathe 3s ease-in-out infinite; }
 .loader.out .loader-seal { animation-play-state: paused; transform: scale(1.04); transition: transform .45s var(--ease-out); }
+.loader-retry { position: absolute; left: 50%; bottom: calc(18vh + var(--safe-b)); transform: translateX(-50%); width: min(86vw, 22em); margin: 0;
+  display: grid; justify-items: center; gap: 12px; text-align: center; font: 400 15px/1.45 var(--ui); color: var(--ink-2); }
+.loader-retry[hidden] { display: none; }
+.loader-retry button { min-height: 44px; padding: 0 22px; border-radius: 999px; border: 0; background: var(--ink); color: var(--ground); font: 500 15px var(--ui); cursor: pointer; }
+.loader-retry button.quiet { background: transparent; color: var(--ink-2); min-height: 40px; text-decoration: underline; text-underline-offset: 3px; }
+.loader-retry button:focus-visible { outline: 2px solid var(--rubric); outline-offset: 3px; }
 @keyframes breathe { 0%, 100% { transform: scale(.965); opacity: .5; } 50% { transform: scale(1.02); opacity: .88; } }
 
 /* ——— Scenes ——— */

@@ -1,5 +1,5 @@
-import { createHorarium } from "./horarium.js";
-import { emblemFor } from "./emblems.js";
+import { createHorarium } from "./horarium.js?v=e0481cac34";
+import { emblemFor } from "./emblems.js?v=e0481cac34";
 
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office
@@ -1116,4 +1116,8 @@ async function init() {
   });
 }
 
-init();
+// whatever happens, never leave the reader on the seal without a way on
+init().catch((err) => {
+  console.error("Breviary: start-up failed", err);
+  window.__brvFailed?.(err);
+});
