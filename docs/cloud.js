@@ -137,17 +137,34 @@ export function createCloud({ canvas, asterisms, reduced }) {
       }
       isStar[i] = H[i] < lim ? 1 : 0;
     }
-    const motes = [];
-    for (let i = 0; i < N; i++) if (!isStar[i]) motes.push(i);
-    const E = emblemPoints(emblem, motes.length);
-    // pair points with emblem places by angle round the centre, so the flights cross themselves little
-    const cur = new Array(N);
-    for (let i = 0; i < N; i++) cur[i] = evalPoint(i, now, skyRot);
-    const ang = (x, y) => Math.atan2(x, -y);
-    const mSorted = motes.slice().sort((a, b) => ang(cur[a].x, cur[a].y) - ang(cur[b].x, cur[b].y));
-    const eIdx = Array.from({ length: motes.length }, (_, j) => j).sort((a, b) => ang(E[a * 6], E[a * 6 + 1]) - ang(E[b * 6], E[b * 6 + 1]));
-    const ox = Math.sin(phi), oy = -Math.cos(phi);
+    let m = 0;
+    for (let i = 0; i < N; i++) if (!isStar[i]) m++;
+    const motes = new Uint32Array(m);
+    for (let i = 0, k = 0; i < N; i++) if (!isStar[i]) motes[k++] = i;
+    const E = emblemPoints(emblem, m);
+    // where every point is now, evaluated once into flat arrays
     const tNow = clock(now);
+    const cx = new Float32Array(N), cy = new Float32Array(N), cvx = new Float32Array(N), cvy = new Float32Array(N);
+    const cpr = new Float32Array(N), cc = new Float32Array(N), ca = new Float32Array(N);
+    for (let i = 0; i < N; i++) {
+      const t = Math.max(0, tNow - t0[i]), e = Math.exp(-W * t), pr = 1 - (1 + W * t) * e;
+      const s0 = state[i * 4], s1 = state[i * 4 + 1];
+      let tx, ty;
+      if (s1 > 0.5) { const r = star[i * 4], a = star[i * 4 + 1] + skyRot; tx = r * Math.cos(a); ty = POLE_Y + r * Math.sin(a); }
+      else { tx = mote[i * 2]; ty = mote[i * 2 + 1]; }
+      const ox = off[i * 2], oy = off[i * 2 + 1], vx = vel[i * 2], vy = vel[i * 2 + 1];
+      cx[i] = tx + (ox + (vx + W * ox) * t) * e; cy[i] = ty + (oy + (vy + W * oy) * t) * e;
+      cvx[i] = (vx - W * (vx + W * ox) * t) * e; cvy[i] = (vy - W * (vy + W * oy) * t) * e;
+      cpr[i] = pr; cc[i] = s0 + (s1 - s0) * pr; ca[i] = state[i * 4 + 2] + (state[i * 4 + 3] - state[i * 4 + 2]) * pr;
+    }
+    // pair points with emblem places by angle round the centre, so the flights cross themselves little
+    const angM = new Float32Array(m), angE = new Float32Array(m);
+    for (let k = 0; k < m; k++) { const i = motes[k]; angM[k] = Math.atan2(cx[i], -cy[i]); angE[k] = Math.atan2(E[k * 6], -E[k * 6 + 1]); }
+    const oM = Array.from({ length: m }, (_, k) => k).sort((a, b) => angM[a] - angM[b]);
+    const oE = Array.from({ length: m }, (_, k) => k).sort((a, b) => angE[a] - angE[b]);
+    const slot = new Int32Array(N).fill(-1);
+    for (let n = 0; n < m; n++) slot[motes[oM[n]]] = oE[n];
+    const ox = Math.sin(phi), oy = -Math.cos(phi);
     const moteSz = 1.15;
     const deepen = (r, g, b) => {
       const L = 0.2126 * r + 0.7152 * g + 0.0722 * b;
@@ -155,34 +172,29 @@ export function createCloud({ canvas, asterisms, reduced }) {
       if (!lightSky && L < 0.08) return [r + (0.85 - r) * 0.5, g + (0.8 - g) * 0.5, b + (0.72 - b) * 0.5];
       return [r, g, b];
     };
-    const target = new Map();
-    mSorted.forEach((i, n) => target.set(i, eIdx[n]));
     for (let i = 0; i < N; i++) {
-      const p = cur[i], st = isStar[i];
-      // the colour it has now becomes where its colour starts
-      const pr = p.prog;
-      colF[i * 3] = colF[i * 3] + (colT[i * 3] - colF[i * 3]) * pr;
-      colF[i * 3 + 1] = colF[i * 3 + 1] + (colT[i * 3 + 1] - colF[i * 3 + 1]) * pr;
-      colF[i * 3 + 2] = colF[i * 3 + 2] + (colT[i * 3 + 2] - colF[i * 3 + 2]) * pr;
+      const st = isStar[i], pr = cpr[i];
+      for (let q = 0; q < 3; q++) colF[i * 3 + q] += (colT[i * 3 + q] - colF[i * 3 + q]) * pr;
       let tx, ty, aTo;
       if (st) {
-        [tx, ty] = starPos(i, skyRot);
+        const r = star[i * 4], a = star[i * 4 + 1] + skyRot; tx = r * Math.cos(a); ty = POLE_Y + r * Math.sin(a);
         aTo = star[i * 4 + 3] * (0.3 + 0.7 * night ** 1.1);
-        colT.set(colF.subarray(i * 3, i * 3 + 3), i * 3);
+        colT[i * 3] = colF[i * 3]; colT[i * 3 + 1] = colF[i * 3 + 1]; colT[i * 3 + 2] = colF[i * 3 + 2];
       } else {
-        const j = target.get(i);
+        const j = slot[i];
         tx = E[j * 6]; ty = E[j * 6 + 1];
         mote[i * 2] = tx; mote[i * 2 + 1] = ty;
-        colT.set(deepen(E[j * 6 + 2], E[j * 6 + 3], E[j * 6 + 4]), i * 3);
+        const [r, g, b] = deepen(E[j * 6 + 2], E[j * 6 + 3], E[j * 6 + 4]);
+        colT[i * 3] = r; colT[i * 3 + 1] = g; colT[i * 3 + 2] = b;
         aTo = (E[j * 6 + 5] ? 1 : 0.86) * (1 - night * 0.3);
         misc[i * 4 + 3] = E[j * 6 + 5] ? moteSz * 1.2 : moteSz;
       }
-      state.set([p.c, st, p.a, aTo], i * 4);
-      off[i * 2] = instant ? 0 : p.x - tx; off[i * 2 + 1] = instant ? 0 : p.y - ty;
-      vel[i * 2] = instant ? 0 : p.vx; vel[i * 2 + 1] = instant ? 0 : p.vy;
+      state[i * 4] = cc[i]; state[i * 4 + 1] = st; state[i * 4 + 2] = ca[i]; state[i * 4 + 3] = aTo;
+      off[i * 2] = instant ? 0 : cx[i] - tx; off[i * 2 + 1] = instant ? 0 : cy[i] - ty;
+      vel[i * 2] = instant ? 0 : cvx[i]; vel[i * 2 + 1] = instant ? 0 : cvy[i];
       // a wave outward from the chosen Hour; points already in flight turn at once
-      const inFlight = Math.hypot(p.vx, p.vy) > 0.05;
-      t0[i] = instant ? tNow - 100 : tNow + (inFlight ? 0 : 0.04 + Math.hypot(p.x - ox, p.y - oy) * 0.12 + H[i] * 0.06);
+      const inFlight = cvx[i] * cvx[i] + cvy[i] * cvy[i] > 0.0025;
+      t0[i] = instant ? tNow - 100 : tNow + (inFlight ? 0 : 0.04 + Math.hypot(cx[i] - ox, cy[i] - oy) * 0.12 + H[i] * 0.06);
     }
     lastStart = instant ? -10 : tNow + 0.35;
     upload();

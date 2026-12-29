@@ -414,7 +414,9 @@ async function wholeHour(iso, hour) {
   return { parts: fullParts(d[hour], m.strings), head: d.head };
 }
 
+let textsReady = Promise.resolve();
 async function buildOffice() {
+  await textsReady;
   const H = HOURS.find((h) => h.key === state.hour);
   const day = state.calendar[state.date];
   const season = day?.season || "Nativitas";
@@ -553,7 +555,7 @@ function setScene(sc, { animate = true, back = false } = {}) {
     document.body.dataset.scene = sc;
     $("bar").classList.toggle("run", sc === "hour");
     $("run-head").setAttribute("aria-hidden", String(sc !== "hour"));
-    if (sc === "dash") { hz?.start(); paintStations(); } else hz?.stop();
+    if (sc === "dash") { hz?.start(); paintStations(); requestAnimationFrame(() => stripSelect(state.date, { instant: true })); } else hz?.stop();
     scrollTo(0, 0);
   };
   if (!animate || !document.startViewTransition) return apply();
@@ -1001,15 +1003,18 @@ async function init() {
   });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (state.pref === "auto") setGround("auto"); });
 
-  const [cal, psalter, ordinary, manifest, texts, rubrics] = await Promise.all([
-    getJSON("data/calendar/index.json"), getJSON("data/psalter_full.json"),
-    getJSON("data/ordinary_prayers.json"), getJSON("data/manifest.json"),
-    getJSON("data/office_texts.json"), getJSON("data/rubrics.json"),
-  ]);
-  state.texts = texts; state.rubrics = rubrics || {};
+  // only the calendar is needed to open the dashboard; what the Hours need comes in behind it
+  textsReady = Promise.all([
+    getJSON("data/psalter_full.json"), getJSON("data/ordinary_prayers.json"),
+    getJSON("data/office_texts.json"), getJSON("data/rubrics.json"), getJSON("data/manifest.json"),
+  ]).then(([psalter, ordinary, texts, rubrics, manifest]) => {
+    state.psalter = psalter; state.ordinary = ordinary; state.texts = texts; state.rubrics = rubrics || {}; state.manifest = manifest;
+    try { paintColophon(); } catch { /* the colophon is decoration; the Office must not wait on it */ }
+  }).catch(() => {});
+  const cal = await getJSON("data/calendar/index.json");
+  state.rubrics = state.rubrics || {};
   state.index = cal || { years: [] };
   state.first = state.index.first; state.last = state.index.last;
-  state.psalter = psalter; state.ordinary = ordinary; state.manifest = manifest;
 
   const [hd, hh] = decodeURIComponent(location.hash.slice(1)).split("/");
   const today = todayISO();
@@ -1029,11 +1034,14 @@ async function init() {
   $("now-btn").addEventListener("click", async () => { if (state.date !== todayISO()) await goDate(todayISO()); hz.setLive(true); paintPray(); });
   $("mode-btn").addEventListener("click", (e) => setGround(document.documentElement.dataset.ground === "dies" ? "nox" : "dies", e.currentTarget));
 
-  if (manifest) {
+  function paintColophon() {
+    const manifest = state.manifest;
+    if (!manifest || !state.first) return;   // both the texts and the calendar must be in
     const n = (x) => Number(x).toLocaleString("en-GB");
     $("colophon-text").textContent = `Breviarium Romanum, 1942, in ${manifest.total_volumes} volumes: ${n(manifest.total_pages)} pages and ${n(manifest.total_words)} words, each page checked against the scan.`;
     $("sheet-note").textContent = `Texts from the 1942 Roman Breviary. The calendar covers ${fmtLong(state.first)} to ${fmtLong(state.last)}, set by ordotools and checked against the Tabula Paschalis of the 1942 Breviary${state.index.correlation ? ` (${state.index.correlation.tabula_paschalis.pct}% of Easter dates and their anchors agree)` : ""}. Swipe the text sideways to move between Hours. Prayed Hours are kept on this device only.`;
   }
+  paintColophon();
 
   tint();
   paintMode();
@@ -1042,20 +1050,21 @@ async function init() {
   if (state.view === "front") { segSet($("view-seg"), "front"); await renderFront(false); }
   else if (startScene === "hour") await renderOffice({ animate: false });
   // the seal breathes until the breviary is open, then the dashboard fades in slowly
-  await Promise.race([document.fonts?.ready, new Promise((r) => setTimeout(r, 1500))]);
-  const wait = Math.max(0, (reduced.matches ? 300 : 1300) - (performance.now() - t0));
-  await new Promise((r) => setTimeout(r, wait));
+  // the seal shows only while something is actually loading (fonts are preloaded; never wait long)
+  await Promise.race([document.fonts?.ready, new Promise((r) => setTimeout(r, 450))]);
   document.body.dataset.scene = startScene;
   $("bar").classList.toggle("run", startScene === "hour");
   if (startScene === "dash") {
     document.body.classList.add("revealing");
-    setTimeout(() => document.body.classList.remove("revealing"), 2600);
+    setTimeout(() => document.body.classList.remove("revealing"), 1000);
     hz.start(); paintStations();
     if (state.date === todayISO() && !hh) { state.follow = true; hz.setLive(true); }
     hz.reveal(state.hour); paintPray();
   }
+  const idle = window.requestIdleCallback || ((f) => setTimeout(f, 600));
+  idle(() => { officeMonth(state.date); }, { timeout: 2500 });
   $("loader").classList.add("out");
-  setTimeout(() => $("loader").remove(), 1400);
+  setTimeout(() => $("loader").remove(), 600);
   updateHash();
 
   // follow the address: shared links, back and forward

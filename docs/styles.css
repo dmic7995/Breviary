@@ -382,11 +382,11 @@ html, body { transition: background-color .9s var(--ease-out); }
 .loader {
   position: fixed; inset: 0; z-index: 60; display: grid; place-items: center;
   background: var(--ground);
-  transition: opacity 1.2s var(--ease-out), visibility 0s linear 1.2s;
+  transition: opacity .45s var(--ease-out), visibility 0s linear .45s;
 }
 .loader.out { opacity: 0; visibility: hidden; }
 .loader-seal { width: min(38vw, 168px); height: min(38vw, 168px); color: var(--ink); animation: breathe 3s ease-in-out infinite; }
-.loader.out .loader-seal { animation-play-state: paused; transform: scale(1.04); transition: transform 1.2s var(--ease-out); }
+.loader.out .loader-seal { animation-play-state: paused; transform: scale(1.04); transition: transform .45s var(--ease-out); }
 @keyframes breathe { 0%, 100% { transform: scale(.965); opacity: .5; } 50% { transform: scale(1.02); opacity: .88; } }
 
 /* ——— Scenes ——— */
@@ -400,13 +400,13 @@ body[data-scene="dash"] {
     radial-gradient(70% 46% at 50% 36%, color-mix(in srgb, var(--sk-sig) 14%, transparent), transparent 72%),
     var(--ground);
 }
-body.revealing .hz { animation: hz-in 1.6s var(--ease-out) both .1s; }
-body.revealing .dstrip { animation: day-in 1.1s var(--ease-out) both .45s; }
-body.revealing .day > * { animation: day-in 1.1s var(--ease-out) both; }
-body.revealing .day > :nth-child(1) { animation-delay: .7s; }
-body.revealing .day > :nth-child(2) { animation-delay: .82s; }
-body.revealing .day > :nth-child(3) { animation-delay: .94s; }
-body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
+body.revealing .hz { animation: hz-in .8s var(--ease-out) both; }
+body.revealing .dstrip { animation: day-in .6s var(--ease-out) both .08s; }
+body.revealing .day > * { animation: day-in .6s var(--ease-out) both; }
+body.revealing .day > :nth-child(1) { animation-delay: .12s; }
+body.revealing .day > :nth-child(2) { animation-delay: .17s; }
+body.revealing .day > :nth-child(3) { animation-delay: .21s; }
+body.revealing .day > :nth-child(4) { animation-delay: .24s; }
 @keyframes hz-in { from { opacity: 0; transform: scale(.93); filter: blur(8px); } }
 @keyframes day-in { from { opacity: 0; transform: translateY(10px); } }
 .vt-fwd::view-transition-old(root) { animation: scene-out .42s var(--ease-out) both; }
