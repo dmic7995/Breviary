@@ -58,7 +58,7 @@ const ASTERISMS = [
   { name: "Crux", at: 2.5, r: 0.82, a: 2.9, pts: [[0, -0.8], [0, 0.85], [-0.55, 0.05], [0.5, -0.1]], lines: [[0, 1], [2, 3]] },
 ];
 
-export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
+export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }) {
   const face = root.querySelector(".hz-sky");
   const svg = root.querySelector(".hz-ring");
   const stationsEl = root.querySelector(".hz-stations");
@@ -72,6 +72,9 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
   let theta = 0, vel = 0, target = 0;
   let selected = "Prime", hovered = null, due = null, prayed = new Set(), isToday = true;
   let mode = "idle";            // idle | mouse | drag
+  let live = false;             // at rest the clock keeps the present time (today only)
+  let palFrom = null, palTo = null, palT0 = 0;   // the sky fades between liturgical schemes
+  let stickyTimer = 0;
   let lastMove = 0, raf = 0, idle = 0, last = 0, running = false, drawn = false;
   let drag = null;
 
@@ -90,7 +93,7 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
   order.forEach((k, n) => { stationsEl.querySelector(`[data-h="${k}"]`).style.order = n; });
   const stEls = [...stationsEl.children];
   stEls.forEach((b) => {
-    b.addEventListener("focus", () => { if (mode !== "drag") { setTarget(angleOfKey(b.dataset.h)); hover(b.dataset.h); kick(); } });
+    b.addEventListener("focus", () => { if (mode !== "drag" && b.matches(":focus-visible")) choose(b.dataset.h); });
     b.addEventListener("click", (e) => { if (root.dataset.justDragged) { e.preventDefault(); return; } onOpen(b.dataset.h); });
   });
 
@@ -100,9 +103,20 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
   function readPalette() {
     const cs = getComputedStyle(root);
     const g = (n) => hex(cs.getPropertyValue(n) || "#000");
-    pal = { n0: g("--sk-night0"), n1: g("--sk-night1"), sig: g("--sk-sig"), acc: g("--sk-acc"),
+    const next = { n0: g("--sk-night0"), n1: g("--sk-night1"), sig: g("--sk-sig"), acc: g("--sk-acc"),
             d0: g("--sk-day0"), d1: g("--sk-day1"), main: g("--sk-main"), warm: g("--sk-warm"), ink: g("--sk-light") };
+    palFrom = pal || next; palTo = next; palT0 = performance.now();
+    if (!pal || reduced.matches) pal = next;
   }
+  function tweenPalette(now) {
+    if (!palTo || pal === palTo) return false;
+    const k = Math.min(1, (now - palT0) / 900), e = 1 - (1 - k) ** 3;
+    pal = Object.fromEntries(Object.keys(palTo).map((n) => [n, mix(palFrom[n], palTo[n], e)]));
+    if (k >= 1) pal = palTo;
+    return k < 1;
+  }
+  const nowAngle = () => angleOfTime(nowH());
+  const clock = () => new Date().toLocaleTimeString([], { hour: "numeric", minute: "2-digit" });
 
   function layout() {
     const W = root.clientWidth;
@@ -174,12 +188,22 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
     stEls.forEach((b) => b.classList.toggle("cur", b.dataset.h === k));
     const n = prayed.size;
     const isDue = isToday && due === k;
-    centre.innerHTML = `<span class="hz-la" lang="la">${h.la}</span><span class="hz-en">${k}${isDue ? " · due" : prayed.has(k) ? " · prayed" : ""}</span><span class="hz-count"><b>${n}</b>/8</span>`;
+    const when = live && !hovered ? ` · ${clock()}` : "";
+    centre.innerHTML = `<span class="hz-la" lang="la">${h.la}</span><span class="hz-en">${k}${isDue ? " · due" : prayed.has(k) ? " · prayed" : ""}${when}</span><span class="hz-count"><b>${n}</b>/8</span>`;
+    root.classList.toggle("is-live", live);
     centre.setAttribute("aria-label", `${k}${isDue ? ", due now" : ""}. ${n} of 8 Hours prayed today.`);
     if (!reduced.matches) { centre.classList.remove("swap"); void centre.offsetWidth; centre.classList.add("swap"); }
   }
 
   function setTarget(a) { target = theta + wrap(a - theta); }
+  // choosing an Hour by hand holds it; after two quiet minutes the clock returns to the present
+  function choose(k) {
+    selected = k; mode = "idle"; setTarget(angleOfKey(k)); hover(null);
+    if (live) { live = false; onLive?.(false); }
+    clearTimeout(stickyTimer);
+    if (isToday) stickyTimer = setTimeout(() => api.setLive(true), 120000);
+    paintCentre(); kick(); onHover?.(k, true);
+  }
 
   // —— the sky ——
   function frame(now, force) {
@@ -192,10 +216,12 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
       theta += vel * dt;
       if (Math.abs(x) < 1e-4 && Math.abs(vel) < 1e-4) { theta = target; vel = 0; }
     }
-    if (mode === "mouse" && now - lastMove > 2600) { mode = "idle"; setTarget(angleOfKey(selected)); hover(null); }
+    if (mode === "mouse" && now - lastMove > 2600) { mode = "idle"; setTarget(live ? nowAngle() : angleOfKey(selected)); hover(null); }
+    if (live && mode === "idle") setTarget(nowAngle());   // the clock keeps time
+    const fading = tweenPalette(now);
     place();
     drawSky(now / 1000);
-    const moving = Math.abs(vel) > 1e-4 || Math.abs(theta - target) > 1e-4;
+    const moving = fading || Math.abs(vel) > 1e-4 || Math.abs(theta - target) > 1e-4;
     raf = 0;
     if (running && moving) raf = requestAnimationFrame(frame);
     else if (running && !reduced.matches) idle = setTimeout(() => { idle = 0; raf = requestAnimationFrame(frame); }, 48); // twinkle at ~20 fps
@@ -324,8 +350,7 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
     if (!moved) return; // a tap: the station's own click opens it
     root.dataset.justDragged = "1"; setTimeout(() => delete root.dataset.justDragged, 60);
     const k = nearest(target);
-    selected = k; mode = "idle"; setTarget(angleOfKey(k)); hover(null); paintCentre(); kick();
-    onHover?.(k, true);
+    choose(k);
   };
   root.addEventListener("pointerup", endDrag);
   root.addEventListener("pointercancel", endDrag);
@@ -337,9 +362,11 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
 
   new ResizeObserver(() => layout()).observe(root);
 
-  return {
+  const api = {
     setDay({ prayedSet, dueKey, today, scheme }) {
       prayed = prayedSet; due = dueKey; isToday = today;
+      if (!today && live) { live = false; onLive?.(false); }
+      if (live && dueKey && selected !== dueKey) { selected = dueKey; onHover?.(dueKey, true); }
       if (scheme) { root.dataset.scheme = scheme; readPalette(); }
       stEls.forEach((b) => {
         const k = b.dataset.h, pr = prayed.has(k), du = today && k === due;
@@ -350,14 +377,22 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
       paintCentre(); kick();
     },
     select(k, { instant = false } = {}) {
-      selected = k; setTarget(angleOfKey(k));
+      selected = k; if (live) { live = false; onLive?.(false); } setTarget(angleOfKey(k));
       if (instant) { theta = target; vel = 0; }
       paintCentre(); kick();
     },
     selected: () => selected,
-    // the opening: the selector sweeps from noon to the Hour due
+    // keep the present time: the lens and the sun move with the clock, the due Hour is offered
+    setLive(on) {
+      clearTimeout(stickyTimer);
+      live = !!on && isToday;
+      if (live) { if (due) selected = due; mode = "idle"; hover(null); setTarget(nowAngle()); }
+      paintCentre(); kick(); onLive?.(live); onHover?.(selected, true);
+    },
+    isLive: () => live,
+    // the opening: the selector sweeps from noon to the present time, or to the Hour chosen
     reveal(k) {
-      theta = 0; vel = 0; selected = k; setTarget(angleOfKey(k));
+      theta = 0; vel = 0; selected = k; setTarget(live ? nowAngle() : angleOfKey(k));
       if (reduced.matches) theta = target;
       paintCentre(); kick();
     },
@@ -365,4 +400,5 @@ export function createHorarium({ root, hours, onOpen, onHover, reduced }) {
     stop() { running = false; if (raf) cancelAnimationFrame(raf); if (idle) clearTimeout(idle); raf = 0; idle = 0; },
     refresh() { readPalette(); if (G) { drawRing(); place(); } kick(); },
   };
+  return api;
 }

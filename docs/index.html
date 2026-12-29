@@ -43,6 +43,10 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=16&&z<=25)d.style.setProperty("--read"
   <button class="ib" id="fs-btn" aria-label="Full screen" aria-pressed="false" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
   </button>
+  <button class="ib mode-btn" id="mode-btn" aria-label="Switch to night">
+    <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.5 14.5A7.5 7.5 0 0 1 9.5 4.5a7.5 7.5 0 1 0 10 10Z"/></svg>
+    <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+  </button>
   <button class="ib" id="set-btn" popovertarget="sheet" aria-label="Reading settings" aria-expanded="false">
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg>
   </button>
@@ -51,6 +55,30 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=16&&z<=25)d.style.setProperty("--read"
 
 <main id="main">
   <section class="dash" id="dash" aria-labelledby="day-title">
+    <nav class="dstrip" id="dstrip" aria-label="Choose a day">
+      <div class="ds-head">
+        <span class="ds-month" id="ds-month" aria-live="polite">&nbsp;</span>
+        <div class="ds-tools">
+          <button class="pill" id="today-btn" hidden>Today</button>
+          <label class="ib ib-sm ds-cal" for="date-input" title="Choose a date">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5.5" width="16" height="14" rx="2.5"/><path d="M4 10h16M9 3.5v4M15 3.5v4"/></svg>
+            <input type="date" id="date-input" aria-label="Choose a date">
+          </label>
+        </div>
+      </div>
+      <div class="ds-row">
+        <button class="ib ib-sm ds-step" id="prev-day" aria-label="Previous day">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg>
+        </button>
+        <div class="ds-track" id="ds-track" role="listbox" aria-label="Days" tabindex="-1">
+          <span class="ds-lens" id="ds-lens" aria-hidden="true"></span>
+        </div>
+        <button class="ib ib-sm ds-step" id="next-day" aria-label="Next day">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
+        </button>
+      </div>
+    </nav>
+
     <div class="hz" id="hz" role="group" aria-label="The Hours of the day">
       <canvas class="hz-sky" aria-hidden="true"></canvas>
       <svg class="hz-ring" aria-hidden="true" focusable="false"></svg>
@@ -60,19 +88,7 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=16&&z<=25)d.style.setProperty("--read"
     </div>
 
     <div class="day">
-      <div class="day-nav">
-        <button class="ib ib-sm" id="prev-day" aria-label="Previous day">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6 8.5 12l6 6"/></svg>
-        </button>
-        <label class="date-win" for="date-input">
-          <span class="date-roll" id="date-roll"><span id="date-text">&nbsp;</span></span>
-          <input type="date" id="date-input" aria-label="Choose a date">
-        </label>
-        <button class="ib ib-sm" id="next-day" aria-label="Next day">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg>
-        </button>
-        <button class="pill" id="today-btn" hidden>Today</button>
-      </div>
+      <p class="day-date"><span class="date-roll" id="date-roll"><span id="date-text">&nbsp;</span></span></p>
       <ol class="feasts" aria-label="The office of the day, by rank">
         <li class="feast-primary">
           <h1 class="day-title" id="day-title" lang="la">&nbsp;</h1>
@@ -81,8 +97,12 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=16&&z<=25)d.style.setProperty("--read"
         </li>
       </ol>
       <ol class="day-coms" id="day-coms" lang="la" aria-label="Commemorations"></ol>
-      <button class="act act-primary pray" id="pray-btn"><span id="pray-label">Pray</span>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+      <div class="day-acts">
+        <button class="act act-primary pray" id="pray-btn"><span id="pray-label">Pray</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 6 6 6-6 6"/></svg></button>
+        <button class="act now-chip" id="now-btn" hidden>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>Now</span></button>
+      </div>
     </div>
   </section>
 

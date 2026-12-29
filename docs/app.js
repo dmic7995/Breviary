@@ -94,6 +94,82 @@ function ensureYear(s) {
   return yearLoads[e.year];
 }
 
+/* ——— The date strip: days glide under a glass lens; Sundays and greater feasts in red, as the Kalendarium prints them ——— */
+const strip = { from: null, to: null, built: false };
+const WK1 = ["S", "M", "T", "W", "T", "F", "S"];
+function chipHTML(d) {
+  const x = parseISO(d), day = state.calendar[d];
+  const red = x.getDay() === 0 || /I classis|II classis/.test(day?.primary?.rank || "");
+  const col = (LC[day?.primary?.color] || [null])[0];
+  const lab = `${x.toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" })}${day ? `, ${day.primary.title}` : ""}`;
+  return `<button class="ds-d${red ? " red" : ""}${d === todayISO() ? " today" : ""}" role="option" data-d="${d}" aria-selected="false" tabindex="-1" aria-label="${esc(lab)}">`
+    + `<span class="ds-w">${WK1[x.getDay()]}</span><span class="ds-n">${x.getDate()}</span>`
+    + `<span class="ds-dot"${col ? ` style="--c:${col}"` : ""}></span></button>`;
+}
+function stripBuild(centre) {
+  const tr = $("ds-track");
+  strip.from = clampDate(shift(centre, -60)); strip.to = clampDate(shift(centre, 60));
+  let html = "", d = strip.from;
+  while (d <= strip.to) { html += chipHTML(d); d = shift(d, 1); }
+  [...tr.querySelectorAll(".ds-d")].forEach((n) => n.remove());
+  tr.insertAdjacentHTML("beforeend", html);
+  Promise.all([ensureYear(strip.from), ensureYear(strip.to)]).then(stripDots);
+}
+function stripDots() {
+  $("ds-track").querySelectorAll(".ds-d").forEach((b) => {
+    const day = state.calendar[b.dataset.d];
+    if (!day) return;
+    const col = (LC[day.primary.color] || [null])[0];
+    if (col) b.querySelector(".ds-dot").style.setProperty("--c", col);
+    const x = parseISO(b.dataset.d);
+    b.classList.toggle("red", x.getDay() === 0 || /I classis|II classis/.test(day.primary.rank || ""));
+  });
+}
+function stripSelect(d, { instant = false } = {}) {
+  const tr = $("ds-track");
+  if (!strip.built || d < shift(strip.from, 14) || d > shift(strip.to, -14)) { stripBuild(d); strip.built = true; instant = true; }
+  let on = null;
+  tr.querySelectorAll(".ds-d").forEach((b) => {
+    const sel = b.dataset.d === d;
+    b.setAttribute("aria-selected", String(sel)); b.tabIndex = sel ? 0 : -1;
+    if (sel) on = b;
+  });
+  if (!on) return;
+  const lens = $("ds-lens");
+  lens.classList.toggle("instant", instant || reduced.matches);
+  lens.style.setProperty("--lx", `${on.offsetLeft}px`);
+  const left = on.offsetLeft - (tr.clientWidth - on.offsetWidth) / 2;
+  tr.scrollTo({ left, behavior: instant || reduced.matches ? "auto" : "smooth" });
+  stripMonth();
+}
+function stripMonth() {
+  const tr = $("ds-track"), mid = tr.scrollLeft + tr.clientWidth / 2;
+  let best = null, bd = 1e9;
+  tr.querySelectorAll(".ds-d").forEach((b) => { const c = b.offsetLeft + b.offsetWidth / 2, dd = Math.abs(c - mid); if (dd < bd) { bd = dd; best = b; } });
+  if (!best) return;
+  const m = parseISO(best.dataset.d).toLocaleDateString("en-GB", { month: "long", year: "numeric" });
+  const el = $("ds-month");
+  if (el.textContent !== m) {
+    el.textContent = m;
+    if (!reduced.matches) { el.classList.remove("swap"); void el.offsetWidth; el.classList.add("swap"); }
+  }
+}
+function stripInit() {
+  const tr = $("ds-track");
+  tr.addEventListener("click", (e) => { const b = e.target.closest(".ds-d"); if (b) goDate(b.dataset.d); });
+  tr.addEventListener("keydown", (e) => {
+    const k = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -7, ArrowDown: 7 }[e.key];
+    if (!k) return;
+    e.preventDefault(); e.stopPropagation();
+    goDate(shift(state.date, k)).then(() => tr.querySelector('[aria-selected="true"]')?.focus({ preventScroll: true }));
+  });
+  let raf = 0;
+  tr.addEventListener("scroll", () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; stripMonth(); }); }, { passive: true });
+  // a mouse wheel scrolls the strip sideways
+  tr.addEventListener("wheel", (e) => { if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { tr.scrollLeft += e.deltaY; e.preventDefault(); } }, { passive: false });
+  stripSelect(state.date, { instant: true });
+}
+
 /* ——— Text setting ——— */
 const esc = (s) => String(s ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
 const marks = (s) => s
@@ -352,11 +428,16 @@ const prayedSet = (d) => new Set(Object.keys(state.prayed[d] || {}));
 function paintStations() {
   if (!hz) return;
   const day = state.calendar[state.date], today = state.date === todayISO();
+  document.documentElement.dataset.lit = SCHEME[day?.primary?.color] || "cognac";
+  tint();
   hz.setDay({ prayedSet: prayedSet(state.date), dueKey: today ? dueHour() : null, today, scheme: SCHEME[day?.primary?.color] || "cognac" });
   document.documentElement.dataset.lit = SCHEME[day?.primary?.color] || "cognac";
   paintPray();
 }
-function paintPray() { $("pray-label").textContent = `Pray ${hz?.selected() || state.hour}`; }
+function paintPray() {
+  $("pray-label").textContent = `Pray ${hz?.selected() || state.hour}`;
+  $("now-btn").hidden = !hz || hz.isLive();
+}
 function moveLens(instant) { hz?.select(state.hour, { instant }); }
 function paintCentre() {}
 function drawDial() { hz?.refresh(); }
@@ -409,7 +490,7 @@ function paintDay(dir) {
   const coms = (day?.commemorations || []).map((c) => c.title === "De ea" ? "Feria currens" : c.title);
   $("day-coms").innerHTML = coms.map((c) => `<li><span class="com-lab">Com.</span> ${esc(c)}</li>`).join("");
   const roll = $("date-roll");
-  $("date-text").textContent = fmtDate(state.date);
+  $("date-text").textContent = fmtLong(state.date).replace(/^/, `${parseISO(state.date).toLocaleDateString("en-GB", { weekday: "long" })} `);
   if (dir && !reduced.matches) { roll.className = "date-roll"; void roll.offsetWidth; roll.classList.add(dir > 0 ? "in-next" : "in-prev"); }
   $("date-input").value = state.date;
   $("prev-day").disabled = state.date <= state.first;
@@ -473,8 +554,12 @@ async function goDate(s, { animate = true } = {}) {
   state.date = s;
   // the next year's file is fetched quietly when the end of a year draws near
   ensureYear(shift(s, 21));
+  state.follow = s === todayISO();
   if (animate && document.body.dataset.scene === "dash") transition(() => paintDay(dir)); else paintDay();
   paintStations();
+  if (state.follow) hz?.setLive(true); else hz?.select(state.hour);
+  paintPray();
+  stripSelect(s);
   if (state.view === "office" && document.body.dataset.scene === "hour") renderOffice({ animate });
   else $("office").innerHTML = "";
   updateHash();
@@ -569,7 +654,7 @@ function setGround(pref, from) {
   const root = document.documentElement;
   root.dataset.pref = pref;
   if (root.dataset.ground === next) return;
-  const swap = () => { root.dataset.ground = next; tint(); };
+  const swap = () => { root.dataset.ground = next; tint(); paintMode(); hz?.refresh(); };
   if (!document.startViewTransition) return swap();
   if (from) {
     const r = from.getBoundingClientRect();
@@ -579,9 +664,17 @@ function setGround(pref, from) {
   root.classList.add("vt-ground");
   document.startViewTransition(swap).finished.finally(() => root.classList.remove("vt-ground"));
 }
+const _cv = document.createElement("canvas").getContext("2d");
 function tint() {
-  const bg = getComputedStyle(document.documentElement).getPropertyValue("--ground").trim();
-  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", bg));
+  // the ground is a color-mix(); the browser chrome needs a plain colour
+  const raw = getComputedStyle(document.body || document.documentElement).backgroundColor || getComputedStyle(document.documentElement).getPropertyValue("--ground");
+  _cv.fillStyle = "#000"; _cv.fillStyle = raw.trim();
+  document.querySelectorAll('meta[name="theme-color"]').forEach((m) => m.setAttribute("content", _cv.fillStyle));
+}
+function paintMode() {
+  const night = document.documentElement.dataset.ground !== "dies";
+  $("mode-btn").setAttribute("aria-label", night ? "Switch to day" : "Switch to night");
+  $("mode-btn").title = night ? "Day" : "Night";
 }
 function setSize(px) {
   px = Math.max(16, Math.min(25, Math.round(px)));
@@ -768,7 +861,7 @@ function offerResume() {
 /* ——— Start ——— */
 async function init() {
   const t0 = performance.now();
-  hz = createHorarium({ root: $("hz"), hours: HOURS, reduced, onOpen: (k) => enterHour(k), onHover: () => paintPray() });
+  hz = createHorarium({ root: $("hz"), hours: HOURS, reduced, onOpen: (k) => enterHour(k), onHover: () => paintPray(), onLive: () => paintPray() });
   $("pray-btn").addEventListener("click", () => enterHour(hz.selected()));
   $("back-dash").addEventListener("click", leaveHour);
   if (document.fullscreenEnabled) {
@@ -825,7 +918,9 @@ async function init() {
   di.addEventListener("click", () => { try { di.showPicker?.(); } catch { /* not allowed here */ } });
   $("prev-day").addEventListener("click", () => goDate(shift(state.date, -1)));
   $("next-day").addEventListener("click", () => goDate(shift(state.date, 1)));
-  $("today-btn").addEventListener("click", async () => { await goDate(today); hz.select(dueHour()); paintPray(); });
+  $("today-btn").addEventListener("click", () => goDate(todayISO()));
+  $("now-btn").addEventListener("click", async () => { if (state.date !== todayISO()) await goDate(todayISO()); hz.setLive(true); paintPray(); });
+  $("mode-btn").addEventListener("click", (e) => setGround(document.documentElement.dataset.ground === "dies" ? "nox" : "dies", e.currentTarget));
 
   if (manifest) {
     const n = (x) => Number(x).toLocaleString("en-GB");
@@ -834,6 +929,7 @@ async function init() {
   }
 
   tint();
+  paintMode();
   paintDay();
   const startScene = hh || hd === "front" ? "hour" : "dash";
   if (state.view === "front") { segSet($("view-seg"), "front"); await renderFront(false); }
@@ -847,7 +943,9 @@ async function init() {
   if (startScene === "dash") {
     document.body.classList.add("revealing");
     setTimeout(() => document.body.classList.remove("revealing"), 2600);
-    hz.start(); paintStations(); hz.reveal(state.hour); paintPray();
+    hz.start(); paintStations();
+    if (state.date === todayISO() && !hh) { state.follow = true; hz.setLive(true); }
+    hz.reveal(state.hour); paintPray();
   }
   $("loader").classList.add("out");
   setTimeout(() => $("loader").remove(), 1400);
@@ -877,8 +975,15 @@ async function init() {
       lastY = scrollY;
     });
   }, { passive: true });
-  // keep the clock honest: the due Hour and the mark of now, every minute
-  setInterval(() => { if (state.date === todayISO() && document.body.dataset.scene === "dash") paintStations(); }, 60000);
+  // keep time: the due Hour, the mark of now and the offered Office follow the clock;
+  // past midnight a reader who was on today moves to the new day
+  const sync = () => {
+    if (state.follow && state.date !== todayISO() && todayISO() <= state.last) { goDate(todayISO(), { animate: false }); return; }
+    if (state.date === todayISO() && document.body.dataset.scene === "dash") { paintStations(); paintPray(); }
+  };
+  setInterval(sync, 20000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") sync(); });
+  stripInit();
 
   addEventListener("keydown", (e) => {
     if (e.metaKey || e.ctrlKey || e.altKey || ["INPUT", "SELECT", "TEXTAREA"].includes(e.target?.tagName)) return;

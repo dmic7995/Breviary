@@ -289,6 +289,88 @@ kbd { font: 500 12px/1 var(--ui); padding: 3px 6px; border: 1px solid var(--rule
 }
 :root[data-ground="nox"], :root[data-ground="lamp"] { --sk-text: var(--sk-acc); }
 
+/* ——— The grounds take the day's liturgical colour ———
+   Day: the scheme's light ground into limestone. Night: the scheme's ground into slate.
+   Lamp keeps its warmth with a lighter touch. The book's red and black are untouched. */
+:root[data-ground="dies"] {
+  --ground: color-mix(in srgb, var(--sk-day0) 62%, #efe9dd);
+  --ground-2: color-mix(in srgb, var(--sk-day0) 45%, #e4ddce);
+  --bar-bg: color-mix(in srgb, var(--ground) 80%, transparent);
+  --face-1: color-mix(in srgb, var(--sk-day0) 40%, #fbf8f1);
+}
+:root[data-ground="nox"] {
+  --ground: color-mix(in srgb, var(--sk-night0) 62%, #121418);
+  --ground-2: color-mix(in srgb, var(--sk-night0) 50%, #0b0d10);
+  --bar-bg: color-mix(in srgb, var(--ground) 78%, transparent);
+  --rule: color-mix(in srgb, var(--sk-sig) 22%, #2b2e35);
+}
+:root[data-ground="lamp"] {
+  --ground: color-mix(in srgb, var(--sk-night0) 22%, #1b1611);
+  --bar-bg: color-mix(in srgb, var(--ground) 80%, transparent);
+}
+html, body { transition: background-color .9s var(--ease-out); }
+
+/* the day/night switch in the bar */
+.mode-btn svg { position: absolute; transition: opacity .3s var(--ease-out), transform .45s var(--ease-out); }
+.mode-btn { position: relative; }
+.mode-btn .i-sun { opacity: 0; transform: rotate(-60deg) scale(.6); }
+:root:not([data-ground="dies"]) .mode-btn .i-sun { opacity: 1; transform: none; }
+:root:not([data-ground="dies"]) .mode-btn .i-moon { opacity: 0; transform: rotate(40deg) scale(.6); }
+
+/* ——— The date strip ——— */
+.dstrip { width: min(100%, 760px); min-width: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 2px; }
+.ds-row { min-width: 0; }
+.ds-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 6px; min-height: 44px; }
+.ds-month { font: 500 18px/1.2 var(--display); letter-spacing: -.005em; }
+.ds-month.swap { animation: hz-settle .3s var(--ease-out) both; }
+.ds-tools { display: flex; align-items: center; gap: 6px; }
+.ds-cal { position: relative; overflow: hidden; cursor: pointer; }
+.ds-cal input { position: absolute; inset: 0; opacity: 0; cursor: pointer; border: 0; padding: 0; margin: 0; font-size: 16px; }
+.ds-cal:focus-within { outline: 2px solid var(--rubric); outline-offset: 2px; }
+.ds-row { display: grid; grid-template-columns: minmax(0, 1fr); align-items: center; gap: 2px; }
+@media (min-width: 700px) { .ds-row { grid-template-columns: auto minmax(0, 1fr) auto; } }
+.ds-step { display: none; }
+.ds-track {
+  position: relative; width: 100%; min-width: 0; display: flex; gap: 4px; overflow-x: auto; overflow-y: hidden;
+  padding: 4px calc(50% - 23px); scroll-snap-type: x proximity; scrollbar-width: none; overscroll-behavior-x: contain;
+  touch-action: pan-x; outline: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+}
+.ds-track::-webkit-scrollbar { display: none; }
+.ds-d {
+  position: relative; z-index: 1; flex: none; width: 46px; height: 64px; padding: 7px 0 6px; border: 0; border-radius: 16px; background: none;
+  display: grid; grid-template-rows: auto 1fr auto; justify-items: center; align-items: center; cursor: pointer;
+  scroll-snap-align: center; touch-action: pan-x; transition: transform .16s var(--ease-out);
+}
+.ds-d:active { transform: scale(.94); transition-duration: .08s; }
+.ds-w { font: 600 10.5px/1 var(--ui); letter-spacing: .06em; color: var(--mute); }
+.ds-n { font: 500 20px/1 var(--display); color: var(--ink); font-variant-numeric: lining-nums; }
+.ds-d.red .ds-w, .ds-d.red .ds-n { color: var(--rubric); }
+.ds-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--c, var(--rule)); box-shadow: 0 0 0 1px color-mix(in srgb, var(--ink) 18%, transparent); }
+.ds-d.today::before { content: ""; position: absolute; top: 2px; left: 50%; width: 14px; height: 2px; margin-left: -7px; border-radius: 1px; background: var(--sk-sig); }
+:root:not([data-ground="dies"]) .ds-d.today::before { background: var(--sk-acc); }
+.ds-d[aria-selected="true"] .ds-n { font-weight: 600; }
+.ds-d:focus-visible { outline-offset: -2px; border-radius: 16px; }
+.ds-lens {
+  position: absolute; z-index: 0; top: 4px; left: 0; width: 46px; height: 64px; border-radius: 16px; pointer-events: none;
+  transform: translateX(var(--lx, 0px));
+  background: linear-gradient(180deg, var(--g1), var(--g2));
+  border: 1px solid color-mix(in srgb, var(--sk-sig) 50%, transparent);
+  box-shadow: inset 0 1px 0 var(--gh), 0 8px 20px -10px color-mix(in srgb, var(--sk-sig) 60%, transparent);
+  transition: transform .42s var(--ease-out);
+}
+.ds-lens.instant { transition: none; }
+@media (hover: hover) and (pointer: fine) { .ds-d:hover .ds-n { color: var(--rubric); } }
+@media (min-width: 700px) { .ds-step { display: inline-grid; } }
+
+.day-date { margin: 0; font: 500 14.5px/1.3 var(--ui); color: var(--ink-2); }
+.day-acts { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; margin-top: 8px; }
+.day-acts .pray { margin-top: 0; }
+.now-chip { min-height: 50px; }
+.now-chip svg { width: 18px; height: 18px; }
+.hz.is-live .hz-lens { border-style: solid; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 0 26px color-mix(in srgb, var(--sk-acc) 50%, transparent); }
+
 /* ——— Loading: the seal breathes ——— */
 .loader {
   position: fixed; inset: 0; z-index: 60; display: grid; place-items: center;
@@ -312,6 +394,7 @@ body[data-scene="dash"] {
     var(--ground);
 }
 body.revealing .hz { animation: hz-in 1.6s var(--ease-out) both .1s; }
+body.revealing .dstrip { animation: day-in 1.1s var(--ease-out) both .45s; }
 body.revealing .day > * { animation: day-in 1.1s var(--ease-out) both; }
 body.revealing .day > :nth-child(1) { animation-delay: .7s; }
 body.revealing .day > :nth-child(2) { animation-delay: .82s; }
@@ -331,7 +414,8 @@ body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
 /* ——— The dashboard ——— */
 .dash {
   min-height: calc(100svh - var(--bar-h) - var(--safe-t));
-  display: grid; align-content: center; justify-items: center; gap: clamp(12px, 2.6vh, 26px);
+  display: grid; align-content: center; justify-items: center; gap: clamp(10px, 2.2vh, 24px);
+  grid-template-columns: minmax(0, 1fr);
   padding: 0 max(16px, env(safe-area-inset-left)) calc(20px + var(--safe-b));
   margin-top: calc(-1 * clamp(0px, 2vh, 16px));
 }
@@ -344,7 +428,7 @@ body.revealing .day > :nth-child(4) { animation-delay: 1.06s; }
 
 /* ——— The clock of the Hours ——— */
 .hz {
-  --hz-size: min(calc(100vw - 32px), calc(100svh - 330px), 640px);
+  --hz-size: min(calc(100vw - 32px), calc(100svh - 440px), 620px);
   position: relative; width: max(var(--hz-size), 280px); aspect-ratio: 1; touch-action: none;
   -webkit-user-select: none; user-select: none; -webkit-touch-callout: none;
   --hz-ink: #f6f1e6; --hz-ink2: rgba(246, 241, 230, .74);
@@ -683,7 +767,7 @@ body.focus .focus-exit { display: inline-grid; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .loader-seal { animation: none; opacity: .8; }
-  body.revealing .hz, body.revealing .day > * { animation: day-fade .6s ease-out both !important; }
+  body.revealing .hz, body.revealing .day > *, body.revealing .dstrip { animation: day-fade .6s ease-out both !important; }
   .vt-fwd::view-transition-old(root), .vt-back::view-transition-old(root) { animation: vt-fade-out .2s ease-out both; }
   .vt-fwd::view-transition-new(root), .vt-back::view-transition-new(root) { animation: vt-fade-in .3s ease-out both; }
   .ib, .pill, .act, .hz-disc, .seg-lens, .bt, .bar, .sheet, .hz-disc::before { transition-property: opacity, color, background-color, border-color !important; }
