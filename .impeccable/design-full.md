@@ -158,7 +158,14 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Repeats written once:** a versicle and response said several times in a row (the threefold *Deus in adjutorium* after the Martyrology, the doubled opening of the short responsory) appear once, with a red bracket and the count in Latin and figures (*ter*, 3×).
 - **The Martyrology folds:** it is a disclosure within the Hour, open by default. The choice is remembered (`brv-mart`), and following the index to it opens it.
 
-### The point cloud (`horarium.js`)
+### The point cloud (`cloud.js`, on the GPU)
+
+- **24,000 points** (from 340), drawn as WebGL2 point sprites on a canvas over the sky (shader-dev: stateless particles, sharp Gaussian dots). Each point carries its start offset, velocity and start time. The vertex shader evaluates the critically damped spring in closed form (ω 8.5), so nothing is stepped on the CPU per frame. The CPU re-aims the points only when the Hour or the day's emblem changes.
+- **Night:** a few bright stars, many faint ones, a Milky Way band across the pole and the constellations, all wheeling with the selector. Blended additively. The constellation lines stay on the 2D sky, drawn between their nodes' evaluated positions.
+- **Day:** emblems are sampled at 480 px. About 30% of the points lie on the outlines and the rest on a jittered grid inside, shuffled, so any count is an even subset.
+- **Without WebGL2** (or after a lost context), one point in eight is drawn on the 2D sky from the same model.
+
+### The point cloud, as first built (`horarium.js`)
 
 - **Each Hour's figure:** about 340 points form a figure for each Hour. For night Hours they are that Hour's stars and constellations. For day Hours they are gilt motes streaming in seven rays from the sun's quarter of the dial. Dusk mixes the two.
 - **The switch:** when the chosen Hour changes (hover, drag, tap or keyboard), every point flies to the new figure on a critically damped spring of about 0.7 s, with no overshoot. They set off in a wave outward from the chosen station. In flight each point dims to half with a short streak behind it, and it brightens as it lands. Constellation lines follow their nodes. Colours turn from starlight to gold.

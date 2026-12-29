@@ -265,58 +265,57 @@ export function emblemFor(day) {
 }
 
 // —— points ——
+// Sampled once per emblem at high resolution into FULL evenly spread points (a jittered grid inside,
+// three in ten along the outlines), then shuffled; asking for n points takes the first n, which are
+// spread as evenly as the whole.
+export const FULL = 24000;
 let seed = 7;
 const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 const cache = new Map();
-// returns n points [{x, y, col: [r,g,b], edge}] in the dial's unit circle, the figure within radius ~0.7
-export function emblemPoints(names, n) {
-  const key = `${names.join("+")}|${n}`;
+function sampleFull(names) {
+  const key = names.join("+");
   if (cache.has(key)) return cache.get(key);
-  const S = 200, cv = document.createElement("canvas");
+  const S = 480, k = S / 200, cv = document.createElement("canvas");
   cv.width = cv.height = S;
   const c = cv.getContext("2d", { willReadFrequently: true });
+  c.scale(k, k);
   if (names.length === 1) DRAW[names[0]](c);
-  else names.forEach((nm, i) => {               // two attributes side by side
-    c.save(); c.translate(i ? 88 : -4, 42); c.scale(0.58, 0.58); DRAW[nm](c); c.restore();
-  });
+  else names.forEach((nm, i) => { c.save(); c.translate(i ? 88 : -4, 42); c.scale(0.58, 0.58); DRAW[nm](c); c.restore(); });
   const { data } = c.getImageData(0, 0, S, S);
   const A = (x, y) => (x < 0 || y < 0 || x >= S || y >= S ? 0 : data[(y * S + x) * 4 + 3]);
-  const inner = [], edge = [];
+  const inside = (x, y) => A(x, y) >= 110;
+  const edge = [];
+  let area = 0;
+  const o = 3;
   for (let y = 0; y < S; y++) for (let x = 0; x < S; x++) {
-    if (A(x, y) < 110) continue;
-    const e = A(x - 2, y) < 60 || A(x + 2, y) < 60 || A(x, y - 2) < 60 || A(x, y + 2) < 60;
-    (e ? edge : inner).push([x, y]);
+    if (!inside(x, y)) continue;
+    area++;
+    if (A(x - o, y) < 60 || A(x + o, y) < 60 || A(x, y - o) < 60 || A(x, y + o) < 60) edge.push([x, y, 1]);
   }
-  seed = 7 + names.join("").length * 131;
-  const pick = (pool, m, minD) => {
-    for (let i = pool.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [pool[i], pool[j]] = [pool[j], pool[i]]; }
-    const grid = new Map(), cell = Math.max(1, minD), out = [];
-    const ok = ([x, y]) => {
-      const gx = Math.floor(x / cell), gy = Math.floor(y / cell);
-      for (let dx = -1; dx <= 1; dx++) for (let dy = -1; dy <= 1; dy++) {
-        for (const [px, py] of grid.get(`${gx + dx},${gy + dy}`) || []) if ((px - x) ** 2 + (py - y) ** 2 < minD * minD) return false;
-      }
-      return true;
-    };
-    for (const p of pool) {
-      if (out.length >= m) break;
-      if (!ok(p)) continue;
-      out.push(p);
-      const k = `${Math.floor(p[0] / cell)},${Math.floor(p[1] / cell)}`;
-      (grid.get(k) || grid.set(k, []).get(k)).push(p);
-    }
-    for (let i = 0; out.length < m && pool.length; i++) out.push(pool[i % pool.length]);   // top up if spacing ran out
-    return out;
-  };
-  const ne = Math.round(n * 0.42), ni = n - ne;
-  const dE = Math.max(2, Math.sqrt(edge.length * 1.1 / Math.max(1, ne)) * 1.6);
-  const dI = Math.max(2.5, Math.sqrt(inner.length / Math.max(1, ni)) * 0.95);
-  const pts = [...pick(edge, ne, dE).map((p) => [...p, 1]), ...pick(inner, ni, dI).map((p) => [...p, 0])];
-  const scale = 0.7 / 100;
-  const out = pts.map(([x, y, e]) => {
-    const i = (y * S + x) * 4;
-    return { x: (x - 100) * scale, y: (y - 100) * scale, col: [data[i], data[i + 1], data[i + 2]], edge: e };
+  seed = 7 + key.length * 131;
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  const ne = Math.min(edge.length, Math.round(FULL * 0.3)), ni = FULL - ne;
+  // a jittered grid fills the shape evenly
+  const d = Math.sqrt(area / ni);
+  let inner = [];
+  for (let gy = 0; gy < S; gy += d) for (let gx = 0; gx < S; gx += d) {
+    const x = Math.floor(gx + rnd() * d), y = Math.floor(gy + rnd() * d);
+    if (inside(x, y)) inner.push([x, y, 0]);
+  }
+  shuffle(inner);
+  while (inner.length < ni) inner.push(inner[inner.length % Math.max(1, inner.length)] || [S / 2, S / 2, 0]);
+  inner = inner.slice(0, ni);
+  const pts = shuffle([...shuffle(edge).slice(0, ne), ...inner]);
+  const scale = 0.7 / 100 / k;
+  const out = new Float32Array(FULL * 6);           // x, y, r, g, b, edge
+  pts.forEach(([x, y, e], i) => {
+    const p = (y * S + x) * 4;
+    out.set([(x - S / 2) * scale, (y - S / 2) * scale, data[p] / 255, data[p + 1] / 255, data[p + 2] / 255, e], i * 6);
   });
   cache.set(key, out);
   return out;
+}
+// the first n of the emblem's points: Float32Array of [x, y, r, g, b, edge] (x, y in the dial's unit circle)
+export function emblemPoints(names, n) {
+  return sampleFull(names).subarray(0, Math.min(n, FULL) * 6);
 }
