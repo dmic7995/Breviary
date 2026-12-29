@@ -9,6 +9,7 @@
 <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)" id="tc-dark">
 <link rel="modulepreload" href="horarium.js">
 <link rel="modulepreload" href="emblems.js">
+<link rel="modulepreload" href="cloud.js">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -82,6 +83,7 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=-4&&z<=8&&z)d.style.setProperty("--rea
 
     <div class="hz" id="hz" role="group" aria-label="The Hours of the day">
       <canvas class="hz-sky" aria-hidden="true"></canvas>
+      <canvas class="hz-cloud" aria-hidden="true"></canvas>
       <svg class="hz-ring" aria-hidden="true" focusable="false"></svg>
       <svg class="hz-hand" aria-hidden="true" focusable="false"></svg>
       <span class="hz-lens" aria-hidden="true"></span>
