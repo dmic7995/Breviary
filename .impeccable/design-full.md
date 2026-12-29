@@ -108,6 +108,14 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
   - Prime's chapter, ferial or festal.
 - **Texts.** Doxologies, versicles and the *Quicumque* are in `docs/data/office_texts.json`, from Divinum Officium (MIT).
 
+### Coverage and correlation
+
+- **Files.** `docs/data/calendar/<YYYY>.json` holds one liturgical year (Advent I of YYYY to the eve of the next), and `index.json` lists them with the span covered. The reader fetches only the year it needs, and the next year three weeks before the end of the current one. Links beyond the span are clamped to its last day.
+- **Rolling window.** `tools/build_ordo_calendar.py` defaults to the year before the current one through four years ahead, and never drops years it built earlier.
+- **Independent check.** `tools/liturgical_algorithm.py` computes the temporal cycle from first principles, with no ordotools inside. It follows the Gregorian epact computus of the 1942 *Pars Hiemalis*, "De anno et ejus partibus" (pp. 15–17), and its *Tabula Paschalis nova reformata* (pp. 20–21). It adds the 1913–1944 movable feasts in force until 1955.
+- **Correlation.** `tools/correlate_calendar.py` compares that computation with ordotools day by day over 25 years. It requires 100% on Easter and the Tabula anchors and on the movable feasts, and reports Sundays and season colours. The report is in `data/recertification/calendar_correlation.md`.
+- **Workflow.** `.github/workflows/calendar-coverage.yml` runs monthly: it correlates, builds, checks and opens a pull request, from a pinned ordotools commit.
+
 ## 9. Known data issues
 
 Fixed: the old `calendar.json` mislabelled feasts because the builder picked raw entries without ordotools' occurrence rules. Still open: proper psalms and antiphons of feasts, the Preces texts, and Matins texts are not yet in this edition, and the Office says so where they fall.

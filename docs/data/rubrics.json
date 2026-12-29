@@ -1,15 +1,33 @@
 {
+ "CONC[Dies Octava communis, Die Octava duplici majori]": {
+  "ref": "CONC[Dies Octava communis, Die Octava duplici majori]"
+ },
  "CONC[Dies Octava communis, Die infra Oct. communem]": {
   "ref": "CONC[Dies Octava communis, Die infra Oct. communem]"
+ },
+ "CONC[Dies Octava communis, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Dies Octava communis, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Dies Octava communis, Duplici I classis]": {
+  "ref": "CONC[Dies Octava communis, Duplici I classis]"
  },
  "CONC[Dies Octava communis, Duplici II classis]": {
   "ref": "CONC[Dies Octava communis, Duplici II classis]"
  },
+ "CONC[Dies Octava communis, Duplici majori]": {
+  "ref": "CONC[Dies Octava communis, Duplici majori]"
+ },
  "CONC[Dies Octava communis, Duplici minori]": {
   "ref": "CONC[Dies Octava communis, Duplici minori]"
  },
+ "CONC[Dies Octava communis, S. Maria in Sabbato]": {
+  "ref": "CONC[Dies Octava communis, S. Maria in Sabbato]"
+ },
  "CONC[Dies Octava communis, Semiduplici]": {
   "ref": "CONC[Dies Octava communis, Semiduplici]"
+ },
+ "CONC[Dies Octava privilegiata, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Dies Octava privilegiata, Dominica vel Vigilia Epiphaniae]"
  },
  "CONC[Dies Octava privilegiata, Duplici I classis]": {
   "ref": "CONC[Dies Octava privilegiata, Duplici I classis]"
@@ -47,8 +65,14 @@
  "CONC[Dies infra Octavam privilegiatam, Duplici I classis]": {
   "ref": "CONC[Dies infra Octavam privilegiatam, Duplici I classis]"
  },
+ "CONC[Dies infra Octavam privilegiatam, Duplici II classis]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Duplici II classis]"
+ },
  "CONC[Dies infra Octavam privilegiatam, Duplici majori]": {
   "ref": "CONC[Dies infra Octavam privilegiatam, Duplici majori]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Duplici minori]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Duplici minori]"
  },
  "CONC[Dies infra Octavam privilegiatam, Semiduplici]": {
   "ref": "CONC[Dies infra Octavam privilegiatam, Semiduplici]"
@@ -80,11 +104,20 @@
  "CONC[Dominica, Semiduplici]": {
   "ref": "CONC[Dominica, Semiduplici]"
  },
+ "CONC[Duplex I classis, Die Octava duplici majori]": {
+  "ref": "CONC[Duplex I classis, Die Octava duplici majori]"
+ },
+ "CONC[Duplex I classis, Die Octava vel Festo simplici]": {
+  "ref": "CONC[Duplex I classis, Die Octava vel Festo simplici]"
+ },
  "CONC[Duplex I classis, Die infra Oct. communem]": {
   "ref": "CONC[Duplex I classis, Die infra Oct. communem]"
  },
  "CONC[Duplex I classis, Die infra Oct. privilegiatam]": {
   "ref": "CONC[Duplex I classis, Die infra Oct. privilegiatam]"
+ },
+ "CONC[Duplex I classis, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Duplex I classis, Dominica vel Vigilia Epiphaniae]"
  },
  "CONC[Duplex I classis, Duplici I classis]": {
   "ref": "CONC[Duplex I classis, Duplici I classis]"
@@ -98,11 +131,20 @@
  "CONC[Duplex I classis, Duplici minori]": {
   "ref": "CONC[Duplex I classis, Duplici minori]"
  },
+ "CONC[Duplex I classis, Semiduplici]": {
+  "ref": "CONC[Duplex I classis, Semiduplici]"
+ },
+ "CONC[Duplex II classis, Die Octava duplici majori]": {
+  "ref": "CONC[Duplex II classis, Die Octava duplici majori]"
+ },
  "CONC[Duplex II classis, Die Octava vel Festo simplici]": {
   "ref": "CONC[Duplex II classis, Die Octava vel Festo simplici]"
  },
  "CONC[Duplex II classis, Dominica vel Vigilia Epiphaniae]": {
   "ref": "CONC[Duplex II classis, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Duplex II classis, Duplici I classis]": {
+  "ref": "CONC[Duplex II classis, Duplici I classis]"
  },
  "CONC[Duplex II classis, Duplici II classis]": {
   "ref": "CONC[Duplex II classis, Duplici II classis]"
@@ -110,8 +152,14 @@
  "CONC[Duplex II classis, Duplici minori]": {
   "ref": "CONC[Duplex II classis, Duplici minori]"
  },
+ "CONC[Duplex II classis, S. Maria in Sabbato]": {
+  "ref": "CONC[Duplex II classis, S. Maria in Sabbato]"
+ },
  "CONC[Duplex II classis, Semiduplici]": {
   "ref": "CONC[Duplex II classis, Semiduplici]"
+ },
+ "CONC[Duplex majus, Die Octava duplici majori]": {
+  "ref": "CONC[Duplex majus, Die Octava duplici majori]"
  },
  "CONC[Duplex majus, Die Octava vel Festo simplici]": {
   "ref": "CONC[Duplex majus, Die Octava vel Festo simplici]"
@@ -182,17 +230,26 @@
  "CONC[Semiduplex, Die infra Oct. communem]": {
   "ref": "CONC[Semiduplex, Die infra Oct. communem]"
  },
+ "CONC[Semiduplex, Die infra Oct. privilegiatam]": {
+  "ref": "CONC[Semiduplex, Die infra Oct. privilegiatam]"
+ },
  "CONC[Semiduplex, Dominica vel Vigilia Epiphaniae]": {
   "ref": "CONC[Semiduplex, Dominica vel Vigilia Epiphaniae]"
  },
  "CONC[Semiduplex, Duplici I classis]": {
   "ref": "CONC[Semiduplex, Duplici I classis]"
  },
+ "CONC[Semiduplex, Duplici II classis]": {
+  "ref": "CONC[Semiduplex, Duplici II classis]"
+ },
  "CONC[Semiduplex, Duplici majori]": {
   "ref": "CONC[Semiduplex, Duplici majori]"
  },
  "CONC[Semiduplex, Duplici minori]": {
   "ref": "CONC[Semiduplex, Duplici minori]"
+ },
+ "CONC[Semiduplex, S. Maria in Sabbato]": {
+  "ref": "CONC[Semiduplex, S. Maria in Sabbato]"
  },
  "CONC[Semiduplex, Semiduplici]": {
   "ref": "CONC[Semiduplex, Semiduplici]"

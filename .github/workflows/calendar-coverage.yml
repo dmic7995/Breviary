@@ -1,0 +1,88 @@
+# Keeps the reader's calendar four liturgical years ahead.
+# Monthly: rebuild the rolling window from ordotools, correlate it with the independent
+# computus (the 1942 Breviary's Tabula Paschalis), run the checks, and open a pull request
+# when anything changed. Runs the same checks on pull requests that touch the calendar.
+name: Calendar coverage
+
+on:
+  schedule:
+    - cron: "17 4 1 * *"   # 04:17 UTC on the 1st of each month
+  workflow_dispatch:
+    inputs:
+      horizon:
+        description: "Liturgical years ahead to build"
+        default: "4"
+  pull_request:
+    paths:
+      - "tools/build_ordo_calendar.py"
+      - "tools/liturgical_algorithm.py"
+      - "tools/correlate_calendar.py"
+      - "tools/check_ordo_calendar.py"
+      - "docs/data/calendar/**"
+
+permissions:
+  contents: write
+  pull-requests: write
+
+env:
+  ORDOTOOLS_REF: 2559559ca8581002cc4029a6a30510c9da24391c   # ordotools v0.0.48; bump deliberately
+
+jobs:
+  calendar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install ordotools (pinned)
+        run: |
+          git clone --filter=blob:none https://github.com/ordotools/ordotools.git "$RUNNER_TEMP/ordotools"
+          git -C "$RUNNER_TEMP/ordotools" checkout "$ORDOTOOLS_REF"
+          pip install -e "$RUNNER_TEMP/ordotools"
+          echo "ORDOTOOLS_ROOT=$RUNNER_TEMP/ordotools" >> "$GITHUB_ENV"
+
+      - name: Window
+        id: window
+        run: |
+          python3 - >> "$GITHUB_OUTPUT" <<'PY'
+          import datetime as dt
+          t = dt.date.today()
+          def adv(y):
+              x = dt.date(y, 12, 25)
+              return x - dt.timedelta(days=((x.weekday() + 1) % 7 or 7) + 21)
+          cur = t.year if t >= adv(t.year) else t.year - 1
+          print(f"from={cur - 1}")
+          print(f"to={cur + int('${{ github.event.inputs.horizon || 4 }}')}")
+          print(f"corr_to={cur + 25}")
+          PY
+
+      - name: Correlate the computus with ordotools (25 years)
+        run: python3 tools/correlate_calendar.py --from ${{ steps.window.outputs.from }} --to ${{ steps.window.outputs.corr_to }}
+
+      - name: Build the calendar years
+        run: python3 tools/build_ordo_calendar.py --from ${{ steps.window.outputs.from }} --to ${{ steps.window.outputs.to }}
+
+      - name: Check known days and coverage
+        run: python3 tools/check_ordo_calendar.py
+
+      - name: Open a pull request with the refreshed calendar
+        if: github.event_name != 'pull_request'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- docs/data data/recertification; then
+            echo "Calendar unchanged."; exit 0
+          fi
+          branch="bot/calendar-coverage-$(date +%Y-%m)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add docs/data data/recertification
+          git commit -m "data(calendar): rolling coverage ${{ steps.window.outputs.from }}-${{ steps.window.outputs.to }} from ordotools"
+          git push -f origin "$branch"
+          gh pr view "$branch" >/dev/null 2>&1 || gh pr create --base main --head "$branch" \
+            --title "data(calendar): rolling coverage $(date +%B\ %Y)" \
+            --body "Monthly rebuild from ordotools ($ORDOTOOLS_REF), correlated with the 1942 Tabula Paschalis. See data/recertification/calendar_correlation.md."

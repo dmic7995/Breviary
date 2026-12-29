@@ -6,7 +6,18 @@ import json
 import sys
 from pathlib import Path
 
-cal = json.loads((Path(__file__).resolve().parent.parent / "docs/data/calendar.json").read_text(encoding="utf-8"))
+DIR = Path(__file__).resolve().parent.parent / "docs/data/calendar"
+cal = {}
+for e in json.loads((DIR / "index.json").read_text(encoding="utf-8"))["years"]:
+    cal.update(json.loads((DIR / e["file"]).read_text(encoding="utf-8")))
+# coverage: every day from first to last is present
+import datetime as _dt
+_idx = json.loads((DIR / "index.json").read_text(encoding="utf-8"))
+_d, _end, _gaps = _dt.date.fromisoformat(_idx["first"]), _dt.date.fromisoformat(_idx["last"]), []
+while _d <= _end:
+    if _d.isoformat() not in cal:
+        _gaps.append(_d.isoformat())
+    _d += _dt.timedelta(days=1)
 
 CHECKS = [
     ("2026-12-20", "title", "Dominica IV Adventus"),
@@ -21,6 +32,9 @@ CHECKS = [
     ("2027-01-06", "title", "Epiphania D. N. J. C."),
     ("2027-02-02", "title", "In Purificatione B. M. V."),
     ("2027-03-28", "title", "Dominica Resurrectionis"),
+    ("2027-11-28", "title", "Dominica I Adventus"),          # past the first build's end
+    ("2030-01-12", "title", "S. Familiæ Jesu, Mariæ, Joseph"),  # Epiphany on a Sunday: Holy Family on Saturday
+    ("2031-04-13", "title", "Dominica Resurrectionis"),
 ]
 OFFICE = [
     ("2026-12-25", ("psalter", "Prime"), "Dominica"),     # DA.1.2: festive scheme
@@ -32,7 +46,9 @@ OFFICE = [
     ("2026-12-01", ("prime", "preces"), "feriales"),      # Advent feria, RG.34.3
 ]
 
-fails = 0
+fails = len(_gaps)
+if _gaps:
+    print(f"FAIL coverage: {len(_gaps)} days missing, e.g. {_gaps[:5]}")
 for d, field, want in CHECKS:
     got = cal[d]["primary"].get(field)
     if got != want:
