@@ -1,0 +1,100 @@
+{
+  "work": "Breviarium Romanum (1942 — Pre-1955)",
+  "total_volumes": 4,
+  "total_pages": 5375,
+  "total_words": 1551238,
+  "clean": 5375,
+  "minor": 0,
+  "restructure": 0,
+  "total_flags": 0,
+  "language_continuity_pct": 100.0,
+  "flag_breakdown": {},
+  "by_volume": {
+    "pars-aestiva": {
+      "pages": 1366,
+      "clean": 1366,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "pars-autumnalis": {
+      "pages": 1208,
+      "clean": 1208,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "pars-hiemalis": {
+      "pages": 1347,
+      "clean": 1347,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "pars-verna": {
+      "pages": 1454,
+      "clean": 1454,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    }
+  },
+  "by_hour": {
+    "Matins": {
+      "pages": 2666,
+      "clean": 2666,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "Lauds": {
+      "pages": 1156,
+      "clean": 1156,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "Compline": {
+      "pages": 152,
+      "clean": 152,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "Prime": {
+      "pages": 551,
+      "clean": 551,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "Terce": {
+      "pages": 114,
+      "clean": 114,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "Vespers": {
+      "pages": 424,
+      "clean": 424,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "Sext": {
+      "pages": 130,
+      "clean": 130,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    },
+    "None": {
+      "pages": 182,
+      "clean": 182,
+      "minor": 0,
+      "restructure": 0,
+      "flags": 0
+    }
+  }
+}

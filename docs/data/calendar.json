@@ -1,0 +1,1107 @@
+{
+  "2026-12-20": {
+    "date": "2026-12-20",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&27100",
+      "kind": "Sanctoral",
+      "title": "In Vigilia S Thomæ Ap",
+      "rank": [
+        22,
+        "v"
+      ],
+      "color": "purple",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2026-12-21": {
+    "date": "2026-12-21",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&27200",
+      "kind": "Sanctoral",
+      "title": "S Thomæ Ap",
+      "rank": [
+        10,
+        "d II cl"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2026-12-22": {
+    "date": "2026-12-22",
+    "weekday": "Tuesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_tue",
+      "kind": "Feria",
+      "title": "Feria (Tuesday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-23": {
+    "date": "2026-12-23",
+    "weekday": "Wednesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_wed",
+      "kind": "Feria",
+      "title": "Feria (Wednesday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-24": {
+    "date": "2026-12-24",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_thu",
+      "kind": "Feria",
+      "title": "Feria (Thursday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-25": {
+    "date": "2026-12-25",
+    "weekday": "Friday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_fri",
+      "kind": "Feria",
+      "title": "Feria (Friday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-26": {
+    "date": "2026-12-26",
+    "weekday": "Saturday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_sat",
+      "kind": "Feria",
+      "title": "Feria (Saturday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-27": {
+    "date": "2026-12-27",
+    "weekday": "Sunday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_sun",
+      "kind": "Feria",
+      "title": "Feria (Sunday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-28": {
+    "date": "2026-12-28",
+    "weekday": "Monday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_mon",
+      "kind": "Feria",
+      "title": "Feria (Monday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-29": {
+    "date": "2026-12-29",
+    "weekday": "Tuesday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_tue",
+      "kind": "Feria",
+      "title": "Feria (Tuesday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-30": {
+    "date": "2026-12-30",
+    "weekday": "Wednesday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_wed",
+      "kind": "Feria",
+      "title": "Feria (Wednesday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2026-12-31": {
+    "date": "2026-12-31",
+    "weekday": "Thursday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_thu",
+      "kind": "Feria",
+      "title": "Feria (Thursday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-01": {
+    "date": "2027-01-01",
+    "weekday": "Friday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_fri",
+      "kind": "Feria",
+      "title": "Feria (Friday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-02": {
+    "date": "2027-01-02",
+    "weekday": "Saturday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_sat",
+      "kind": "Feria",
+      "title": "Feria (Saturday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-03": {
+    "date": "2027-01-03",
+    "weekday": "Sunday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_sun",
+      "kind": "Feria",
+      "title": "Feria (Sunday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-04": {
+    "date": "2027-01-04",
+    "weekday": "Monday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "feria_mon",
+      "kind": "Feria",
+      "title": "Feria (Monday) — Nativitas",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-05": {
+    "date": "2027-01-05",
+    "weekday": "Tuesday",
+    "season": "Nativitas",
+    "primary": {
+      "id": "1450&100000",
+      "kind": "Sanctoral",
+      "title": "S Telesphori PM",
+      "rank": [
+        22,
+        "s"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-06": {
+    "date": "2027-01-06",
+    "weekday": "Wednesday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_wed",
+      "kind": "Feria",
+      "title": "Feria (Wednesday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-07": {
+    "date": "2027-01-07",
+    "weekday": "Thursday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_thu",
+      "kind": "Feria",
+      "title": "Feria (Thursday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-08": {
+    "date": "2027-01-08",
+    "weekday": "Friday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_fri",
+      "kind": "Feria",
+      "title": "Feria (Friday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-09": {
+    "date": "2027-01-09",
+    "weekday": "Saturday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_sat",
+      "kind": "Feria",
+      "title": "Feria (Saturday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-10": {
+    "date": "2027-01-10",
+    "weekday": "Sunday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_sun",
+      "kind": "Feria",
+      "title": "Feria (Sunday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-11": {
+    "date": "2027-01-11",
+    "weekday": "Monday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_mon",
+      "kind": "Feria",
+      "title": "Feria (Monday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-12": {
+    "date": "2027-01-12",
+    "weekday": "Tuesday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_tue",
+      "kind": "Feria",
+      "title": "Feria (Tuesday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-13": {
+    "date": "2027-01-13",
+    "weekday": "Wednesday",
+    "season": "Epiphania",
+    "primary": {
+      "id": "feria_wed",
+      "kind": "Feria",
+      "title": "Feria (Wednesday) — Epiphania",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-01-14": {
+    "date": "2027-01-14",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&100",
+      "kind": "Sanctoral",
+      "title": "S Hilarii Episcopi ECD",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-15": {
+    "date": "2027-01-15",
+    "weekday": "Friday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&200",
+      "kind": "Sanctoral",
+      "title": "S Pauli Primi Eremitæ C",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-16": {
+    "date": "2027-01-16",
+    "weekday": "Saturday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&300",
+      "kind": "Sanctoral",
+      "title": "S Marcelli PM",
+      "rank": [
+        16,
+        "sd"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-17": {
+    "date": "2027-01-17",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&400",
+      "kind": "Sanctoral",
+      "title": "S Antonii Abb",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-18": {
+    "date": "2027-01-18",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&500",
+      "kind": "Sanctoral",
+      "title": "Cathedræ S Petri Ap Romæ",
+      "rank": [
+        14,
+        "dm"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-19": {
+    "date": "2027-01-19",
+    "weekday": "Tuesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&600",
+      "kind": "Sanctoral",
+      "title": "Ss Marii, Marthæ, Audifacis & Abachum Mm",
+      "rank": [
+        22,
+        "s"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-20": {
+    "date": "2027-01-20",
+    "weekday": "Wednesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&700",
+      "kind": "Sanctoral",
+      "title": "Ss Fabiani P et Sebastiani Mm",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-21": {
+    "date": "2027-01-21",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&800",
+      "kind": "Sanctoral",
+      "title": "S Agnetis VM",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-22": {
+    "date": "2027-01-22",
+    "weekday": "Friday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&900",
+      "kind": "Sanctoral",
+      "title": "Ss Vincentii & Anastasii Mm",
+      "rank": [
+        16,
+        "sd"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-23": {
+    "date": "2027-01-23",
+    "weekday": "Saturday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1000",
+      "kind": "Sanctoral",
+      "title": "S Raymundi de Peñafort C",
+      "rank": [
+        16,
+        "sd, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-24": {
+    "date": "2027-01-24",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1100",
+      "kind": "Sanctoral",
+      "title": "S Timothei EM",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-25": {
+    "date": "2027-01-25",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1200",
+      "kind": "Sanctoral",
+      "title": "Conversio S Pauli Ap",
+      "rank": [
+        14,
+        "dm"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-26": {
+    "date": "2027-01-26",
+    "weekday": "Tuesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1300",
+      "kind": "Sanctoral",
+      "title": "S Polycarpi EM",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-27": {
+    "date": "2027-01-27",
+    "weekday": "Wednesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1400",
+      "kind": "Sanctoral",
+      "title": "S Joannis Chrysostomi ECD",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-28": {
+    "date": "2027-01-28",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1500",
+      "kind": "Sanctoral",
+      "title": "S Petri Nolasci C",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-29": {
+    "date": "2027-01-29",
+    "weekday": "Friday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1600",
+      "kind": "Sanctoral",
+      "title": "S Francisci Salesii ECD",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-30": {
+    "date": "2027-01-30",
+    "weekday": "Saturday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1700",
+      "kind": "Sanctoral",
+      "title": "S Martinæ VM",
+      "rank": [
+        16,
+        "sd"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-01-31": {
+    "date": "2027-01-31",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1800",
+      "kind": "Sanctoral",
+      "title": "S Joannis Bosco C",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-01": {
+    "date": "2027-02-01",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&1900",
+      "kind": "Sanctoral",
+      "title": "S Ignatii EM",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-02": {
+    "date": "2027-02-02",
+    "weekday": "Tuesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2000",
+      "kind": "Sanctoral",
+      "title": "In Purificatione BMV",
+      "rank": [
+        10,
+        "d II cl"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-03": {
+    "date": "2027-02-03",
+    "weekday": "Wednesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2100",
+      "kind": "Sanctoral",
+      "title": "S Blasii EM",
+      "rank": [
+        22,
+        "s"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-04": {
+    "date": "2027-02-04",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2200",
+      "kind": "Sanctoral",
+      "title": "S Andreæ Corsini EC",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-05": {
+    "date": "2027-02-05",
+    "weekday": "Friday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2300",
+      "kind": "Sanctoral",
+      "title": "S Agathæ VM",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-06": {
+    "date": "2027-02-06",
+    "weekday": "Saturday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2400",
+      "kind": "Sanctoral",
+      "title": "S Titi EC",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-07": {
+    "date": "2027-02-07",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2500",
+      "kind": "Sanctoral",
+      "title": "S Romualdi Abb",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-08": {
+    "date": "2027-02-08",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2600",
+      "kind": "Sanctoral",
+      "title": "S Joannis de Matha C",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-09": {
+    "date": "2027-02-09",
+    "weekday": "Tuesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2700",
+      "kind": "Sanctoral",
+      "title": "S Cyrilli Alexandrini ECD",
+      "rank": [
+        15,
+        "d, mtv"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-10": {
+    "date": "2027-02-10",
+    "weekday": "Wednesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2800",
+      "kind": "Sanctoral",
+      "title": "S Scholasticæ V",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-11": {
+    "date": "2027-02-11",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&2900",
+      "kind": "Sanctoral",
+      "title": "In Apparitione BVM Immaculatæ",
+      "rank": [
+        14,
+        "dm"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-12": {
+    "date": "2027-02-12",
+    "weekday": "Friday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&3000",
+      "kind": "Sanctoral",
+      "title": "Ss Septem Fundatores Ordinis Servorum BMV C",
+      "rank": [
+        15,
+        "d"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-13": {
+    "date": "2027-02-13",
+    "weekday": "Saturday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_sat",
+      "kind": "Feria",
+      "title": "Feria (Saturday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-02-14": {
+    "date": "2027-02-14",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&3100",
+      "kind": "Sanctoral",
+      "title": "S Valentini PM",
+      "rank": [
+        22,
+        "s"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-15": {
+    "date": "2027-02-15",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&3200",
+      "kind": "Sanctoral",
+      "title": "Ss Faustini et Jovitae Mm",
+      "rank": [
+        22,
+        "s"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-16": {
+    "date": "2027-02-16",
+    "weekday": "Tuesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_tue",
+      "kind": "Feria",
+      "title": "Feria (Tuesday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-02-17": {
+    "date": "2027-02-17",
+    "weekday": "Wednesday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_wed",
+      "kind": "Feria",
+      "title": "Feria (Wednesday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-02-18": {
+    "date": "2027-02-18",
+    "weekday": "Thursday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&3300",
+      "kind": "Sanctoral",
+      "title": "S Simeonis EM",
+      "rank": [
+        22,
+        "s"
+      ],
+      "color": "red",
+      "office_type": false
+    },
+    "commemorations": []
+  },
+  "2027-02-19": {
+    "date": "2027-02-19",
+    "weekday": "Friday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_fri",
+      "kind": "Feria",
+      "title": "Feria (Friday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-02-20": {
+    "date": "2027-02-20",
+    "weekday": "Saturday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_sat",
+      "kind": "Feria",
+      "title": "Feria (Saturday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-02-21": {
+    "date": "2027-02-21",
+    "weekday": "Sunday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "feria_sun",
+      "kind": "Feria",
+      "title": "Feria (Sunday) — Proprium De Tempore Generale",
+      "rank": [
+        18,
+        "f"
+      ],
+      "color": "white",
+      "office_type": "Ferial"
+    },
+    "commemorations": []
+  },
+  "2027-02-22": {
+    "date": "2027-02-22",
+    "weekday": "Monday",
+    "season": "Proprium_De_Tempore_Generale",
+    "primary": {
+      "id": "1450&3400",
+      "kind": "Sanctoral",
+      "title": "In Cathedra S Petri Ap",
+      "rank": [
+        14,
+        "dm"
+      ],
+      "color": "white",
+      "office_type": false
+    },
+    "commemorations": []
+  }
+}

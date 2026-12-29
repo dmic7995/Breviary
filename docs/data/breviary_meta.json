@@ -1,0 +1,144 @@
+{
+  "work": "Breviarium Romanum (1942 — Pre-1955)",
+  "source_dir": "/Users/danielmichael/Desktop/1942 scan",
+  "volumes": [
+    {
+      "slug": "pars-hiemalis",
+      "title": "Pars Hiemalis (Winter)",
+      "pages": 1347,
+      "words": 395945,
+      "paragraphs": 1353,
+      "rubric_blocks": 16,
+      "headers_stripped": 1532,
+      "ocr_repairs": 6270,
+      "shards": 7,
+      "hours": {
+        "Matins": 671,
+        "Lauds": 278,
+        "Prime": 163,
+        "None": 47,
+        "Compline": 36,
+        "Sext": 34,
+        "Vespers": 86,
+        "Terce": 32
+      },
+      "divisions": {
+        "Front Matter & Rubrics": 93,
+        "Proprium de Tempore": 378,
+        "Proprium Sanctorum": 559,
+        "Ordinary & Psalter": 236,
+        "Commune Sanctorum": 81
+      }
+    },
+    {
+      "slug": "pars-verna",
+      "title": "Pars Verna (Spring)",
+      "pages": 1454,
+      "words": 416899,
+      "paragraphs": 1460,
+      "rubric_blocks": 10,
+      "headers_stripped": 1610,
+      "ocr_repairs": 5760,
+      "shards": 7,
+      "hours": {
+        "Matins": 691,
+        "Lauds": 329,
+        "Prime": 174,
+        "Terce": 34,
+        "Sext": 38,
+        "Vespers": 69,
+        "Compline": 48,
+        "None": 71
+      },
+      "divisions": {
+        "Front Matter & Rubrics": 79,
+        "Ordinary & Psalter": 320,
+        "Proprium Sanctorum": 628,
+        "Proprium de Tempore": 327,
+        "Commune Sanctorum": 100
+      }
+    },
+    {
+      "slug": "pars-aestiva",
+      "title": "Pars Aestiva (Summer)",
+      "pages": 1366,
+      "words": 393079,
+      "paragraphs": 1377,
+      "rubric_blocks": 16,
+      "headers_stripped": 1697,
+      "ocr_repairs": 5921,
+      "shards": 7,
+      "hours": {
+        "Matins": 708,
+        "Lauds": 308,
+        "Compline": 35,
+        "Prime": 102,
+        "Terce": 26,
+        "Vespers": 126,
+        "Sext": 21,
+        "None": 40
+      },
+      "divisions": {
+        "Front Matter & Rubrics": 79,
+        "Ordinary & Psalter": 438,
+        "Proprium Sanctorum": 612,
+        "Proprium de Tempore": 149,
+        "Commune Sanctorum": 88
+      }
+    },
+    {
+      "slug": "pars-autumnalis",
+      "title": "Pars Autumnalis (Autumn)",
+      "pages": 1208,
+      "words": 345315,
+      "paragraphs": 1210,
+      "rubric_blocks": 17,
+      "headers_stripped": 1347,
+      "ocr_repairs": 5344,
+      "shards": 6,
+      "hours": {
+        "Matins": 596,
+        "Lauds": 241,
+        "Prime": 112,
+        "Sext": 37,
+        "Vespers": 143,
+        "Compline": 33,
+        "Terce": 22,
+        "None": 24
+      },
+      "divisions": {
+        "Front Matter & Rubrics": 78,
+        "Ordinary & Psalter": 214,
+        "Proprium Sanctorum": 579,
+        "Proprium de Tempore": 252,
+        "Commune Sanctorum": 85
+      }
+    }
+  ],
+  "totals": {
+    "volumes": 4,
+    "pages": 5375,
+    "words": 1551238,
+    "paragraphs": 5400,
+    "rubric_blocks": 59,
+    "headers_stripped": 6186,
+    "ocr_repairs": 23295
+  },
+  "hour_counts": {
+    "Matins": 2666,
+    "Lauds": 1156,
+    "Prime": 551,
+    "Terce": 114,
+    "Sext": 130,
+    "None": 182,
+    "Vespers": 424,
+    "Compline": 152
+  },
+  "division_counts": {
+    "Front Matter & Rubrics": 329,
+    "Proprium de Tempore": 1106,
+    "Proprium Sanctorum": 2378,
+    "Ordinary & Psalter": 1208,
+    "Commune Sanctorum": 354
+  }
+}

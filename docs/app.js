@@ -1,0 +1,201 @@
+const HOURS = ["Matins", "Lauds", "Prime", "Terce", "Sext", "None", "Vespers", "Compline"];
+
+const COLOR_MAP = {
+  white: "#efe6d5",
+  red: "#e05a5d",
+  green: "#6eb884",
+  violet: "#9b7bd6",
+  black: "#55504a",
+  rose: "#e898a8",
+};
+
+const state = {
+  calendar: {},
+  hoursIndex: [],
+  currentDate: "2026-12-28",
+  currentHour: "Prime",
+  theme: localStorage.getItem("breviary-theme") || "vellum",
+};
+
+const el = (id) => document.getElementById(id);
+
+function applyTheme(theme) {
+  state.theme = theme;
+  document.documentElement.setAttribute("data-theme", theme);
+  localStorage.setItem("breviary-theme", theme);
+  el("theme-label").textContent = theme === "vellum" ? "Parchment" : "Vellum";
+}
+
+function shiftDate(iso, delta) {
+  const d = new Date(`${iso}T12:00:00Z`);
+  d.setUTCDate(d.getUTCDate() + delta);
+  return d.toISOString().slice(0, 10);
+}
+
+function renderHoursRail() {
+  const rail = el("hours-rail");
+  rail.innerHTML = "";
+  for (const h of HOURS) {
+    const btn = document.createElement("button");
+    btn.className = `hour-pill${h === state.currentHour ? " active" : ""}`;
+    btn.textContent = h;
+    btn.onclick = () => {
+      if (state.currentHour === h) return;
+      state.currentHour = h;
+      renderHoursRail();
+      renderOffice();
+    };
+    rail.appendChild(btn);
+  }
+}
+
+function renderFeastBanner() {
+  const day = state.calendar[state.currentDate];
+  if (!day) {
+    el("feast-title").textContent = `${state.currentDate} (Outside 65-day pre-indexed window — showing Ordinary & Seasonal Skeleton)`;
+    el("feast-meta").textContent = "";
+    el("color-dot").style.background = "var(--gilt)";
+    return;
+  }
+  const p = day.primary;
+  const c = (p.color || "white").toLowerCase();
+  el("color-dot").style.background = COLOR_MAP[c] || "var(--gilt)";
+  el("feast-title").textContent = `${day.weekday} · ${p.title}`;
+  const comm = day.commemorations?.length ? ` · Comm: ${day.commemorations.map((x) => x.title).join(", ")}` : "";
+  el("feast-meta").textContent = `${day.season.replaceAll("_", " ")} · ${p.office_type || "Office"}${comm}`;
+}
+
+async function fetchJSON(path) {
+  const res = await fetch(path);
+  if (!res.ok) return null;
+  return res.json();
+}
+
+async function fetchText(path) {
+  const res = await fetch(path);
+  if (!res.ok) return "";
+  return res.text();
+}
+
+async function renderOffice() {
+  const col = el("reading-column");
+  col.classList.add("fading");
+
+  const hour = state.currentHour;
+  const day = state.calendar[state.currentDate];
+  const season = day ? day.season : "Nativitas";
+
+  const [skel, doRef, seasonalPropers, psalterPropers] = await Promise.all([
+    fetchJSON(`data/hours/${hour}/ordinary/00-skeleton.json`),
+    fetchText(`data/hours/${hour}/ordinary/divinum_officium_ref.txt`),
+    fetchJSON(`data/hours/${hour}/seasons/${season}/propers-01.json`),
+    fetchJSON(`data/hours/${hour}/seasons/Psalterium_Per_Hebdomadam/propers-01.json`),
+  ]);
+
+  const propersPool = (seasonalPropers && seasonalPropers.length ? seasonalPropers : psalterPropers) || [];
+  const sampleExcerpts = propersPool.slice(0, 3);
+
+  let html = `
+    <div class="hour-header">
+      <h2>${hour}</h2>
+      <p class="latin-sub">${skel?.latin_name || ""} · ${season.replaceAll("_", " ")}</p>
+    </div>
+  `;
+
+  if (skel?.ordinary) {
+    for (const slot of skel.ordinary) {
+      const badgeClass = slot.fixed ? "badge-fixed" : "badge-proper";
+      const badgeText = slot.fixed ? "Ordinary" : `Proper · ${season.split("_")[0]}`;
+      const bodyText = slot.text
+        ? `<p class="slot-body">${slot.text}</p>`
+        : slot.fixed
+          ? ""
+          : `<p class="slot-body rubric">Variable proper routed from ${hour}/seasons/${season}/ (${propersPool.length} indexed pages).</p>`;
+      html += `
+        <section class="slot-card">
+          <div class="slot-head">
+            <h3 class="slot-title">${slot.title}</h3>
+            <span class="badge ${badgeClass}">${badgeText}</span>
+          </div>
+          ${bodyText}
+        </section>
+      `;
+    }
+  }
+
+  if (sampleExcerpts.length) {
+    const excerptText = sampleExcerpts
+      .map((p) => `[${p.volume} · p.${p.page}]\n` + p.items.slice(0, 5).map((i) => i.text).join("\n"))
+      .join("\n\n");
+    html += `
+      <details class="drawer">
+        <summary>Seasonal Propers Extract (${season.replaceAll("_", " ")})</summary>
+        <div class="drawer-body">${excerptText.replaceAll("<", "&lt;")}</div>
+      </details>
+    `;
+  }
+
+  if (doRef) {
+    html += `
+      <details class="drawer">
+        <summary>Divinum Officium Reference (${hour})</summary>
+        <div class="drawer-body">${doRef.replaceAll("<", "&lt;")}</div>
+      </details>
+    `;
+  }
+
+  setTimeout(() => {
+    col.innerHTML = html;
+    col.classList.remove("fading");
+  }, 110);
+}
+
+async function init() {
+  applyTheme(state.theme);
+  el("theme-toggle").onclick = () => applyTheme(state.theme === "vellum" ? "parchment" : "vellum");
+
+  const [cal, manifest] = await Promise.all([
+    fetchJSON("data/calendar.json"),
+    fetchJSON("data/manifest.json"),
+  ]);
+  state.calendar = cal || {};
+
+  if (manifest) {
+    el("continuity-badge").textContent = `${manifest.language_continuity_pct}% Continuity`;
+    el("footer-stats").textContent = `${manifest.total_pages.toLocaleString()} pages · ${manifest.total_words.toLocaleString()} words · Divinum Officium 31/31 (100%)`;
+  }
+
+  const picker = el("date-picker");
+  picker.value = state.currentDate;
+  picker.onchange = () => {
+    if (!picker.value) return;
+    state.currentDate = picker.value;
+    renderFeastBanner();
+    renderOffice();
+  };
+
+  el("prev-day").onclick = () => {
+    state.currentDate = shiftDate(state.currentDate, -1);
+    picker.value = state.currentDate;
+    renderFeastBanner();
+    renderOffice();
+  };
+  el("next-day").onclick = () => {
+    state.currentDate = shiftDate(state.currentDate, 1);
+    picker.value = state.currentDate;
+    renderFeastBanner();
+    renderOffice();
+  };
+  el("today-btn").onclick = () => {
+    state.currentDate = "2026-12-28";
+    picker.value = state.currentDate;
+    renderFeastBanner();
+    renderOffice();
+  };
+
+  renderHoursRail();
+  renderFeastBanner();
+  renderOffice();
+}
+
+init();

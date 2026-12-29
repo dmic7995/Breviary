@@ -1,0 +1,118 @@
+{
+  "reference": "DivinumOfficium/divinum-officium (Pre-1955 / Divino Afflatu)",
+  "reference_counts": {
+    "ordinarium_files": 6,
+    "psalterium_files": 222,
+    "tempora_files": 638,
+    "sancti_files": 486,
+    "commune_files": 60
+  },
+  "hours": {
+    "Matins": {
+      "do_ordinarium_file": "Matutinum.txt",
+      "anchors_total": 4,
+      "anchors_matched": 4,
+      "matched": [
+        "Domine, labia mea aperies",
+        "Deus, in adjutorium",
+        "Venite, exsultemus",
+        "Te Deum laudamus"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "Lauds": {
+      "do_ordinarium_file": "Laudes.txt",
+      "anchors_total": 3,
+      "anchors_matched": 3,
+      "matched": [
+        "Deus, in adjutorium",
+        "Benedictus Dominus Deus Israel",
+        "Benedicamus Domino"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "Prime": {
+      "do_ordinarium_file": "Prima.txt",
+      "anchors_total": 6,
+      "anchors_matched": 6,
+      "matched": [
+        "Deus, in adjutorium",
+        "Jam lucis orto sidere",
+        "Regi saeculorum",
+        "Christe, Fili Dei vivi",
+        "Domine Deus omnipotens",
+        "Pretiosa in conspectu Domini"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "Terce": {
+      "do_ordinarium_file": "Minor.txt",
+      "anchors_total": 3,
+      "anchors_matched": 3,
+      "matched": [
+        "Deus, in adjutorium",
+        "Nunc Sancte nobis Spiritus",
+        "Benedicamus Domino"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "Sext": {
+      "do_ordinarium_file": "Minor.txt",
+      "anchors_total": 3,
+      "anchors_matched": 3,
+      "matched": [
+        "Deus, in adjutorium",
+        "Rector potens, verax Deus",
+        "Benedicamus Domino"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "None": {
+      "do_ordinarium_file": "Minor.txt",
+      "anchors_total": 3,
+      "anchors_matched": 3,
+      "matched": [
+        "Deus, in adjutorium",
+        "Rerum Deus tenax vigor",
+        "Benedicamus Domino"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "Vespers": {
+      "do_ordinarium_file": "Vespera.txt",
+      "anchors_total": 3,
+      "anchors_matched": 3,
+      "matched": [
+        "Deus, in adjutorium",
+        "Magnificat anima mea",
+        "Benedicamus Domino"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    },
+    "Compline": {
+      "do_ordinarium_file": "Completorium.txt",
+      "anchors_total": 6,
+      "anchors_matched": 6,
+      "matched": [
+        "Jube, domne, benedicere",
+        "Fratres, sobrii estote",
+        "Te lucis ante terminum",
+        "Tu autem in nobis es",
+        "In manus tuas, Domine",
+        "Nunc dimittis"
+      ],
+      "missing": [],
+      "accuracy_pct": 100.0
+    }
+  },
+  "total_anchors": 31,
+  "matched_anchors": 31,
+  "overall_anchor_accuracy_pct": 100.0
+}

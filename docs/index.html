@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="la" data-theme="vellum">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Breviarium Romanum (1942 · Pre-1955) — Divine Office Reader</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:ital,wght@0,400;0,500;0,600;1,400&family=Fira+Mono:wght@400;500&family=Roboto:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-cross" aria-hidden="true">✠</span>
+        <div>
+          <h1>Breviarium Romanum</h1>
+          <p class="subtitle">1942 Editio · Pre-1955 · <span id="continuity-badge">100.0% Continuity</span></p>
+        </div>
+      </div>
+
+      <div class="controls">
+        <div class="date-nav" role="group" aria-label="Liturgical Date Navigation">
+          <button id="prev-day" class="btn-icon" title="Previous Day" aria-label="Previous Day">‹</button>
+          <input id="date-picker" type="date" aria-label="Select Date" />
+          <button id="today-btn" class="btn-quiet">Today</button>
+          <button id="next-day" class="btn-icon" title="Next Day" aria-label="Next Day">›</button>
+        </div>
+
+        <button id="theme-toggle" class="btn-quiet" aria-label="Toggle Vellum or Parchment Theme">
+          <span id="theme-label">Parchment</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="feast-banner" id="feast-banner">
+      <span class="color-dot" id="color-dot"></span>
+      <span class="feast-title" id="feast-title">Loading liturgical calendar…</span>
+      <span class="feast-meta" id="feast-meta"></span>
+    </div>
+
+    <nav class="hours-rail" id="hours-rail" aria-label="Canonical Hours"></nav>
+  </header>
+
+  <main class="reader-shell">
+    <article class="reading-column" id="reading-column" aria-live="polite">
+      <div class="loading-state">Loading Canonical Hour…</div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span id="footer-stats">5,375 pages · 1,551,238 words · Divinum Officium 31/31 (100%)</span>
+      <a href="https://github.com/dmic7995/Breviary" target="_blank" rel="noopener">dmic7995/Breviary</a>
+    </div>
+  </footer>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>
