@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 .impeccable/review/
 .impeccable/config.local.json
+.claude/settings.local.json
