@@ -3,21 +3,22 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>Breviarium Romanum (1942 · Pre-1955) — Divine Office</title>
+  <meta name="theme-color" content="#15110d" />
+  <title>Breviarium Romanum (1942 · Pre-1955) — Officium Divinum</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fira+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=UnifrakturMaguntia&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar">
+  <header class="topbar" id="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <span class="brand-cross" aria-hidden="true">✠</span>
+        <span class="brand-seal" aria-hidden="true">✠</span>
         <div>
           <h1>Breviarium Romanum</h1>
           <p class="subtitle">
-            1942 Editio · Pre-1955 ·
+            Editio 1942 · Pre-1955 ·
             <span id="prayed-counter" class="tabular">0/8 Hours</span> ·
             <span id="continuity-badge" class="tabular">100.0% Continuity</span>
           </p>
@@ -37,6 +38,10 @@
           <button id="next-day" class="btn-icon" title="Next Day (→)" aria-label="Next Day">›</button>
         </div>
 
+        <div class="search-wrap" id="search-wrap" style="display:none;">
+          <input id="section-search" type="search" placeholder="Filter section text… (/)" aria-label="Filter section text" />
+        </div>
+
         <select id="theme-select" class="theme-select" aria-label="Color Scheme">
           <option value="vellum">Candlelit Vellum</option>
           <option value="parchment">Mensura Parchment</option>
@@ -49,6 +54,7 @@
           <button id="font-inc" class="btn-icon" title="Larger text" aria-label="Increase text size">A+</button>
         </div>
 
+        <button id="focus-btn" class="btn-quiet" title="Choir Focus Mode (F)" aria-pressed="false">Focus</button>
         <button id="print-btn" class="btn-quiet" title="Print Current Hour" aria-label="Print">Print</button>
       </div>
     </div>
@@ -62,9 +68,19 @@
     </div>
 
     <nav class="hours-rail" id="hours-rail" aria-label="Canonical Hours or Breviary Sections"></nav>
+    <div class="scroll-progress-track" aria-hidden="true">
+      <div class="scroll-progress-fill" id="scroll-progress"></div>
+    </div>
   </header>
 
-  <main class="reader-shell">
+  <main class="reader-layout">
+    <aside class="toc-rail" id="toc-rail" aria-label="In hac Hora">
+      <div class="toc-inner">
+        <p class="toc-label">In hac Hora</p>
+        <nav id="toc-list" class="toc-list"></nav>
+      </div>
+    </aside>
+
     <article class="reading-column" id="reading-column" aria-live="polite">
       <div class="loading-state">Loading Canonical Hour…</div>
     </article>
@@ -73,7 +89,7 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <span id="footer-stats" class="tabular">5,375 pages · 1,551,238 words · Divinum Officium 31/31 (100%)</span>
-      <span>Shortcuts: ←/→ Day · 1–8 Hours · P Mark Prayed · <a href="https://github.com/dmic7995/Breviary" target="_blank" rel="noopener">dmic7995/Breviary</a></span>
+      <span>←/→ Day · 1–8 Hours · P Prayed · F Focus · <a href="https://github.com/dmic7995/Breviary" target="_blank" rel="noopener">dmic7995/Breviary</a></span>
     </div>
   </footer>
 

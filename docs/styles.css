@@ -1,5 +1,6 @@
-/* Rubricated Liturgical Printing + Liquid-Glass Modular Housing
- * Synthesized from Cursus, Tempus, and apple-design / impeccable */
+/* Breviarium Romanum (1942 · Pre-1955)
+ * Rubricated Liturgical Printing + Liquid-Glass Modular Housing
+ * Synthesized from Cursus, Tempus, apple-design, impeccable, and choreograph */
 
 :root,
 [data-theme="vellum"] {
@@ -14,7 +15,8 @@
   --gilt: #d4ae5a;
   --sage: #6eb884;
   --lg-rim-top: rgba(255, 244, 224, 0.14);
-  --lg-rim-inner: rgba(255, 244, 224, 0.06);
+  --lg-rim-inner: rgba(255, 244, 224, 0.05);
+  --lg-spot: rgba(212, 174, 90, 0.08);
   --ease-fluid: cubic-bezier(0.22, 1, 0.36, 1);
   --reader-size: clamp(16.5px, calc(14.5px + 0.3vw), 20px);
 }
@@ -30,8 +32,9 @@
   --rubric: #a11a1e;
   --gilt: #866a2a;
   --sage: #2b633c;
-  --lg-rim-top: rgba(255, 255, 255, 0.78);
+  --lg-rim-top: rgba(255, 255, 255, 0.82);
   --lg-rim-inner: rgba(134, 106, 42, 0.12);
+  --lg-spot: rgba(134, 106, 42, 0.06);
 }
 
 [data-theme="nocturne"] {
@@ -47,6 +50,7 @@
   --sage: #6eb884;
   --lg-rim-top: rgba(223, 182, 104, 0.18);
   --lg-rim-inner: rgba(223, 182, 104, 0.08);
+  --lg-spot: rgba(223, 182, 104, 0.08);
 }
 
 [data-theme="pustet"] {
@@ -60,8 +64,9 @@
   --rubric: #8b1a1a;
   --gilt: #7a5c22;
   --sage: #285e38;
-  --lg-rim-top: rgba(255, 255, 255, 0.9);
+  --lg-rim-top: rgba(255, 255, 255, 0.94);
   --lg-rim-inner: rgba(139, 26, 26, 0.10);
+  --lg-spot: rgba(139, 26, 26, 0.05);
 }
 
 * { box-sizing: border-box; }
@@ -80,7 +85,6 @@ html, body {
 .tabular { font-variant-numeric: tabular-nums; }
 .spacer { flex: 1; }
 
-/* Focus accessibility floor */
 button:focus-visible,
 input:focus-visible,
 select:focus-visible,
@@ -90,21 +94,21 @@ a:focus-visible {
   outline-offset: 2px;
 }
 
-/* Liquid-glass sticky topbar */
+/* Liquid-Glass Sticky Topbar */
 .topbar {
   position: sticky;
   top: 0;
   z-index: 20;
   padding-top: env(safe-area-inset-top);
   background: color-mix(in srgb, var(--panel) 88%, transparent);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
   border-bottom: 1px solid var(--line);
   box-shadow: inset 0 1px 0 var(--lg-rim-top);
 }
 
 .topbar-inner {
-  max-width: 1020px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 12px 20px 8px;
   display: flex;
@@ -120,16 +124,24 @@ a:focus-visible {
   gap: 12px;
 }
 
-.brand-cross {
+.brand-seal {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: grid;
+  place-items: center;
   color: var(--rubric);
-  font-size: 24px;
+  border: 1px solid var(--line);
+  background: var(--tint);
+  font-size: 18px;
   line-height: 1;
+  box-shadow: inset 0 1px 0 var(--lg-rim-top);
 }
 
 .brand h1 {
   margin: 0;
   font-family: "UnifrakturMaguntia", "EB Garamond", Georgia, serif;
-  font-size: 24px;
+  font-size: 25px;
   font-weight: 400;
   letter-spacing: 0.01em;
 }
@@ -178,6 +190,7 @@ a:focus-visible {
 }
 
 input[type="date"],
+input[type="search"],
 .theme-select {
   background: var(--bg);
   color: var(--ink);
@@ -186,12 +199,16 @@ input[type="date"],
   font-family: "IBM Plex Sans", sans-serif;
   font-size: 12.5px;
   min-height: 34px;
-  padding: 4px 9px;
+  padding: 4px 10px;
 }
 
 input[type="date"] {
   border: none;
   font-family: "Fira Mono", monospace;
+}
+
+input[type="search"] {
+  width: 210px;
 }
 
 .btn-quiet,
@@ -207,6 +224,11 @@ input[type="date"] {
   font-weight: 500;
   cursor: pointer;
   transition: background-color 180ms var(--ease-fluid), border-color 180ms var(--ease-fluid), color 180ms var(--ease-fluid), transform 90ms ease-out;
+}
+
+.btn-quiet.is-active {
+  border-color: var(--gilt);
+  color: var(--gilt);
 }
 
 .btn-prayed.is-prayed {
@@ -234,14 +256,13 @@ input[type="date"] {
 }
 
 .feast-banner {
-  max-width: 1020px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 6px 20px 10px;
   display: flex;
   align-items: center;
   gap: 10px;
   flex-wrap: wrap;
-  font-size: 13px;
 }
 
 .color-dot {
@@ -255,7 +276,7 @@ input[type="date"] {
 
 .feast-title {
   font-family: "EB Garamond", Georgia, serif;
-  font-size: 16px;
+  font-size: 17px;
   font-weight: 600;
   color: var(--ink);
 }
@@ -267,7 +288,7 @@ input[type="date"] {
 }
 
 .hours-rail {
-  max-width: 1020px;
+  max-width: 1180px;
   margin: 0 auto;
   padding: 0 20px 12px;
   display: flex;
@@ -307,6 +328,19 @@ input[type="date"] {
   border-color: var(--gilt);
 }
 
+/* Scroll progress hairline */
+.scroll-progress-track {
+  height: 2px;
+  width: 100%;
+  background: transparent;
+}
+.scroll-progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--rubric), var(--gilt));
+  transition: width 80ms linear;
+}
+
 @media (hover: hover) {
   .btn-quiet:hover,
   .btn-icon:hover,
@@ -317,16 +351,85 @@ input[type="date"] {
   }
 }
 
-/* Reading column */
-.reader-shell {
-  max-width: 1020px;
+/* Choir Focus Mode */
+body.choir-focus .brand,
+body.choir-focus .mode-switch,
+body.choir-focus .date-nav,
+body.choir-focus .theme-select,
+body.choir-focus .font-controls,
+body.choir-focus #print-btn,
+body.choir-focus .toc-rail,
+body.choir-focus .site-footer {
+  display: none;
+}
+body.choir-focus .topbar-inner {
+  justify-content: flex-end;
+  padding-top: 8px;
+  padding-bottom: 4px;
+}
+
+/* Main Reader Layout + Sticky ToC */
+.reader-layout {
+  max-width: 1180px;
   margin: 0 auto;
-  padding: 28px 20px 72px;
+  padding: 28px 20px 80px;
+  display: grid;
+  grid-template-columns: 200px minmax(0, 66ch) 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.toc-rail {
+  position: sticky;
+  top: 158px;
+}
+
+.toc-inner {
+  border-left: 1px solid var(--line);
+  padding-left: 14px;
+}
+
+.toc-label {
+  margin: 0 0 8px;
+  font-family: "Fira Mono", monospace;
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--dim);
+}
+
+.toc-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.toc-link {
+  background: none;
+  border: none;
+  padding: 4px 0;
+  text-align: left;
+  font-size: 12.5px;
+  color: var(--mute);
+  cursor: pointer;
+  transition: color 160ms var(--ease-fluid);
+}
+
+.toc-link.active {
+  color: var(--gilt);
+  font-weight: 500;
+}
+
+@media (max-width: 1020px) {
+  .reader-layout {
+    grid-template-columns: minmax(0, 66ch);
+    justify-content: center;
+  }
+  .toc-rail { display: none; }
 }
 
 .reading-column {
-  max-width: 66ch;
-  margin: 0 auto;
+  width: 100%;
   view-transition-name: reading-column;
 }
 
@@ -345,16 +448,25 @@ input[type="date"] {
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* Double-Ruled Liturgical Hour Header */
 .hour-header {
   margin-bottom: 24px;
-  padding-bottom: 14px;
-  border-bottom: 2px solid var(--line);
+  padding: 16px 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--panel) 95%, transparent);
+  box-shadow: inset 0 0 0 3px var(--bg), inset 0 0 0 4px var(--line), inset 0 1px 0 var(--lg-rim-top);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
 }
 
 .hour-header h2 {
   margin: 0;
   font-family: "EB Garamond", Georgia, serif;
-  font-size: 30px;
+  font-size: 32px;
   font-weight: 600;
 }
 
@@ -366,15 +478,27 @@ input[type="date"] {
   font-size: 17px;
 }
 
-/* Liturgical Reading Cards (>=92% opacity vellum tint + specular rim) */
+.hour-ornament {
+  color: var(--gilt);
+  font-size: 18px;
+}
+
+/* Liturgical Reading Cards with pointer spotlight + double hairline */
 .office-card {
-  background: color-mix(in srgb, var(--panel) 94%, transparent);
+  position: relative;
+  background: radial-gradient(
+      360px circle at var(--lg-x, 50%) var(--lg-y, 0%),
+      var(--lg-spot),
+      transparent 70%
+    ),
+    color-mix(in srgb, var(--panel) 94%, transparent);
   border: 1px solid var(--line);
   border-left: 3px solid var(--line);
-  border-radius: 10px;
-  padding: 18px 22px;
+  border-radius: 12px;
+  padding: 20px 24px;
   margin-bottom: 16px;
   box-shadow: inset 0 1px 0 var(--lg-rim-top), inset 0 0 0 1px var(--lg-rim-inner);
+  scroll-margin-top: 168px;
 }
 
 .office-card.is-ordinary { border-left-color: var(--sage); }
@@ -386,13 +510,15 @@ input[type="date"] {
   align-items: baseline;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 65%, transparent);
 }
 
 .card-title {
   margin: 0;
   font-family: "EB Garamond", Georgia, serif;
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 600;
   color: var(--ink);
 }
@@ -413,22 +539,34 @@ input[type="date"] {
 .office-text {
   font-family: "EB Garamond", Georgia, serif;
   font-size: var(--reader-size);
-  line-height: 1.64;
+  line-height: 1.66;
   color: var(--ink);
 }
 
-.office-text p {
-  margin: 0 0 10px;
-}
+.office-text p { margin: 0 0 10px; }
 .office-text p:last-child { margin-bottom: 0; }
 
-/* Drop-cap rubricated initial for Collects, Hymns, Chapters */
+/* Versicle / Response grid alignment */
+.versicle-row {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  gap: 6px;
+  margin: 4px 0;
+  align-items: baseline;
+}
+
+.versicle-glyph {
+  color: var(--rubric);
+  font-weight: 600;
+  font-family: "EB Garamond", Georgia, serif;
+}
+
+/* Drop-cap rubricated initial */
 .drop-cap p:first-of-type::first-letter {
   float: left;
-  font-size: 2.7em;
-  line-height: 0.84;
-  padding-right: 7px;
-  padding-top: 3px;
+  font-size: 2.8em;
+  line-height: 0.82;
+  padding: 4px 8px 2px 0;
   font-weight: 600;
   color: var(--rubric);
 }
@@ -438,11 +576,11 @@ input[type="date"] {
   font-size: var(--reader-size);
   font-style: italic;
   color: var(--mute);
-  padding: 8px 12px;
+  padding: 9px 14px;
   background: var(--tint);
   border-left: 2px solid var(--rubric);
-  border-radius: 4px;
-  margin: 10px 0;
+  border-radius: 5px;
+  margin: 12px 0;
 }
 
 .antiphon strong {
@@ -451,8 +589,8 @@ input[type="date"] {
 }
 
 .psalm-block {
-  margin: 14px 0 18px;
-  padding-top: 10px;
+  margin: 16px 0 20px;
+  padding-top: 12px;
   border-top: 1px dashed var(--line);
 }
 
@@ -460,28 +598,21 @@ input[type="date"] {
   font-family: "Fira Mono", monospace;
   font-size: 12px;
   color: var(--gilt);
-  margin: 0 0 8px;
-  letter-spacing: 0.03em;
+  margin: 0 0 10px;
+  letter-spacing: 0.04em;
 }
 
 .psalm-verse {
   font-family: "EB Garamond", Georgia, serif;
   font-size: var(--reader-size);
-  line-height: 1.62;
+  line-height: 1.64;
   margin: 0 0 6px;
-  padding-left: 1.2em;
-  text-indent: -1.2em;
+  padding-left: 1.3em;
+  text-indent: -1.3em;
 }
 
-.rubric-mark {
-  color: var(--rubric);
-  font-weight: 600;
-}
-
-.rubric-line {
-  color: var(--rubric);
-  font-style: italic;
-}
+.rubric-mark { color: var(--rubric); font-weight: 600; }
+.rubric-line { color: var(--rubric); font-style: italic; }
 
 details.drawer {
   margin-top: 16px;
@@ -516,7 +647,7 @@ details.drawer .drawer-body {
 }
 
 .footer-inner {
-  max-width: 1020px;
+  max-width: 1180px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -524,17 +655,13 @@ details.drawer .drawer-body {
   flex-wrap: wrap;
 }
 
-.footer-inner a {
-  color: var(--gilt);
-  text-decoration: none;
-}
+.footer-inner a { color: var(--gilt); text-decoration: none; }
 
-/* Coarse pointer (iPad / iPhone) Apple HIG floor */
 @media (pointer: coarse) {
   .btn-quiet, .btn-icon, .btn-prayed, .hour-pill, .mode-btn, .theme-select {
     min-height: 44px;
   }
-  input[type="date"], .theme-select {
+  input[type="date"], input[type="search"], .theme-select {
     font-size: 16px;
   }
 }
@@ -554,11 +681,10 @@ details.drawer .drawer-body {
   }
 }
 
-/* Priest-ready Print CSS */
 @media print {
-  .topbar, .site-footer, .drawer { display: none !important; }
+  .topbar, .site-footer, .drawer, .toc-rail { display: none !important; }
+  .reader-layout { display: block; padding: 0; }
   body { background: #fff; color: #000; }
-  .reading-column { max-width: 100%; }
   .office-card {
     background: #fff;
     border: none;
@@ -566,7 +692,7 @@ details.drawer .drawer-body {
     box-shadow: none;
     break-inside: avoid;
   }
-  .rubric-mark, .rubric-line, .drop-cap p:first-of-type::first-letter {
+  .rubric-mark, .rubric-line, .versicle-glyph, .drop-cap p:first-of-type::first-letter {
     color: #8b1a1a !important;
   }
 }
