@@ -158,6 +158,14 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Repeats written once:** a versicle and response said several times in a row (the threefold *Deus in adjutorium* after the Martyrology, the doubled opening of the short responsory) appear once, with a red bracket and the count in Latin and figures (*ter*, 3×).
 - **The Martyrology folds:** it is a disclosure within the Hour, open by default. The choice is remembered (`brv-mart`), and following the index to it opens it.
 
+### The point cloud (`horarium.js`)
+
+- **Each Hour's figure:** about 340 points form a figure for each Hour. For night Hours they are that Hour's stars and constellations. For day Hours they are gilt motes streaming in seven rays from the sun's quarter of the dial. Dusk mixes the two.
+- **The switch:** when the chosen Hour changes (hover, drag, tap or keyboard), every point flies to the new figure on a critically damped spring of about 0.7 s, with no overshoot. They set off in a wave outward from the chosen station. In flight each point dims to half with a short streak behind it, and it brightens as it lands. Constellation lines follow their nodes. Colours turn from starlight to gold.
+- **Rules followed:** ui-motion-catalog S11, adapted to the dial. In choreograph's terms the cloud is the lead, the sky colours support it, and the centre words keep their quick swap.
+- **Interruption:** a new choice mid-flight redirects the points from where they are. Dragging still wheels the figure about the pole (stars) or the centre (motes).
+- **Reduced motion:** the figure changes in place, with no flight.
+
 ### The hand (`horarium.js`)
 
 - **The hand:** a baroque gilt hand keeps the present time (today only). It has a pierced cathedral body, a lozenge, a pair of C-scrolls, a fleur-spade tip and a ringed counterweight, with the sun (6:00 to 18:00) or a crescent moon at its boss. Hand vocabulary from `horological`.

@@ -111,7 +111,80 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   // seeded stars
   let seed = 9;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const STARS = Array.from({ length: 170 }, () => ({ r: Math.sqrt(rnd()) * 0.98, a: rnd() * TAU, s: 0.35 + rnd() ** 2.4 * 1.4, tw: rnd() * TAU, sp: 0.6 + rnd() * 1.6 }));
+  const STARS = Array.from({ length: 300 }, () => ({ r: Math.sqrt(rnd()) * 0.98, a: rnd() * TAU, s: 0.35 + rnd() ** 2.4 * 1.4, tw: rnd() * TAU, sp: 0.6 + rnd() * 1.6 }));
+
+  // —— the point cloud ——
+  // Each Hour has its own figure, drawn in the sky coordinates of the dial (unit circle, y down):
+  // at night that Hour's stars and constellations, by day motes of light streaming from the sun's
+  // quarter, at dusk something of both. Switching Hours, the points lift, dim, and fly to the new
+  // figure in a wave from the chosen Hour, brightening as they land (ui-motion-catalog S11, adapted;
+  // choreograph: one lead, the cloud; the sky and the words support it).
+  const NODES = ASTERISMS.flatMap((A, ai) => A.pts.map((_, pi) => ({ ai, pi })));
+  const NP = NODES.length + STARS.length;
+  const PT = Array.from({ length: NP }, (_, i) => ({
+    x: 0, y: 0, vx: 0, vy: 0, a: 0, va: 0, c: 1, // position, velocity, alpha, star-ness (1 star, 0 mote)
+    tx: 0, ty: 0, ta: 0, tc: 1, t0: 0, d0: 1, h: rnd(), j1: rnd(), j2: rnd(), s: 0.45 + rnd() ** 2.2 * 1.3, tw: rnd() * TAU, sp: 0.6 + rnd() * 1.6,
+  }));
+  let cloudKey = null, cloudT = 0, cloudBusy = false;
+  const dayOf = (t) => smooth(4.6, 7.2, t) * (1 - smooth(16.8, 19.6, t));
+  const POLE_Y = -0.18;
+  function starXY(i, t) {          // where point i sits as a star, for the sky at hour t
+    const rot = -(t / 24) * TAU;
+    if (i < NODES.length) {
+      const { ai, pi } = NODES[i], A = ASTERISMS[ai];
+      const a = A.a + rot, cx = A.r * Math.cos(a), cy = POLE_Y + A.r * Math.sin(a), sc = 0.16;
+      const ca = Math.cos(a + Math.PI / 2), sa = Math.sin(a + Math.PI / 2), [u, v] = A.pts[pi];
+      return [cx + (u * ca - v * sa) * sc, cy + (u * sa + v * ca) * sc];
+    }
+    const S = STARS[i - NODES.length], a = S.a + rot, rr = S.r * 1.15;
+    return [rr * Math.cos(a), POLE_Y + rr * Math.sin(a)];
+  }
+  function moteXY(p, k) {         // where it sits as a mote of light, in rays from the sun's quarter
+    const phi = LAYOUT.findIndex((L) => L.key === k) * SLOT;
+    const sx = 0.92 * Math.sin(phi), sy = -0.92 * Math.cos(phi);
+    const rays = 7, ray = Math.floor(p.h * rays), spread = 0.95;
+    const ang = phi + Math.PI + (ray / (rays - 1) - 0.5) * spread + (p.j1 - 0.5) * 0.07;
+    const d = 0.08 + p.j2 ** 0.75 * 1.55;
+    let x = sx + d * Math.sin(ang), y = sy - d * Math.cos(ang);
+    const m = Math.hypot(x, y);
+    if (m > 0.97) { x *= 0.97 / m; y *= 0.97 / m; }
+    return [x, y];
+  }
+  function retarget(k, now, instant) {
+    const t = LAYOUT.find((L) => L.key === k).t % 24, night = 1 - dayOf(t);
+    const phi = LAYOUT.findIndex((L) => L.key === k) * SLOT;
+    const ox = Math.sin(phi), oy = -Math.cos(phi);
+    PT.forEach((p, i) => {
+      // nodes of a constellation stay stars while it is up; the rest become stars as the night deepens
+      const node = i < NODES.length;
+      const vis = node ? Math.max(bell(hdist(t, ASTERISMS[NODES[i].ai].at), 0, 2.4), 0.12) : 1;
+      const star = p.h < night * (node ? (vis > 0.2 ? 1.6 : 0.6) : 1);
+      const [x, y] = star ? starXY(i, t) : moteXY(p, k);
+      p.tx = x; p.ty = y; p.tc = star ? 1 : 0;
+      p.ta = star ? (0.45 + 0.55 * (p.s / 1.75)) * (0.3 + 0.7 * night ** 1.1) : 0.38 + 0.5 * p.j1 * (1 - night * 0.5);
+      // a wave outward from the chosen Hour: the nearest points leave first, the furthest a breath later
+      const dist = Math.hypot(p.x - ox, p.y - oy);
+      p.t0 = now + (instant ? 0 : 40 + dist * 120 + p.j2 * 60);
+      p.d0 = Math.max(0.02, Math.hypot(p.tx - p.x, p.ty - p.y));
+      if (instant) { p.x = p.tx; p.y = p.ty; p.a = p.ta; p.c = p.tc; p.vx = p.vy = p.va = 0; }
+    });
+    cloudKey = k; cloudT = t; cloudBusy = !instant;
+  }
+  function stepCloud(now, dt) {
+    if (!cloudBusy) return false;
+    const w = 8.5;                // critically damped: settles in about 0.7 s, no overshoot
+    let busy = false;
+    for (const p of PT) {
+      if (now < p.t0) { busy = true; continue; }
+      const ax = -2 * w * p.vx - w * w * (p.x - p.tx), ay = -2 * w * p.vy - w * w * (p.y - p.ty);
+      p.vx += ax * dt; p.vy += ay * dt; p.x += p.vx * dt; p.y += p.vy * dt;
+      p.va += (-2 * w * p.va - w * w * (p.a - p.ta)) * dt; p.a += p.va * dt;
+      p.c += (p.tc - p.c) * Math.min(1, dt * 6);
+      if (Math.abs(p.x - p.tx) + Math.abs(p.y - p.ty) > 1e-3 || Math.abs(p.vx) + Math.abs(p.vy) > 1e-3 || Math.abs(p.c - p.tc) > 0.01) busy = true;
+    }
+    cloudBusy = busy;
+    return busy;
+  }
 
   // stations
   stationsEl.innerHTML = LAYOUT.map((L, i) => {
@@ -378,10 +451,11 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     if (mode === "mouse" && now - lastMove > 2600) { mode = "idle"; setTarget(live ? nowAngle() : angleOfKey(selected)); hover(null); }
     if (live && mode === "idle") setTarget(nowAngle());   // the clock keeps time
     const fading = tweenPalette(now);
+    const flying = stepCloud(now, dt);
     place();
     drawSky(now / 1000);
     drawHand(now / 1000);
-    const moving = fading || Math.abs(vel) > 1e-4 || Math.abs(theta - target) > 1e-4;
+    const moving = fading || flying || Math.abs(vel) > 1e-4 || Math.abs(theta - target) > 1e-4;
     raf = 0;
     if (running && moving) raf = requestAnimationFrame(frame);
     else if (running && !reduced.matches) idle = setTimeout(() => { idle = 0; raf = requestAnimationFrame(frame); }, 48); // twinkle at ~20 fps
@@ -416,35 +490,63 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     glow.addColorStop(0, rgba(glowCol, sunUp ? 0.55 * Math.max(day, twi) : 0.16));
     glow.addColorStop(1, rgba(glowCol, 0));
     ctx.fillStyle = glow; ctx.fillRect(0, 0, S, S);
-    // stars and asterisms wheel about a pole above the centre
-    const rot = -(t / 24) * TAU;
-    const px = c, py = c - r * 0.18;
-    const starA = night ** 1.6;
-    if (starA > 0.01) {
-      for (const s of STARS) {
-        const a = s.a + rot, rr = s.r * r * 1.15;
-        const x = px + rr * Math.cos(a), y = py + rr * Math.sin(a);
-        const tw = reduced.matches ? 1 : 0.65 + 0.35 * Math.sin(sec * s.sp + s.tw);
-        ctx.fillStyle = rgba(pal.ink, starA * tw * (0.35 + 0.5 * (s.s / 1.75)));
-        ctx.beginPath(); ctx.arc(x, y, s.s * dpr * 0.7, 0, TAU); ctx.fill();
-      }
-      for (const A of ASTERISMS) {
-        const vis = starA * Math.max(bell(hdist(t, A.at), 0, 2.4), 0.12);
-        if (vis < 0.03) continue;
-        const a = A.a + rot, ar = A.r * r;
-        const cx = px + ar * Math.cos(a), cy = py + ar * Math.sin(a), sc = r * 0.16;
-        const ca = Math.cos(a + Math.PI / 2), sa = Math.sin(a + Math.PI / 2);
-        const P = A.pts.map(([u, v]) => [cx + (u * ca - v * sa) * sc, cy + (u * sa + v * ca) * sc]);
-        ctx.strokeStyle = rgba(pal.acc, vis * 0.42); ctx.lineWidth = 1 * dpr;
-        ctx.beginPath();
-        for (const [i, j] of A.lines) { ctx.moveTo(...P[i]); ctx.lineTo(...P[j]); }
-        ctx.stroke();
-        for (const [x, y] of P) {
-          ctx.fillStyle = rgba(mix(pal.ink, pal.acc, 0.3), Math.min(1, vis * 1.1));
-          ctx.beginPath(); ctx.arc(x, y, 1.7 * dpr, 0, TAU); ctx.fill();
+    // the point cloud: the chosen Hour's figure, turned with the selector about the pole (stars)
+    // or the centre (motes), so dragging still wheels the sky
+    const key = hovered || selected;
+    if (key !== cloudKey) retarget(key, performance.now(), reduced.matches || cloudKey === null);
+    const dRot = -((t - cloudT + 36) % 24 - 12) / 24 * TAU;           // turn since the figure was set
+    const dPhi = wrap(theta - angleOfKey(cloudKey));
+    const cR = Math.cos(dRot), sR = Math.sin(dRot), cP = Math.cos(dPhi), sP = Math.sin(dPhi);
+    const XY = PT.map((p) => {
+      const sx = p.x * cR - (p.y - POLE_Y) * sR, sy = POLE_Y + p.x * sR + (p.y - POLE_Y) * cR;   // about the pole
+      const mx = p.x * cP - p.y * sP, my = p.x * sP + p.y * cP;                                // about the centre
+      const x = sx * p.c + mx * (1 - p.c), y = sy * p.c + my * (1 - p.c);
+      return [c + x * r, c + y * r];
+    });
+    // fade dynamics: in flight a point dims to half, and brightens as it lands
+    const flight = (p) => { const rem = Math.hypot(p.tx - p.x, p.ty - p.y) / p.d0; return rem > 0.02 ? 1 - 0.5 * Math.sin(Math.PI * Math.min(1, Math.max(0, 1 - rem))) : 1; };
+    // motes are gilt: bright on a dark sky, a deeper gold on a light one, so they read on both
+    const lightSky = day > 0.5;
+    const moteCol = lightSky ? mix(pal.warm, [176, 118, 34], 0.55) : mix(pal.warm, [255, 240, 205], 0.45);
+    // constellation lines between their nodes, while those nodes are stars
+    let ai = 0;
+    for (const A of ASTERISMS) {
+      const base = NODES.findIndex((n) => n.ai === ai);
+      const vis = Math.max(bell(hdist(t, A.at), 0, 2.4), 0.12) * night ** 1.6;
+      if (vis > 0.03) {
+        ctx.lineWidth = 1 * dpr;
+        for (const [i, j] of A.lines) {
+          const p = PT[base + i], q = PT[base + j], st = Math.min(p.c, q.c);
+          if (st < 0.5) continue;
+          ctx.strokeStyle = rgba(pal.acc, vis * 0.5 * (st - 0.5) * 2 * Math.min(flight(p), flight(q)));
+          ctx.beginPath(); ctx.moveTo(...XY[base + i]); ctx.lineTo(...XY[base + j]); ctx.stroke();
         }
       }
+      ai++;
     }
+    if (!lightSky) ctx.globalCompositeOperation = "lighter";
+    ctx.lineCap = "round";
+    PT.forEach((p, i) => {
+      const tw = reduced.matches ? 1 : 0.7 + 0.3 * Math.sin(sec * p.sp + p.tw);
+      const fl = flight(p), al = Math.min(1, p.a * tw * fl);
+      if (al < 0.01) return;
+      const col = mix(moteCol, i < NODES.length ? mix(pal.ink, pal.acc, 0.3) : pal.ink, p.c);
+      const size = (i < NODES.length && p.c > 0.5 ? 1.9 : 0.55 + p.s * 0.85 + (1 - p.c) * 0.9) * dpr;
+      const [x, y] = XY[i];
+      // in flight, a short streak along the path, fading behind the point
+      const sp = Math.hypot(p.vx, p.vy);
+      if (cloudBusy && sp > 0.08) {
+        const k = Math.min(0.09, sp * 0.03) * r / sp;
+        const g = ctx.createLinearGradient(x, y, x - p.vx * k, y - p.vy * k);
+        g.addColorStop(0, rgba(col, al * 0.75)); g.addColorStop(1, rgba(col, 0));
+        ctx.strokeStyle = g; ctx.lineWidth = size * 1.6;
+        ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - p.vx * k, y - p.vy * k); ctx.stroke();
+      }
+      if (p.c < 0.5) { ctx.fillStyle = rgba(col, al * 0.16); ctx.beginPath(); ctx.arc(x, y, size * 2.8, 0, TAU); ctx.fill(); }
+      ctx.fillStyle = rgba(col, al);
+      ctx.beginPath(); ctx.arc(x, y, size, 0, TAU); ctx.fill();
+    });
+    ctx.globalCompositeOperation = "source-over";
     // a quiet scrim behind the centre words
     const scr = ctx.createRadialGradient(c, c, 0, c, c, r * 0.5);
     const scrim = day > 0.5 ? [255, 255, 255] : mix(pal.n0, [0, 0, 0], 0.3);
