@@ -166,6 +166,18 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Interruption:** a new choice mid-flight redirects the points from where they are. Dragging still wheels the figure about the pole (stars) or the centre (motes).
 - **Reduced motion:** the figure changes in place, with no flight.
 
+### The day's emblem (`emblems.js`)
+
+- **By day the motes form an emblem.** At Prime, Terce, Sext and None the cloud gathers into the emblem of the day's saint or feast, instead of rays of light. Vespers takes half emblem and half stars. The night Hours keep their stars.
+- **Drawing and sampling:** each emblem is drawn in colour on a 200 px canvas and sampled with Poisson spacing: about four in ten points on the outlines, the rest filling the shape. Each point keeps its colour, so the drops are red, the stems green and the blades steel. Pale colours deepen toward gold on a light sky so they stay visible. The emblem stays upright, and dragging wheels only the stars.
+- **Choosing the emblem:** it is read from the Latin title of the day's office (ordotools), abbreviations included (ECD, PM, PpMm, VM, Abb, App, Arch), with ordinals ("Diei V") and "B. M. V." kept from passing for V(irgin) or M(artyr). A saint with two attributes shows both side by side.
+  - mitre for bishops and abbots; tiara for popes; biretta for confessors; lilies for virgins and St Joseph
+  - a crown dripping blood for martyrs; crossed swords for soldier saints; a sword for St Paul and St Michael; keys for St Peter
+  - a book for apostles, evangelists and doctors; wings for the angels; twelve stars and a crowned M for Our Lady
+  - the star for Christmastide and Epiphany; the dove for Pentecost and its octave; the triangle for Trinity; chalice and Host for Corpus Christi; the Heart for the Sacred Heart
+  - the crown of thorns from Septuagesima to Passiontide; a radiant cross otherwise
+- **Checked** over every feast of 2027.
+
 ### The hand (`horarium.js`)
 
 - **The hand:** a baroque gilt hand keeps the present time (today only). It has a pierced cathedral body, a lozenge, a pair of C-scrolls, a fleur-spade tip and a ringed counterweight, with the sun (6:00 to 18:00) or a crescent moon at its boss. Hand vocabulary from `horological`.

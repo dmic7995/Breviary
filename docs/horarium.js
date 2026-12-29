@@ -8,6 +8,8 @@
 // The selector follows a mouse anywhere on the page and a finger on the dial, on a
 // critically damped spring, and leans gently into the Hour it nears.
 
+import { emblemPoints } from "./emblems.js";
+
 const TAU = Math.PI * 2;
 // clockwise from the top; typical hour of prayer (Divino Afflatu horarium, as kept in choir)
 const LAYOUT = [
@@ -123,9 +125,10 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   const NP = NODES.length + STARS.length;
   const PT = Array.from({ length: NP }, (_, i) => ({
     x: 0, y: 0, vx: 0, vy: 0, a: 0, va: 0, c: 1, // position, velocity, alpha, star-ness (1 star, 0 mote)
-    tx: 0, ty: 0, ta: 0, tc: 1, t0: 0, d0: 1, h: rnd(), j1: rnd(), j2: rnd(), s: 0.45 + rnd() ** 2.2 * 1.3, tw: rnd() * TAU, sp: 0.6 + rnd() * 1.6,
+    tx: 0, ty: 0, ta: 0, tc: 1, t0: 0, d0: 1, col: [255, 240, 205], ms: 1, h: rnd(), j1: rnd(), j2: rnd(), s: 0.45 + rnd() ** 2.2 * 1.3, tw: rnd() * TAU, sp: 0.6 + rnd() * 1.6,
   }));
   let cloudKey = null, cloudT = 0, cloudBusy = false;
+  let emblem = ["cross"], emblemKey = "cross";   // the day's emblem(s), for the daylight cloud
   const dayOf = (t) => smooth(4.6, 7.2, t) * (1 - smooth(16.8, 19.6, t));
   const POLE_Y = -0.18;
   function starXY(i, t) {          // where point i sits as a star, for the sky at hour t
@@ -154,21 +157,33 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     const t = LAYOUT.find((L) => L.key === k).t % 24, night = 1 - dayOf(t);
     const phi = LAYOUT.findIndex((L) => L.key === k) * SLOT;
     const ox = Math.sin(phi), oy = -Math.cos(phi);
-    PT.forEach((p, i) => {
-      // nodes of a constellation stay stars while it is up; the rest become stars as the night deepens
+    // nodes of a constellation stay stars while it is up; the rest become stars as the night deepens;
+    // by day the others gather into the emblem of the day's saint or feast
+    const isStar = PT.map((p, i) => {
       const node = i < NODES.length;
       const vis = node ? Math.max(bell(hdist(t, ASTERISMS[NODES[i].ai].at), 0, 2.4), 0.12) : 1;
-      const star = p.h < night * (node ? (vis > 0.2 ? 1.6 : 0.6) : 1);
-      const [x, y] = star ? starXY(i, t) : moteXY(p, k);
+      return p.h < night * (node ? (vis > 0.2 ? 1.6 : 0.6) : 1);
+    });
+    const motes = PT.map((p, i) => i).filter((i) => !isStar[i]);
+    const E = motes.length ? emblemPoints(emblem, motes.length) : [];
+    // pair motes with emblem points by angle round the centre, so the flight crosses itself little
+    const ang = (x, y) => Math.atan2(x, -y);
+    const mSorted = [...motes].sort((a, b) => ang(PT[a].x, PT[a].y) - ang(PT[b].x, PT[b].y));
+    const eSorted = E.map((e, j) => j).sort((a, b) => ang(E[a].x, E[a].y) - ang(E[b].x, E[b].y));
+    const slot = new Map(mSorted.map((i, n) => [i, E[eSorted[n]]]));
+    PT.forEach((p, i) => {
+      const star = isStar[i], e = slot.get(i);
+      const [x, y] = star ? starXY(i, t) : e ? [e.x, e.y] : moteXY(p, k);
       p.tx = x; p.ty = y; p.tc = star ? 1 : 0;
-      p.ta = star ? (0.45 + 0.55 * (p.s / 1.75)) * (0.3 + 0.7 * night ** 1.1) : 0.38 + 0.5 * p.j1 * (1 - night * 0.5);
+      if (e) { p.col = e.col; p.ms = e.edge ? 1.25 : 1; }
+      p.ta = star ? (0.45 + 0.55 * (p.s / 1.75)) * (0.3 + 0.7 * night ** 1.1) : e ? (e.edge ? 1 : 0.88) * (1 - night * 0.3) : 0.38 + 0.5 * p.j1 * (1 - night * 0.5);
       // a wave outward from the chosen Hour: the nearest points leave first, the furthest a breath later
       const dist = Math.hypot(p.x - ox, p.y - oy);
       p.t0 = now + (instant ? 0 : 40 + dist * 120 + p.j2 * 60);
       p.d0 = Math.max(0.02, Math.hypot(p.tx - p.x, p.ty - p.y));
       if (instant) { p.x = p.tx; p.y = p.ty; p.a = p.ta; p.c = p.tc; p.vx = p.vy = p.va = 0; }
     });
-    cloudKey = k; cloudT = t; cloudBusy = !instant;
+    cloudKey = k; cloudT = t; cloudBusy = !instant; emblemKey = emblem.join("+");
   }
   function stepCloud(now, dt) {
     if (!cloudBusy) return false;
@@ -490,16 +505,21 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     glow.addColorStop(0, rgba(glowCol, sunUp ? 0.55 * Math.max(day, twi) : 0.16));
     glow.addColorStop(1, rgba(glowCol, 0));
     ctx.fillStyle = glow; ctx.fillRect(0, 0, S, S);
+    // a quiet scrim behind the centre words
+    const scr = ctx.createRadialGradient(c, c, 0, c, c, r * 0.5);
+    const scrim = day > 0.5 ? [255, 255, 255] : mix(pal.n0, [0, 0, 0], 0.3);
+    scr.addColorStop(0, rgba(scrim, day > 0.5 ? 0.3 : 0.5)); scr.addColorStop(1, rgba(scrim, 0));
+    ctx.fillStyle = scr; ctx.fillRect(0, 0, S, S);
     // the point cloud: the chosen Hour's figure, turned with the selector about the pole (stars)
     // or the centre (motes), so dragging still wheels the sky
     const key = hovered || selected;
-    if (key !== cloudKey) retarget(key, performance.now(), reduced.matches || cloudKey === null);
+    if (key !== cloudKey || emblem.join("+") !== emblemKey) retarget(key, performance.now(), reduced.matches || cloudKey === null);
     const dRot = -((t - cloudT + 36) % 24 - 12) / 24 * TAU;           // turn since the figure was set
     const dPhi = wrap(theta - angleOfKey(cloudKey));
     const cR = Math.cos(dRot), sR = Math.sin(dRot), cP = Math.cos(dPhi), sP = Math.sin(dPhi);
     const XY = PT.map((p) => {
       const sx = p.x * cR - (p.y - POLE_Y) * sR, sy = POLE_Y + p.x * sR + (p.y - POLE_Y) * cR;   // about the pole
-      const mx = p.x * cP - p.y * sP, my = p.x * sP + p.y * cP;                                // about the centre
+      const mx = p.x, my = p.y;                                                                // the emblem stays upright
       const x = sx * p.c + mx * (1 - p.c), y = sy * p.c + my * (1 - p.c);
       return [c + x * r, c + y * r];
     });
@@ -530,8 +550,12 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
       const tw = reduced.matches ? 1 : 0.7 + 0.3 * Math.sin(sec * p.sp + p.tw);
       const fl = flight(p), al = Math.min(1, p.a * tw * fl);
       if (al < 0.01) return;
-      const col = mix(moteCol, i < NODES.length ? mix(pal.ink, pal.acc, 0.3) : pal.ink, p.c);
-      const size = (i < NODES.length && p.c > 0.5 ? 1.9 : 0.55 + p.s * 0.85 + (1 - p.c) * 0.9) * dpr;
+      // emblem points keep their own colours; pale ones are deepened toward gold on a light sky so they read
+      let mc = p.col;
+      if (lightSky && lum(mc) > 0.4) mc = mix(mc, [140, 96, 30], 0.55);
+      else if (!lightSky && lum(mc) < 0.05) mc = mix(mc, pal.ink, 0.55);
+      const col = mix(mc, i < NODES.length ? mix(pal.ink, pal.acc, 0.3) : pal.ink, p.c);
+      const size = (i < NODES.length && p.c > 0.5 ? 1.9 : p.c > 0.5 ? 0.55 + p.s * 0.85 : (G.R > 260 ? 2.3 : 1.8) * p.ms) * dpr;
       const [x, y] = XY[i];
       // in flight, a short streak along the path, fading behind the point
       const sp = Math.hypot(p.vx, p.vy);
@@ -542,16 +566,11 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
         ctx.strokeStyle = g; ctx.lineWidth = size * 1.6;
         ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - p.vx * k, y - p.vy * k); ctx.stroke();
       }
-      if (p.c < 0.5) { ctx.fillStyle = rgba(col, al * 0.16); ctx.beginPath(); ctx.arc(x, y, size * 2.8, 0, TAU); ctx.fill(); }
+      if (p.c < 0.5 && !lightSky) { ctx.fillStyle = rgba(col, al * 0.14); ctx.beginPath(); ctx.arc(x, y, size * 2.4, 0, TAU); ctx.fill(); }
       ctx.fillStyle = rgba(col, al);
       ctx.beginPath(); ctx.arc(x, y, size, 0, TAU); ctx.fill();
     });
     ctx.globalCompositeOperation = "source-over";
-    // a quiet scrim behind the centre words
-    const scr = ctx.createRadialGradient(c, c, 0, c, c, r * 0.5);
-    const scrim = day > 0.5 ? [255, 255, 255] : mix(pal.n0, [0, 0, 0], 0.3);
-    scr.addColorStop(0, rgba(scrim, day > 0.5 ? 0.3 : 0.5)); scr.addColorStop(1, rgba(scrim, 0));
-    ctx.fillStyle = scr; ctx.fillRect(0, 0, S, S);
     ctx.restore();
     // words on the dial take the ink that reads against this sky
     const bg = mix(zen, hor, 0.45);
@@ -615,8 +634,9 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   new ResizeObserver(() => layout()).observe(root);
 
   const api = {
-    setDay({ prayedSet, dueKey, today, scheme }) {
+    setDay({ prayedSet, dueKey, today, scheme, emblem: em }) {
       prayed = prayedSet; due = dueKey; isToday = today;
+      if (em?.length && em.join("+") !== emblem.join("+")) { emblem = em; kick(); }
       if (!today && live) { live = false; onLive?.(false); }
       if (live && dueKey && selected !== dueKey) { selected = dueKey; onHover?.(dueKey, true); }
       if (scheme) { root.dataset.scheme = scheme; readPalette(); }
