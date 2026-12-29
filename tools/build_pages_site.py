@@ -2,7 +2,7 @@
 """
 build_pages_site.py — Generates `docs/data/` for the GitHub Pages Divine Office
 reader (`dmic7995/Breviary`), combining:
-  - 60-day Pre-1955 calendar index from `ordotools`
+  - the calendar and each day's Office from `ordotools` (tools/build_ordo_calendar.py)
   - 8 Canonical Hour skeletons (`ordinary/00-skeleton.json`)
   - Hydrated Ordinary texts & Divinum Officium reference snippets
   - Season-organized Propers index per hour
@@ -62,59 +62,10 @@ def main():
             dst = DOCS_DATA / Path(rel).name
             shutil.copy2(src, dst)
 
-    # 2. Build 60-day calendar window around 2026-12-28 (or today)
-    start_date = datetime.date(2026, 12, 20)
-    repo = FeastsRepository()
-    trans = TranslationsRepository()
-    temporal_cache = {}
+    # 2. The calendar and each day's Office come from ordotools' settled calendar and
+    #    ordo lines; see tools/build_ordo_calendar.py (run at the end, after sections.json,
+    #    so rubric paragraphs can be located in the 1942 volume).
 
-    days = {}
-    for offset in range(65):
-        d = start_date + datetime.timedelta(days=offset)
-        if d.year not in temporal_cache:
-            temporal_cache[d.year] = Temporal(d.year).get_temporal_calendar
-        t_id = temporal_cache[d.year].get(d)
-        t_data = repo.get_feast(t_id) if t_id else None
-        s_list = repo.get_feasts_for_date(d.month, d.day, "Roman") or []
-
-        feasts = []
-        if t_id and t_data:
-            feasts.append({
-                "id": t_id,
-                "kind": "Temporal",
-                "title": trans.get_translation(str(t_id), "la") or str(t_id),
-                "rank": t_data.get("rank"),
-                "color": t_data.get("color"),
-                "office_type": t_data.get("office_type"),
-            })
-        for s in s_list:
-            sid = s.get("id")
-            feasts.append({
-                "id": sid,
-                "kind": "Sanctoral",
-                "title": trans.get_translation(str(sid), "la") or str(sid),
-                "rank": s.get("rank"),
-                "color": s.get("color"),
-                "office_type": s.get("office_type"),
-            })
-
-        season = infer_season_for_date(d, t_id)
-        days[d.isoformat()] = {
-            "date": d.isoformat(),
-            "weekday": d.strftime("%A"),
-            "season": season,
-            "primary": feasts[0] if feasts else {
-                "id": f"feria_{d.strftime('%a').lower()}",
-                "kind": "Feria",
-                "title": f"Feria ({d.strftime('%A')}) — {season.replace('_', ' ')}",
-                "rank": [18, "f"],
-                "color": "green" if season == "Pentecoste_Post_Pentecosten" else "white",
-                "office_type": "Ferial",
-            },
-            "commemorations": feasts[1:],
-        }
-
-    (DOCS_DATA / "calendar.json").write_text(json.dumps(days, ensure_ascii=False, indent=2), encoding="utf-8")
 
     # 3. Export Breviary Sections (Bulls, Calendar & Computus, Instructionals, Psalter, Tempora, Sancti, Commune, Appendix)
     hiemalis_pages = []
@@ -237,7 +188,10 @@ def main():
             if p1.exists():
                 shutil.copy2(p1, dst_s / "propers-01.json")
 
-    print(f"Built docs/data/ with {len(days)} calendar days and {len(HOURS)} hours.")
+    import build_ordo_calendar  # noqa: E402  (same folder)
+    sys.argv = [sys.argv[0]]
+    build_ordo_calendar.main()
+    print(f"Built docs/data/ with {len(HOURS)} hours.")
 
 
 if __name__ == "__main__":

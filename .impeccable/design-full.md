@@ -89,6 +89,25 @@ The seal of the Institutum Catholicum Romanum follows the house rule from `scan-
 - **Continue where you stopped.** The reading position is saved per date and Hour (the last 24). On returning to an unprayed Hour, a quiet pill under its title offers to jump back.
 - **Layout stability.** The dial reserves its height in CSS before the script runs, and the loading state holds 70vh.
 
-## 8. Known data issues (not design)
+## 8. The ordo: ordotools dictates the Office
 
-`docs/data/calendar.json` mislabels several days in this range: Christmas Day appears as a feria, 22–24 December as white "Proprium De Tempore" ferias, 20 December (a Sunday) as the Vigil of St Thomas, and 28–29 December as ferias. The design shows whatever the calendar says; fix the data in `tools/` separately.
+The calendar and each day's Office come from [ordotools](https://github.com/ordotools/ordotools) (Divino Afflatu rubrics, before 1955), built by `tools/build_ordo_calendar.py` into `docs/data/calendar.json`. The liturgical year runs from Advent I 2026 to the Saturday before Advent 2027. `tools/check_ordo_calendar.py` pins known days.
+
+- **Day header.** The feast as ordotools settles it (occurrence, concurrence), its rank written out in full, its colour, and the commemorations in red italic.
+- **Ordo block.** Under each Hour's opener: what the day requires of that Hour, in Latin with an English gloss. Each line carries numbered citation pills (24px) that open the paragraph in *Additiones et Variationes* (DA) or the *Rubricae Generales* (RG), in Latin and English, with the 1942 *Pars Hiemalis* page where it was found. It is collapsible, and the choice is remembered (`brv-ordo`).
+- **What the ordo changes:**
+  - psalter day at Lauds, the Little Hours and Compline (scheme A: Sunday, DA Tit. I, n. 2; B: the weekday, DA Tit. I, nn. 1, 3);
+  - Vespers, I or II, of which office, and with which commemorations; psalms of Saturday, Sunday, the weekday, or "de Festo" (a note, since the Proper and Common psalms are not yet in this edition);
+  - the feast's own antiphons noted on festive days;
+  - the Athanasian Creed after Prime's psalms;
+  - Sunday or ferial Preces, given as a rubric (text not yet in this edition);
+  - the Suffrage;
+  - Compline of Sunday or of the weekday;
+  - the seasonal hymn doxology replacing the last stanza (RG Tit. XX, nn. 4–8);
+  - the changed third versicle in Prime's short responsory;
+  - Prime's chapter, ferial or festal.
+- **Texts.** Doxologies, versicles and the *Quicumque* are in `docs/data/office_texts.json`, from Divinum Officium (MIT).
+
+## 9. Known data issues
+
+Fixed: the old `calendar.json` mislabelled feasts because the builder picked raw entries without ordotools' occurrence rules. Still open: proper psalms and antiphons of feasts, the Preces texts, and Matins texts are not yet in this edition, and the Office says so where they fall.

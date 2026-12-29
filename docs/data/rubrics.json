@@ -1,0 +1,555 @@
+{
+ "CONC[Dies Octava communis, Die infra Oct. communem]": {
+  "ref": "CONC[Dies Octava communis, Die infra Oct. communem]"
+ },
+ "CONC[Dies Octava communis, Duplici II classis]": {
+  "ref": "CONC[Dies Octava communis, Duplici II classis]"
+ },
+ "CONC[Dies Octava communis, Duplici minori]": {
+  "ref": "CONC[Dies Octava communis, Duplici minori]"
+ },
+ "CONC[Dies Octava communis, Semiduplici]": {
+  "ref": "CONC[Dies Octava communis, Semiduplici]"
+ },
+ "CONC[Dies Octava privilegiata, Duplici I classis]": {
+  "ref": "CONC[Dies Octava privilegiata, Duplici I classis]"
+ },
+ "CONC[Dies Octava privilegiata, Duplici minori]": {
+  "ref": "CONC[Dies Octava privilegiata, Duplici minori]"
+ },
+ "CONC[Dies infra Octavam communem, Die Octava duplici majori]": {
+  "ref": "CONC[Dies infra Octavam communem, Die Octava duplici majori]"
+ },
+ "CONC[Dies infra Octavam communem, Die infra Oct. communem]": {
+  "ref": "CONC[Dies infra Octavam communem, Die infra Oct. communem]"
+ },
+ "CONC[Dies infra Octavam communem, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Dies infra Octavam communem, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Dies infra Octavam communem, Duplici I classis]": {
+  "ref": "CONC[Dies infra Octavam communem, Duplici I classis]"
+ },
+ "CONC[Dies infra Octavam communem, Duplici minori]": {
+  "ref": "CONC[Dies infra Octavam communem, Duplici minori]"
+ },
+ "CONC[Dies infra Octavam communem, Semiduplici]": {
+  "ref": "CONC[Dies infra Octavam communem, Semiduplici]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Die Octava duplici majori]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Die Octava duplici majori]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Die infra Oct. privilegiatam]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Die infra Oct. privilegiatam]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Duplici I classis]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Duplici I classis]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Duplici majori]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Duplici majori]"
+ },
+ "CONC[Dies infra Octavam privilegiatam, Semiduplici]": {
+  "ref": "CONC[Dies infra Octavam privilegiatam, Semiduplici]"
+ },
+ "CONC[Dominica, Die Octava duplici majori]": {
+  "ref": "CONC[Dominica, Die Octava duplici majori]"
+ },
+ "CONC[Dominica, Die Octava vel Festo simplici]": {
+  "ref": "CONC[Dominica, Die Octava vel Festo simplici]"
+ },
+ "CONC[Dominica, Die infra Oct. communem]": {
+  "ref": "CONC[Dominica, Die infra Oct. communem]"
+ },
+ "CONC[Dominica, Die infra Oct. privilegiatam]": {
+  "ref": "CONC[Dominica, Die infra Oct. privilegiatam]"
+ },
+ "CONC[Dominica, Duplici I classis]": {
+  "ref": "CONC[Dominica, Duplici I classis]"
+ },
+ "CONC[Dominica, Duplici II classis]": {
+  "ref": "CONC[Dominica, Duplici II classis]"
+ },
+ "CONC[Dominica, Duplici majori]": {
+  "ref": "CONC[Dominica, Duplici majori]"
+ },
+ "CONC[Dominica, Duplici minori]": {
+  "ref": "CONC[Dominica, Duplici minori]"
+ },
+ "CONC[Dominica, Semiduplici]": {
+  "ref": "CONC[Dominica, Semiduplici]"
+ },
+ "CONC[Duplex I classis, Die infra Oct. communem]": {
+  "ref": "CONC[Duplex I classis, Die infra Oct. communem]"
+ },
+ "CONC[Duplex I classis, Die infra Oct. privilegiatam]": {
+  "ref": "CONC[Duplex I classis, Die infra Oct. privilegiatam]"
+ },
+ "CONC[Duplex I classis, Duplici I classis]": {
+  "ref": "CONC[Duplex I classis, Duplici I classis]"
+ },
+ "CONC[Duplex I classis, Duplici II classis]": {
+  "ref": "CONC[Duplex I classis, Duplici II classis]"
+ },
+ "CONC[Duplex I classis, Duplici majori]": {
+  "ref": "CONC[Duplex I classis, Duplici majori]"
+ },
+ "CONC[Duplex I classis, Duplici minori]": {
+  "ref": "CONC[Duplex I classis, Duplici minori]"
+ },
+ "CONC[Duplex II classis, Die Octava vel Festo simplici]": {
+  "ref": "CONC[Duplex II classis, Die Octava vel Festo simplici]"
+ },
+ "CONC[Duplex II classis, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Duplex II classis, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Duplex II classis, Duplici II classis]": {
+  "ref": "CONC[Duplex II classis, Duplici II classis]"
+ },
+ "CONC[Duplex II classis, Duplici minori]": {
+  "ref": "CONC[Duplex II classis, Duplici minori]"
+ },
+ "CONC[Duplex II classis, Semiduplici]": {
+  "ref": "CONC[Duplex II classis, Semiduplici]"
+ },
+ "CONC[Duplex majus, Die Octava vel Festo simplici]": {
+  "ref": "CONC[Duplex majus, Die Octava vel Festo simplici]"
+ },
+ "CONC[Duplex majus, Die infra Oct. privilegiatam]": {
+  "ref": "CONC[Duplex majus, Die infra Oct. privilegiatam]"
+ },
+ "CONC[Duplex majus, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Duplex majus, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Duplex majus, Duplici I classis]": {
+  "ref": "CONC[Duplex majus, Duplici I classis]"
+ },
+ "CONC[Duplex majus, Duplici II classis]": {
+  "ref": "CONC[Duplex majus, Duplici II classis]"
+ },
+ "CONC[Duplex majus, Duplici majori]": {
+  "ref": "CONC[Duplex majus, Duplici majori]"
+ },
+ "CONC[Duplex majus, Duplici minori]": {
+  "ref": "CONC[Duplex majus, Duplici minori]"
+ },
+ "CONC[Duplex majus, S. Maria in Sabbato]": {
+  "ref": "CONC[Duplex majus, S. Maria in Sabbato]"
+ },
+ "CONC[Duplex majus, Semiduplici]": {
+  "ref": "CONC[Duplex majus, Semiduplici]"
+ },
+ "CONC[Duplex minus, Die Octava duplici majori]": {
+  "ref": "CONC[Duplex minus, Die Octava duplici majori]"
+ },
+ "CONC[Duplex minus, Die Octava vel Festo simplici]": {
+  "ref": "CONC[Duplex minus, Die Octava vel Festo simplici]"
+ },
+ "CONC[Duplex minus, Die infra Oct. communem]": {
+  "ref": "CONC[Duplex minus, Die infra Oct. communem]"
+ },
+ "CONC[Duplex minus, Die infra Oct. privilegiatam]": {
+  "ref": "CONC[Duplex minus, Die infra Oct. privilegiatam]"
+ },
+ "CONC[Duplex minus, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Duplex minus, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Duplex minus, Duplici I classis]": {
+  "ref": "CONC[Duplex minus, Duplici I classis]"
+ },
+ "CONC[Duplex minus, Duplici II classis]": {
+  "ref": "CONC[Duplex minus, Duplici II classis]"
+ },
+ "CONC[Duplex minus, Duplici majori]": {
+  "ref": "CONC[Duplex minus, Duplici majori]"
+ },
+ "CONC[Duplex minus, Duplici minori]": {
+  "ref": "CONC[Duplex minus, Duplici minori]"
+ },
+ "CONC[Duplex minus, S. Maria in Sabbato]": {
+  "ref": "CONC[Duplex minus, S. Maria in Sabbato]"
+ },
+ "CONC[Duplex minus, Semiduplici]": {
+  "ref": "CONC[Duplex minus, Semiduplici]"
+ },
+ "CONC[Semiduplex, Die Octava duplici majori]": {
+  "ref": "CONC[Semiduplex, Die Octava duplici majori]"
+ },
+ "CONC[Semiduplex, Die Octava vel Festo simplici]": {
+  "ref": "CONC[Semiduplex, Die Octava vel Festo simplici]"
+ },
+ "CONC[Semiduplex, Die infra Oct. communem]": {
+  "ref": "CONC[Semiduplex, Die infra Oct. communem]"
+ },
+ "CONC[Semiduplex, Dominica vel Vigilia Epiphaniae]": {
+  "ref": "CONC[Semiduplex, Dominica vel Vigilia Epiphaniae]"
+ },
+ "CONC[Semiduplex, Duplici I classis]": {
+  "ref": "CONC[Semiduplex, Duplici I classis]"
+ },
+ "CONC[Semiduplex, Duplici majori]": {
+  "ref": "CONC[Semiduplex, Duplici majori]"
+ },
+ "CONC[Semiduplex, Duplici minori]": {
+  "ref": "CONC[Semiduplex, Duplici minori]"
+ },
+ "CONC[Semiduplex, Semiduplici]": {
+  "ref": "CONC[Semiduplex, Semiduplici]"
+ },
+ "DA.1.1": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. I, n. 1",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. I, n. 1",
+  "id": "DA.1.1",
+  "title": "On the manner of reciting the Divine Office",
+  "la": "In recitatione divini Officii juxta Romani Ritum Psalmi quotidie sumendi sunt ad singulas Horas canonicas de occurrenti hebdomadae die, prout distribuuntur in Psalterio.",
+  "en": "In reciting the divine Office according to the Roman Rite, the psalms are to be taken daily at each canonical Hour from the occurring day of the week, as they are distributed in the Psalter."
+ },
+ "DA.1.2": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. I, n. 2",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. I, n. 2",
+  "id": "DA.1.2",
+  "title": "On the manner of reciting the Divine Office",
+  "la": "Excipiuntur tamen omnia Festa novem Lectionum Domini, beatae Mariae Virginis, Angelorum, sancti Joannis Baptistae, sancti Joseph, Apostolorum, Evangelistarum, omnia Duplicia I et II classis aliorum Sanctorum, Vigiliae Epiphaniae et Pentecostes, Dominicae infra Octavas et integrae Octavae Domini quae in universali Ecclesia recoluntur, et Feria VI post Octavam Ascensionis, quorum omnium Officium persolvendum est prout assignatur vel in Breviarii, vel in Proprio Dioecesis aut Instituti; hac tamen lege, ut Psalmi ad Laudes, Horas et Completorium semper sumantur ex Dominica, ut in Psalterio, ad Matutinum vero et ad Vesperas dicantur ut in Communi, nisi speciales Psalmi sint assignati. Item excipiuntur Vigilia Nativitatis Domini, tres ultimi dies Hebdomade Majoris et Commemoratio Omnium Fidelium Defunctorum, in quibus Psalmi dicuntur proprio loco adnotati.",
+  "en": "Excepted, however, are: all feasts of nine lessons of the Lord, of the Blessed Virgin Mary, of the Angels, of St John the Baptist, of St Joseph, of the Apostles, of the Evangelists; all Doubles of the I and II class of other Saints; the Vigils of Epiphany and Pentecost; Sundays within Octaves, and the whole Octaves of the Lord that are observed in the universal Church; and the Friday after the Octave of the Ascension. The Office of all of these is to be said as assigned either in the Breviary or in the Proper of the Diocese or Institute, with this rule, however: the psalms at Lauds, the (Little) Hours and Compline are always taken from Sunday, as in the Psalter; at Matins and at Vespers they are said as in the Common, unless special psalms are assigned. Likewise excepted are the Vigil of the Nativity of the Lord, the last three days of Holy Week, and the Commemoration of All the Faithful Departed, on which the psalms are said as noted in their own place."
+ },
+ "DA.1.3": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. I, n. 3",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. I, n. 3",
+  "id": "DA.1.3",
+  "title": "On the manner of reciting the Divine Office",
+  "la": "In quolibet alio Festo duplici, etiam majori, vel semiduplici, vel simplici, et per omnes Octavas supra non exceptas, semper dicuntur Psalmi, cum Antiphonis ad omnes Horas, et Versibus ad Matutinum, ut in Psalterio de occurrenti hebdomadae die; reliqua omnia, et Antiphonae ad Magnificat et Benedictus, ut in Proprio aut Communi. Quod si aliquod ex Festis duplicibus aut semiduplicibus proprias vel peculiariter assignatas habeat Antiphonas in aliqua Hora majori, eas in eadem Hora cum suis Psalmis, et ad Matutinum etiam Versibus, retinet; in ceteris Horis Psalmi et Antiphonae dicuntur de Feria occurrenti.",
+  "en": "On any other feast, whether Double (even a Greater Double), or Semidouble, or Simple, and throughout all Octaves not excepted above, the psalms are always said with the antiphons at all Hours, and the versicles at Matins, as in the Psalter for the occurring day of the week; everything else, and the antiphons at the Magnificat and Benedictus, as in the Proper or Common. But if one of the Double or Semidouble feasts has proper or specially assigned antiphons at some major Hour, it keeps them at that Hour with their psalms, and at Matins the versicles as well; at the other Hours the psalms and antiphons are said from the occurring Feria."
+ },
+ "DA.2.1": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. II, n. 1",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. II, n. 1",
+  "id": "DA.2.1",
+  "title": "On the precedence of feasts",
+  "la": "Ut recte dignoscatur quale ex pluribus Officiis sit nobilius et proinde sive in occurrentia, sive in concurrentia, sive in ordine repositionis, aut translationis, aut Commemorationum praeferendum, cauto semper quod Festa duplicia I classis primaria universalis Ecclesiae praeferuntur cuilibet Festo particulari, et quod Festa Dedicationis et Tituli Ecclesiae proprie et Patroni principalis loci, necnon Tituli et Sancti Fundatoris Ordinis seu Congregationis cedunt tantummodo predictis Duplicibus I classis universalis Ecclesiae, sequentes praestantiae characteres considerandi sunt: a) Ritus altior, nisi occurrat Dominica, vel aliqua ex Feriis, Vigiliis aut Octavis privilegiatis, juxta Rubricas. b) Major solemnitas, scilicet si Festum celebretur cum feriatione, etiam in foro reducta vel sublata, aut cum Octava. Ratio tamen majoris solemnitatis per Octavam inducte consideranda tantum est in die Festo atque in die Octava, non vero in diebus infra Octavam. c) Ratio Primarii aut Secundarii. d) Dignitas personalis, hoc ordine servato: Festa Domini, beatae Mariae Virginis, Angelorum, sancti Joannis Baptistae, sancti Joseph, Apostolorum, Evangelistarum.",
+  "en": "That it may be rightly discerned which of several Offices is the nobler, and therefore to be preferred whether in occurrence, in concurrence, in the order of re-placing, of transfer, or of Commemorations — always with this caution: that primary Doubles of the I class of the universal Church are preferred to any particular feast, and that the feasts of the Dedication and Title of a church itself, and of the principal Patron of the place, and likewise of the Title and holy Founder of an Order or Congregation, yield only to the aforesaid Doubles of the I class of the universal Church — the following characters of precedence are to be considered: (a) Higher rite, unless a Sunday occurs, or one of the privileged Ferias, Vigils or Octaves, according to the Rubrics. (b) Greater solemnity: namely if the feast is celebrated with cessation from work (even where this is reduced or abolished in the courts), or with an Octave. The consideration of greater solemnity brought in by an Octave applies only on the feast day and on the Octave day, not on days within the Octave. (c) Rank, as primary or secondary. (d) Personal dignity, in this order: feasts of the Lord, of the Blessed Virgin Mary, of the Angels, of St John the Baptist, of St Joseph, of the Apostles, of the Evangelists.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 74",
+  "page_no": 74
+ },
+ "DA.6.2": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. VI, n. 2",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. VI, n. 2",
+  "id": "DA.6.2",
+  "title": "On the concurrence of feasts",
+  "la": "Dominicae minores cedunt Vesperas Duplicibus I aut II classis, et omnibus Festis Domini, non vero diebus Octavis item Domini quae in Ecclesia universali non sint privilegiate; integras autem habent Vesperas in concursu cum aliis Festis et Officiis, sumptis in I Vesperis Antiphonis et Psalmis de Sabbato, aut, infra ipsas Octavas Domini privilegiatas, de Octava currenti. Et similiter Festa Domini, etiam secundaria, in Dominica occurrentia, et Vigilia Epiphaniae, integras habent Vesperas in concursu cum Duplicibus majoribus et minoribus, quae non sint Domini; ipsaque in concursu cum aliis Domini Festis eas sequuntur normas, quae inferius, num. 4, sunt exposite.",
+  "en": "Minor Sundays yield Vespers to Doubles of the I or II class and to all feasts of the Lord, but not to Octave days likewise of the Lord that in the universal Church are not privileged; they have entire Vespers, however, in concurrence with other feasts and Offices, taking at I Vespers the Antiphons and Psalms of Saturday, or, within the privileged Octaves of the Lord themselves, from the current Octave. And similarly feasts of the Lord, even secondary ones, occurring on a Sunday, and the Vigil of Epiphany, have entire Vespers in concurrence with greater and lesser Doubles that are not of the Lord; and themselves, in concurrence with other feasts of the Lord, follow the norms set out below in no. 4."
+ },
+ "DA.6.4": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. VI, n. 4",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. VI, n. 4",
+  "id": "DA.6.4",
+  "title": "On the concurrence of feasts",
+  "la": "Quando duo Officia ejusdem Personae simul concurrant, si ea sint diversi ritus aut nobilitatis, fit totum de nobiliori, omissa, nisi agatur de mysteriis Domini diversis, Commemoratione alterius; in paritate autem ritus et nobilitatis, si agatur de Mysteriis Domini diversis, Vesperae fiunt a Capitulo de sequenti cum Commemoratione praecedentis, secus autem, et quoties Officia non sint Domini, fit totum de praecedenti omissa Commemoratione sequentis.",
+  "en": "When two Offices of the same Person concur, if they are of different rite or nobility, everything is of the nobler, the Commemoration of the other being omitted unless it concerns different mysteries of the Lord; in equality of rite and nobility, if it concerns different Mysteries of the Lord, Vespers are made from the Chapter of the following with Commemoration of the preceding; otherwise, and whenever the Offices are not of the Lord, everything is of the preceding, with the Commemoration of the following omitted.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 77",
+  "page_no": 77
+ },
+ "DA.7.1": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. VII, n. 1",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. VII, n. 1",
+  "id": "DA.7.1",
+  "title": "On Commemorations",
+  "la": "In Duplicibus I classis fit Commemoratio de Officio praecedentis diei, tantum si illud fuerit aut Dominica quaevis (non tamen Dominica post Octavam Epiphaniae vel Pentecostes in Sabbatum anticipata), praeterquam in I Vesperis Nativitatis et Epiphaniae aut Octava privilegiata, aut Duplex I vel II classis, aut Feria Adventus et Quadragesimae, etiam si, a nobiliori Officio impeditum, sua die solam habuerit Commemorationem. In occurrentia fit Commemoratio de Dominica qualibet, etiam anticipata (de qua tamen, si ea fuerit post Octavam Epiphaniae vel Pentecostes in Sabbatum anticipata, nihil fit in II Vesperis), de Octava privilegiata, de Vigilia Epiphaniae, et de Feria majori; necnon, extra Festa primaria Domini I classis Ecclesiae universalis, de quolibet Duplici sive majori sive minori aut semiduplici, de quibus tamen, nisi haec fuerint Domini Festa in Dominica quavis aut in Vigilia Epiphaniae occurrentia, fit tantum in Laudibus. De sequenti autem Officio, etiam impedito ut supra, fit semper Commemoratio, praeterquam de die infra Octavam non privilegiatam, et de Officio simplici.",
+  "en": "In Doubles of the I class a Commemoration of the Office of the preceding day is made only if that Office was: any Sunday (not, however, a Sunday after the Octave of Epiphany or of Pentecost anticipated on Saturday), except at I Vespers of the Nativity and of Epiphany; or a privileged Octave; or a Double of the I or II class; or a Feria of Advent or Lent — even if, impeded by a nobler Office, it had on its own day only a Commemoration. In occurrence a Commemoration is made of any Sunday, even anticipated (of which, however, if it was after the Octave of Epiphany or of Pentecost and anticipated on Saturday, nothing is made at II Vespers), of a privileged Octave, of the Vigil of Epiphany, and of a major Feria; and, outside the primary feasts of the Lord of the I class of the universal Church, of any Double, greater or lesser, or Semidouble — of which, however, unless these were feasts of the Lord occurring on any Sunday or on the Vigil of Epiphany, [the Commemoration] is made only at Lauds. Of the following Office, even if impeded as above, a Commemoration is always made, except of a day within a non-privileged Octave, and of a Simple Office."
+ },
+ "DA.7.2": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. VII, n. 2",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. VII, n. 2",
+  "id": "DA.7.2",
+  "title": "On Commemorations",
+  "la": "In Duplicibus II classis de Officio praecedentis diei, etiam a nobiliori impedito, ut numero superiori dictum est, semper fit Commemoratio, praeterquam de Dominica XXII [XXIII?] post Pentecosten† in Sabbatum anticipata, de Festo semiduplici, de die infra Octavam non privilegiatam, de Feria quae non sit Adventus et Quadragesime; et, in Festo Circumcisionis, etiam de Dominica et de Duplici majori aut minori. In occurrentia fit Commemoratio de Dominica minori, etiam anticipata, de Vigilia Epiphaniae, de quolibet Duplici vel semiduplici, de die infra Octavam privilegiatam, de Feria majori, de Vigilia communi, extra Dominicam quamlibet occurrenti, et de Festo aut die Octava simplici; at de Festo aut die Octava simplici non fit in I Vesperis, neque de Dominica post Octavam Epiphaniae vel Pentecostes in Sabbatum anticipata fit in II Vesperis. De sequenti autem Officio, etiam impedito ut supra, fit semper Commemoratio, praeterquam de die infra Octavam non privilegiatam, et de Officio simplici.",
+  "en": "In Doubles of the II class a Commemoration of the Office of the preceding day, even if impeded by a nobler one, as said in the preceding number, is always made, except of the Sunday XXII [XXIII?]† after Pentecost anticipated on Saturday, of a Semidouble feast, of a day within a non-privileged Octave, and of a Feria that is not of Advent or Lent; and, on the feast of the Circumcision, [it is made] also of the Sunday and of a Greater or Lesser Double. In occurrence a Commemoration is made of a minor Sunday, even anticipated, of the Vigil of Epiphany, of any Double or Semidouble, of a day within a privileged Octave, of a major Feria, of a common Vigil occurring outside any Sunday, and of a Simple feast or Octave day; but of a Simple feast or Octave day nothing is made at I Vespers, nor of the Sunday after the Octave of Epiphany or of Pentecost anticipated on Saturday at II Vespers. Of the following Office, even if impeded as above, a Commemoration is always made, except of a day within a non-privileged Octave, and of a Simple Office."
+ },
+ "DA.8.2": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. VIII, n. 2",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. VIII, n. 2",
+  "id": "DA.8.2",
+  "title": "On the proper hymn doxology and proper verse at Prime, the Suffrage of the Saints, the Preces, the Athanasian Creed",
+  "la": "Symbolum Athanasianum additur ad Primam in Festo Ssme Trinitatis et in Dominicis tantummodo post Epiphaniam et post Pentecosten, quando de eis persolvendum est Officium, salva exceptione de qua numero sequenti.",
+  "en": "The Athanasian Creed is added at Prime on the Feast of the Most Holy Trinity and on Sundays only after Epiphany and after Pentecost, when the Office is to be said of them, saving the exception in the following number."
+ },
+ "DA.8.3": {
+  "ref": "Additiones et Variationes in Rubricis Breviarii (1911), tit. VIII, n. 3",
+  "work": "Additiones et Variationes in Rubricis Breviarii",
+  "year": "1911",
+  "pin": "tit. VIII, n. 3",
+  "id": "DA.8.3",
+  "title": "On the proper hymn doxology and proper verse at Prime, the Suffrage of the Saints, the Preces, the Athanasian Creed",
+  "la": "Quando in Dominica fit Commemoratio Duplicis, vel cujusvis Octavae, omittuntur Suffragium, Preces et Symbolum Athanasianum. In Feriis vero in quibus item fit Commemoratio Duplicis aut Octavae, omittuntur Suffragium, et Preces dominicales ad Primam et Completorium; non autem Preces feriales, si sint dicende.",
+  "en": "When on a Sunday a Commemoration of a Double, or of any Octave, is made, the Suffrage, the Preces and the Athanasian Creed are omitted. On Ferias, however, on which likewise a Commemoration of a Double or Octave is made, the Suffrage and the Sunday Preces at Prime and Compline are omitted; but not the ferial Preces, if they are to be said."
+ },
+ "NOT.10": {
+  "ref": "NOT.10"
+ },
+ "NOT.12": {
+  "ref": "NOT.12"
+ },
+ "NOT.15": {
+  "ref": "NOT.15"
+ },
+ "NOT.9": {
+  "ref": "NOT.9"
+ },
+ "RG.1.3": {
+  "ref": "Rubricae Generales Breviarii, tit. I, n. 3",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. I, n. 3",
+  "id": "RG.1.3",
+  "title": "On the Double Office",
+  "la": "Habet primas et secundas Vesperas integras, nisi cum alio simili concurrat, ut dicetur in Rubrica de concurrentia Officii, et totum Officium fit de Duplici, incipiendo a primis Vesperis, usque ad Completorium sequentis diei inclusive: nisi aliter in propriis locis assignetur. Officium autem Defunctorum habet tantum primas Vesperas, Matutinum et Laudes, ut circa finem Breviarii ponitur.",
+  "en": "It has first and second Vespers entire, unless it concurs with another like it, as will be said in the Rubric on the Concurrence of Offices; and the whole Office is of the Double, beginning from first Vespers up to Compline of the following day inclusive, unless otherwise assigned in proper places. The Office of the Dead, however, has only first Vespers, Matins and Lauds, as is set near the end of the Breviary.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 36",
+  "page_no": 36
+ },
+ "RG.1.5": {
+  "ref": "Rubricae Generales Breviarii, tit. I, n. 5",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. I, n. 5",
+  "id": "RG.1.5",
+  "title": "On the Double Office",
+  "la": "Ad Matutinum regulariter dicuntur tres Nocturni, cum novem Psalmis, et totidem Lectionibus, hoc est, in unoquoque Nocturo tres Psalmi, et tres Lectiones, preterquam in Paschate Resurrectionis et Pentecostes cum duobus sequentibus diebus, in quibus dicitur unum tantum Nocturum cum tribus Psalmis, et totidem Lectionibus, ut ibidem ponitur.",
+  "en": "At Matins regularly three Nocturns are said, with nine Psalms and as many Lessons, that is, in each Nocturn three Psalms and three Lessons; except at Easter of the Resurrection and at Pentecost with the two following days, on which only one Nocturn is said, with three Psalms and as many Lessons, as is set there.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 36",
+  "page_no": 36
+ },
+ "RG.11.2": {
+  "ref": "Rubricae Generales Breviarii, tit. XI, n. 2",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XI, n. 2",
+  "id": "RG.11.2",
+  "title": "On the Concurrence of Offices",
+  "la": "Duplici ergo in secundis Vesperis concurrente cum alio sequenti Duplici in primis, si utraque sint ejusdem solemnitatis, regulariter a Capitulo fit de sequenti cum commemoratione praecedentis, nisi aliter in propriis locis adnotetur. Si vero non sint ejusdem solemnitatis, servetur differentia in Rubricis de Commemorationibus, et Translatione Festorum assignata: ut scilicet Festa majora habeant primas et secundas Vesperas integras, cum commemoratione minorum, quando de eis fieri debet. Si autem post aliquod Festum ex iis, que in secundo ordine posita sunt in Rubrica de Commemorationibus, sequatur immediate aliud ex solemnibus majoribus, Vespere erunt de sequenti cum commemoratione praecedentis. Inter Festa equalis solemnitatis servetur hic ordo, ut Festa Domini praeferantur omnibus aliis, et habeant utrasque Vesperas integras; sicuti Festa beate Marie, Festis Sanctorum: item Festa Angelorum, sancti Joseph Sponsi beate Marie Virginis, et Apostolorum, ceteris aliis; et Festa illorum Sanctorum, qui in propriis locis vel Ecclesiis solemniter celebrantur, aliis in Kalendario descriptis.",
+  "en": "A Double, then, at II Vespers concurring with another following Double at I [Vespers], if both are of the same solemnity, regularly from the Chapter is of the following with commemoration of the preceding, unless otherwise noted in proper places. If, however, they are not of the same solemnity, let the difference be observed that is assigned in the Rubrics on Commemorations and on the Translation of Feasts: namely, that the greater feasts have I and II Vespers entire, with commemoration of the lesser, when it must be made of them. If, however, after some feast of those placed in the second order in the Rubric on Commemorations there follows immediately another of the greater solemn ones, Vespers will be of the following with commemoration of the preceding. Among feasts of equal solemnity let this order be kept: that feasts of the Lord be preferred to all others, and have both Vespers entire; likewise feasts of blessed Mary to feasts of Saints; likewise feasts of Angels, of St Joseph Spouse of blessed Mary the Virgin, and of Apostles, to all the others; and feasts of those Saints who in proper places or churches are celebrated solemnly, to others described in the Calendar.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 49",
+  "page_no": 49
+ },
+ "RG.11.3": {
+  "ref": "Rubricae Generales Breviarii, tit. XI, n. 3",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XI, n. 3",
+  "id": "RG.11.3",
+  "title": "On the Concurrence of Offices",
+  "la": "Duplici vero concurrente cum Festo Semiduplici, cum Dominica, cum die infra Octavam, cum Festo Simplici, et cum Officio beate Marie in Sabbato, omnia in secundis Vesperis de Duplici cum commemoratione illorum: nisi illud Duplex fuerit de iis, que excipiuntur in Rubrica de Commemorationibus, in quibus alique commemorationes omittuntur. Duplici etiam, et quocumque Officio novem Lectionum concurrente cum Feria, vel potius sequente Feria, omnia de Duplici, et nihil de Feria sequenti. Sed si Festum celebretur in Adventu, et Quadragesima, fit semper commemoratio de Feria, ut infra dicetur. Idem dicendum de Festis Simplicibus venientibus cum sequenti Festo novem Lectionum, de quibus etiam commemoratio fit, non ratione concursus, sed quia eodem die occurrunt, ut dictum est in Rubrica de Commemorationibus.",
+  "en": "A Double, however, concurring with a Semidouble feast, with Sunday, with a day within an Octave, with a Simple feast, and with the Office of blessed Mary on Saturday: everything at II Vespers is of the Double with commemoration of those; unless that Double was one of those excepted in the Rubric on Commemorations, in which some commemorations are omitted. A Double also, and any Office of nine lessons, concurring with a Feria — or rather, followed by a Feria — everything is of the Double and nothing of the following Feria. But if the feast is celebrated in Advent or Lent, a commemoration is always made of the Feria, as will be said below. The same is to be said of Simple feasts coming before a following feast of nine lessons, of which also a commemoration is made, not by reason of concurrence but because they occur on the same day, as was said in the Rubric on Commemorations.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 50",
+  "page_no": 50
+ },
+ "RG.11.8": {
+  "ref": "Rubricae Generales Breviarii, tit. XI, n. 8",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XI, n. 8",
+  "id": "RG.11.8",
+  "title": "On the Concurrence of Offices",
+  "la": "Simplex cum alio non potest concurrere in secundis Vesperis (licet cum ipso possit esse concursus in primis Vesperis), quia non habet secundas Vesperas, sed ejus Officium terminatur ad Nonam, et deinceps nihil fit de eo, nec commemoratio. Si sequatur aliud Simplex, Psalmi erunt de Feria occurrente in Psalterio ad Vesperas, et a Capitulo fit de sequenti Simplici sine ulla commemoratione praecedentis. Si sequatur Officium novem Lectionum, Vespere tote erunt de eo sine ulla similiter commemoratione Simplicis praecedentis. Si nullum Festum sequatur, subintrat Officium de Tempore, et Vespere tote erunt de Feria.",
+  "en": "A Simple cannot concur with another at II Vespers (although there can be concurrence with it at I Vespers), because it has no II Vespers; its Office ends at None, and thereafter nothing is made of it, not even a commemoration. If another Simple follows, the Psalms will be those of the occurring Feria in the Psalter at Vespers, and from the Chapter it is of the following Simple without any commemoration of the preceding. If an Office of nine lessons follows, Vespers will be wholly of it, likewise without any commemoration of the preceding Simple. If no feast follows, the Office of the Season enters, and Vespers will be wholly of the Feria.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 51",
+  "page_no": 51
+ },
+ "RG.11.9": {
+  "ref": "Rubricae Generales Breviarii, tit. XI, n. 9",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XI, n. 9",
+  "id": "RG.11.9",
+  "title": "On the Concurrence of Offices",
+  "la": "Feria non potest concurrere cum alio Officio in secundis Vesperis, neque cum ipsa potest esse concursus in primis Vesperis: quia ejus Officium incipit et desinit, ubi desinit et incipit quodcumque aliud Officium. Quamvis proprie (si ei dandum est principium) sequente Feria post aliam Feriam, ejus Officium incipiat a Matutino, et terminetur sequente alia Feria ad Completorium; et ideo si Feria sequatur aliam Feriam, in Vesperis praecedentis Ferie nihil fit de sequenti, quoad ea, quae in sequenti Feria sunt propria. Verbi gratia, si in Vesperis Ferie tertie ante Feriam quartam Cinerum fiat de Feria, dicitur Oratio Dominice praecedentis, non autem ea que est propria in sequenti Feria quarta Cinerum; nec ante Orationem dicuntur Preces, quae dicendae sunt in dicta Feria quarta Cinerum. Quod etiam fit quando Feria per annum praecedit Feriam Quatuor Temporum, vel Vigiliarum. Hac etiam ratione superius dictum est in concurrentia aliorum Officiorum, cum Feria nullum Officium concurrere, et nihil fieri de Feria praecedenti, adveniente alio Officio. Si autem de ea aliquando fieri debeat commemoratio in Vesperis, non fit ratione concursus, sed quia eo die, quo Officium Feriarum Adventus et Quadragesime impeditur, illarum commemoratio ratione temporis ex praecepto Ecclesiae praetermitti non debet.",
+  "en": "A Feria cannot concur with another Office at II Vespers, nor can there be concurrence with it at I Vespers: because its Office begins and ends where any other Office ends and begins. Although properly (if a beginning is to be given to it) when a Feria follows another Feria, its Office begins at Matins and ends on the following other Feria at Compline; and therefore if a Feria follows another Feria, at Vespers of the preceding Feria nothing is made of the following as to those things that are proper in the following Feria. For example, if at Vespers of Tuesday before Ash Wednesday it is made of the Feria, the Collect of the preceding Sunday is said, not the one proper to the following Ash Wednesday; nor before the Collect are said the Preces that are to be said on the said Ash Wednesday. This is also done when a Feria through the year precedes an Ember day or Vigil. For this reason it was said above, in the concurrence of other Offices, that no Office concurs with a Feria, and nothing is made of the preceding Feria when another Office comes. If, however, a commemoration of it must sometimes be made at Vespers, it is not made by reason of concurrence, but because on that day on which the Office of the Ferias of Advent and Lent is impeded, their commemoration, by reason of the season and by precept of the Church, ought not to be passed over.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 51",
+  "page_no": 51
+ },
+ "RG.2.4": {
+  "ref": "Rubricae Generales Breviarii, tit. II, n. 4",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. II, n. 4",
+  "id": "RG.2.4",
+  "title": "On the Semidouble Office",
+  "la": "Ad Matutinum dicuntur tres Nocturni, preterquam infra Octavas Paschae et Pentecostes, in quibus dicitur unum Nocturnum cum tribus Psalmis et totidem Lectionibus. Et regulariter quando dicuntur tres Nocturni, dicuntur novem Psalmi et totidem Lectiones; [exceptis iis Dominicis, in quibus fit Officium ut in Psalterio, que habent xviii Psalmos, ut ibi.]",
+  "en": "At Matins three Nocturns are said, except within the Octaves of Easter and Pentecost, in which one Nocturn is said with three Psalms and as many Lessons. And regularly when three Nocturns are said, nine Psalms and as many Lessons are said; [except on those Sundays on which the Office is made as in the Psalter, which have eighteen Psalms, as there]."
+ },
+ "RG.20.4": {
+  "ref": "Rubricae Generales Breviarii, tit. XX, n. 4",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XX, n. 4",
+  "id": "RG.20.4",
+  "title": "On Hymns",
+  "la": "In Nativitate Domini usque ad Epiphaniam, in Festo Corporis Christi et per Octavam, et quandocumque fit Officium beate Marie tam novem, quam trium Lectionum, etiam tempore Paschali, in fine omnium Hymnorum (preterquam in fine Hymni Ave maris stella et Hymni ad Laudes in Festo Corporis Christi, qui habet ultimum versum proprium) dicitur Jesu tibi sit Gloria, Qui natus es de Virgine, ut in ejus Officio parvo, etiamsi dicantur Hymni de Sanctis, qui infra Octavas predictas celebrantur, dummodo Hymni illi sint ejusdem metri, nec habeant ultimum Versum proprium, ut Hymnus sancta Crucis ad Vesperas, et plurimum Martyrum ad Matutinum.",
+  "en": "From the Nativity of the Lord until Epiphany, on the feast of Corpus Christi and through the Octave, and whenever the Office of blessed Mary is made, both of nine and of three lessons — even in Paschal time — at the end of all Hymns (except at the end of the Hymn \"Ave maris stella\" and the Hymn at Lauds on the feast of Corpus Christi, which has its last verse proper) is said \"Jesu tibi sit Gloria, Qui natus es de Virgine\", as in her Little Office, even if Hymns of Saints are said that are celebrated within the aforesaid Octaves, provided those Hymns are of the same metre and do not have a proper last verse (as do the Hymn of the Holy Cross at Vespers and the Hymn of Many Martyrs at Matins).",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 57",
+  "page_no": 57
+ },
+ "RG.20.5": {
+  "ref": "Rubricae Generales Breviarii, tit. XX, n. 5",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XX, n. 5",
+  "id": "RG.20.5",
+  "title": "On Hymns",
+  "la": "In Epiphania Domini, et per Octavam, in fine omnium Hymnorum dicitur, Jesu tibi sit gloria, Qui apparuisti gentibus.",
+  "en": "At Epiphany of the Lord, and through the Octave, at the end of all Hymns is said \"Jesu tibi sit gloria, Qui apparuisti gentibus\".",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 57",
+  "page_no": 57
+ },
+ "RG.20.6": {
+  "ref": "Rubricae Generales Breviarii, tit. XX, n. 6",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XX, n. 6",
+  "id": "RG.20.6",
+  "title": "On Hymns",
+  "la": "A Dominica in Albis usque ad Ascensionem, in Pentecoste, et per Octavam, in fine omnium Hymnorum dicitur Deo Patri sit gloria, Et Filio qui a mortuis; etiam in Festis Sanctorum eodem tempore Paschali occurrentium; dummodo Hymni sint ejusdem metri, nec habeant ultimum versum proprium, qui non mutatur, ut supra.",
+  "en": "From Low Sunday until the Ascension, at Pentecost and through the Octave, at the end of all Hymns is said \"Deo Patri sit gloria, Et Filio qui a mortuis\"; even on feasts of Saints occurring in the same Paschal time, provided the Hymns are of the same metre and do not have a proper last verse, which is not changed, as above.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 58",
+  "page_no": 58
+ },
+ "RG.20.7": {
+  "ref": "Rubricae Generales Breviarii, tit. XX, n. 7",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XX, n. 7",
+  "id": "RG.20.7",
+  "title": "On Hymns",
+  "la": "In Ascensione autem usque ad Pentecosten (preterquam in Hymno Salutis humane Sator) dicitur Jesu, tibi sit gloria, Qui victor in celum redis; similiter etiam in Festis tunc occurrentibus.",
+  "en": "From the Ascension until Pentecost (except in the Hymn \"Salutis humanae Sator\") is said \"Jesu, tibi sit gloria, Qui victor in caelum redis\"; similarly also on feasts then occurring.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 58",
+  "page_no": 58
+ },
+ "RG.20.8": {
+  "ref": "Rubricae Generales Breviarii, tit. XX, n. 8",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XX, n. 8",
+  "id": "RG.20.8",
+  "title": "On Hymns",
+  "la": "In Transfiguratione Domini dicitur Jesu, tibi sit gloria Qui te revelas parvulis. Aliis temporibus terminantur Hymni, ut suis locis ponitur.",
+  "en": "At the Transfiguration of the Lord is said \"Jesu, tibi sit gloria, Qui te revelas parvulis\". At other times Hymns are ended as set in their places.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 58",
+  "page_no": 58
+ },
+ "RG.3.1": {
+  "ref": "Rubricae Generales Breviarii, tit. III, n. 1",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. III, n. 1",
+  "id": "RG.3.1",
+  "title": "On the Simple Office",
+  "la": "Officium fit Simplex in diebus ferialibus, quando occurrit fieri de Feria: item in Festis, quibus in Kalendario non apponitur haec vox, Duplex, vel Semiduplex, vel de Octava: item quando fit de beata Maria in Sabbato, ut in ejus Rubrica dicetur.",
+  "en": "The Office is Simple: on ferial days, when it occurs to be made of the Feria; likewise on feasts to which in the Calendar neither the word \"Double\" nor \"Semidouble\" nor \"of the Octave\" is attached; likewise when it is made of blessed Mary on Saturday, as will be said in her Rubric.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 37",
+  "page_no": 37
+ },
+ "RG.3.4": {
+  "ref": "Rubricae Generales Breviarii, tit. III, n. 4",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. III, n. 4",
+  "id": "RG.3.4",
+  "title": "On the Simple Office",
+  "la": "Ad Matutinum post Invitatorium et Hymnum de Festo, dicitur unum tantum Nocturnum cum duodecim Psalmis, ut in Psalterio, secundum Feriam que occurrit; et tres Lectiones leguntur, ut infra in Rubrica de Lectionibus habetur.",
+  "en": "At Matins, after the Invitatory and Hymn of the Feast, one Nocturn only is said with twelve Psalms, as in the Psalter, according to the Feria that occurs; and three Lessons are read, as is found below in the Rubric on Lessons."
+ },
+ "RG.33.2": {
+  "ref": "Rubricae Generales Breviarii, tit. XXXIII, n. 2",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XXXIII, n. 2",
+  "id": "RG.33.2",
+  "title": "On the Apostles' Creed and the Creed of St. Athanasius",
+  "la": "Symbolum S. Athanasii dicitur ad Primam post Psalmum Retribue, in omnibus Dominicis per annum, quando Officium fit de Dominica, exceptis Dominicis infra Octavas Nativitatis Domini, Epiphania, Ascensionis, et Corporis Christi, ac Dominica Resurrectionis et Pentecostes, in quibus dicuntur tantum tres Psalmi consueti, ut in Festis. In Dominicis infra alias Octavas, et in Dominica Trinitatis dicitur; alias numquam, neque si aliquod Festum Duplex celebretur in Dominica. Et in fine illius dicitur Gloria Patri.",
+  "en": "The Creed of St Athanasius is said at Prime after the Psalm \"Retribue\" on all Sundays through the year, when the Office is made of Sunday, except the Sundays within the Octaves of the Nativity of the Lord, Epiphany, Ascension and Corpus Christi, and the Sunday of the Resurrection and Pentecost, on which only the three usual Psalms are said, as on Feasts. On Sundays within other Octaves, and on the Sunday of the Trinity, it is said; otherwise never, nor if some Double feast is celebrated on Sunday. And at the end of it the Gloria Patri is said.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 69",
+  "page_no": 69
+ },
+ "RG.34.2": {
+  "ref": "Rubricae Generales Breviarii, tit. XXXIV, n. 2",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XXXIV, n. 2",
+  "id": "RG.34.2",
+  "title": "On the Preces",
+  "la": "Preces Dominicales ad Primam et Completorium, ut in Psalterio, non dicuntur in Duplicibus, nec infra Octavas, nec in Vigilia Epiphaniae, et Feria sexta et Sabbato post Octavam Ascensionis, etiamsi infra Octavam fiat Officium de Dominica, vel alio Festo Semiduplici, quia tunc ratione Octave non dicuntur; alias autem semper dicuntur.",
+  "en": "The Sunday Preces at Prime and Compline, as in the Psalter, are not said in Doubles, nor within Octaves, nor on the Vigil of Epiphany, nor on Friday and Saturday after the Octave of the Ascension, even if within the Octave the Office is made of Sunday or of another Semidouble feast, because then by reason of the Octave they are not said; otherwise, however, they are always said.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 69",
+  "page_no": 69
+ },
+ "RG.34.3": {
+  "ref": "Rubricae Generales Breviarii, tit. XXXIV, n. 3",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XXXIV, n. 3",
+  "id": "RG.34.3",
+  "title": "On the Preces",
+  "la": "Preces feriales ad Laudes ee per Horas distincte, ut in Psalterio, dicuntur tantum in Feriis Adventus, Quadragesime, Quattuor Temporum, et Vigiliarum quae jejunantur (exceptis Vigilia Nativitatis Domini, ac Vigilia et Quattuor Temporibus Pentecostes), et tunc dicuntur flexis genibus. In aliis Feriis per annum numquam dicuntur nisi Dominicales, et in illis non flectuntur genua.",
+  "en": "The ferial Preces at Lauds and through the Hours distinctly, as in the Psalter, are said only on the Ferias of Advent, Lent, Ember days, and Vigils that are fasted (except the Vigil of the Nativity of the Lord, and the Vigil and Ember days of Pentecost), and then they are said with bent knees. On other Ferias through the year they are never said except the Sunday ones, and in those the knees are not bent.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 70",
+  "page_no": 70
+ },
+ "RG.35.1": {
+  "ref": "Rubricae Generales Breviarii, tit. XXXV, n. 1",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XXXV, n. 1",
+  "id": "RG.35.1",
+  "title": "On the common Commemorations, or Suffrages of the Saints",
+  "la": "Commemorationes communes, seu Suffragia de Sanctis, que habentur in Psalterio post Vesperas Sabbati, dicuntur in fine Vesperarum, et Laudum, ab Octava Epiphaniae usque ad Dominicam Passionis exclusive, et ab Octava Pentecostes usque ad Adventum exclusive, in Dominicis, Feriis et Festis (nisi Officium sit Duplex, vel infra Octavas, etiamsi de Dominica, vel Semiduplici infra eas fiat), et illis adjungitur Commemoratio de Patrono, vel Titulo Ecclesiae, ante vel post Commemorationem de sancta Maria, de sancto Joseph, et de Apostolis, pro dignitate illius; ita tamen, ut semper ultimo loco ponatur Commemoratio de Pace. Et ante illas in feriali Officio fit Commemoratio de Cruce, que habetur in Psalterio post Laudes Ferie secunda.",
+  "en": "The common Commemorations, or Suffrages of the Saints, which are had in the Psalter after Vespers of Saturday, are said at the end of Vespers and Lauds, from the Octave of Epiphany until Passion Sunday exclusive, and from the Octave of Pentecost until Advent exclusive, on Sundays, Ferias and Feasts (unless the Office is Double, or within Octaves, even if on a Sunday or Semidouble within them it is made); and to them is added the Commemoration of the Patron or Title of the church, before or after the Commemoration of blessed Mary, of St Joseph and of the Apostles, according to its dignity; yet so that the Commemoration of Peace is always put in the last place. And before them, in the ferial Office, the Commemoration of the Cross is made, which is had in the Psalter after Lauds of Monday.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 70",
+  "page_no": 70
+ },
+ "RG.35.2": {
+  "ref": "Rubricae Generales Breviarii, tit. XXXV, n. 2",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. XXXV, n. 2",
+  "id": "RG.35.2",
+  "title": "On the common Commemorations, or Suffrages of the Saints",
+  "la": "Tempore Paschali fit alia Commemoratio de Cruce, ut ibi ponitur in Laudibus Ferie secunde post Dominicam in Albis, et ea solum tunc dicitur; non tamen in Duplicibus, neque infra Octavas.",
+  "en": "In Paschal time another Commemoration of the Cross is made, as set there at Lauds of Monday after Low Sunday, and that alone is then said; not, however, in Doubles, nor within Octaves.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 70",
+  "page_no": 70
+ },
+ "RG.9.7": {
+  "ref": "Rubricae Generales Breviarii, tit. IX, n. 7",
+  "work": "Rubricae Generales Breviarii",
+  "year": "",
+  "pin": "tit. IX, n. 7",
+  "id": "RG.9.7",
+  "title": "On Commemorations",
+  "la": "De Dominicis et Feriis Adventus et Quadragesimae commemoratio fit in utrisque Vesperis et Laudibus. De Feriis Quatuor Temporum, Vigiliarum et secunda Rogationum, quando de illis commemoratio fieri debet, fit in Laudibus tantum. De Festis autem Simplicibus (nisi in diebus supradictis occurrant) commemoratio fit in primis Vesperis et Laudibus eo die, quo in Kalendario assignantur. De aliis vero Dominicis per annum, et Octavis, commemoratio fit in utrisque Vesperis et Laudibus, nisi concurrant cum supra enumeratis Festis. De Festis Duplicibus et Semiduplicibus, quoties, juxta sequentem Rubricam de Translatione Festorum, reduci debent ad modum Simplicis, fit pariter Commemoratio, ad instar dici Octave et Dominicae, in utrisque Vesperis et Laudibus, preterquam in omnibus Duplicibus prime classis, exceptis eorum secundis Vesperis, si hujusmodi commemoratio facienda sit die sequenti.",
+  "en": "Of Sundays and Ferias of Advent and Lent a commemoration is made at both Vespers and Lauds. Of the Ferias of Ember days, Vigils and Monday of Rogation, when a commemoration of them must be made, it is made at Lauds only. Of Simple feasts (unless they occur on the aforesaid days) a commemoration is made at I Vespers and Lauds on the day on which they are assigned in the Calendar. Of other Sundays through the year, and of Octaves, a commemoration is made at both Vespers and Lauds, unless they concur with the above-enumerated feasts. Of Double and Semidouble feasts, whenever, according to the following Rubric on the Translation of Feasts, they must be reduced to the manner of a Simple, a commemoration is likewise made, after the fashion of the Octave day and Sunday, at both Vespers and Lauds, except on all Doubles of the first class, excepting their II Vespers, if such a commemoration is to be made on the following day.",
+  "page": "Breviarium Romanum 1942, Pars Hiemalis, p. 45",
+  "page_no": 45
+ },
+ "_source": {
+  "ref": "Rubric texts (Latin and English): Divinum Officium, MIT licence, as shipped in ordotools docs/rubrics. Citations and the ordo: ordotools (GPL-3.0), Divino Afflatu rubrics."
+ }
+}
