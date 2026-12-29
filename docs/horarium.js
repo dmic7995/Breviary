@@ -120,6 +120,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
 
   function layout() {
     const W = root.clientWidth;
+    if (W < 120) return false;           // hidden (the Hour fills the screen): lay out when shown
     const R = W / 2, dpr = Math.min(devicePixelRatio || 1, 2);
     const Rk = R - 24, Rs = R - 44;
     G = { W, R, Rk, Rs, dpr };
@@ -170,6 +171,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
   function nowH() { const d = new Date(); return d.getHours() + d.getMinutes() / 60; }
 
   function place() {
+    if (!G) return;
     const { R, Rs } = G;
     lens.style.setProperty("--x", `${(R + Rs * Math.sin(theta)).toFixed(1)}px`);
     lens.style.setProperty("--y", `${(R - Rs * Math.cos(theta)).toFixed(1)}px`);

@@ -315,6 +315,70 @@ function pagesHTML(pages, label) {
   }).join("");
 }
 
+/* ——— The whole Office, from Divinum Officium's engine (tools/build_office_texts.py) ——— */
+const officeMonths = new Map();
+function officeMonth(iso) {
+  const ym = iso.slice(0, 7);
+  if (!officeMonths.has(ym)) officeMonths.set(ym, getJSON(`data/office/${ym}.json`));
+  return officeMonths.get(ym);
+}
+// the shards hold only <i>/<b> with a few known classes; anything else is shown as text
+const SAFE_TAG = /<(\/?)(i|b)(?: class="(rb|mk|x|ast|ini)")?>/g;
+function safe(s) {
+  const keep = [];
+  const t = String(s).replace(SAFE_TAG, (m) => `\u0000${keep.push(m) - 1}\u0000`);
+  return esc(t).replace(/\u0000(\d+)\u0000/g, (_, i) => keep[+i]);
+}
+const WHOLE_RED = /^<i class="rb">([^<]{1,60})<\/i>$/;
+function fullParts(day, S) {
+  const parts = [];
+  let cur = null, stanza = null, n = 0;
+  const close = () => { if (stanza) { cur.body.push(`<p class="stanza">${stanza.join("<br>")}</p>`); stanza = null; } };
+  const open = (title, note) => {
+    close();
+    cur = { id: `pt-${++n}`, title, note, body: [], hymn: /Hymnus|Invitatorium/.test(title) && !/Psalm/.test(title), subs: [] };
+    parts.push(cur);
+  };
+  for (const b of day) {
+    const k = b[0];
+    if (k === "h") { open(b[1], b[2]); continue; }
+    if (!cur) open("Incipit", "");
+    if (k === "b") { if (stanza) close(); else cur.body.push('<span class="gap" aria-hidden="true"></span>'); continue; }
+    const t = k === "n" ? S[b[2]] : S[b[1]];
+    if (cur.hymn && k === "p" && !/^<i class="rb">Ant/.test(t)) { (stanza ||= []).push(safe(t)); continue; }
+    close();
+    if (k === "r") {
+      const m = t.match(WHOLE_RED);
+      if (m && /^(Nocturnus|Te Deum|Canticum|Symbolum)/.test(m[1])) {
+        const id = `${cur.id}-${cur.subs.length + 1}`;
+        cur.subs.push({ id, title: m[1] });
+        cur.body.push(`<h4 class="sub" id="${id}">${esc(m[1])}</h4>`);
+      } else if (m && /^(Lectio|Homilia|Sermo|Responsorium)\b/.test(m[1])) cur.body.push(`<p class="lab-h">${esc(m[1])}</p>`);
+      else if (m && /^[A-Z][a-z]*\.? ?\d+[:,]\d/.test(m[1])) cur.body.push(`<p class="lab-ref">${esc(m[1])}</p>`);
+      else cur.body.push(`<p class="rub-line">${safe(m ? m[1] : t)}</p>`);
+    } else if (k === "s") cur.body.push(`<p class="ps-h">${safe(t.replace(WHOLE_RED, "$1"))}</p>`);
+    else if (k === "v") {
+      const m = t.match(/^<i class="mk">([^<]+)<\/i>\s*(.*)$/);
+      cur.body.push(m ? `<p class="vr"><span class="mk">${esc(m[1].replace(/br\.$/, ""))}</span><span>${/br\.$/.test(m[1]) ? '<span class="rub">br.</span> ' : ""}${safe(m[2])}</span></p>` : `<p>${safe(t)}</p>`);
+    } else if (k === "n") cur.body.push(`<p class="v"><span class="vn" aria-hidden="true">${esc(b[1].split(":")[1])}</span>${safe(t)}</p>`);
+    else if (/^<i class="rb">Ant\.<\/i>/.test(t)) cur.body.push(`<p class="ant"><span class="lab">Ant.</span>${safe(t.replace(/^<i class="rb">Ant\.<\/i>/, ""))}</p>`);
+    else cur.body.push(`<p>${safe(t).replace(/^\* /, '<i class="ast">*</i> ')}</p>`);
+  }
+  close();
+  return parts.map((p) => ({
+    id: p.id, title: p.title, subs: p.subs,
+    html: `<section class="part whole" id="${p.id}" lang="la"><h3>${esc(p.title)}</h3>${p.note ? `<p class="part-note">${esc(p.note)}</p>` : ""}${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</section>`,
+  }));
+}
+async function wholeHour(iso, hour) {
+  const m = await officeMonth(iso);
+  const d = m?.days?.[iso];
+  if (!d?.[hour]?.length) return null;
+  // the next month is fetched quietly near the end of this one
+  if (+iso.slice(8) > 24) officeMonth(shift(iso, 10));
+  return { parts: fullParts(d[hour], m.strings), head: d.head };
+}
+
 async function buildOffice() {
   const H = HOURS.find((h) => h.key === state.hour);
   const day = state.calendar[state.date];
@@ -368,8 +432,11 @@ async function buildOffice() {
     if (ord.marian_antiphons?.[mk]) parts.push(part("antiphona", "Antiphona finalis B. M. V.", setText(ord.marian_antiphons[mk]), "initial"));
   }
 
+  const whole = await wholeHour(state.date, H.key);
+  if (whole) parts.splice(0, parts.length, ...whole.parts);
   const pool = (seasonal?.length ? seasonal : psalterPages) || [];
   let sources = "";
+  if (!whole) sources += `<p class="src-note whole-missing">The complete text of this Hour is not yet set for this date; what follows is assembled from the Ordinary and the Psalter.</p>`;
   if (pool.length) sources += `<details class="src"><summary>Propers from the 1942 volumes<small>${pool.length} pages</small></summary><div class="src-body"><p class="src-note">Page text as scanned from the printed breviary, unedited.</p>${pagesHTML(pool.slice(0, 6), "Breviary")}</div></details>`;
   if (ordPages?.length) sources += `<details class="src"><summary>Ordinary of the Hour<small>${ordPages.length} pages</small></summary><div class="src-body"><p class="src-note">Pars Hiemalis, as scanned.</p>${pagesHTML(ordPages.slice(0, 4), "Pars Hiemalis")}</div></details>`;
   if (doRef) sources += `<details class="src"><summary>Rubrical outline<small>Divinum Officium</small></summary><div class="src-body"><p class="src-note">The order of this Hour as Divinum Officium encodes it.</p><pre>${esc(doRef)}</pre></div></details>`;
@@ -385,6 +452,7 @@ async function buildOffice() {
     </header>
     ${ordoHTML(H.key)}
     ${parts.map((p) => p.html).join("")}
+    ${whole ? `<p class="whole-src">Text of the Hour from <a href="https://divinumofficium.com">Divinum Officium</a>, rubrics of Divino Afflatu (1954).</p>` : ""}
     <div class="finis">
       <svg class="rule-orn" viewBox="0 0 120 10" aria-hidden="true"><path d="M0 3h52M68 3h52M0 7h52M68 7h52"/><path d="m60 1 4 4-4 4-4-4z"/></svg>
       <div class="finis-acts">
@@ -511,7 +579,7 @@ async function renderOffice({ animate = true, scroll = false, instant = false } 
   if (tok !== renderToken) return;
   const apply = () => {
     $("office").innerHTML = html;
-    $("parts").innerHTML = parts.map((p) => `<li><a href="#${p.id}">${esc(p.title)}</a></li>`).join("");
+    $("parts").innerHTML = parts.map((p) => `<li><a href="#${p.id}">${esc(p.title)}</a>${p.subs?.length ? `<ol>${p.subs.map((x) => `<li><a href="#${x.id}">${esc(x.title)}</a></li>`).join("")}</ol>` : ""}</li>`).join("");
     $("prayed-btn")?.addEventListener("click", togglePrayed);
     $("next-hour")?.addEventListener("click", () => {
       const i = HOURS.findIndex((h) => h.key === state.hour);
@@ -720,7 +788,7 @@ function watchParts() {
       links.forEach((a) => a.setAttribute("aria-current", String(a.getAttribute("href") === `#${en.target.id}`)));
     }
   }, { rootMargin: `-${Math.round(barH() + 20)}px 0px -60% 0px` });
-  document.querySelectorAll(".office .part").forEach((s) => partsObs.observe(s));
+  document.querySelectorAll(".office .part, .office .sub").forEach((s) => partsObs.observe(s));
 }
 
 /* ——— Gestures: the finger moves the page 1:1, physics finishes it ——— */

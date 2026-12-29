@@ -1,0 +1,1992 @@
+{
+ "days": {
+  "2026-12-01": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria III infra Hebdomadam I Adventus Feria major",
+   "agree": true
+  },
+  "2026-12-02": {
+   "ordotools": "S. Bibianæ Virginis et Martyris",
+   "divinum_officium": "S. Bibianæ Virginis et Martyris Semiduplex",
+   "agree": true
+  },
+  "2026-12-03": {
+   "ordotools": "S. Francisci Xaverii Confessoris",
+   "divinum_officium": "S. Francisci Xaverii Confessoris Duplex majus",
+   "agree": true
+  },
+  "2026-12-04": {
+   "ordotools": "S. Petri Chrysologi ECD",
+   "divinum_officium": "S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2026-12-05": {
+   "ordotools": "Sabbato",
+   "divinum_officium": "Sabbato infra Hebdomadam I Adventus Feria major",
+   "agree": true
+  },
+  "2026-12-06": {
+   "ordotools": "Dominica II Adventus",
+   "divinum_officium": "Dominica II Adventus Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2026-12-07": {
+   "ordotools": "S. Ambrosii ECD",
+   "divinum_officium": "S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2026-12-08": {
+   "ordotools": "In Conceptione Immaculata B. M. V.",
+   "divinum_officium": "In Conceptione Immaculata Beatæ Mariæ Virginis Duplex I. classis",
+   "agree": true
+  },
+  "2026-12-09": {
+   "ordotools": "De II die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De II die infra Octavam Concept. Immac. Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2026-12-10": {
+   "ordotools": "De III die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De III die infra Octavam Conceptionis Immaculatæ Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2026-12-11": {
+   "ordotools": "S. Damasi I Papæ et Confessoris",
+   "divinum_officium": "S. Damasi Papæ et Confessoris Semiduplex",
+   "agree": true
+  },
+  "2026-12-12": {
+   "ordotools": "De V die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De V die infra Octavam Concept. Immac. Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2026-12-13": {
+   "ordotools": "Dominica III Adventus",
+   "divinum_officium": "Dominica III Adventus Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2026-12-14": {
+   "ordotools": "De VII die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De VII die infra Octavam Concept. Immac. Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2026-12-15": {
+   "ordotools": "Octava Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "In Octava Concept. Immac. Beatæ Mariæ Virginis Duplex majus",
+   "agree": true
+  },
+  "2026-12-16": {
+   "ordotools": "S. Eusebii Episcopi et Martyris",
+   "divinum_officium": "S. Eusebii Episcopi et Martyris Semiduplex",
+   "agree": true
+  },
+  "2026-12-17": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria V infra Hebdomadam III Adventus Feria major",
+   "agree": true
+  },
+  "2026-12-18": {
+   "ordotools": "Feria VI Quatuor Temporum in Adventus",
+   "divinum_officium": "Feria VI Quattuor Temporum in Adventu Feria major",
+   "agree": true
+  },
+  "2026-12-19": {
+   "ordotools": "Sabbatum Quatuor Temporum in Adventus",
+   "divinum_officium": "Sabbato Quattuor Temporum in Adventu Feria major",
+   "agree": true
+  },
+  "2026-12-20": {
+   "ordotools": "Dominica IV Adventus",
+   "divinum_officium": "Dominica IV Adventus Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2026-12-21": {
+   "ordotools": "S. Thomæ Apostoli",
+   "divinum_officium": "S. Thomæ Apostoli Duplex II. classis",
+   "agree": true
+  },
+  "2026-12-22": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria III infra Hebdomadam IV Adventus Feria major",
+   "agree": true
+  },
+  "2026-12-23": {
+   "ordotools": "Feria IV",
+   "divinum_officium": "Feria IV infra Hebdomadam IV Adventus Feria major",
+   "agree": true
+  },
+  "2026-12-24": {
+   "ordotools": "Vigilia Nativitas D. N. J. C.",
+   "divinum_officium": "In Vigilia Nativitatis Domini Duplex I. classis",
+   "agree": true
+  },
+  "2026-12-25": {
+   "ordotools": "Nativitas D. N. J. C.",
+   "divinum_officium": "In Nativitate Domini Duplex I. classis",
+   "agree": true
+  },
+  "2026-12-26": {
+   "ordotools": "S. Stephani Protomartyris",
+   "divinum_officium": "S. Stephani Protomartyris Duplex II. classis",
+   "agree": true
+  },
+  "2026-12-27": {
+   "ordotools": "S. Joannis Apostoli Evangelistæ",
+   "divinum_officium": "S. Joannis Apostoli et Evangelistæ Duplex II. classis",
+   "agree": true
+  },
+  "2026-12-28": {
+   "ordotools": "SS. Innocentium Martyrum",
+   "divinum_officium": "Ss. Innocentium Duplex II. classis",
+   "agree": true
+  },
+  "2026-12-29": {
+   "ordotools": "S. Thomæ Episcopi et Martyris",
+   "divinum_officium": "S. Thomæ Cantuariensis Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2026-12-30": {
+   "ordotools": "Dominica Infra Octavam Nativitatis reposita",
+   "divinum_officium": "Dominica Infra Octavam Nativitatis Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2026-12-31": {
+   "ordotools": "S. Silvestri I Papæ et Confessoris",
+   "divinum_officium": "S. Silvestri Papæ et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-01-01": {
+   "ordotools": "Circumcisio D. N. J. C. et Octava Nativitatis",
+   "divinum_officium": "In Circumcisione Domini Duplex II. classis",
+   "agree": true
+  },
+  "2027-01-02": {
+   "ordotools": "Octava S. Stephani Protomartyris",
+   "divinum_officium": "In Octava S. Stephani Protomartyris Simplex",
+   "agree": true
+  },
+  "2027-01-03": {
+   "ordotools": "Ssmi Nominis Jesu",
+   "divinum_officium": "Sanctissimi Nominis Jesu Duplex II. classis",
+   "agree": true
+  },
+  "2027-01-04": {
+   "ordotools": "Octava SS. Innocentium Martyrum.",
+   "divinum_officium": "In Octava Ss. Innocentium Simplex",
+   "agree": true
+  },
+  "2027-01-05": {
+   "ordotools": "Vigilia Epiphaniæ",
+   "divinum_officium": "In Vigilia Epiphaniæ Semiduplex Vigilia II. classis",
+   "agree": true
+  },
+  "2027-01-06": {
+   "ordotools": "Epiphania D. N. J. C.",
+   "divinum_officium": "In Epiphania Domini Duplex I. classis",
+   "agree": true
+  },
+  "2027-01-07": {
+   "ordotools": "De II die infra Octavam Epiphaniæ",
+   "divinum_officium": "Secunda die infra Octavam Epiphaniæ Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-01-08": {
+   "ordotools": "De III die infra Octavam Epiphaniæ",
+   "divinum_officium": "Tertia die infra Octavam Epiphaniæ Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-01-09": {
+   "ordotools": "De IV die infra Octavam Epiphaniæ",
+   "divinum_officium": "Quarta die infra Octavam Epiphaniæ Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-01-10": {
+   "ordotools": "S. Familiæ Jesu, Mariæ, Joseph",
+   "divinum_officium": "Sanctæ Familiæ Jesu Mariæ Joseph Duplex majus",
+   "agree": true
+  },
+  "2027-01-11": {
+   "ordotools": "De VI die infra Octavam Epiphaniæ",
+   "divinum_officium": "Sexta die infra Octavam Epiphaniæ Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-01-12": {
+   "ordotools": "De VII die infra Octavam Epiphaniæ",
+   "divinum_officium": "Septima die infra Octavam Epiphaniæ Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-01-13": {
+   "ordotools": "Octava Epiphaniæ",
+   "divinum_officium": "In Octava Epiphaniæ Duplex majus II. ordinis",
+   "agree": true
+  },
+  "2027-01-14": {
+   "ordotools": "S. Hilarii Episcopi ECD",
+   "divinum_officium": "S. Hilarii Episcopi Confessoris Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-01-15": {
+   "ordotools": "S. Pauli Primi Eremitæ Confessoris",
+   "divinum_officium": "S. Pauli Primi Eremitæ et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-01-16": {
+   "ordotools": "S. Marcelli PM",
+   "divinum_officium": "S. Marcelli Papæ et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-01-17": {
+   "ordotools": "Dominica II post Epiphaniam",
+   "divinum_officium": "Dominica II post Epiphaniam Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-01-18": {
+   "ordotools": "Cathedræ S. Petri Apostoli Romæ",
+   "divinum_officium": "Cathedræ S. Petri Romæ Duplex majus",
+   "agree": true
+  },
+  "2027-01-19": {
+   "ordotools": "SS. Marii, Marthæ, Audifacis & Abachum Martyrum",
+   "divinum_officium": "Ss. Marii, Marthæ, Audifacis, et Abachum Martyrum Simplex",
+   "agree": true
+  },
+  "2027-01-20": {
+   "ordotools": "SS. Fabiani P et Sebastiani Martyrum",
+   "divinum_officium": "Ss. Fabiani et Sebastiani Martyrum Duplex",
+   "agree": true
+  },
+  "2027-01-21": {
+   "ordotools": "S. Agnetis Virginis et Martyris",
+   "divinum_officium": "S. Agnetis Virginis et Martyris Duplex",
+   "agree": true
+  },
+  "2027-01-22": {
+   "ordotools": "SS. Vincentii & Anastasii Martyrum",
+   "divinum_officium": "Ss. Vincentii et Anastasii Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-01-23": {
+   "ordotools": "Dominica III post Epiphaniam",
+   "divinum_officium": "Dominica III Post Epiphaniam Semiduplex Dominica anticipata",
+   "agree": true
+  },
+  "2027-01-24": {
+   "ordotools": "Dominica in Septuagesima",
+   "divinum_officium": "Dominica in Septuagesima Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2027-01-25": {
+   "ordotools": "Conversio S. Pauli Apostoli",
+   "divinum_officium": "In Conversione S. Pauli Apostoli Duplex majus",
+   "agree": true
+  },
+  "2027-01-26": {
+   "ordotools": "S. Polycarpi Episcopi et Martyris",
+   "divinum_officium": "S. Polycarpi Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2027-01-27": {
+   "ordotools": "S. Joannis Chrysostomi ECD",
+   "divinum_officium": "S. Joannis Chrysostomi Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-01-28": {
+   "ordotools": "S. Petri Nolasci Confessoris",
+   "divinum_officium": "S. Petri Nolasci Confessoris Duplex",
+   "agree": true
+  },
+  "2027-01-29": {
+   "ordotools": "S. Francisci Salesii ECD",
+   "divinum_officium": "S. Francisci Salesii Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-01-30": {
+   "ordotools": "S. Martinæ Virginis et Martyris",
+   "divinum_officium": "S. Martinæ Virginis et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-01-31": {
+   "ordotools": "Dominica in Sexagesima",
+   "divinum_officium": "Dominica in Sexagesima Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2027-02-01": {
+   "ordotools": "S. Ignatii Episcopi et Martyris",
+   "divinum_officium": "S. Ignatii Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2027-02-02": {
+   "ordotools": "In Purificatione B. M. V.",
+   "divinum_officium": "In Purificatione Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-02-03": {
+   "ordotools": "S. Blasii Episcopi et Martyris",
+   "divinum_officium": "S. Blasii Episcopi et Martyris Simplex",
+   "agree": true
+  },
+  "2027-02-04": {
+   "ordotools": "S. Andreæ Corsini Episcopi et Confessoris",
+   "divinum_officium": "S. Andreæ Corsini Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-02-05": {
+   "ordotools": "S. Agathæ Virginis et Martyris",
+   "divinum_officium": "S. Agathæ Virginis et Martyris Duplex",
+   "agree": true
+  },
+  "2027-02-06": {
+   "ordotools": "S. Titi Episcopi et Confessoris",
+   "divinum_officium": "S. Titi Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-02-07": {
+   "ordotools": "Dominica in Quinquagesima",
+   "divinum_officium": "Dominica in Quinquagesima Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2027-02-08": {
+   "ordotools": "S. Joannis de Matha Confessoris",
+   "divinum_officium": "S. Joannis de Matha Confessoris Duplex",
+   "agree": true
+  },
+  "2027-02-09": {
+   "ordotools": "S. Cyrilli Alexandrini ECD",
+   "divinum_officium": "S. Cyrilli Episc. Alexandrini Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-02-10": {
+   "ordotools": "Dies Cinerum",
+   "divinum_officium": "Feria IV Cinerum Feria privilegiata",
+   "agree": true
+  },
+  "2027-02-11": {
+   "ordotools": "In Apparitione BVM Immaculatæ",
+   "divinum_officium": "In Apparitione Beatæ Mariæ Virginis Immaculatæ Duplex majus",
+   "agree": true
+  },
+  "2027-02-12": {
+   "ordotools": "SS. Septem Fundatores Ordinis Servorum B. M. V. Confessoris",
+   "divinum_officium": "Ss. Septem Fundatorum Ordinis Servorum B. M. V. Duplex",
+   "agree": true
+  },
+  "2027-02-13": {
+   "ordotools": "Sabbatum post Diem Cinerum",
+   "divinum_officium": "Sabbato post Cineres Feria major",
+   "agree": true
+  },
+  "2027-02-14": {
+   "ordotools": "Dominica infra Hebd I in Quadragesima",
+   "divinum_officium": "Dominica I in Quadragesima Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-02-15": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam I in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-02-16": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria Tertia infra Hebdomadam I in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-02-17": {
+   "ordotools": "Feria IV Quatuor Temporum Quadragesimæ",
+   "divinum_officium": "Feria Quarta Quattuor Temporum Quadragesimæ Feria major",
+   "agree": true
+  },
+  "2027-02-18": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria Quinta infra Hebdomadam I in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-02-19": {
+   "ordotools": "Feria VI Quatuor Temporum Quadragesimæ",
+   "divinum_officium": "Feria Sexta Quattuor Temporum Quadragesimæ Feria major",
+   "agree": true
+  },
+  "2027-02-20": {
+   "ordotools": "Sabbatum Quatuor Temporum Quadragesimæ",
+   "divinum_officium": "Sabbato Quattuor Temporum Quadragesimæ Feria major",
+   "agree": true
+  },
+  "2027-02-21": {
+   "ordotools": "Dominica infra Hebd II in Quadragesima",
+   "divinum_officium": "Dominica II in Quadragesima Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-02-22": {
+   "ordotools": "In Cathedra S. Petri Apostoli",
+   "divinum_officium": "In Cathedra S. Petri Apostoli Antiochiæ Duplex majus",
+   "agree": true
+  },
+  "2027-02-23": {
+   "ordotools": "S. Petri Damiani ECD",
+   "divinum_officium": "S. Petri Damiani Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-02-24": {
+   "ordotools": "S. Matthiæ Apostoli",
+   "divinum_officium": "S. Matthiæ Apostoli Duplex II. classis",
+   "agree": true
+  },
+  "2027-02-25": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria Quinta infra Hebdomadam II in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-02-26": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria Sexta infra Hebdomadam II in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-02-27": {
+   "ordotools": "S. Gabrielis a Virgine Perdolente Confessoris",
+   "divinum_officium": "S. Gabrielis a Virgine Perdolente Confessoris Duplex",
+   "agree": true
+  },
+  "2027-02-28": {
+   "ordotools": "Dominica infra Hebd III in Quadragesima",
+   "divinum_officium": "Dominica III in Quadragesima Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-03-01": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam III in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-03-02": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria Tertia infra Hebdomadam III in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-03-03": {
+   "ordotools": "Feria IV",
+   "divinum_officium": "Feria Quarta infra Hebdomadam III in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-03-04": {
+   "ordotools": "S. Casimiri Confessoris",
+   "divinum_officium": "S. Casimiri Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-03-05": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria Sexta infra Hebdomadam III in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-03-06": {
+   "ordotools": "SS. Perpetuæ et Felicitatiis Martyrum",
+   "divinum_officium": "Ss. Perpetuæ et Felicitatis Martyrum Duplex",
+   "agree": true
+  },
+  "2027-03-07": {
+   "ordotools": "Dominica infra Hebd IV in Quadragesima (Lætare)",
+   "divinum_officium": "Dominica IV in Quadragesima Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-03-08": {
+   "ordotools": "S. Joannis a Deo Confessoris",
+   "divinum_officium": "S. Joannis de Deo Confessoris Duplex",
+   "agree": true
+  },
+  "2027-03-09": {
+   "ordotools": "S. Franciscæ Romanæ Virginis",
+   "divinum_officium": "S. Franciscæ Romanæ Viduæ Duplex",
+   "agree": true
+  },
+  "2027-03-10": {
+   "ordotools": "SS. Quadragintarum Martyrum",
+   "divinum_officium": "Ss. Quadraginta Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-03-11": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria Quinta infra Hebdomadam IV in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-03-12": {
+   "ordotools": "S. Gregorii I PCD",
+   "divinum_officium": "S. Gregorii Papæ Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-03-13": {
+   "ordotools": "Sabbato",
+   "divinum_officium": "Sabbato infra Hebdomadam IV in Quadragesima Feria major",
+   "agree": true
+  },
+  "2027-03-14": {
+   "ordotools": "Dominica Passione",
+   "divinum_officium": "Dominica de Passione Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-03-15": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam Passionis Feria major",
+   "agree": true
+  },
+  "2027-03-16": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria Tertia infra Hebdomadam Passionis Feria major",
+   "agree": true
+  },
+  "2027-03-17": {
+   "ordotools": "S. Patricii Episcopi et Confessoris",
+   "divinum_officium": "S. Patricii Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-03-18": {
+   "ordotools": "S. Cyrilii Hierosolymitani ECD",
+   "divinum_officium": "S. Cyrilli Episcopi Hierosolymitani Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-03-19": {
+   "ordotools": "S. Josephi Sponsi B. M. V. Confessoris",
+   "divinum_officium": "S. Joseph Sponsi B.M.V. Confessoris Duplex I. classis",
+   "agree": true
+  },
+  "2027-03-20": {
+   "ordotools": "Sabbato",
+   "divinum_officium": "Sabbato infra Hebdomadam Passionis Feria major",
+   "agree": true
+  },
+  "2027-03-21": {
+   "ordotools": "Dominica Palmis",
+   "divinum_officium": "Dominica in Palmis Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-03-22": {
+   "ordotools": "Feria II Majoris Hebd",
+   "divinum_officium": "Feria Secunda Majoris Hebdomadæ Feria privilegiata",
+   "agree": true
+  },
+  "2027-03-23": {
+   "ordotools": "Feria III Majoris Hebd",
+   "divinum_officium": "Feria Tertia Majoris Hebdomadæ Feria privilegiata",
+   "agree": true
+  },
+  "2027-03-24": {
+   "ordotools": "Feria IV Majoris Hebd",
+   "divinum_officium": "Feria Quarta Majoris Hebdomadæ Feria privilegiata",
+   "agree": true
+  },
+  "2027-03-25": {
+   "ordotools": "Feria V in Cœna Domini",
+   "divinum_officium": "Feria Quinta in Cena Domini Feria privilegiata",
+   "agree": true
+  },
+  "2027-03-26": {
+   "ordotools": "Feria VI in Parasceve",
+   "divinum_officium": "Feria Sexta in Parasceve Feria privilegiata",
+   "agree": true
+  },
+  "2027-03-27": {
+   "ordotools": "Sabbatum Sanctum",
+   "divinum_officium": "Sabbato Sancto Feria privilegiata",
+   "agree": true
+  },
+  "2027-03-28": {
+   "ordotools": "Dominica Resurrectionis",
+   "divinum_officium": "Dominica Resurrectionis Duplex I. classis",
+   "agree": true
+  },
+  "2027-03-29": {
+   "ordotools": "Feria II infra Octavam Paschæ",
+   "divinum_officium": "Die II infra octavam Paschæ Duplex I. classis",
+   "agree": true
+  },
+  "2027-03-30": {
+   "ordotools": "Feria III infra Octavam Paschæ",
+   "divinum_officium": "Die III infra octavam Paschæ Duplex I. classis",
+   "agree": true
+  },
+  "2027-03-31": {
+   "ordotools": "Feria IV infra Octavam Paschæ",
+   "divinum_officium": "Die IV infra octavam Paschæ Semiduplex",
+   "agree": true
+  },
+  "2027-04-01": {
+   "ordotools": "Feria V infra Octavam Paschæ",
+   "divinum_officium": "Die V infra octavam Paschæ Semiduplex",
+   "agree": true
+  },
+  "2027-04-02": {
+   "ordotools": "Feria VI infra Octavam Paschæ",
+   "divinum_officium": "Die VI infra octavam Paschæ Semiduplex",
+   "agree": true
+  },
+  "2027-04-03": {
+   "ordotools": "Sabbatum in Albis",
+   "divinum_officium": "Sabbato in Albis Semiduplex",
+   "agree": true
+  },
+  "2027-04-04": {
+   "ordotools": "Dominica in Albis",
+   "divinum_officium": "Dominica in Albis in Octava Paschæ Duplex I. classis",
+   "agree": true
+  },
+  "2027-04-05": {
+   "ordotools": "In Annuntiatione B. M. V.",
+   "divinum_officium": "In Annuntiatione Beatæ Mariæ Virginis Duplex I. classis",
+   "agree": true
+  },
+  "2027-04-06": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria Tertia infra Hebdomadam I post Octavam Paschæ Feria",
+   "agree": true
+  },
+  "2027-04-07": {
+   "ordotools": "Feria IV",
+   "divinum_officium": "Feria Quarta infra Hebdomadam I post Octavam Paschæ Feria",
+   "agree": true
+  },
+  "2027-04-08": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria Quinta infra Hebdomadam I post Octavam Paschæ Feria",
+   "agree": true
+  },
+  "2027-04-09": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria Sexta infra Hebdomadam I post Octavam Paschæ Feria",
+   "agree": true
+  },
+  "2027-04-10": {
+   "ordotools": "S. Maria in Sabbato",
+   "divinum_officium": "Sanctæ Mariæ Sabbato Simplex",
+   "agree": true
+  },
+  "2027-04-11": {
+   "ordotools": "Dominica II post Resurrectionis",
+   "divinum_officium": "Dominica II Post Pascha Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-04-12": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam II post Octavam Paschæ Feria",
+   "agree": true
+  },
+  "2027-04-13": {
+   "ordotools": "S. Hermenegildi Martyris",
+   "divinum_officium": "S. Hermenegildi Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-04-14": {
+   "ordotools": "Solemnitas S. Joseph, Sponsi B. M. V.",
+   "divinum_officium": "Patrocinii St. Joseph Confessoris Sponsi B.M.V. Confessoris Duplex I. classis",
+   "agree": true
+  },
+  "2027-04-15": {
+   "ordotools": "De II die infra Solemnitas S. Joseph",
+   "divinum_officium": "De II die infra Octavam S. Joseph Semiduplex",
+   "agree": true
+  },
+  "2027-04-16": {
+   "ordotools": "De III die infra Solemnitas S. Joseph",
+   "divinum_officium": "De III die infra Octavam S. Joseph Semiduplex",
+   "agree": true
+  },
+  "2027-04-17": {
+   "ordotools": "De IV die infra Solemnitas S. Joseph",
+   "divinum_officium": "De IV die infra Octavam S. Joseph Semiduplex",
+   "agree": true
+  },
+  "2027-04-18": {
+   "ordotools": "Dominica III post Resurrectionis",
+   "divinum_officium": "Dominica III Post Pascha Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-04-19": {
+   "ordotools": "De VI die infra Solemnitas S. Joseph",
+   "divinum_officium": "De VI die infra Octavam S. Joseph Semiduplex",
+   "agree": true
+  },
+  "2027-04-20": {
+   "ordotools": "De VII die infra Solemnitas S. Joseph",
+   "divinum_officium": "De VII die infra Octavam S. Joseph Semiduplex",
+   "agree": true
+  },
+  "2027-04-21": {
+   "ordotools": "Octava Solemnitatis S. Joseph",
+   "divinum_officium": "In Octava Patrocinii S. Joseph Duplex majus",
+   "agree": true
+  },
+  "2027-04-22": {
+   "ordotools": "SS. Soteris et Caii PpMm",
+   "divinum_officium": "SS. Soteris et Caji Summorum Pontificum et Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-04-23": {
+   "ordotools": "S. Georgii Martyris",
+   "divinum_officium": "S. Georgii Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-04-24": {
+   "ordotools": "S. Fidelis a Sigmaringa Martyris",
+   "divinum_officium": "S. Fidelis de Sigmaringa Martyris Duplex",
+   "agree": true
+  },
+  "2027-04-25": {
+   "ordotools": "S. Marci Evangelistæ",
+   "divinum_officium": "S. Marci Evangelistæ Duplex II. classis",
+   "agree": true
+  },
+  "2027-04-26": {
+   "ordotools": "SS. Cleti et Marcellini PpMm",
+   "divinum_officium": "SS. Cleti et Marcellini Summorum Pontificum et Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-04-27": {
+   "ordotools": "S. Petri Canisii CD",
+   "divinum_officium": "S. Petri Canisii Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-04-28": {
+   "ordotools": "S. Pauli a Cruce Confessoris",
+   "divinum_officium": "S. Pauli a Cruce Confessoris Duplex",
+   "agree": true
+  },
+  "2027-04-29": {
+   "ordotools": "S. Petri Martyris",
+   "divinum_officium": "S. Petri Martyris Duplex",
+   "agree": true
+  },
+  "2027-04-30": {
+   "ordotools": "S. Catharinæ Senensis Virginis",
+   "divinum_officium": "S. Catharinæ Senensis Virginis Duplex",
+   "agree": true
+  },
+  "2027-05-01": {
+   "ordotools": "SS. Philippi et Jacobi App",
+   "divinum_officium": "Ss. Philippi et Jacobi Apostolorum Duplex II. classis",
+   "agree": true
+  },
+  "2027-05-02": {
+   "ordotools": "Dominica V post Resurrectionis",
+   "divinum_officium": "Dominica V Post Pascha Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-05-03": {
+   "ordotools": "In Inventione S. Crucis",
+   "divinum_officium": "Inventione Sanctæ Crucis Duplex II. classis",
+   "agree": true
+  },
+  "2027-05-04": {
+   "ordotools": "S. Monicæ Virginis",
+   "divinum_officium": "S. Monicæ Viduæ Duplex",
+   "agree": true
+  },
+  "2027-05-05": {
+   "ordotools": "S. Pii V Papæ et Confessoris",
+   "divinum_officium": "S. Pii V Papæ et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-05-06": {
+   "ordotools": "Ascensio D. N. J. C.",
+   "divinum_officium": "In Ascensione Domini Duplex I. classis",
+   "agree": true
+  },
+  "2027-05-07": {
+   "ordotools": "S. Stanislai Episcopi et Martyris",
+   "divinum_officium": "S. Stanislai Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2027-05-08": {
+   "ordotools": "In Apparitione S. Michaelis Arch",
+   "divinum_officium": "In Apparitione S. Michaëlis Archangeli Duplex majus",
+   "agree": true
+  },
+  "2027-05-09": {
+   "ordotools": "Dominica infra Octavam Ascensionis",
+   "divinum_officium": "Dominica infra Octavam Ascensionis Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-05-10": {
+   "ordotools": "S. Antonini Episcopi et Confessoris",
+   "divinum_officium": "S. Antonini Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-05-11": {
+   "ordotools": "De VI die infra Octavam Ascensionis",
+   "divinum_officium": "Feria III infra Octavam Ascensionis Semiduplex III. ordinis",
+   "agree": true
+  },
+  "2027-05-12": {
+   "ordotools": "SS. Nerei, Achillei at Domitialæ V atque Pancratii Martyrum",
+   "divinum_officium": "Ss. Nerei, Achillei et Domitillæ Virg. atque Pancratii Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-05-13": {
+   "ordotools": "Octava Ascensionis D. N. J. C.",
+   "divinum_officium": "In Octava Ascensionis Duplex majus III. ordinis",
+   "agree": true
+  },
+  "2027-05-14": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria VI post Octavam Ascensionis Semiduplex",
+   "agree": true
+  },
+  "2027-05-15": {
+   "ordotools": "Sabbatum Vigilia Pentecostes",
+   "divinum_officium": "Sabbato in Vigilia Pentecostes Semiduplex Vigilia I. classis",
+   "agree": true
+  },
+  "2027-05-16": {
+   "ordotools": "Dominica Pentecostes",
+   "divinum_officium": "Dominica Pentecostes Duplex I. classis",
+   "agree": true
+  },
+  "2027-05-17": {
+   "ordotools": "Feria II infra Octavam Pentecostes",
+   "divinum_officium": "Die II infra octavam Pentecostes Duplex I. classis",
+   "agree": true
+  },
+  "2027-05-18": {
+   "ordotools": "Feria III infra Octavam Pentecostes",
+   "divinum_officium": "Die III infra octavam Pentecostes Duplex I. classis",
+   "agree": true
+  },
+  "2027-05-19": {
+   "ordotools": "Feria IV Quatuor Temporum infra Octavam Pentecostes",
+   "divinum_officium": "Feria Quarta Quattuor Temporum Pentecostes Semiduplex",
+   "agree": true
+  },
+  "2027-05-20": {
+   "ordotools": "Feria V infra Octavam Pentecostes",
+   "divinum_officium": "Feria Quinta infra octavam Pentecostes Semiduplex",
+   "agree": true
+  },
+  "2027-05-21": {
+   "ordotools": "Feria VI Quatuor Temporum infra Octavam Pentecostes",
+   "divinum_officium": "Feria Sexta Quattuor Temporum Pentecostes Semiduplex",
+   "agree": true
+  },
+  "2027-05-22": {
+   "ordotools": "Sabbatum Quatuor Temporum infra Octavam Pentecostes",
+   "divinum_officium": "Sabbato Quattuor Temporum Pentecostes Semiduplex",
+   "agree": true
+  },
+  "2027-05-23": {
+   "ordotools": "Festum Sanctissimæ Trinitatis",
+   "divinum_officium": "Dominica Sanctissimæ Trinitatis Duplex I. classis",
+   "agree": true
+  },
+  "2027-05-24": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam I post Octavam Pentecostes Feria",
+   "agree": true
+  },
+  "2027-05-25": {
+   "ordotools": "S. Gregorii VII Papæ et Confessoris",
+   "divinum_officium": "S. Gregorii VII Papæ et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-05-26": {
+   "ordotools": "S. Philippi Nerii Confessoris",
+   "divinum_officium": "S. Philippi Neri Confessoris Duplex",
+   "agree": true
+  },
+  "2027-05-27": {
+   "ordotools": "Sanctissimi Corporis Christi",
+   "divinum_officium": "Festum Sanctissimi Corporis Christi Duplex I. classis",
+   "agree": true
+  },
+  "2027-05-28": {
+   "ordotools": "De II die infra Octavam Ssmi Corporis Christi",
+   "divinum_officium": "Feria Sexta infra octavam Corporis Christi Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-05-29": {
+   "ordotools": "De III die infra Octavam Ssmi Corporis Christi",
+   "divinum_officium": "Sabbato infra octavam Corporis Christi Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-05-30": {
+   "ordotools": "Dominica infra Octavam Ssmi Corporis Christi",
+   "divinum_officium": "Dominica II Post Pentecosten infra Octavam Corporis Christi Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-05-31": {
+   "ordotools": "De V die infra Octavam Ssmi Corporis Christi",
+   "divinum_officium": "Feria Secunda infra Octavam Corporis Christi Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-06-01": {
+   "ordotools": "De VI die infra Octavam Ssmi Corporis Christi",
+   "divinum_officium": "Feria Tertia infra Octavam Corporis Christi Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-06-02": {
+   "ordotools": "De VII die infra Octavam Ssmi Corporis Christi",
+   "divinum_officium": "Feria Quarta infra Octavam Corporis Christi Semiduplex II. ordinis",
+   "agree": true
+  },
+  "2027-06-03": {
+   "ordotools": "Octava Ssmi Corporis Christi",
+   "divinum_officium": "In Octava Sanctissimi Corporis Christi Duplex majus II. ordinis",
+   "agree": true
+  },
+  "2027-06-04": {
+   "ordotools": "Sacratissimi Cordis Jesu",
+   "divinum_officium": "Sacratissimi Cordis Domini Nostri Jesu Christi Duplex I. classis",
+   "agree": true
+  },
+  "2027-06-05": {
+   "ordotools": "B. Mariæ Virginis Reginæ",
+   "divinum_officium": "Beatæ Mariæ Virginis Reginæ Duplex II. classis",
+   "agree": true
+  },
+  "2027-06-06": {
+   "ordotools": "Dominica infra Octavam Ssmi Cordis D. N. J. C.",
+   "divinum_officium": "Dominica III Post Pentecosten infra Octavam SSmi Cordis D.N.J.C Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-06-07": {
+   "ordotools": "De IV die infra Octavam Sacratissimi Cordis Jesu",
+   "divinum_officium": "Die IV infra Octavam SSmi Cordis Jesu Semiduplex III. ordinis",
+   "agree": true
+  },
+  "2027-06-08": {
+   "ordotools": "De V die infra Octavam Sacratissimi Cordis Jesu",
+   "divinum_officium": "Die V infra Octavam SSmi Cordis Jesu Semiduplex III. ordinis",
+   "agree": true
+  },
+  "2027-06-09": {
+   "ordotools": "De VI die infra Octavam Sacratissimi Cordis Jesu",
+   "divinum_officium": "Die VI infra Octavam SSmi Cordis Jesu Semiduplex III. ordinis",
+   "agree": true
+  },
+  "2027-06-10": {
+   "ordotools": "S. Margaritæ Reginæ Viduæ",
+   "divinum_officium": "S. Margaritæ Reginæ Viduæ Semiduplex",
+   "agree": true
+  },
+  "2027-06-11": {
+   "ordotools": "Octava Sacratissimi Cordis Jesu",
+   "divinum_officium": "In Octava SSmi Cordis Jesu Duplex majus III. ordinis",
+   "agree": true
+  },
+  "2027-06-12": {
+   "ordotools": "S. Joannis a S. Facundo Confessoris",
+   "divinum_officium": "S. Joannis a S. Facundo Confessoris Duplex",
+   "agree": true
+  },
+  "2027-06-13": {
+   "ordotools": "Dominica IV post Pentecosten",
+   "divinum_officium": "Dominica IV Post Pentecosten Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-06-14": {
+   "ordotools": "S. Basilii Magni ECD",
+   "divinum_officium": "S. Basilii Magni, Episcopis Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-06-15": {
+   "ordotools": "SS. Viti, Modesti atque Crescentiæ Martyrum",
+   "divinum_officium": "Ss. Viti, Modesti atque Crescentiæ Martyrum Simplex",
+   "agree": true
+  },
+  "2027-06-16": {
+   "ordotools": "Feria IV",
+   "divinum_officium": "Feria quarta infra Hebdomadam IV post Octavam Pentecostes Feria",
+   "agree": true
+  },
+  "2027-06-17": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria quinta infra Hebdomadam IV post Octavam Pentecostes Feria",
+   "agree": true
+  },
+  "2027-06-18": {
+   "ordotools": "S. Ephræm Syri Diaconi CD",
+   "divinum_officium": "S. Ephræm Syri Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-06-19": {
+   "ordotools": "S. Julianæ de Falconeriis Virginis",
+   "divinum_officium": "S. Julianæ de Falconeriis Virginis Duplex",
+   "agree": true
+  },
+  "2027-06-20": {
+   "ordotools": "Dominica V post Pentecosten",
+   "divinum_officium": "Dominica V Post Pentecosten Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-06-21": {
+   "ordotools": "S. Aloisii Gonzagæ Confessoris",
+   "divinum_officium": "S. Aloisii Gonzagæ Confessoris Duplex",
+   "agree": true
+  },
+  "2027-06-22": {
+   "ordotools": "S. Paulini Episcopi et Confessoris",
+   "divinum_officium": "S. Paulini Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-06-23": {
+   "ordotools": "In Vigilia Nativitatis S. Joannis Baptistæ",
+   "divinum_officium": "In Vigilia S. Joannis Baptistæ Simplex",
+   "agree": true
+  },
+  "2027-06-24": {
+   "ordotools": "In Nativitate S. Joannis Baptistæ",
+   "divinum_officium": "In Nativitate S. Joannis Baptistæ Duplex I. classis",
+   "agree": true
+  },
+  "2027-06-25": {
+   "ordotools": "S. Gulielmi Abb",
+   "divinum_officium": "S. Gulielmi Abbatis Duplex",
+   "agree": true
+  },
+  "2027-06-26": {
+   "ordotools": "SS. Joannis et Pauli Martyrum",
+   "divinum_officium": "Ss. Joannis et Pauli Martyrum Duplex",
+   "agree": true
+  },
+  "2027-06-27": {
+   "ordotools": "Dominica VI post Pentecosten",
+   "divinum_officium": "Dominica VI Post Pentecosten Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-06-28": {
+   "ordotools": "S. Irinæi Episcopi et Martyris",
+   "divinum_officium": "S. Irenæi Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2027-06-29": {
+   "ordotools": "SS. Petri et Pauli App",
+   "divinum_officium": "SS. Apostolorum Petri et Pauli Duplex I. classis",
+   "agree": true
+  },
+  "2027-06-30": {
+   "ordotools": "In Commemoratione S. Pauli Apostoli",
+   "divinum_officium": "In Commemoratione S. Pauli Apostoli Duplex majus",
+   "agree": true
+  },
+  "2027-07-01": {
+   "ordotools": "In Festo Pretiosissimi Sanguinis D. N. J. C.",
+   "divinum_officium": "Pretiosissimi Sanguinis Domini Nostri Jesu Christi Duplex I. classis",
+   "agree": true
+  },
+  "2027-07-02": {
+   "ordotools": "In Visitatione B. M. V.",
+   "divinum_officium": "In Visitatione Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-07-03": {
+   "ordotools": "S. Leonis II Papæ et Confessoris",
+   "divinum_officium": "S. Leonis Papæ et Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-07-04": {
+   "ordotools": "Dominica VII post Pentecosten",
+   "divinum_officium": "Dominica VII Post Pentecosten Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-07-05": {
+   "ordotools": "S. Antonii Mariæ Zaccaria Confessoris",
+   "divinum_officium": "S. Antonii Mariæ Zaccaria Confessoris Duplex",
+   "agree": true
+  },
+  "2027-07-06": {
+   "ordotools": "Octava SS. Petri et Pauli App",
+   "divinum_officium": "In Octava Ss. Apostolorum Petri et Pauli Duplex majus",
+   "agree": true
+  },
+  "2027-07-07": {
+   "ordotools": "SS. Cyrilli et Methodii EeCc",
+   "divinum_officium": "Ss. Cyrilli et Methodii Pont. et Conf. Duplex",
+   "agree": true
+  },
+  "2027-07-08": {
+   "ordotools": "S. Elisabeth R Vid",
+   "divinum_officium": "S. Elisabeth Reg. Portugaliæ Viduæ Semiduplex",
+   "agree": true
+  },
+  "2027-07-09": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria sexta infra Hebdomadam VII post Octavam Pentecostes Feria",
+   "agree": true
+  },
+  "2027-07-10": {
+   "ordotools": "SS. Septem Fratrum Martyrum ac Rufinæ et Secundæ VvMm",
+   "divinum_officium": "Ss. Septem Fratrum Martyrum, ac Rufinæ et Secundæ Virginum et Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-07-11": {
+   "ordotools": "Dominica VIII post Pentecosten",
+   "divinum_officium": "Dominica VIII Post Pentecosten Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-07-12": {
+   "ordotools": "S. Joannis Gualberti Abb",
+   "divinum_officium": "S. Joannis Gualberti Abbatis Duplex",
+   "agree": true
+  },
+  "2027-07-13": {
+   "ordotools": "S. Anacleti PM",
+   "divinum_officium": "S. Anacleti Papæ et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-07-14": {
+   "ordotools": "S. Bonaventuræ ECD",
+   "divinum_officium": "S. Bonaventuræ Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-07-15": {
+   "ordotools": "S. Henrici Imp Confessoris",
+   "divinum_officium": "S. Henrici Imperatoris Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-07-16": {
+   "ordotools": "In Commemoratione B. M. V. de Monte Carmelo",
+   "divinum_officium": "In Commemoratione Beatæ Mariæ Virginis de Monte Carmelo Duplex majus",
+   "agree": true
+  },
+  "2027-07-17": {
+   "ordotools": "S. Alexii Confessoris",
+   "divinum_officium": "S. Alexii Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-07-18": {
+   "ordotools": "Dominica IX post Pentecosten",
+   "divinum_officium": "Dominica IX Post Pentecosten Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-07-19": {
+   "ordotools": "S. Vincentii a Paulo Confessoris",
+   "divinum_officium": "S. Vincentii a Paulo Confessoris Duplex",
+   "agree": true
+  },
+  "2027-07-20": {
+   "ordotools": "S. Hieronymi Æmiliani Confessoris",
+   "divinum_officium": "S. Hieronymi Æmiliani Confessoris Duplex",
+   "agree": true
+  },
+  "2027-07-21": {
+   "ordotools": "S. Praxedis Virginis",
+   "divinum_officium": "S. Praxedis Virginis Simplex",
+   "agree": true
+  },
+  "2027-07-22": {
+   "ordotools": "S. Mariæ Magdalenæ Pænitentis",
+   "divinum_officium": "S. Mariæ Magdalenæ Pœnitentis Duplex",
+   "agree": true
+  },
+  "2027-07-23": {
+   "ordotools": "S. Apollinaris Episcopi et Martyris",
+   "divinum_officium": "S. Apollinaris Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2027-07-24": {
+   "ordotools": "In Vigilia S. Jacobi Apostoli",
+   "divinum_officium": "In Vigilia S. Jacobi Ap. Simplex",
+   "agree": true
+  },
+  "2027-07-25": {
+   "ordotools": "S. Jacobi Apostoli",
+   "divinum_officium": "S. Jacobi Apostoli Duplex II. classis",
+   "agree": true
+  },
+  "2027-07-26": {
+   "ordotools": "S. Annæ Matris B. M. V.",
+   "divinum_officium": "S. Annæ Matris B.M.V. Duplex II. classis",
+   "agree": true
+  },
+  "2027-07-27": {
+   "ordotools": "S. Pantaleonis Martyris",
+   "divinum_officium": "S. Pantaleonis Martyris Simplex",
+   "agree": true
+  },
+  "2027-07-28": {
+   "ordotools": "SS. Nazarii et Celsi Martyrum, Victoris I PM, ac Innocentii I Papæ et Confessoris",
+   "divinum_officium": "Ss. Nazarii et Celsi Martyrum, Victoris I Papæ et Martyris ac Innocentii I Papæ et Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-07-29": {
+   "ordotools": "S. Marthæ Virginis",
+   "divinum_officium": "S. Marthæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2027-07-30": {
+   "ordotools": "SS. Abdon et Sennen Martyrum",
+   "divinum_officium": "S. Abdon et Sennen Martyrum Simplex",
+   "agree": true
+  },
+  "2027-07-31": {
+   "ordotools": "S. Ignatii Confessoris",
+   "divinum_officium": "S. Ignatii Confessoris Duplex majus",
+   "agree": true
+  },
+  "2027-08-01": {
+   "ordotools": "Dominica XI post Pentecosten",
+   "divinum_officium": "Dominica XI Post Pentecosten I. Augusti Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-08-02": {
+   "ordotools": "S. Alphonsi Mariæ de Ligorio ECD",
+   "divinum_officium": "S. Alfonsi Mariæ de Ligorio Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-08-03": {
+   "ordotools": "In Inventione S. Stephani Protomartyris",
+   "divinum_officium": "De Inventione S. Stephani Protomartyris Semiduplex",
+   "agree": true
+  },
+  "2027-08-04": {
+   "ordotools": "S. Dominici Confessoris",
+   "divinum_officium": "S. Dominici Confessoris Duplex majus",
+   "agree": true
+  },
+  "2027-08-05": {
+   "ordotools": "In Dedicatione S. Mariæ ad Nives",
+   "divinum_officium": "Sanctæ Mariæ Virginis ad Nives Duplex majus",
+   "agree": true
+  },
+  "2027-08-06": {
+   "ordotools": "In Transfiguratione D. N. J. C.",
+   "divinum_officium": "In Transfiguratione Domini Nostri Jesu Christi Duplex II. classis",
+   "agree": true
+  },
+  "2027-08-07": {
+   "ordotools": "S. Cajetani Confessoris",
+   "divinum_officium": "S. Cajetani Confessoris Duplex",
+   "agree": true
+  },
+  "2027-08-08": {
+   "ordotools": "Dominica XII post Pentecosten",
+   "divinum_officium": "Dominica XII Post Pentecosten II. Augusti Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-08-09": {
+   "ordotools": "S. Joannis Mariæ Vianney Confessoris",
+   "divinum_officium": "S. Joannis Mariæ Vianney Confessoris Duplex",
+   "agree": true
+  },
+  "2027-08-10": {
+   "ordotools": "S. Laurentii Martyris",
+   "divinum_officium": "S. Laurentii Martyris Duplex II. classis",
+   "agree": true
+  },
+  "2027-08-11": {
+   "ordotools": "SS. Tiburtii et Susannæ V, Martyrum",
+   "divinum_officium": "Ss. Tiburtii et Susannæ Virginis, Martyrum Simplex",
+   "agree": true
+  },
+  "2027-08-12": {
+   "ordotools": "S. Claræ Virginis",
+   "divinum_officium": "S. Claræ Virginis Duplex",
+   "agree": true
+  },
+  "2027-08-13": {
+   "ordotools": "SS. Hippolyti et Cassiani Martyrum",
+   "divinum_officium": "Ss. Hippolyti et Cassiani Martyrum Simplex",
+   "agree": true
+  },
+  "2027-08-14": {
+   "ordotools": "In Vigilia Assumptionis B. M. V.",
+   "divinum_officium": "In Vigilia Assumptionis B.M.V. Simplex",
+   "agree": true
+  },
+  "2027-08-15": {
+   "ordotools": "In Assumptione B. M. V.",
+   "divinum_officium": "In Assumptione Beatæ Mariæ Virginis Duplex I. classis",
+   "agree": true
+  },
+  "2027-08-16": {
+   "ordotools": "S. Joachim C, Patris B. M. V.",
+   "divinum_officium": "S. Joachim Confessoris, Patris B. M. V. Duplex II. classis",
+   "agree": true
+  },
+  "2027-08-17": {
+   "ordotools": "S. Hyacinthi Confessoris",
+   "divinum_officium": "S. Hyacinthi Confessoris Duplex",
+   "agree": true
+  },
+  "2027-08-18": {
+   "ordotools": "De IV die infra Octavam Assumptionis B. M. V.",
+   "divinum_officium": "Quarta die infra Octavam S. Assumptionis Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2027-08-19": {
+   "ordotools": "S. Joannis Eudes Confessoris",
+   "divinum_officium": "S. Joannis Eudes Confessoris Duplex",
+   "agree": true
+  },
+  "2027-08-20": {
+   "ordotools": "S. Bernardi AbbD",
+   "divinum_officium": "S. Bernardi Abbatis et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-08-21": {
+   "ordotools": "S. Joannæ Franciscæ Fremiot de Chantal Virginis",
+   "divinum_officium": "S. Joannæ Franciscæ Frémiot de Chantal Viduæ Duplex",
+   "agree": true
+  },
+  "2027-08-22": {
+   "ordotools": "In Festo Immaculati Cordis B. M. V.",
+   "divinum_officium": "Immaculati Cordis Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-08-23": {
+   "ordotools": "S. Philippi Benitii Confessoris",
+   "divinum_officium": "S. Philippi Benitii Confessoris Duplex",
+   "agree": true
+  },
+  "2027-08-24": {
+   "ordotools": "S. Bartholomæi Apostoli",
+   "divinum_officium": "S. Bartholomæi Apostoli Duplex II. classis",
+   "agree": true
+  },
+  "2027-08-25": {
+   "ordotools": "S. Ludovici RC",
+   "divinum_officium": "S. Ludovici Regis Franciæ Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-08-26": {
+   "ordotools": "S. Zephrini PM",
+   "divinum_officium": "S. Zephyrini Papæ et Martyris Simplex",
+   "agree": false
+  },
+  "2027-08-27": {
+   "ordotools": "S. Josephi Calasanctii Confessoris",
+   "divinum_officium": "S. Josephi Calasanctii Confessoris Duplex",
+   "agree": true
+  },
+  "2027-08-28": {
+   "ordotools": "S. Augustini ECD",
+   "divinum_officium": "S. Augustini Episcopi et Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-08-29": {
+   "ordotools": "Dominica XV post Pentecosten",
+   "divinum_officium": "Dominica XV Post Pentecosten I. Septembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-08-30": {
+   "ordotools": "S. Rosæ a S. Maria Limanæ Virginis",
+   "divinum_officium": "S. Rosæ a Sancta Maria Limanæ Virginis Duplex",
+   "agree": true
+  },
+  "2027-08-31": {
+   "ordotools": "S. Raymundi Nonnati Confessoris",
+   "divinum_officium": "S. Raymundi Nonnati Confessoris Duplex",
+   "agree": true
+  },
+  "2027-09-01": {
+   "ordotools": "S. Ægidii Abb",
+   "divinum_officium": "S. Ægidii Abbatis Simplex",
+   "agree": true
+  },
+  "2027-09-02": {
+   "ordotools": "S. Stephani R Confessoris",
+   "divinum_officium": "S. Stephani Hungariæ Regis Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-09-03": {
+   "ordotools": "S. Pii X Papæ et Confessoris",
+   "divinum_officium": "S. Pii X Papæ Confessoris Duplex",
+   "agree": true
+  },
+  "2027-09-04": {
+   "ordotools": "S. Maria in Sabbato",
+   "divinum_officium": "Sanctæ Mariæ Sabbato Simplex",
+   "agree": true
+  },
+  "2027-09-05": {
+   "ordotools": "Dominica XVI post Pentecosten",
+   "divinum_officium": "Dominica XVI Post Pentecosten II. Septembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-09-06": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam XVI post Octavam Pentecostes II. Septembris Feria",
+   "agree": true
+  },
+  "2027-09-07": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria Tertia infra Hebdomadam XVI post Octavam Pentecostes II. Septembris Feria",
+   "agree": true
+  },
+  "2027-09-08": {
+   "ordotools": "In Nativitate B. M. V.",
+   "divinum_officium": "In Nativitate Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-09-09": {
+   "ordotools": "S. Gorgonii Martyris",
+   "divinum_officium": "S. Gorgonii Martyris Simplex",
+   "agree": true
+  },
+  "2027-09-10": {
+   "ordotools": "S. Nicolai de Tolentino Confessoris",
+   "divinum_officium": "S. Nicolai de Tolentino Confessoris Duplex",
+   "agree": true
+  },
+  "2027-09-11": {
+   "ordotools": "S. Maria in Sabbato",
+   "divinum_officium": "Sanctæ Mariæ Sabbato Simplex",
+   "agree": true
+  },
+  "2027-09-12": {
+   "ordotools": "Dominica XVII post Pentecosten",
+   "divinum_officium": "Dominica XVII Post Pentecosten III. Septembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-09-13": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria Secunda infra Hebdomadam XVII post Octavam Pentecostes III. Septembris Feria",
+   "agree": true
+  },
+  "2027-09-14": {
+   "ordotools": "In Exaltatione S. Crucis",
+   "divinum_officium": "In Exaltatione Sanctæ Crucis Duplex majus",
+   "agree": true
+  },
+  "2027-09-15": {
+   "ordotools": "Septem Dolorum B. M. V.",
+   "divinum_officium": "Septem Dolorum Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-09-16": {
+   "ordotools": "SS. Cornelii P et Cypriani E Martyrum",
+   "divinum_officium": "Ss. Cornelii Papæ et Cypriani Episcopi, Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-09-17": {
+   "ordotools": "In Impressione SS. Stigmatum S. Francisci C",
+   "divinum_officium": "Impressionis Stigmatum S. Francisci Duplex",
+   "agree": true
+  },
+  "2027-09-18": {
+   "ordotools": "S. Josephi a Cupertino Confessoris",
+   "divinum_officium": "S. Josephi de Cupertino Confessoris Duplex",
+   "agree": true
+  },
+  "2027-09-19": {
+   "ordotools": "Dominica XVIII post Pentecosten",
+   "divinum_officium": "Dominica XVIII Post Pentecosten IV. Septembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-09-20": {
+   "ordotools": "SS. Eustachii et Sociorum Martyrum",
+   "divinum_officium": "Ss. Eustachii et Sociorum Martyrum Duplex",
+   "agree": true
+  },
+  "2027-09-21": {
+   "ordotools": "S. Matthæi ApEv",
+   "divinum_officium": "S. Matthæi Apostoli et Evangelistæ Duplex II. classis",
+   "agree": true
+  },
+  "2027-09-22": {
+   "ordotools": "S. Thomæ de Villanova Episcopi et Confessoris",
+   "divinum_officium": "S. Thomæ de Villanova Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-09-23": {
+   "ordotools": "S. Lini PM",
+   "divinum_officium": "S. Lini Papæ et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-09-24": {
+   "ordotools": "B. M. V. de Mercede",
+   "divinum_officium": "Beatæ Mariæ Virginis de Mercede Duplex majus",
+   "agree": true
+  },
+  "2027-09-25": {
+   "ordotools": "S. Maria in Sabbato",
+   "divinum_officium": "Sanctæ Mariæ Sabbato Simplex",
+   "agree": true
+  },
+  "2027-09-26": {
+   "ordotools": "Dominica XIX post Pentecosten",
+   "divinum_officium": "Dominica XIX Post Pentecosten V. Septembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-09-27": {
+   "ordotools": "SS. Cosmæ et Damiani Martyrum",
+   "divinum_officium": "Ss. Cosmæ et Damiani Martyrum Semiduplex",
+   "agree": true
+  },
+  "2027-09-28": {
+   "ordotools": "S. Wenceslai Ducis Martyris",
+   "divinum_officium": "S. Wenceslai Ducis et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-09-29": {
+   "ordotools": "In Dedicatione S. Michælis Arch",
+   "divinum_officium": "In Dedicatione S. Michaëlis Archangelis Duplex I. classis",
+   "agree": true
+  },
+  "2027-09-30": {
+   "ordotools": "S. Hieronymi SCD",
+   "divinum_officium": "S. Hieronymi Presbyteris Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-10-01": {
+   "ordotools": "S. Remigii Episcopi et Confessoris",
+   "divinum_officium": "S. Remigii Episcopi et Confessoris Simplex",
+   "agree": true
+  },
+  "2027-10-02": {
+   "ordotools": "SS. Angelorum Custodum",
+   "divinum_officium": "Ss. Angelorum Custodum Duplex majus",
+   "agree": true
+  },
+  "2027-10-03": {
+   "ordotools": "Dominica XX post Pentecosten",
+   "divinum_officium": "Dominica XX Post Pentecosten I. Octobris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-10-04": {
+   "ordotools": "S. Francisci Confessoris",
+   "divinum_officium": "S. Francisci Confessoris Duplex majus",
+   "agree": true
+  },
+  "2027-10-05": {
+   "ordotools": "SS. Placidi et Sociorum Martyrum",
+   "divinum_officium": "Ss. Placidi et Sociorum Martyrum Simplex",
+   "agree": true
+  },
+  "2027-10-06": {
+   "ordotools": "S. Brunonis Confessoris",
+   "divinum_officium": "S. Brunonis Confessoris Duplex",
+   "agree": true
+  },
+  "2027-10-07": {
+   "ordotools": "Sacratissimi Rosarii B. M. V.",
+   "divinum_officium": "Sacratissimi Rosarii Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-10-08": {
+   "ordotools": "S. Birgittæ Virginis",
+   "divinum_officium": "S. Birgittæ Viduæ Duplex",
+   "agree": true
+  },
+  "2027-10-09": {
+   "ordotools": "S. Joannis Leonardi Confessoris",
+   "divinum_officium": "S. Joannis Leonardi Confessoris Duplex",
+   "agree": true
+  },
+  "2027-10-10": {
+   "ordotools": "Dominica XXI post Pentecosten",
+   "divinum_officium": "Dominica XXI Post Pentecosten II. Octobris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-10-11": {
+   "ordotools": "In Maternitate B. M. V.",
+   "divinum_officium": "Maternitatis Beatæ Mariæ Virginis Duplex II. classis",
+   "agree": true
+  },
+  "2027-10-12": {
+   "ordotools": "Feria III",
+   "divinum_officium": "Feria Tertia infra Hebdomadam XXI post Octavam Pentecostes II. Octobris Feria",
+   "agree": true
+  },
+  "2027-10-13": {
+   "ordotools": "S. Eduardi R Confessoris",
+   "divinum_officium": "S. Eduardi Regis Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-10-14": {
+   "ordotools": "S. Callisti I PM",
+   "divinum_officium": "S. Callisti Papæ et Martyris Duplex",
+   "agree": true
+  },
+  "2027-10-15": {
+   "ordotools": "S. Teresiæ Virginis",
+   "divinum_officium": "S. Teresiæ Virginis Duplex",
+   "agree": true
+  },
+  "2027-10-16": {
+   "ordotools": "S. Hedwigis Virginis",
+   "divinum_officium": "S. Hedwigis Viduæ Semiduplex",
+   "agree": true
+  },
+  "2027-10-17": {
+   "ordotools": "Dominica XXII post Pentecosten",
+   "divinum_officium": "Dominica XXII Post Pentecosten III. Octobris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-10-18": {
+   "ordotools": "S. Lucæ Evangelistæ",
+   "divinum_officium": "S. Lucæ Evangelistæ Duplex II. classis",
+   "agree": true
+  },
+  "2027-10-19": {
+   "ordotools": "S. Petri de Alacantara Confessoris",
+   "divinum_officium": "S. Petri de Alcantara Confessoris Duplex",
+   "agree": true
+  },
+  "2027-10-20": {
+   "ordotools": "S. Joannis Cantii Confessoris",
+   "divinum_officium": "S. Joannis Cantii Confessoris Duplex",
+   "agree": true
+  },
+  "2027-10-21": {
+   "ordotools": "S. Hilarionis Abb",
+   "divinum_officium": "S. Hilarionis Abbatis Simplex",
+   "agree": true
+  },
+  "2027-10-22": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria Sexta infra Hebdomadam XXII post Octavam Pentecostes III. Octobris Feria",
+   "agree": true
+  },
+  "2027-10-23": {
+   "ordotools": "S. Maria in Sabbato",
+   "divinum_officium": "Sanctæ Mariæ Sabbato Simplex",
+   "agree": true
+  },
+  "2027-10-24": {
+   "ordotools": "Dominica XXIII post Pentecosten",
+   "divinum_officium": "Dominica XXIII Post Pentecosten IV. Octobris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-10-25": {
+   "ordotools": "SS. Chrysanthi et Dariæ Martyrum",
+   "divinum_officium": "Ss. Chrysanthi et Dariæ Martyrum Simplex",
+   "agree": true
+  },
+  "2027-10-26": {
+   "ordotools": "S. Evaristi PM",
+   "divinum_officium": "S. Evaristi Papæ et Martyris Simplex",
+   "agree": true
+  },
+  "2027-10-27": {
+   "ordotools": "In Vigilia SS. Simonis et Judæ App",
+   "divinum_officium": "In Vigilia Ss. Simonis et Judæ Ap. Simplex",
+   "agree": true
+  },
+  "2027-10-28": {
+   "ordotools": "SS. Simonis et Judæ App",
+   "divinum_officium": "Ss. Simonis et Judæ Apostolorum Duplex II. classis",
+   "agree": true
+  },
+  "2027-10-29": {
+   "ordotools": "Feria VI",
+   "divinum_officium": "Feria Sexta infra Hebdomadam XXIII post Octavam Pentecostes IV. Octobris Feria",
+   "agree": true
+  },
+  "2027-10-30": {
+   "ordotools": "In Vigilia Omnium Sanctorum",
+   "divinum_officium": "In Vigilia Omnium Sanctorum Simplex",
+   "agree": true
+  },
+  "2027-10-31": {
+   "ordotools": "In Festo D. N. J. C. Regis",
+   "divinum_officium": "Domini Nostri Jesu Christi Regis Duplex I. classis",
+   "agree": true
+  },
+  "2027-11-01": {
+   "ordotools": "In Festo Omnium Sanctorum",
+   "divinum_officium": "Omnium Sanctorum Duplex I. classis",
+   "agree": true
+  },
+  "2027-11-02": {
+   "ordotools": "In Commemoratione Omnium Fidelium Defunctorum",
+   "divinum_officium": "In Commemoratione Omnium Fidelium Defunctorum Duplex",
+   "agree": true
+  },
+  "2027-11-03": {
+   "ordotools": "De III die infra Octavam Omnium Sanctorum",
+   "divinum_officium": "Tertia die infra Octavam Omnium Sanctorum Semiduplex",
+   "agree": true
+  },
+  "2027-11-04": {
+   "ordotools": "S. Caroli Episcopi et Confessoris",
+   "divinum_officium": "S. Caroli Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-11-05": {
+   "ordotools": "De V die infra Octavam Omnium Sanctorum",
+   "divinum_officium": "Quinta die infra Octavam Omnium Sanctorum Semiduplex",
+   "agree": true
+  },
+  "2027-11-06": {
+   "ordotools": "De VI die infra Octavam Omnium Sanctorum",
+   "divinum_officium": "Sexta die infra Octavam Omnium Sanctorum Semiduplex",
+   "agree": true
+  },
+  "2027-11-07": {
+   "ordotools": "Dominica XXV post Pentecosten, V Epiphania",
+   "divinum_officium": "Dominica V Post Epiphaniam III. Novembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-11-08": {
+   "ordotools": "Octava Omnium Sanctorum",
+   "divinum_officium": "In Octava Omnium Sanctorum Duplex majus",
+   "agree": true
+  },
+  "2027-11-09": {
+   "ordotools": "In Dedicatione Archibasilicæ Ssmi Salvatoris",
+   "divinum_officium": "In Dedicatione Archibasilicæ Ss. Salvatoris Duplex II. classis",
+   "agree": true
+  },
+  "2027-11-10": {
+   "ordotools": "S. Andreæ Avellini Confessoris",
+   "divinum_officium": "S. Andreæ Avellini Confessoris Duplex",
+   "agree": true
+  },
+  "2027-11-11": {
+   "ordotools": "S. Martini Episcopi et Confessoris",
+   "divinum_officium": "S. Martini Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-11-12": {
+   "ordotools": "S. Martini I PM",
+   "divinum_officium": "S. Martini I Papæ et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-11-13": {
+   "ordotools": "S. Didaci Confessoris",
+   "divinum_officium": "S. Didaci Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-11-14": {
+   "ordotools": "Dominica XXVI post Pentecosten, VI Epiphania",
+   "divinum_officium": "Dominica VI Post Epiphaniam IV. Novembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-11-15": {
+   "ordotools": "S. Alberti Magni ECD",
+   "divinum_officium": "S. Alberti Magni Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-11-16": {
+   "ordotools": "S. Gertrudis Virginis",
+   "divinum_officium": "S. Gertrudis Virginis Duplex",
+   "agree": true
+  },
+  "2027-11-17": {
+   "ordotools": "S. Gregorii Thaumaturgi Episcopi et Confessoris",
+   "divinum_officium": "S. Gregorii Thaumaturgi Episcopi et Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-11-18": {
+   "ordotools": "In Dedicatione Basilicarum SS. Petri et Pauli App",
+   "divinum_officium": "In Dedicatione Basilicarum Ss. Apostolorum Petri et Pauli Duplex majus",
+   "agree": true
+  },
+  "2027-11-19": {
+   "ordotools": "S. Elisabeth Virginis",
+   "divinum_officium": "S. Elisabeth Viduæ Duplex",
+   "agree": true
+  },
+  "2027-11-20": {
+   "ordotools": "S. Felicis de Valois Confessoris",
+   "divinum_officium": "S. Felicis de Valois Confessoris Duplex",
+   "agree": true
+  },
+  "2027-11-21": {
+   "ordotools": "Dominica XXVII et ultima post Pentecosten",
+   "divinum_officium": "Dominica XXIV et Ultima Post Pentecosten V. Novembris Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-11-22": {
+   "ordotools": "S. Cæciliæ Virginis et Martyris",
+   "divinum_officium": "S. Cæciliæ Virginis et Martyris Duplex",
+   "agree": true
+  },
+  "2027-11-23": {
+   "ordotools": "S. Clementis I PM",
+   "divinum_officium": "S. Clementis Papæ et Martyris Duplex",
+   "agree": true
+  },
+  "2027-11-24": {
+   "ordotools": "S. Joannis a Cruce CD",
+   "divinum_officium": "S. Joannis a Cruce Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-11-25": {
+   "ordotools": "S. Catharinæ Virginis et Martyris",
+   "divinum_officium": "S. Catharinæ Virginis et Martyris Duplex",
+   "agree": true
+  },
+  "2027-11-26": {
+   "ordotools": "S. Sylvestri Abb",
+   "divinum_officium": "S. Silvestri Abbatis Duplex",
+   "agree": false
+  },
+  "2027-11-27": {
+   "ordotools": "S. Maria in Sabbato",
+   "divinum_officium": "Sanctæ Mariæ Sabbato Simplex",
+   "agree": true
+  },
+  "2027-11-28": {
+   "ordotools": "Dominica I Adventus",
+   "divinum_officium": "Dominica I Adventus Semiduplex Dominica I. classis",
+   "agree": true
+  },
+  "2027-11-29": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria II infra Hebdomadam I Adventus Feria major",
+   "agree": true
+  },
+  "2027-11-30": {
+   "ordotools": "S. Andreæ Apostoli",
+   "divinum_officium": "S. Andreæ Apostoli Duplex II. classis",
+   "agree": true
+  },
+  "2027-12-01": {
+   "ordotools": "Feria IV",
+   "divinum_officium": "Feria IV infra Hebdomadam I Adventus Feria major",
+   "agree": true
+  },
+  "2027-12-02": {
+   "ordotools": "S. Bibianæ Virginis et Martyris",
+   "divinum_officium": "S. Bibianæ Virginis et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-12-03": {
+   "ordotools": "S. Francisci Xaverii Confessoris",
+   "divinum_officium": "S. Francisci Xaverii Confessoris Duplex majus",
+   "agree": true
+  },
+  "2027-12-04": {
+   "ordotools": "S. Petri Chrysologi ECD",
+   "divinum_officium": "S. Petri Chrysologi Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-12-05": {
+   "ordotools": "Dominica II Adventus",
+   "divinum_officium": "Dominica II Adventus Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2027-12-06": {
+   "ordotools": "S. Nicolai Episcopi et Confessoris",
+   "divinum_officium": "S. Nicolai Episcopi et Confessoris Duplex",
+   "agree": true
+  },
+  "2027-12-07": {
+   "ordotools": "S. Ambrosii ECD",
+   "divinum_officium": "S. Ambrosii Episcopi Confessoris et Ecclesiæ Doctoris Duplex",
+   "agree": true
+  },
+  "2027-12-08": {
+   "ordotools": "In Conceptione Immaculata B. M. V.",
+   "divinum_officium": "In Conceptione Immaculata Beatæ Mariæ Virginis Duplex I. classis",
+   "agree": true
+  },
+  "2027-12-09": {
+   "ordotools": "De II die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De II die infra Octavam Concept. Immac. Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2027-12-10": {
+   "ordotools": "De III die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De III die infra Octavam Conceptionis Immaculatæ Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2027-12-11": {
+   "ordotools": "S. Damasi I Papæ et Confessoris",
+   "divinum_officium": "S. Damasi Papæ et Confessoris Semiduplex",
+   "agree": true
+  },
+  "2027-12-12": {
+   "ordotools": "Dominica III Adventus",
+   "divinum_officium": "Dominica III Adventus Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2027-12-13": {
+   "ordotools": "S. Luciæ Virginis et Martyris",
+   "divinum_officium": "S. Luciæ Virginis et Martyris Duplex",
+   "agree": true
+  },
+  "2027-12-14": {
+   "ordotools": "De VII die infra Octavam Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "De VII die infra Octavam Concept. Immac. Beatæ Mariæ Virginis Semiduplex",
+   "agree": true
+  },
+  "2027-12-15": {
+   "ordotools": "Octava Conceptionis Immaculatæ B. M. V.",
+   "divinum_officium": "In Octava Concept. Immac. Beatæ Mariæ Virginis Duplex majus",
+   "agree": true
+  },
+  "2027-12-16": {
+   "ordotools": "S. Eusebii Episcopi et Martyris",
+   "divinum_officium": "S. Eusebii Episcopi et Martyris Semiduplex",
+   "agree": true
+  },
+  "2027-12-17": {
+   "ordotools": "Feria VI Quatuor Temporum in Adventus",
+   "divinum_officium": "Feria VI Quattuor Temporum in Adventu Feria major",
+   "agree": true
+  },
+  "2027-12-18": {
+   "ordotools": "Sabbatum Quatuor Temporum in Adventus",
+   "divinum_officium": "Sabbato Quattuor Temporum in Adventu Feria major",
+   "agree": true
+  },
+  "2027-12-19": {
+   "ordotools": "Dominica IV Adventus",
+   "divinum_officium": "Dominica IV Adventus Semiduplex Dominica II. classis",
+   "agree": true
+  },
+  "2027-12-20": {
+   "ordotools": "Feria II",
+   "divinum_officium": "Feria II infra Hebdomadam IV Adventus Feria major",
+   "agree": true
+  },
+  "2027-12-21": {
+   "ordotools": "S. Thomæ Apostoli",
+   "divinum_officium": "S. Thomæ Apostoli Duplex II. classis",
+   "agree": true
+  },
+  "2027-12-22": {
+   "ordotools": "Feria IV",
+   "divinum_officium": "Feria IV infra Hebdomadam IV Adventus Feria major",
+   "agree": true
+  },
+  "2027-12-23": {
+   "ordotools": "Feria V",
+   "divinum_officium": "Feria V infra Hebdomadam IV Adventus Feria major",
+   "agree": true
+  },
+  "2027-12-24": {
+   "ordotools": "Vigilia Nativitas D. N. J. C.",
+   "divinum_officium": "In Vigilia Nativitatis Domini Duplex I. classis",
+   "agree": true
+  },
+  "2027-12-25": {
+   "ordotools": "Nativitas D. N. J. C.",
+   "divinum_officium": "In Nativitate Domini Duplex I. classis",
+   "agree": true
+  },
+  "2027-12-26": {
+   "ordotools": "S. Stephani Protomartyris",
+   "divinum_officium": "S. Stephani Protomartyris Duplex II. classis",
+   "agree": true
+  },
+  "2027-12-27": {
+   "ordotools": "S. Joannis Apostoli Evangelistæ",
+   "divinum_officium": "S. Joannis Apostoli et Evangelistæ Duplex II. classis",
+   "agree": true
+  },
+  "2027-12-28": {
+   "ordotools": "SS. Innocentium Martyrum",
+   "divinum_officium": "Ss. Innocentium Duplex II. classis",
+   "agree": true
+  },
+  "2027-12-29": {
+   "ordotools": "S. Thomæ Episcopi et Martyris",
+   "divinum_officium": "S. Thomæ Cantuariensis Episcopi et Martyris Duplex",
+   "agree": true
+  },
+  "2027-12-30": {
+   "ordotools": "Dominica Infra Octavam Nativitatis reposita",
+   "divinum_officium": "Dominica Infra Octavam Nativitatis Semiduplex Dominica minor",
+   "agree": true
+  },
+  "2027-12-31": {
+   "ordotools": "S. Silvestri I Papæ et Confessoris",
+   "divinum_officium": "S. Silvestri Papæ et Confessoris Duplex",
+   "agree": true
+  }
+ },
+ "summary": {
+  "days": 396,
+  "agree": 394,
+  "differ": [
+   "2027-08-26",
+   "2027-11-26"
+  ]
+ }
+}
