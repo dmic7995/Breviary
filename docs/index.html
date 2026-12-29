@@ -16,9 +16,9 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23efe9dd'/%3E%3Cpath d='M13.4 5h5.2l-.9 6.6 6.7-.9v5.2l-6.7-.9.9 9.9h-5.2l.9-9.9-6.7.9v-5.2l6.7.9z' fill='%23a3271d'/%3E%3C/svg%3E">
 <script>
 /* Set the ground before first paint so night readers never get a flash of day. */
-(function(){var g="auto",z=1;try{g=localStorage.getItem("brv-ground")||"auto";z=parseFloat(localStorage.getItem("brv-size"))||0}catch(e){}
+(function(){var g="auto",z=1;try{g=localStorage.getItem("brv-ground")||"auto";z=parseFloat(localStorage.getItem("brv-size-step"))||0}catch(e){}
 var d=document.documentElement,r=g==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"nox":"dies"):g;
-d.dataset.ground=r;d.dataset.pref=g;if(z>=16&&z<=25)d.style.setProperty("--read",z+"px")})();
+d.dataset.ground=r;d.dataset.pref=g;if(z>=-4&&z<=8&&z)d.style.setProperty("--read-adj",z+"px")})();
 </script>
 <link rel="stylesheet" href="fonts.css">
 <link rel="stylesheet" href="styles.css">
@@ -141,7 +141,7 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=16&&z<=25)d.style.setProperty("--read"
     <span class="field-l" id="size-l">Text size</span>
     <div class="size" role="group" aria-labelledby="size-l">
       <button class="ib ib-sm" id="size-dec" aria-label="Smaller text"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12"/></svg></button>
-      <output id="size-out" aria-live="polite">19</output>
+      <output id="size-out" aria-live="polite">Auto</output>
       <button class="ib ib-sm" id="size-inc" aria-label="Larger text"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12h12M12 6v12"/></svg></button>
     </div>
   </div>
