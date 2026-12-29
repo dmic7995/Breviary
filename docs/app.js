@@ -42,7 +42,9 @@ const $ = (id) => document.getElementById(id);
 const state = {
   view: "office",
   calendar: {},
-  dates: [],
+  index: null,
+  first: null,
+  last: null,
   psalter: null,
   ordinary: null,
   manifest: null,
@@ -67,15 +69,27 @@ const todayISO = () => iso(new Date());
 const fmtDate = (s) => parseISO(s).toLocaleDateString("en-GB", { weekday: "long", day: "numeric", month: "long" });
 const nowHours = () => { const d = new Date(); return d.getHours() + d.getMinutes() / 60; };
 function clampDate(s) {
-  if (!state.dates.length) return s;
-  if (s < state.dates[0]) return state.dates[0];
-  if (s > state.dates.at(-1)) return state.dates.at(-1);
+  if (!state.first) return s;
+  if (s < state.first) return state.first;
+  if (s > state.last) return state.last;
   return s;
 }
 function dueHour(t = nowHours()) {
   let k = HOURS[0].key;
   for (const h of HOURS) if (t >= h.at) k = h.key;
   return k;
+}
+
+/* ——— Calendar years: one file per liturgical year, fetched when needed ——— */
+const fmtLong = (s) => parseISO(s).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
+const yearLoads = {};
+function ensureYear(s) {
+  const e = (state.index?.years || []).find((y) => y.start <= s && s <= y.end);
+  if (!e) return Promise.resolve();
+  if (!yearLoads[e.year]) {
+    yearLoads[e.year] = getJSON(`data/calendar/${e.file}`).then((data) => { Object.assign(state.calendar, data || {}); });
+  }
+  return yearLoads[e.year];
 }
 
 /* ——— Text setting ——— */
@@ -488,8 +502,8 @@ function paintDay(dir) {
   $("date-text").textContent = fmtDate(state.date);
   if (dir && !reduced.matches) { roll.className = "date-roll"; void roll.offsetWidth; roll.classList.add(dir > 0 ? "in-next" : "in-prev"); }
   $("date-input").value = state.date;
-  $("prev-day").disabled = state.date <= state.dates[0];
-  $("next-day").disabled = state.date >= state.dates.at(-1);
+  $("prev-day").disabled = state.date <= state.first;
+  $("next-day").disabled = state.date >= state.last;
   $("today-btn").hidden = state.date === clampDate(todayISO());
   $("run-head").textContent = `${HOURS.find((h) => h.key === state.hour).la} · ${title}`;
 }
@@ -541,11 +555,14 @@ function openHour(key, { scroll = false, animate = true, instant = false } = {})
   return renderOffice({ scroll, animate, instant });
 }
 
-function goDate(s, { animate = true } = {}) {
+async function goDate(s, { animate = true } = {}) {
   s = clampDate(s);
   if (s === state.date) return;
   const dir = s > state.date ? 1 : -1;
+  await ensureYear(s);
   state.date = s;
+  // the next year's file is fetched quietly when the end of a year draws near
+  ensureYear(shift(s, 21));
   if (animate) transition(() => paintDay(dir)); else paintDay();
   drawDial(false);
   paintStations(); paintCentre(animate);
@@ -865,23 +882,25 @@ async function init() {
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (state.pref === "auto") setGround("auto"); });
 
   const [cal, psalter, ordinary, manifest, texts, rubrics] = await Promise.all([
-    getJSON("data/calendar.json"), getJSON("data/psalter_full.json"),
+    getJSON("data/calendar/index.json"), getJSON("data/psalter_full.json"),
     getJSON("data/ordinary_prayers.json"), getJSON("data/manifest.json"),
     getJSON("data/office_texts.json"), getJSON("data/rubrics.json"),
   ]);
   state.texts = texts; state.rubrics = rubrics || {};
-  state.calendar = cal || {};
-  state.dates = Object.keys(state.calendar).sort();
+  state.index = cal || { years: [] };
+  state.first = state.index.first; state.last = state.index.last;
   state.psalter = psalter; state.ordinary = ordinary; state.manifest = manifest;
 
   const [hd, hh] = decodeURIComponent(location.hash.slice(1)).split("/");
   const today = todayISO();
   state.date = clampDate(/^\d{4}-\d{2}-\d{2}$/.test(hd || "") ? hd : today);
   state.hour = HOURS.some((h) => h.key === hh) ? hh : (state.date === today ? dueHour() : store.get("brv-hour", "Lauds"));
+  await ensureYear(state.date);
+  ensureYear(shift(state.date, 21));
   if (hd === "front") state.view = "front";
 
   const di = $("date-input");
-  if (state.dates.length) { di.min = state.dates[0]; di.max = state.dates.at(-1); }
+  if (state.first) { di.min = state.first; di.max = state.last; }
   di.addEventListener("change", () => di.value && goDate(di.value));
   di.addEventListener("click", () => { try { di.showPicker?.(); } catch { /* not allowed here */ } });
   $("prev-day").addEventListener("click", () => goDate(shift(state.date, -1)));
@@ -891,7 +910,7 @@ async function init() {
   if (manifest) {
     const n = (x) => Number(x).toLocaleString("en-GB");
     $("colophon-text").textContent = `Breviarium Romanum, 1942, in ${manifest.total_volumes} volumes: ${n(manifest.total_pages)} pages and ${n(manifest.total_words)} words, each page checked against the scan.`;
-    $("sheet-note").textContent = `Texts from the 1942 Roman Breviary. The calendar covers ${fmtDate(state.dates[0])} to ${fmtDate(state.dates.at(-1))}. Swipe the text sideways to move between Hours. Prayed Hours are kept on this device only.`;
+    $("sheet-note").textContent = `Texts from the 1942 Roman Breviary. The calendar covers ${fmtLong(state.first)} to ${fmtLong(state.last)}, set by ordotools and checked against the Tabula Paschalis of the 1942 Breviary${state.index.correlation ? ` (${state.index.correlation.tabula_paschalis.pct}% of Easter dates and their anchors agree)` : ""}. Swipe the text sideways to move between Hours. Prayed Hours are kept on this device only.`;
   }
 
   tint();

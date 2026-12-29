@@ -1,0 +1,77 @@
+{
+ "generated": "2026-12-29",
+ "first": "2025-11-30",
+ "last": "2031-11-29",
+ "years": [
+  {
+   "year": 2025,
+   "label": "2025–26",
+   "start": "2025-11-30",
+   "end": "2026-11-28",
+   "file": "2025.json"
+  },
+  {
+   "year": 2026,
+   "label": "2026–27",
+   "start": "2026-11-29",
+   "end": "2027-11-27",
+   "file": "2026.json"
+  },
+  {
+   "year": 2027,
+   "label": "2027–28",
+   "start": "2027-11-28",
+   "end": "2028-12-02",
+   "file": "2027.json"
+  },
+  {
+   "year": 2028,
+   "label": "2028–29",
+   "start": "2028-12-03",
+   "end": "2029-12-01",
+   "file": "2028.json"
+  },
+  {
+   "year": 2029,
+   "label": "2029–30",
+   "start": "2029-12-02",
+   "end": "2030-11-30",
+   "file": "2029.json"
+  },
+  {
+   "year": 2030,
+   "label": "2030–31",
+   "start": "2030-12-01",
+   "end": "2031-11-29",
+   "file": "2030.json"
+  }
+ ],
+ "source": "ordotools LiturgicalCalendar + office_lines (Divino Afflatu rubrics)",
+ "correlation": {
+  "span": "liturgical years 2025-2026 to 2050-2051",
+  "tabula_paschalis": {
+   "agree": 234,
+   "differ": 0,
+   "pct": 100.0
+  },
+  "movable_feasts": {
+   "agree": 572,
+   "differ": 0,
+   "pct": 100.0,
+   "ember_days_under_feasts": 0
+  },
+  "temporal_sundays": {
+   "kept": 1140,
+   "transferred": 12,
+   "commemorated": 171,
+   "not found": 3,
+   "pct_accounted": 99.774
+  },
+  "season_colour": {
+   "agree": 2633,
+   "expected exception": 147,
+   "differ": 5,
+   "pct_explained": 99.82
+  }
+ }
+}

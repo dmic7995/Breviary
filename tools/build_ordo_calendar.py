@@ -2,7 +2,12 @@
 """
 build_ordo_calendar.py: the day's Office, as ordotools orders it.
 
-Writes docs/data/calendar.json and docs/data/rubrics.json for the reader.
+Writes, for the reader:
+  docs/data/calendar/<YYYY>.json  one file per liturgical year (Advent I of YYYY to the eve of the next)
+  docs/data/calendar/index.json   the years on hand, the span covered, and the correlation summary
+  docs/data/rubrics.json          the rubric paragraphs cited
+The default window rolls with the date: from the liturgical year before the current
+one to four years ahead, so the reader always has four years in hand.
 
 For every day it takes the office that ordotools' LiturgicalCalendar settles
 (occurrence, concurrence, commemorations) and the ordo lines of
@@ -15,7 +20,7 @@ cites (DA = Additiones et Variationes, 1911; RG = Rubricae Generales), and
 rubrics.json carries their Latin and English text (Divinum Officium, MIT), with
 the page of the 1942 Pars Hiemalis where the paragraph was found.
 
-Run:  python3 tools/build_ordo_calendar.py [--start 2026-11-29 --end 2027-11-27]
+Run:  python3 tools/build_ordo_calendar.py [--from 2026 --to 2031]   (Advent years)
 Needs ordotools importable (pip install -e <ordotools clone>, or set
 ORDOTOOLS_ROOT to a clone) and, for the rubric texts, its docs/rubrics folder.
 """
@@ -103,6 +108,11 @@ def colour(c: str) -> str:
     return {"purple": "violet", "rose": "rose"}.get(c, c)
 
 
+def advent_sunday(y: int) -> dt.date:
+    xmas = dt.date(y, 12, 25)
+    return xmas - dt.timedelta(days=((xmas.weekday() + 1) % 7 or 7) + 21)
+
+
 def season_of(d: dt.date) -> str:
     e = easter(d.year)
     e = e.date() if hasattr(e, "date") else e
@@ -110,7 +120,7 @@ def season_of(d: dt.date) -> str:
     pentecost = e + dt.timedelta(days=49)
     # Advent: from the Sunday nearest St Andrew (27 Nov to 3 Dec) to 24 Dec
     xmas = dt.date(d.year, 12, 25)
-    advent1 = xmas - dt.timedelta(days=(xmas.weekday() + 1) % 7 + 21)
+    advent1 = xmas - dt.timedelta(days=((xmas.weekday() + 1) % 7 or 7) + 21)
     if advent1 <= d < xmas:
         return "Adventus"
     if d >= xmas or d < dt.date(d.year, 1, 6):
@@ -156,10 +166,12 @@ def scheme_of(line) -> str | None:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--start", default="2026-11-29")
-    ap.add_argument("--end", default="2027-11-27")
+    today = dt.date.today()
+    current = today.year if today >= advent_sunday(today.year) else today.year - 1
+    ap.add_argument("--from", dest="y0", type=int, default=current - 1)
+    ap.add_argument("--to", dest="y1", type=int, default=current + 4)
     a = ap.parse_args()
-    start, end = dt.date.fromisoformat(a.start), dt.date.fromisoformat(a.end)
+    start, end = advent_sunday(a.y0), advent_sunday(a.y1 + 1) - dt.timedelta(days=1)
     la, en, idname_la, idname_en = build_calendars(range(start.year, end.year + 2))
 
     def name_for(xid: str, office=None, lang="la"):
@@ -259,12 +271,36 @@ def main():
         }
         d += dt.timedelta(days=1)
 
-    DOCS_DATA.mkdir(parents=True, exist_ok=True)
-    (DOCS_DATA / "calendar.json").write_text(json.dumps(days, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    out_dir = DOCS_DATA / "calendar"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    years = []
+    for y in range(a.y0, a.y1 + 1):
+        lo, hi = advent_sunday(y), advent_sunday(y + 1) - dt.timedelta(days=1)
+        chunk = {k: v for k, v in days.items() if lo.isoformat() <= k <= hi.isoformat()}
+        (out_dir / f"{y}.json").write_text(json.dumps(chunk, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        years.append({"year": y, "label": f"{y}–{str(y + 1)[2:]}", "start": lo.isoformat(), "end": hi.isoformat(), "file": f"{y}.json"})
+    # keep years built earlier, so the window only ever grows
+    idx_path = out_dir / "index.json"
+    old = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
+    have = {e["year"]: e for e in old.get("years", []) if (out_dir / e["file"]).exists()}
+    have.update({e["year"]: e for e in years})
+    corr = ROOT / "data" / "recertification" / "calendar_correlation.json"
+    summary = json.loads(corr.read_text(encoding="utf-8")).get("summary") if corr.exists() else None
+    ys = [have[k] for k in sorted(have)]
+    idx = {"generated": dt.date.today().isoformat(), "first": ys[0]["start"], "last": ys[-1]["end"], "years": ys,
+           "source": "ordotools LiturgicalCalendar + office_lines (Divino Afflatu rubrics)", "correlation": summary}
+    idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=1), encoding="utf-8")
+    old_single = DOCS_DATA / "calendar.json"
+    if old_single.exists():
+        old_single.unlink()
+    rp = DOCS_DATA / "rubrics.json"
+    if rp.exists():  # cited paragraphs from years built earlier stay
+        cited.update(k for k in json.loads(rp.read_text(encoding="utf-8")) if not k.startswith("_"))
     rubrics = rubric_texts(sorted(cited))
     rubrics["_source"] = {"ref": "Rubric texts (Latin and English): Divinum Officium, MIT licence, as shipped in ordotools docs/rubrics. Citations and the ordo: ordotools (GPL-3.0), Divino Afflatu rubrics."}
     (DOCS_DATA / "rubrics.json").write_text(json.dumps(rubrics, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"calendar.json: {len(days)} days, {start} to {end}; rubrics.json: {len(rubrics)} paragraphs")
+    print(f"calendar/: {len(years)} liturgical years built ({start} to {end}); index covers {idx['first']} to {idx['last']}; "
+          f"rubrics.json: {len(rubrics) - 1} paragraphs")
 
 
 # ——— rubric paragraphs ———
