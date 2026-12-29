@@ -9,3 +9,4 @@ Digitized corpus, column-de-interleaved Markdown & `< 400 KB` JSON shards, Pre-1
 - `data/content/` — Sharded `< 400 KB` JSON pages categorized by liturgical hour and division.
 - `data/recertification/` — Verification & language-continuity audit (`manifest.json`, `scan_report.json`).
 - `tools/` — Extraction (`extract_breviary.swift`), repair/categorization (`repair_and_categorize.py`), skeleton builder (`build_hour_skeletons.py`), verifier (`verify_breviary.py`), and `ordotools` assembler (`assemble_office.py`).
+- `data/front_matter/hiemalis.json` — Pars Hiemalis pp. 3–92 and the indices (pp. 1336–1347) as structured pages: headings, numbered rubrics, lists and tables, with the red of the print marked. `tools/front_matter.py` loads it for the site; `tools/check_front_matter.py` recomputes the Easter reckoning and compares every table. Run the check after any edit.

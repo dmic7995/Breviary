@@ -33,6 +33,7 @@ import re
 import sys
 import unicodedata
 from pathlib import Path
+import front_matter
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS_DATA = ROOT / "docs" / "data"
@@ -380,7 +381,7 @@ def _breviary_pages():
         if s.get("id") != "instructionals":
             continue
         for e in s.get("entries", []):
-            out.append((e["page"], _shingles(_norm(e["text"]))))
+            out.append((e["page"], _shingles(_norm(front_matter.plain(e["blocks"])))))
     return out
 
 
