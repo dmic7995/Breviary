@@ -152,6 +152,19 @@ The calendar and each day's Office come from [ordotools](https://github.com/ordo
 - **Check.** `data/recertification/office_vs_ordotools.json` compares each day's office in the engine with ordotools' calendar: 396 of 396 days agree from December 2026 to December 2027 (two differ only in spelling: Zephrini/Zephyrini, Sylvestri/Silvestri).
 - **Reader.** The Ordo block stays at the head. Parts follow the engine's own divisions; Matins adds its Nocturns and the *Te Deum* to the margin index. Rubrics are small red italic; lesson titles centred red italic with the reference beneath; verse numbers sit quietly in the margin (hidden under 520px); hymn lines are set as stanzas. Only `<i>`/`<b>` with known classes survive from the shards; everything else is shown as text. Where no shard exists the Hour is assembled from the Ordinary and Psalter as before, and says so.
 
+### The text as a breviary prints it
+
+- **Common prayers signified:** *Pater noster…*, *Ave María…* and *Credo…*, set in italic with a red initial, never in full.
+- **Repeats written once:** a versicle and response said several times in a row (the threefold *Deus in adjutorium* after the Martyrology, the doubled opening of the short responsory) appear once, with a red bracket and the count in Latin and figures (*ter*, 3×).
+- **The Martyrology folds:** it is a disclosure within the Hour, open by default. The choice is remembered (`brv-mart`), and following the index to it opens it.
+
+### The hand (`horarium.js`)
+
+- **The hand:** a baroque gilt hand keeps the present time (today only). It has a pierced cathedral body, a lozenge, a pair of C-scrolls, a fleur-spade tip and a ringed counterweight, with the sun (6:00 to 18:00) or a crescent moon at its boss. Hand vocabulary from `horological`.
+- **The bubble:** as an Hour comes due, the spade's outline (128 points) moves point by point onto a circle around that station. It is whole within 5 minutes of the Hour and gone by 25 minutes, and it breathes gently while whole. Gilt crossfades into glass as it swells, and the neck draws back. It follows the clock, so it unfolds in real time.
+- **Centre words:** they sit above and below the boss, with a halo of the sky's colour so they read over the hand.
+- **The glass lens** now appears only when an Hour is chosen by hand. The canvas no longer draws a luminary.
+
 ### Filling the screen, whatever the device
 
 - **Reading size follows the screen:** `--read-fluid: clamp(18px, 11.5px + .56vw + .62vh, 48px)`. That is about 19px on a phone, 23–24px on an iPad, 25px on a laptop, 35px at 2560 and 46px at 4K. The text-size buttons are now a step from that (−4 to +8, "Auto" at 0, stored as `brv-size-step`).

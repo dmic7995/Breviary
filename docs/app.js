@@ -330,7 +330,33 @@ function safe(s) {
   return esc(t).replace(/\u0000(\d+)\u0000/g, (_, i) => keep[+i]);
 }
 const WHOLE_RED = /^<i class="rb">([^<]{1,60})<\/i>$/;
+const plain = (t) => t.replace(/<[^>]+>/g, "");
+// the common prayers are only signified, as the printed breviary does: Pater noster…, Ave María…, Credo…
+const SIGNIFY = [
+  [/^Pater noster, qui es in cælis/, '<b class="ini">P</b>ater noster…', "Pater noster"],
+  [/^Ave María, grátia plena;.*mortis nostræ/, '<b class="ini">A</b>ve María…', "Ave Maria"],
+  [/^Credo in Deum, Patrem omnipoténtem/, '<b class="ini">C</b>redo…', "Credo"],
+];
+const TIMES = { 2: "bis", 3: "ter", 4: "quater", 5: "quinquies", 6: "sexies", 7: "septies", 8: "octies", 9: "novies" };
+// a versicle and its response said several times in a row are written once, with the count
+function foldRepeats(day, S) {
+  const key = (b) => b[0] === "v" ? "v" + plain(S[b[1]]).replace(/^(℣|℟)\.(br\.)?\s*/, "$1") : JSON.stringify(b);
+  const out = [];
+  for (let i = 0; i < day.length;) {
+    let done = false;
+    for (let k = 1; k <= 4 && !done; k++) {
+      const run = day.slice(i, i + k);
+      if (run.length < k || run.every((b) => b[0] === "b" || b[0] === "h")) continue;
+      let r = 1;
+      while (i + (r + 1) * k <= day.length && day.slice(i + r * k, i + (r + 1) * k).every((b, j) => key(b) === key(run[j]))) r++;
+      if (r > 1) { out.push(["ro", r], ...run, ["rc", r]); i += r * k; done = true; }
+    }
+    if (!done) out.push(day[i++]);
+  }
+  return out;
+}
 function fullParts(day, S) {
+  day = foldRepeats(day, S);
   const parts = [];
   let cur = null, stanza = null, n = 0;
   const close = () => { if (stanza) { cur.body.push(`<p class="stanza">${stanza.join("<br>")}</p>`); stanza = null; } };
@@ -344,6 +370,8 @@ function fullParts(day, S) {
     if (k === "h") { open(b[1], b[2]); continue; }
     if (!cur) open("Incipit", "");
     if (k === "b") { if (stanza) close(); else cur.body.push('<span class="gap" aria-hidden="true"></span>'); continue; }
+    if (k === "ro") { close(); cur.body.push(`<div class="rep" role="group" aria-label="Said ${b[1]} times">`); continue; }
+    if (k === "rc") { close(); cur.body.push(`<p class="rep-n" aria-hidden="true"><i>${TIMES[b[1]] || b[1] + "×"}</i><span>${b[1]}×</span></p></div>`); continue; }
     const t = k === "n" ? S[b[2]] : S[b[1]];
     if (cur.hymn && k === "p" && !/^<i class="rb">Ant/.test(t)) { (stanza ||= []).push(safe(t)); continue; }
     close();
@@ -362,12 +390,18 @@ function fullParts(day, S) {
       cur.body.push(m ? `<p class="vr"><span class="mk">${esc(m[1].replace(/br\.$/, ""))}</span><span>${/br\.$/.test(m[1]) ? '<span class="rub">br.</span> ' : ""}${safe(m[2])}</span></p>` : `<p>${safe(t)}</p>`);
     } else if (k === "n") cur.body.push(`<p class="v"><span class="vn" aria-hidden="true">${esc(b[1].split(":")[1])}</span>${safe(t)}</p>`);
     else if (/^<i class="rb">Ant\.<\/i>/.test(t)) cur.body.push(`<p class="ant"><span class="lab">Ant.</span>${safe(t.replace(/^<i class="rb">Ant\.<\/i>/, ""))}</p>`);
-    else cur.body.push(`<p>${safe(t).replace(/^\* /, '<i class="ast">*</i> ')}</p>`);
+    else {
+      const sig = SIGNIFY.find(([re]) => re.test(plain(t)));
+      cur.body.push(sig ? `<p class="sig" lang="la" aria-label="${sig[2]}, said in full">${sig[1]}</p>` : `<p>${safe(t).replace(/^\* /, '<i class="ast">*</i> ')}</p>`);
+    }
   }
   close();
   return parts.map((p) => ({
     id: p.id, title: p.title, subs: p.subs,
-    html: `<section class="part whole" id="${p.id}" lang="la"><h3>${esc(p.title)}</h3>${p.note ? `<p class="part-note">${esc(p.note)}</p>` : ""}${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</section>`,
+    html: /^Martyrolog/.test(p.title)
+      // the Martyrology can be folded away within the Hour; the choice is remembered
+      ? `<details class="part whole mart" id="${p.id}" lang="la"${store.get("brv-mart", "open") === "open" ? " open" : ""}><summary><h3>${esc(p.title)}</h3>${p.note ? `<span class="part-note">${esc(p.note)}</span>` : ""}<span class="mart-tog" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="mart-body">${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</div></details>`
+      : `<section class="part whole" id="${p.id}" lang="la"><h3>${esc(p.title)}</h3>${p.note ? `<p class="part-note">${esc(p.note)}</p>` : ""}${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</section>`,
   }));
 }
 async function wholeHour(iso, hour) {
@@ -587,6 +621,9 @@ async function renderOffice({ animate = true, scroll = false, instant = false } 
     });
     watchParts();
     $("office").querySelector("details.ordo")?.addEventListener("toggle", (e) => store.set("brv-ordo", e.target.open ? "open" : "closed"));
+    $("office").querySelector("details.mart")?.addEventListener("toggle", (e) => { store.set("brv-mart", e.target.open ? "open" : "closed"); progress(); });
+    // following the index to the Martyrology opens it
+    $("parts").querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { const t = document.getElementById(a.getAttribute("href").slice(1)); if (t?.matches("details")) t.open = true; }));
     $("office").querySelectorAll(".cite").forEach((a) => a.addEventListener("click", (e) => {
       const d = a.closest(".ordo")?.querySelector(".ordo-src");
       if (d) d.open = true;

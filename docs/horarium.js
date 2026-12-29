@@ -58,12 +58,42 @@ const ASTERISMS = [
   { name: "Crux", at: 2.5, r: 0.82, a: 2.9, pts: [[0, -0.8], [0, 0.85], [-0.55, 0.05], [0.5, -0.1]], lines: [[0, 1], [2, 3]] },
 ];
 
+// —— the hand ——
+// A baroque hand in gilt: a pierced cathedral body, a lozenge and a pair of C-scrolls, a fleur-spade
+// tip and a ringed counterweight, with the sun or the moon at its boss. It keeps the present time.
+// As an Hour comes due the spade swells, outline point by outline point, into a bubble around that
+// Hour's station, and as the time moves on it gathers itself back into the spade and travels on.
+const SPADE = "M0 -1.3C.18 -.95 .72 -.58 .67 -.06C.63 .34 .32 .5 .19 .55C.1 .6 .08 .76 .07 1L-.07 1C-.08 .76 -.1 .6 -.19 .55C-.32 .5 -.63 .34 -.67 -.06C-.72 -.58 -.18 -.95 0 -1.3Z";
+const NPTS = 128;
+let spadePts = null;
+function sampleSpade() {
+  if (spadePts) return spadePts;
+  const p = document.createElementNS("http://www.w3.org/2000/svg", "path");
+  p.setAttribute("d", SPADE);
+  const L = p.getTotalLength();
+  spadePts = Array.from({ length: NPTS }, (_, i) => { const q = p.getPointAtLength((i / NPTS) * L); return [q.x, q.y]; });
+  return spadePts;
+}
+// a smooth closed curve through the points (Catmull-Rom as cubic Béziers)
+function closedCurve(P) {
+  const n = P.length, f = (v) => v.toFixed(2);
+  let d = `M${f(P[0][0])} ${f(P[0][1])}`;
+  for (let i = 0; i < n; i++) {
+    const p0 = P[(i - 1 + n) % n], p1 = P[i], p2 = P[(i + 1) % n], p3 = P[(i + 2) % n];
+    d += `C${f(p1[0] + (p2[0] - p0[0]) / 6)} ${f(p1[1] + (p2[1] - p0[1]) / 6)} ${f(p2[0] - (p3[0] - p1[0]) / 6)} ${f(p2[1] - (p3[1] - p1[1]) / 6)} ${f(p2[0])} ${f(p2[1])}`;
+  }
+  return d + "Z";
+}
+
 export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }) {
   const face = root.querySelector(".hz-sky");
   const svg = root.querySelector(".hz-ring");
   const stationsEl = root.querySelector(".hz-stations");
   const lens = root.querySelector(".hz-lens");
   const centre = root.querySelector(".hz-centre");
+  const handSvg = root.querySelector(".hz-hand");
+  let H = null;                 // the hand's parts
+  let handKey = "";             // last drawn state
   const ctx = face.getContext("2d");
   const byKey = Object.fromEntries(hours.map((h) => [h.key, h]));
 
@@ -136,6 +166,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
       b.style.setProperty("--ly", `${(Math.cos(a) * 38).toFixed(1)}px`);
     });
     drawRing();
+    buildHand();
     place();
     frame(performance.now(), true);
   }
@@ -158,17 +189,143 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
       const r0 = R - (major ? 30 : 27), r1 = R - 24;
       ticks += `<line class="hz-tick${major ? " maj" : ""}" x1="${(R + r0 * Math.sin(a)).toFixed(1)}" y1="${(R - r0 * Math.cos(a)).toFixed(1)}" x2="${(R + r1 * Math.sin(a)).toFixed(1)}" y2="${(R - r1 * Math.cos(a)).toFixed(1)}"/>`;
     }
-    const now = angleOfTime(nowH());
     svg.innerHTML = `
       <circle class="hz-frame" cx="${R}" cy="${R}" r="${R - 2}"/><circle class="hz-frame" cx="${R}" cy="${R}" r="${R - 6}"/>
       ${segs}
       <circle class="hz-rim" cx="${R}" cy="${R}" r="${G.Rk}"/>
       ${ticks}
-      <g class="hz-now${isToday ? "" : " off"}" transform="rotate(${(now * 180 / Math.PI).toFixed(2)} ${R} ${R})"><path d="M${R} ${3} l5 9 h-10z"/></g>
 `;
   }
 
-  function nowH() { const d = new Date(); return d.getHours() + d.getMinutes() / 60; }
+  function nowH() { const d = new Date(); return d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600; }
+
+  // —— the hand ——
+  function buildHand() {
+    const { R, W, Rs } = G;
+    const disc = stEls[0].querySelector(".hz-disc").offsetWidth || 40;
+    const dr = disc / 2;
+    const s = Math.max(9, R * 0.052);               // the spade's scale
+    const rb = Math.max(10, R * 0.068);             // the boss
+    const rt = Rs - dr - s * 1.3 - 5;               // spade centre, its point just short of the station
+    const span = rt - rb;
+    const w0 = Math.max(1.6, R * 0.0105), w1 = Math.max(1.1, R * 0.006);
+    const y = (f) => -(rb + span * f);
+    // shaft: a tapering body in two lengths, joined at the lozenge and the scrolls
+    const shaft = (f0, f1, a, b) => `M${-a} ${y(f0)}L${-b} ${y(f1)}L${b} ${y(f1)}L${a} ${y(f0)}Z`;
+    const lz = { c: y(0.36), w: Math.max(5, R * 0.036), h: Math.max(11, R * 0.085) };
+    const lozenge = `M0 ${lz.c - lz.h}L${lz.w} ${lz.c}L0 ${lz.c + lz.h}L${-lz.w} ${lz.c}Z M0 ${lz.c - lz.h * 0.52}L${-lz.w * 0.45} ${lz.c}L0 ${lz.c + lz.h * 0.52}L${lz.w * 0.45} ${lz.c}Z`;
+    const sc = { c: y(0.66), r: Math.max(4, R * 0.026) };
+    const scroll = (m) => `M0 ${sc.c + sc.r * 1.6}C${m * sc.r * 2.2} ${sc.c + sc.r * 1.2} ${m * sc.r * 2.4} ${sc.c - sc.r * 0.9} ${m * sc.r * 1.1} ${sc.c - sc.r * 1.1}C${m * sc.r * 0.3} ${sc.c - sc.r * 1.2} ${m * sc.r * 0.25} ${sc.c - sc.r * 0.2} ${m * sc.r * 0.9} ${sc.c - sc.r * 0.25}`;
+    const tail = { len: R * 0.2, ring: Math.max(4.5, R * 0.034) };
+    const tailPath = `M${-w0 * 1.1} ${rb * 0.9}L${-w1} ${rb + tail.len - tail.ring * 2}L${w1} ${rb + tail.len - tail.ring * 2}L${w0 * 1.1} ${rb * 0.9}Z`;
+    const ringC = rb + tail.len - tail.ring;
+    const fin = `M0 ${ringC + tail.ring}C${tail.ring * 0.7} ${ringC + tail.ring * 1.8} ${tail.ring * 0.25} ${ringC + tail.ring * 2.7} 0 ${ringC + tail.ring * 3}C${-tail.ring * 0.25} ${ringC + tail.ring * 2.7} ${-tail.ring * 0.7} ${ringC + tail.ring * 1.8} 0 ${ringC + tail.ring}Z`;
+    const bead = y(1) + s * 1.05;
+    // the sun: a disc in a ring of straight and flaming rays; the moon: an engraved crescent
+    let rays = "";
+    for (let k = 0; k < 16; k++) {
+      const a = (k / 16) * TAU, long = k % 2 === 0, r0 = rb * 1.02, r1 = rb * (long ? 1.62 : 1.38), hw = long ? 0.11 : 0.08;
+      const p = (r, d) => `${(r * Math.sin(a + d)).toFixed(2)} ${(-r * Math.cos(a + d)).toFixed(2)}`;
+      rays += long ? `M${p(r0, -hw)}L${p(r1, 0)}L${p(r0, hw)}Z` : `M${p(r0, -hw)}Q${p(r1 * 0.9, hw * 1.6)} ${p(r1, 0)}Q${p(r1 * 0.9, -hw * 1.6)} ${p(r0, hw)}Z`;
+    }
+    const m = rb * 0.98;
+    handSvg.setAttribute("viewBox", `0 0 ${W} ${W}`);
+    handSvg.innerHTML = `
+      <defs>
+        <linearGradient id="hh-gilt" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" style="stop-color:var(--hh-g0)"/><stop offset=".45" style="stop-color:var(--hh-g1)"/><stop offset="1" style="stop-color:var(--hh-g2)"/>
+        </linearGradient>
+        <radialGradient id="hh-bub" cx=".38" cy=".32" r=".75">
+          <stop offset="0" style="stop-color:var(--hh-g0);stop-opacity:.55"/><stop offset=".6" style="stop-color:var(--hh-g1);stop-opacity:.16"/><stop offset="1" style="stop-color:var(--hh-g2);stop-opacity:.08"/>
+        </radialGradient>
+        <filter id="hh-sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="${(R * 0.006).toFixed(2)}" stdDeviation="${(R * 0.006).toFixed(2)}" flood-color="#000" flood-opacity=".32"/></filter>
+      </defs>
+      <g class="hh-body" filter="url(#hh-sh)">
+        <g class="hh-rot">
+          <path class="hh-g" d="${tailPath}"/>
+          <circle class="hh-ring" cx="0" cy="${ringC}" r="${tail.ring}" stroke-width="${Math.max(1.4, R * 0.009)}"/>
+          <path class="hh-g" d="${fin}"/>
+          <path class="hh-g" d="${shaft(0, 0.3, w0, w0 * 0.82)}"/>
+          <path class="hh-g" fill-rule="evenodd" d="${lozenge}"/>
+          <path class="hh-g" d="${shaft(0.42, 0.62, w0 * 0.82, w1 * 1.15)}"/>
+          <path class="hh-scr" d="${scroll(1)} ${scroll(-1)}" stroke-width="${Math.max(1.3, R * 0.0075)}"/>
+          <path class="hh-g hh-neck" d="${shaft(0.7, 1, w1 * 1.15, w1)}"/>
+          <circle class="hh-g hh-bead" cx="0" cy="${bead}" r="${Math.max(2, R * 0.012)}"/>
+        </g>
+        <path class="hh-tip"/>
+        <path class="hh-tip hh-bubble"/>
+        <path class="hh-pierce"/>
+      </g>
+      <g class="hh-boss">
+        <g class="hh-sun"><path class="hh-rays" d="${rays}"/><circle class="hh-g" r="${rb}"/><circle class="hh-face" r="${rb * 0.7}"/><circle class="hh-g" r="${rb * 0.2}"/></g>
+        <g class="hh-moon"><mask id="hh-mk"><circle r="${m * 1.05}" fill="#fff"/><circle cx="${m * 0.46}" cy="${-m * 0.2}" r="${m * 0.84}" fill="#000"/></mask><circle class="hh-g hh-luna" r="${m}" mask="url(#hh-mk)"/><circle class="hh-crater" cx="${-m * 0.5}" cy="${m * 0.05}" r="${m * 0.1}"/><circle class="hh-crater" cx="${-m * 0.35}" cy="${m * 0.42}" r="${m * 0.07}"/></g>
+        <circle class="hh-pin" r="${Math.max(1.6, rb * 0.12)}"/>
+      </g>`;
+    H = { R, Rs, rt, s, dr, rot: handSvg.querySelector(".hh-rot"), tip: handSvg.querySelector(".hh-tip"), bub: handSvg.querySelector(".hh-bubble"), pierce: handSvg.querySelector(".hh-pierce"),
+          neck: handSvg.querySelector(".hh-neck"), bead: handSvg.querySelector(".hh-bead"), boss: handSvg.querySelector(".hh-boss"),
+          body: handSvg.querySelector(".hh-body"), sun: handSvg.querySelector(".hh-sun"), moon: handSvg.querySelector(".hh-moon") };
+    H.boss.setAttribute("transform", `translate(${R} ${R})`);
+    handKey = "";
+    drawHand(performance.now() / 1000);
+  }
+
+  // how fully the tip has become a bubble: whole within five minutes of an Hour, gone by twenty-five
+  function bloomAt(h) {
+    let best = 0, at = null;
+    for (const L of LAYOUT) {
+      const d = hdist(h, L.t % 24);
+      const b = 1 - smooth(5 / 60, 25 / 60, d);
+      if (b > best) { best = b; at = L.key; }
+    }
+    return { b: best, at };
+  }
+  function drawHand(sec) {
+    if (!H || !G) return;
+    const h = nowH();
+    const daytime = isToday ? h >= 6 && h < 18 : (() => { const t = timeOf(theta); return t >= 6 && t < 18; })();
+    H.sun.style.display = daytime ? "" : "none";
+    H.moon.style.display = daytime ? "none" : "";
+    H.body.style.display = isToday ? "" : "none";
+    root.classList.toggle("has-hand", isToday);
+    if (!isToday) return;
+    const a = angleOfTime(h);
+    const { b: raw, at } = bloomAt(h);
+    const b = raw * raw * (3 - 2 * raw);
+    const breathe = b > 0.9 && !reduced.matches ? 1 + 0.03 * Math.sin(sec * 1.6) : 1;
+    const key = `${a.toFixed(4)}|${b.toFixed(3)}|${breathe.toFixed(3)}`;
+    if (key === handKey) return;
+    handKey = key;
+    const { R, rt, s, dr, Rs } = H;
+    const deg = (a * 180) / Math.PI;
+    H.rot.setAttribute("transform", `translate(${R} ${R}) rotate(${deg.toFixed(3)})`);
+    // the spade, in the dial's coordinates
+    const ca = Math.cos(a), sa = Math.sin(a);
+    const toDial = (x, yy) => [R + x * ca - yy * sa, R + x * sa + yy * ca];
+    const spade = sampleSpade().map(([x, yy]) => toDial(x * s, -rt + yy * s));
+    // the bubble round the station, sampled from its top, clockwise like the spade
+    const sa2 = at ? LAYOUT.findIndex((L) => L.key === at) * SLOT : a;
+    const cx = R + Rs * Math.sin(sa2), cy = R - Rs * Math.cos(sa2);
+    const br = (dr + Math.max(7, R * 0.03)) * breathe;
+    const start = Math.atan2(spade[0][0] - cx, -(spade[0][1] - cy));
+    const P = spade.map((p, i) => {
+      if (b <= 0) return p;
+      const t = start + (i / NPTS) * TAU;
+      const q = [cx + br * Math.sin(t), cy - br * Math.cos(t)];
+      return [p[0] + (q[0] - p[0]) * b, p[1] + (q[1] - p[1]) * b];
+    });
+    // the gilt of the spade gives way to the glass of the bubble as it swells
+    const d = closedCurve(P);
+    H.tip.setAttribute("d", d); H.bub.setAttribute("d", d);
+    H.tip.style.opacity = String(1 - smooth(0.35, 0.85, b));
+    H.bub.style.opacity = String(smooth(0.15, 0.7, b));
+    // while it is a spade, a pierced lozenge; it fades as the spade becomes a bubble
+    const ps = 1 - b;
+    H.pierce.setAttribute("d", ps > 0.05
+      ? `M${toDial(0, -rt - s * 0.34).join(" ")}L${toDial(s * 0.19, -rt + s * 0.04).join(" ")}L${toDial(0, -rt + s * 0.36).join(" ")}L${toDial(-s * 0.19, -rt + s * 0.04).join(" ")}Z` : "");
+    H.pierce.style.opacity = String(ps);
+    // the neck and bead draw back a little while the tip is away
+    H.neck.style.opacity = H.bead.style.opacity = String(1 - b * 0.55);
+  }
 
   function place() {
     if (!G) return;
@@ -191,7 +348,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     const n = prayed.size;
     const isDue = isToday && due === k;
     const when = live && !hovered ? ` · ${clock()}` : "";
-    centre.innerHTML = `<span class="hz-la" lang="la">${h.la}</span><span class="hz-en">${k}${isDue ? " · due" : prayed.has(k) ? " · prayed" : ""}${when}</span><span class="hz-count"><b>${n}</b>/8</span>`;
+    centre.innerHTML = `<span class="hz-top"><span class="hz-la" lang="la">${h.la}</span></span><span class="hz-bot"><span class="hz-en">${k}${isDue ? " · due" : prayed.has(k) ? " · prayed" : ""}${when}</span><span class="hz-count"><b>${n}</b>/8</span></span>`;
     root.classList.toggle("is-live", live);
     centre.setAttribute("aria-label", `${k}${isDue ? ", due now" : ""}. ${n} of 8 Hours prayed today.`);
     if (!reduced.matches) { centre.classList.remove("swap"); void centre.offsetWidth; centre.classList.add("swap"); }
@@ -223,6 +380,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     const fading = tweenPalette(now);
     place();
     drawSky(now / 1000);
+    drawHand(now / 1000);
     const moving = fading || Math.abs(vel) > 1e-4 || Math.abs(theta - target) > 1e-4;
     raf = 0;
     if (running && moving) raf = requestAnimationFrame(frame);
@@ -287,17 +445,6 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
         }
       }
     }
-    // the sun, or the moon
-    if (sunUp) {
-      ctx.fillStyle = rgba(mix(pal.warm, [255, 250, 238], day * 0.8), 0.95);
-      ctx.beginPath(); ctx.arc(lx, ly, 9 * dpr, 0, TAU); ctx.fill();
-    } else {
-      ctx.fillStyle = rgba(pal.ink, 0.92);
-      ctx.beginPath(); ctx.arc(lx, ly, 8 * dpr, 0, TAU); ctx.fill();
-      ctx.globalCompositeOperation = "destination-out";
-      ctx.beginPath(); ctx.arc(lx + 3.6 * dpr, ly - 2.2 * dpr, 7 * dpr, 0, TAU); ctx.fill();
-      ctx.globalCompositeOperation = "source-over";
-    }
     // a quiet scrim behind the centre words
     const scr = ctx.createRadialGradient(c, c, 0, c, c, r * 0.5);
     const scrim = day > 0.5 ? [255, 255, 255] : mix(pal.n0, [0, 0, 0], 0.3);
@@ -307,6 +454,7 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     // words on the dial take the ink that reads against this sky
     const bg = mix(zen, hor, 0.45);
     root.style.setProperty("--hz-ink", lum(bg) > 0.32 ? "#17140f" : "#f6f1e6");
+    root.style.setProperty("--hz-halo", rgba(bg, 0.85));
     root.style.setProperty("--hz-ink2", lum(bg) > 0.32 ? "rgba(23,20,15,.72)" : "rgba(246,241,230,.74)");
     root.dataset.sky = day > 0.55 ? "day" : twi > 0.45 ? "twilight" : "night";
   }
