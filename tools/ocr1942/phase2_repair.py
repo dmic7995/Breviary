@@ -60,6 +60,8 @@ EXTRA_LATIN = {
     "occurrentia", "translatio", "commemoratio", "commemoratione", "octava", "octavam",
     "octavae", "infra", "extra", "tempore", "paschali", "chorum", "choro", "sacris",
     "constitutis", "recitandum", "recitandi", "dicitur", "dicuntur", "omittitur", "omittuntur",
+    "dominicali", "feriali", "festivo", "votivo", "benedicere", "inducas", "fratres",
+    "separentur", "incipiuntur", "pronuntiantur", "requirit", "exigit", "occurrens",
     "repetitur", "repetuntur", "inchoatur", "terminatur", "concluditur", "absolutis",
     "precibus", "preces", "congruentibus", "prouti", "occurrens", "occurrentis", "sequens",
     "sequentes", "praeparatio", "gratiarum", "actio", "missam", "missae", "sacerdos",
@@ -88,30 +90,29 @@ def build_del1_index(lex):
 
 
 def unique_ed1(k: str, lex) -> str | None:
-    if len(k) < 5:
+    if len(k) < 6:
         return None
     idx = build_del1_index(lex)
     cands = set()
-    # 1. Deletion from k matches a word in lex (extra char in OCR)
+    # 1. Deletion from k matches a high-freq word in lex (extra char in OCR)
     for i in range(len(k)):
         d = k[:i] + k[i + 1 :]
-        if d in lex and lex[d] >= 8:
+        if d in lex and lex[d] >= 25:
             cands.add(d)
         # 2. Substitution (1 deletion from k == 1 deletion from w)
         for w in idx.get(d, ()):
-            if len(w) == len(k):
-                # verify hamming distance 1
+            if len(w) == len(k) and lex[w] >= 25:
                 if sum(1 for a, b in zip(k, w) if a != b) == 1:
                     cands.add(w)
     # 3. Insertion into k (k is 1 deletion of w)
     for w in idx.get(k, ()):
-        if len(w) == len(k) + 1:
+        if len(w) == len(k) + 1 and lex[w] >= 25:
             cands.add(w)
     if len(cands) == 1:
         return next(iter(cands))
     if len(cands) > 1:
         ranked = sorted(cands, key=lambda w: -lex[w])
-        if lex[ranked[0]] >= 8 * max(1, lex[ranked[1]]):
+        if lex[ranked[0]] >= 12 * max(1, lex[ranked[1]]):
             return ranked[0]
     return None
 
@@ -179,6 +180,15 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
     if re.fullmatch(r"[IVXLCDM]+", tok):
         return tok, None, None
 
+    # 0. Fix Tesseract Latin umlaut misreads (ü->ú, ö->ó, ä->á) — ecclesiastical Latin uses acute, not umlaut
+    if any(ch in tok for ch in "üöäÜÖÄ"):
+        tok_no_uml = tok.translate(str.maketrans("üöäÜÖÄ", "úóáÚÓÁ"))
+        k0 = norm(tok_no_uml.rstrip(":"))
+        if k0 in lex:
+            final = match_case(tok_no_uml, dom_acc.get(k0, tok_no_uml))
+            return final, {"rule": "umlaut->acute", "from": tok, "to": final}, None
+        tok = tok_no_uml
+
     k = norm(tok.rstrip(":"))
     if not k or len(k) < 2:
         return tok, None, None
@@ -196,7 +206,7 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
             return tok, None, "OCR_CHECK_ACCENT"
         return tok, None, None
 
-    # 2. Ligature & glyph rules (only when original is NOT in lex and result IS in lex)
+    # 2. Ligature & glyph rules (single-char confusions BEFORE re->æ so -cre doesn't become -ceæ!)
     candidates = []
     if tok.endswith("a:"):
         candidates.append(("a:->æ", tok[:-2] + "æ"))
@@ -204,16 +214,6 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
         candidates.append(("o:->œ", tok[:-2] + "œ"))
     if tok.startswith("lE"):
         candidates.append(("lE->Æ", "Æ" + tok[2:]))
-    if "re" in tok[1:]:
-        candidates.append(("re->æ", tok[0] + tok[1:].replace("re", "æ")))
-    if "ce" in tok[1:]:
-        candidates.append(("ce->æ", tok[0] + tok[1:].replace("ce", "æ")))
-    if tok.endswith("z") and len(tok) > 2:
-        candidates.append(("z$->æ", tok[:-1] + "æ"))
-    if "rn" in tok:
-        candidates.append(("rn->m", tok.replace("rn", "m")))
-    if "ii" in tok:
-        candidates.append(("ii->ll", tok.replace("ii", "ll")))
     if re.search(r"(?<=[a-z])I|I(?=[a-z])", tok):
         candidates.append(("I->l", re.sub(r"(?<=[a-z])I|I(?=[a-z])", "l", tok)))
     if "1" in tok:
@@ -222,6 +222,10 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
         candidates.append(("0->o", tok.replace("0", "o")))
     if "6" in tok:
         candidates.append(("6->ó", tok.replace("6", "ó")))
+    if "rn" in tok:
+        candidates.append(("rn->m", tok.replace("rn", "m")))
+    if "ii" in tok:
+        candidates.append(("ii->ll", tok.replace("ii", "ll")))
     if "cl" in tok:
         candidates.append(("cl->d", tok.replace("cl", "d")))
     if "c" in tok:
@@ -236,6 +240,12 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
         candidates.append(("f->s", tok.replace("f", "s", 1)))
     if "h" in tok:
         candidates.append(("h->b", tok.replace("h", "b", 1)))
+    if "re" in tok[1:]:
+        candidates.append(("re->æ", tok[0] + tok[1:].replace("re", "æ")))
+    if "ce" in tok[1:]:
+        candidates.append(("ce->æ", tok[0] + tok[1:].replace("ce", "æ")))
+    if tok.endswith("z") and len(tok) > 2:
+        candidates.append(("z$->æ", tok[:-1] + "æ"))
 
     for rule_name, cand in candidates:
         ck = norm(cand.rstrip(":"))

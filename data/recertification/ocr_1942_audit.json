@@ -3,18 +3,18 @@
  "pages_in_site_data": 5375,
  "pages_scanned": 5375,
  "grades": {
-  "rubrics (no reference text)": 1046,
-  "minor (dictionary repair)": 2740,
-  "clean": 1581,
-  "heavy misreads": 8
+  "rubrics (no reference text)": 1008,
+  "minor (dictionary repair)": 2720,
+  "clean": 1635,
+  "heavy misreads": 12
  },
  "labels": {
-  "checked": 235,
-  "wrong": 60
+  "checked": 234,
+  "wrong": 59
  },
  "error_classes": {
   "other unknown word (mostly fragments of mixed columns)": {
-   "count": 466767,
+   "count": 469839,
    "examples": [
     "mine",
     "runt",
@@ -27,7 +27,7 @@
    ]
   },
   "l read as I or 1": {
-   "count": 16055,
+   "count": 16020,
    "examples": [
     "1",
     "11",
@@ -35,12 +35,12 @@
     "i11",
     "e1",
     "il1",
-    "l1",
-    "Ib"
+    "Ib",
+    "l1"
    ]
   },
   "u read as n": {
-   "count": 14179,
+   "count": 14139,
    "examples": [
     "niam",
     "nis",
@@ -53,7 +53,7 @@
    ]
   },
   "e read as c": {
-   "count": 3954,
+   "count": 3976,
    "examples": [
     "ci",
     "cia",
@@ -66,7 +66,7 @@
    ]
   },
   "word split at a line end": {
-   "count": 3669,
+   "count": 3844,
    "examples": [
     "cite",
     "tus",
@@ -75,11 +75,11 @@
     "ntur",
     "eri",
     "runt",
-    "mine"
+    "eculum"
    ]
   },
   "m read as 'rn'": {
-   "count": 3611,
+   "count": 3538,
    "examples": [
     "rnum",
     "rnam",
@@ -88,11 +88,11 @@
     "rni",
     "rnus",
     "rnium",
-    "rnat"
+    "rneis"
    ]
   },
   "æ read as 're'": {
-   "count": 2134,
+   "count": 2246,
    "examples": [
     "ret",
     "cere",
@@ -100,12 +100,12 @@
     "requi",
     "redem",
     "Redem",
-    "lere",
-    "crel"
+    "reterne",
+    "lere"
    ]
   },
   "initial letter dropped (drop cap)": {
-   "count": 901,
+   "count": 984,
    "examples": [
     "Inv",
     "Ost",
@@ -118,16 +118,16 @@
    ]
   },
   "æ/œ read as 'a:'/'o:'": {
-   "count": 16,
+   "count": 15,
    "examples": [
-    "Pap:",
     "san:",
     "uterqu:",
     "ir:",
     "Man:",
     "unic:",
     "dilu:",
-    "Apt:"
+    "Apt:",
+    "Angel:"
    ]
   }
  },

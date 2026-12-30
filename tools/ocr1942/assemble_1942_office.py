@@ -126,11 +126,39 @@ def load_corpus():
     return corpus
 
 
-# Clean OCR liturgical sign artifacts into canonical ℣. / ℟. and strip stray column-rule pipes
-V_ARTIFACT_RE = re.compile(r"^(?:\^[9»]|7v|1v|iV|‘V|'\s*V|V/|»)\.\s*")
-R_ARTIFACT_RE = re.compile(r"^(?:\?&|\?\$|2\$|€t|\?t|1&|1lt|R/|~)\s*[.,]\s*")
-V_TEXT_START = re.compile(r"^(?:Deus,?\s+in\s+adjut|Dóminus\s+vobíscum|Dómine,?\s+(?:exáudi|lábia)|Benedicámus|Custódi\s+nos|Adjutórium|Convérte\s+nos|Pretiósa|Jube,?\s+domne|Exsúrge|Veni,?\s+Dómine|Ab\s+occúltis|Ora\s+pro\s+nobis)", re.I)
-R_TEXT_START = re.compile(r"^(?:Et\s+cum\s+spíritu|Deo\s+grátias|Amen\.?$|Et\s+clamor|Et\s+os\s+meum|Et\s+osténde|Sed\s+líbera|Qui\s+fecit|Et\s+avérte|Mors\s+Sanctórum|Sub\s+umbra|Et\s+líbera|Reláxa|Ut\s+digni)", re.I)
+# Clean OCR liturgical sign artifacts (both start-of-line AND mid-line) into canonical ℣. / ℟.
+V_ARTIFACT_RE = re.compile(r"^(?:\^[9»vV]|7v|1v|iV|‘V|'\s*V|V/|»|W)\.\s*")
+R_ARTIFACT_RE = re.compile(r"^(?:\?&|\?\$|\?X|\?:|2\$|€t|\?t|1&|1lt|X4|XX|X|R/|~)\s*[.,]\s*")
+V_TEXT_START = re.compile(r"^(?:Deus,?\s+in\s+adjut|Dóminus\s+vobíscum|Dómine,?\s+(?:exáudi|lábia)|Benedicámus|Custódi\s+nos|Adjutórium|Convérte\s+nos|Pretiósa|Jube,?\s+domne|Exsúrge|Veni,?\s+Dómine|Ab\s+occúltis|Ora\s+pro\s+nobis|Et\s+ne\s+nos)", re.I)
+R_TEXT_START = re.compile(r"^(?:Et\s+cum\s+spíritu|Deo\s+grátias|Amen\.?$|Et\s+clamor|Et\s+os\s+meum|Et\s+osténde|Sed\s+[Ll]íbera|Qui\s+fecit|Et\s+avérte|Mors\s+Sanctórum|Sub\s+umbra|Et\s+líbera|Reláxa|Ut\s+digni)", re.I)
+
+# Known high-frequency liturgical OCR fixes (strictly 1942 Breviary phrasing, zero 1954 substitution)
+LITURGICAL_FIXES = [
+    # Umlaut -> acute in ecclesiastical Latin
+    (re.compile(r"ü"), "ú"),
+    (re.compile(r"ö"), "ó"),
+    (re.compile(r"ä"), "á"),
+    # Mid-line ℟. / ℣. sign restorations before canonical responses/versicles
+    (re.compile(r"(?:^|\s)(?:X4|XX|\?X|X|\?\$|2\$|\?&|\?:|1&|1lt|R/|€t|\?t|~)\s*[.,]\s*(Amen\b|Qui\s+fecit\b|Sed\s+[Ll]íbera\b|Et\s+cum\s+spíritu\b|Deo\s+grátias\b|Et\s+clamor\b|Et\s+os\s+meum\b|Et\s+osténde\b|Et\s+avérte\b|Et\s+líbera\b|Mors\s+Sanctórum\b)"), r" ℟. \1"),
+    (re.compile(r"(?:^|\s)(?:\^[9»vV]|7v|1v|iV|W|\?&|~)\s*[.,]\s*(Deus,?\s+in\s+adjut|Dóminus\s+vobíscum|Dómine,?\s+exáudi|Benedicámus|Custódi|Adjutórium|Convérte|Et\s+ne\s+nos|Jube\b|Tube\b)"), r" ℣. \1"),
+    # Specific verified 1942 Ordinarium OCR slips
+    (re.compile(r"\bTube,\s*domne,\s*b[eé]nedic\w*\b"), "Jube, domne, benedícere"),
+    (re.compile(r"\bEt\s+ne\s+nos\s+jud[aeæ]+as\s+in\s+tentatiónem\b", re.I), "Et ne nos indúcas in tentatiónem"),
+    (re.compile(r"\bSed\s+Líbera\s+nos\b"), "Sed líbera nos"),
+    (re.compile(r"\bIne\s*:\s*Sóbrii\s+estóte\b"), "Fratres : Sóbrii estóte"),
+    (re.compile(r"\bPater\s+noster\s+ei\s+Ave\b"), "Pater noster et Ave"),
+    (re.compile(r"\b(?:Cepitulum|Capitulum),\s*(?:diummus|diymmas)\s+ei\s+Versus\b"), "Capitulum, Hymnus et Versus"),
+    (re.compile(r"\bprouti\s+cium\s+occurrens\b"), "prouti Officium occurrens"),
+    (re.compile(r"\bPsalm\s+et\s+Canticum\b"), "Psalmi et Canticum"),
+    (re.compile(r"\bSeptuagesimzs\b"), "Septuagesimæ"),
+    (re.compile(r"\bIn\s+Officio\s+dominicalis\b"), "In Officio dominicali"),
+    (re.compile(r"\bIDJrem\s+tuam,\s*quǽsumus,\s*(?:I\s+l\s+)?Dómine\b"), "Aurem tuam, quǽsumus, Dómine"),
+    (re.compile(r'\s+"(Témpore\b)'), r" \1"),
+    (re.compile(r"\bHymnus\s+TORIO\s+ER\s+ut\s+in\s+Psalterio\b"), "Hymnus et Versus ut in Psalterio"),
+    (re.compile(r"\bper\s+omne\s+séculum\b"), "per omne sǽculum"),
+    # Fix missing space after comma
+    (re.compile(r",([A-ZÀ-ÿ])"), r", \1"),
+]
 
 HOUR_START_PAT = {
     "Matins": re.compile(r"\bAd\s+Matutinum\b", re.I),
@@ -153,7 +181,9 @@ NEW_BLOCK_RE = re.compile(
 
 def clean_line_text(txt: str) -> str:
     txt = re.sub(r"\s*\|\s*", " ", txt).strip()
-    txt = re.sub(r"\s{2,}", " ", txt)
+    for pat, repl in LITURGICAL_FIXES:
+        txt = pat.sub(repl, txt)
+    txt = re.sub(r"\s{2,}", " ", txt).strip()
     if V_ARTIFACT_RE.match(txt):
         rest = V_ARTIFACT_RE.sub("", txt)
         txt = ("℟. " if R_TEXT_START.match(rest) else "℣. ") + rest
@@ -198,6 +228,21 @@ def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list:
             flat.append((bool(ln.get("r", False)), txt))
     if not flat and start_pat is not None:
         return format_lines_to_blocks(pages, str_idx, str_list, max_paras=max_paras, start_pat=None)
+
+    # Rejoin line-end hyphens EVEN across rubric->body transitions (e.g. 'Bened. Evangélica lé-' + 'ctio')
+    i = 0
+    while i < len(flat) - 1:
+        r0, t0 = flat[i]
+        r1, t1 = flat[i + 1]
+        if re.search(r"[A-Za-zÀ-ÿæœÆŒ][\-\u00ad]$", t0) and re.match(r"^[a-zà-ÿæœǽ]", t1):
+            first, _, rest = t1.partition(" ")
+            flat[i] = (r0, t0[:-1] + first)
+            if rest.strip():
+                flat[i + 1] = (r1, rest.strip())
+            else:
+                flat.pop(i + 1)
+                continue
+        i += 1
 
     # Reflow consecutive lines of the same kind (rubric vs body) into flowing paragraphs
     blocks = []
