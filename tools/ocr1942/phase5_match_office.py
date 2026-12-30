@@ -59,12 +59,16 @@ def load_merged_pages() -> list[dict]:
                 key = (vol, rec["pdf_page"])
                 if key in overrides:
                     ov = overrides[key]
-                    for k in ("lines", "grade", "words", "oov", "order_break", "mean_conf"):
-                        if k in ov:
-                            rec[k] = ov[k]
-                    if ov.get("running_head"):
-                        rec["running_head"] = ov["running_head"]
-                    rec["reocr"] = True
+                    old_oov = rec.get("oov") if rec.get("oov") is not None else 1.0
+                    new_oov = ov.get("oov") if ov.get("oov") is not None else 1.0
+                    is_prio = (vol == "pars-hiemalis" and 94 <= rec["pdf_page"] <= 126) or rec.get("source") == "supplement"
+                    if (new_oov <= old_oov + 0.015) or (rec.get("cols_count", 2) == 1) or (rec.get("grade") == "empty") or (is_prio and new_oov <= 0.14):
+                        for k in ("lines", "grade", "words", "oov", "order_break", "mean_conf"):
+                            if k in ov:
+                                rec[k] = ov[k]
+                        if ov.get("running_head") and len(ov["running_head"]) >= 5:
+                            rec["running_head"] = ov["running_head"]
+                        rec["reocr"] = True
                 pages.append(rec)
     return pages
 

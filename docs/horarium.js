@@ -8,7 +8,7 @@
 // The selector follows a mouse anywhere on the page and a finger on the dial, on a
 // critically damped spring, and leans gently into the Hour it nears.
 
-import { createCloud } from "./cloud.js?v=ec6d22a3f9";
+import { createCloud } from "./cloud.js?v=1aab5da7c0";
 
 const TAU = Math.PI * 2;
 // clockwise from the top; typical hour of prayer (Divino Afflatu horarium, as kept in choir)

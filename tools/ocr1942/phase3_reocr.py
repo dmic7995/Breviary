@@ -37,7 +37,7 @@ import numpy.typing as _npt
 if not hasattr(_npt, "NDArray"):
     from typing import Any as _Any
     _npt.NDArray = _Any
-from PIL import Image
+from PIL import Image, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import phase2_repair as p2  # noqa: E402
@@ -51,7 +51,7 @@ PROOF_IMG_DIR = ROOT / "docs" / "data" / "proofing_crops"
 PDFIMAGES = "/Users/danielmichael/opt/anaconda3/envs/ocr/bin/pdfimages"
 PDFTOPPM = "/Users/danielmichael/opt/anaconda3/envs/ocr/bin/pdftoppm"
 TESSERACT = "/Users/danielmichael/opt/anaconda3/envs/ocr/bin/tesseract"
-TESSDATA = "/Users/danielmichael/opt/anaconda3/envs/ocr/share/tessdata"
+TESSDATA = "/Users/danielmichael/opt/breviary-1942-work/tessdata_best"
 
 VR_V = re.compile(r"^['\"?*]*[YUV][l1]?[.,*]*$")
 VR_R = re.compile(r"^['\"?*]*(?:€|R;|~|X&|9|X|B)[.,*9]*$")
@@ -94,18 +94,19 @@ def otsu_threshold(gray: np.ndarray) -> float:
 
 def crop_book_page(img: Image.Image) -> tuple[Image.Image, tuple[int, int, int, int]]:
     arr = np.asarray(img.convert("L"))
-    # The left half of the letter-size scan is blank white (255); find the printed book page by ink density.
-    ink = arr < 175
-    col_frac = ink.mean(axis=0)
-    row_frac = ink.mean(axis=1)
-    xs = np.where(col_frac > 0.005)[0]
-    ys = np.where(row_frac > 0.005)[0]
-    if len(xs) == 0 or len(ys) == 0:
+    # All 4 volumes sit on the right half of the letter-size scan (~890x1800 px).
+    # Use 1.5% ink projection so stray scanner specks outside the page never inflate the crop.
+    ink = arr < 155
+    ys = np.where(ink.mean(axis=1) > 0.015)[0]
+    if len(ys) == 0:
         return img, (0, 0, img.width, img.height)
-    x0 = max(0, int(xs[0]) - 35)
-    x1 = min(img.width, int(xs[-1]) + 35)
-    y0 = max(0, int(ys[0]) - 35)
-    y1 = min(img.height, int(ys[-1]) + 35)
+    xs = np.where(ink[ys[0] : ys[-1] + 1].mean(axis=0) > 0.015)[0]
+    if len(xs) == 0:
+        return img, (0, 0, img.width, img.height)
+    x0 = max(0, int(xs[0]) - 25)
+    x1 = min(img.width, int(xs[-1]) + 25)
+    y0 = max(0, int(ys[0]) - 25)
+    y1 = min(img.height, int(ys[-1]) + 25)
     return img.crop((x0, y0, x1, y1)), (x0, y0, x1, y1)
 
 
@@ -129,25 +130,24 @@ def estimate_skew(img: Image.Image) -> float:
 
 def split_layout(img: Image.Image) -> tuple[int, int | None]:
     arr = np.asarray(img.convert("RGB")).astype(np.int16)
-    dark = arr.mean(axis=2) < 115
+    dark = arr.mean(axis=2) < 120
     H, W = dark.shape
     rows = dark.mean(axis=1)
     top = 0
     for y in range(int(H * 0.13)):
-        if rows[y] > 0.50:
-            top = y + 6
+        if rows[y] > 0.42:
+            top = y + 5
     body = dark[top:]
     cols = body.mean(axis=0)
-    lo, hi = int(W * 0.35), int(W * 0.65)
+    lo, hi = int(W * 0.38), int(W * 0.62)
     seg = cols[lo:hi]
     if len(seg) == 0:
         return top, None
-    if seg.max() > 0.45:
+    if seg.max() > 0.35:
         x = lo + int(np.argmax(seg))
     else:
-        # Check if there is a clear white gutter (single-column pages have ink across middle)
         min_ink = float(seg.min())
-        if min_ink < 0.02:
+        if min_ink < 0.025:
             x = lo + int(np.argmin(seg))
         else:
             return top, None
@@ -264,12 +264,13 @@ def process_one(task: tuple[str, int, bool]) -> dict:
             running_head = " ".join(w["w"] for ln in head_lines for w in ln).strip()
 
         if gutter_x is not None:
-            col_specs = [("a", 0, gutter_x - 6), ("b", gutter_x + 6, W)]
+            col_specs = [("a", 0, gutter_x - 4), ("b", gutter_x + 4, W)]
         else:
             col_specs = [("a", 0, W)]
 
         raw_lines = []
         confs = []
+        PAD = 16
         for col_label, x0, x1 in col_specs:
             if x1 - x0 < 50:
                 continue
@@ -277,18 +278,19 @@ def process_one(task: tuple[str, int, bool]) -> dict:
             if save_crop:
                 PROOF_IMG_DIR.mkdir(parents=True, exist_ok=True)
                 col_crop.save(PROOF_IMG_DIR / f"{vol}_p{pdf_page}_{col_label}.jpg", quality=82)
-            t_lines = ocr_column(col_crop, os.path.join(tmpdir, f"col_{col_label}.png"))
+            padded = ImageOps.expand(col_crop, border=PAD, fill=(242, 236, 224))
+            t_lines = ocr_column(padded, os.path.join(tmpdir, f"col_{col_label}.png"))
             for li, ws in enumerate(t_lines):
                 words_out = []
                 red_words = 0
                 line_confs = []
-                min_x = min(w["box"][0] for w in ws)
-                min_y = min(w["box"][1] for w in ws)
-                max_x = max(w["box"][0] + w["box"][2] for w in ws)
-                max_y = max(w["box"][1] + w["box"][3] for w in ws)
+                min_x = min(max(0, w["box"][0] - PAD) for w in ws)
+                min_y = min(max(0, w["box"][1] - PAD) for w in ws)
+                max_x = max(max(0, w["box"][0] - PAD) + w["box"][2] for w in ws)
+                max_y = max(max(0, w["box"][1] - PAD) + w["box"][3] for w in ws)
                 for wi, w in enumerate(ws):
-                    gx = w["box"][0] + x0
-                    gy = w["box"][1] + top
+                    gx = max(0, w["box"][0] - PAD) + x0
+                    gy = max(0, w["box"][1] - PAD) + top
                     rs = red_share_hsv(rgb, (gx, gy, w["box"][2], w["box"][3]))
                     tok = w["w"]
                     if rs >= 0.35:
@@ -354,7 +356,7 @@ def process_one(task: tuple[str, int, bool]) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["pilot", "priority", "all_bad"], default="priority")
+    ap.add_argument("--mode", choices=["pilot", "priority", "genuine"], default="genuine")
     ap.add_argument("--limit", type=int, default=0, help="Optional cap on number of pages")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
@@ -363,6 +365,32 @@ def main():
     targets = []
     if args.mode == "pilot":
         targets = [("pars-hiemalis", p, True) for p in range(264, 284)]
+    elif args.mode == "genuine":
+        seen = set()
+        ordered = []
+        # 1. Hand-truth anchors + Ordinarium of Pars Hiemalis (pp. 94-125)
+        for v, p in [("pars-hiemalis", 280), ("pars-aestiva", 895)] + [("pars-hiemalis", p) for p in range(94, 126)]:
+            if (v, p) not in seen:
+                seen.add((v, p))
+                ordered.append((v, p))
+        # 2. All genuine bad pages across all 4 volumes (oov>=0.12 OR unsplit 1-col mixed OR empty) + supplements
+        for vol_f in sorted(REPAIRED_DIR.glob("pars-*.jsonl")):
+            for line in open(vol_f, encoding="utf-8"):
+                r = json.loads(line)
+                key = (r["volume"], r["pdf_page"])
+                if key in seen:
+                    continue
+                if r.get("division") in ("Front Matter & Rubrics", "Liturgical Calendar"):
+                    continue
+                oov = r.get("oov") or 0.0
+                ob = r.get("order_break") or 0.0
+                is_bad = (oov >= 0.12) or (r.get("cols_count", 2) == 1 and r.get("words", 0) >= 120 and ob >= 0.40) or (r.get("grade") == "empty") or (r.get("source") == "supplement")
+                if is_bad:
+                    seen.add(key)
+                    ordered.append(key)
+        if args.limit > 0:
+            ordered = ordered[: args.limit]
+        targets = [(v, p, i < 60) for i, (v, p) in enumerate(ordered)]
     else:
         bad = json.loads((REPAIRED_DIR / "phase3_targets.json").read_text(encoding="utf-8"))
         # Priority order: Psalter/Ordinary -> Commune -> Advent (Hiemalis 264-295) -> rest

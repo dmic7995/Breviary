@@ -7,9 +7,9 @@
 <meta name="description" content="Pray the Divine Office from the 1942 Roman Breviary: the eight Hours of each day, set in red and black as the printed book, with a dial that shows the Hour now due.">
 <meta name="theme-color" content="#efe9dd" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121418" media="(prefers-color-scheme: dark)" id="tc-dark">
-<link rel="modulepreload" href="horarium.js?v=ec6d22a3f9">
-<link rel="modulepreload" href="emblems.js?v=ec6d22a3f9">
-<link rel="modulepreload" href="cloud.js?v=ec6d22a3f9">
+<link rel="modulepreload" href="horarium.js?v=1aab5da7c0">
+<link rel="modulepreload" href="emblems.js?v=1aab5da7c0">
+<link rel="modulepreload" href="cloud.js?v=1aab5da7c0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="preload" href="assets/fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -22,8 +22,8 @@
 var d=document.documentElement,r=g==="auto"?(matchMedia("(prefers-color-scheme: dark)").matches?"nox":"dies"):g;
 d.dataset.ground=r;d.dataset.pref=g;if(z>=-4&&z<=8&&z)d.style.setProperty("--read-adj",z+"px")})();
 </script>
-<link rel="stylesheet" href="fonts.css?v=ec6d22a3f9">
-<link rel="stylesheet" href="styles.css?v=ec6d22a3f9">
+<link rel="stylesheet" href="fonts.css?v=1aab5da7c0">
+<link rel="stylesheet" href="styles.css?v=1aab5da7c0">
 </head>
 <body data-scene="loading">
 <div class="loader" id="loader" role="status" aria-label="Opening the breviary">
@@ -66,6 +66,11 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=-4&&z<=8&&z)d.style.setProperty("--rea
   <div class="bar-title" aria-live="polite">
     <span class="bt bt-name">Breviarium Romanum</span>
     <span class="bt bt-run" id="run-head" lang="la" aria-hidden="true"></span>
+  </div>
+  <div class="ed-switch" id="ed-bar" role="radiogroup" aria-label="Breviary edition">
+    <button type="button" role="radio" data-ed="1942" aria-checked="true" title="1942 Breviarium Romanum (scanned corpus)">1942</button>
+    <button type="button" role="radio" data-ed="1954" aria-checked="false" title="1954 Divinum Officium (reference)">1954</button>
+    <button type="button" role="radio" data-ed="compare" aria-checked="false" title="Compare 1942 scans beside 1954 Divinum Officium">Compare</button>
   </div>
   <button class="ib" id="fs-btn" aria-label="Full screen" aria-pressed="false" hidden>
     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
@@ -176,6 +181,16 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=-4&&z<=8&&z)d.style.setProperty("--rea
   </div>
 
   <div class="field">
+    <span class="field-l" id="ed-l">Edition</span>
+    <div class="seg" id="ed-seg" role="radiogroup" aria-labelledby="ed-l">
+      <span class="seg-lens" aria-hidden="true"></span>
+      <button role="radio" data-v="1942">1942 Scans</button>
+      <button role="radio" data-v="1954">1954 DO</button>
+      <button role="radio" data-v="compare">Compare</button>
+    </div>
+  </div>
+
+  <div class="field">
     <span class="field-l" id="view-l">Read</span>
     <div class="seg" id="view-seg" role="radiogroup" aria-labelledby="view-l">
       <span class="seg-lens" aria-hidden="true"></span>
@@ -197,10 +212,14 @@ d.dataset.ground=r;d.dataset.pref=g;if(z>=-4&&z<=8&&z)d.style.setProperty("--rea
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 9V4h10v5M7 17H5v-6h14v6h-2M7 14h10v6H7z"/></svg>
       <span>Print this Hour</span><small>Red and black on the page</small>
     </button>
+    <a class="row-btn" href="proofing.html" style="text-decoration:none;color:inherit">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h10M4 18h7M17 15l2 2 4-4"/></svg>
+      <span>1942 Proofing Queue</span><small>Verify flagged passages against scans</small>
+    </a>
   </div>
   <p class="sheet-note" id="sheet-note"></p>
 </div>
 
-<script src="app.js?v=ec6d22a3f9" type="module"></script>
+<script src="app.js?v=1aab5da7c0" type="module"></script>
 </body>
 </html>

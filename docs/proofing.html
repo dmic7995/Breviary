@@ -39,6 +39,7 @@
   </header>
 
   <section class="proof-stats" id="stats"></section>
+  <section id="val-section" style="margin-bottom:28px"></section>
 
   <div class="proof-controls">
     <select id="hour-filter"><option value="">All Hours</option></select>
@@ -56,9 +57,10 @@
 </div>
 <script>
 (async function () {
-  const [flagged, audit] = await Promise.all([
+  const [flagged, audit, val] = await Promise.all([
     fetch("data/office/flagged_parts.json").then(r => r.ok ? r.json() : []).catch(() => []),
     fetch("data/recertification/ocr_1942_audit.json").then(r => r.ok ? r.json() : null).catch(() => null),
+    fetch("data/recertification/ordotools_vs_1942_scans.json").then(r => r.ok ? r.json() : null).catch(() => null),
   ]);
   const stats = document.getElementById("stats");
   const cards = [];
@@ -66,10 +68,21 @@
     cards.push(["Pages in Data", audit.pages_in_site_data]);
     cards.push(["Clean Pages", audit.grades?.clean ?? "—"]);
     cards.push(["Minor Repairs", audit.grades?.["minor (dictionary repair)"] ?? "—"]);
-    cards.push(["Columns Mixed", audit.grades?.["columns mixed"] ?? "—"]);
+    cards.push(["Heavy Misreads", audit.grades?.["heavy misreads"] ?? "—"]);
+  }
+  if (val) {
+    cards.push(["1942 Confirmed Days", val.validation_counts?.confirmed_1942 ?? "—"]);
+    cards.push(["Ordotools Discrepancies", val.discrepancies_count ?? 0]);
   }
   cards.push(["Flagged Parts", flagged.length]);
   stats.innerHTML = cards.map(([k, v]) => `<div class="p-card"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+
+  const valSec = document.getElementById("val-section");
+  if (val && val.discrepancies && val.discrepancies.length) {
+    valSec.innerHTML = `<h2 style="font:600 1.15rem/1.3 var(--disp);margin:0 0 10px">Ordotools vs. 1942 Scans · Edition Discrepancies</h2><div class="flag-list">` +
+      val.discrepancies.map(d => `<article class="flag-item"><div><h3>${d.date} · ${d.ordotools_title}</h3><div class="flag-meta">${d.note}</div></div><span class="flag-badge">${d.status.replace(/_/g, " ")}</span></article>`).join("") +
+      `</div>`;
+  }
 
   const hours = [...new Set(flagged.map(x => x.hour))];
   const hSel = document.getElementById("hour-filter");

@@ -1,0 +1,77 @@
+{
+  "edition": "Breviarium Romanum (1942) — Scan-Native Assembly",
+  "days_total": 396,
+  "validation_counts": {
+    "confirmed_1942": 336,
+    "feria_psalter": 39,
+    "commune_fallback": 17,
+    "post_1942_absent": 2,
+    "confirmed_1942_plus_supplement": 2
+  },
+  "discrepancies_count": 4,
+  "discrepancies": [
+    {
+      "date": "2027-06-05",
+      "ordotools_title": "B. Mariæ Virginis Reginæ",
+      "ordotools_id": "mariaevirginisreginae",
+      "rank": "Duplex II classis",
+      "season": "Pentecoste_Post_Pentecosten",
+      "status": "post_1942_absent",
+      "feast_in_1942": false,
+      "citation": "Pars Verna, pp. 1025–1028 · Pars Aestiva, p. 596",
+      "commune": "BMV",
+      "note": "Feast of the Queenship of B.M.V. instituted in 1954 (absent from 1942 printing; 2011 printouts excluded). On 5 June the 1942 Breviary prints S. Bonifatii Ep. et Mart."
+    },
+    {
+      "date": "2027-08-15",
+      "ordotools_title": "In Assumptione B. M. V.",
+      "ordotools_id": "assumptione",
+      "rank": "Duplex I classis cum Octava communi",
+      "season": "Pentecoste_Post_Pentecosten",
+      "status": "confirmed_1942_plus_supplement",
+      "feast_in_1942": true,
+      "citation": "Pars Aestiva, pp. 887–892",
+      "commune": "BMV",
+      "note": "Pars Aestiva contains both the 1942 Assumption Office (main body) and the bound-in 1950 Assumption Supplement (PDF pp. 975–997)."
+    },
+    {
+      "date": "2027-08-22",
+      "ordotools_title": "In Festo Immaculati Cordis B. M. V.",
+      "ordotools_id": "immaculaticordis",
+      "rank": "Duplex II classis",
+      "season": "Pentecoste_Post_Pentecosten",
+      "status": "confirmed_1942_plus_supplement",
+      "feast_in_1942": true,
+      "citation": "Pars Aestiva, p. 919",
+      "commune": "BMV",
+      "note": "Feast of the Immaculate Heart (22 Aug.) is in the bound-in post-1942 Supplement of Pars Aestiva (PDF pp. 1022–1028), not the 1942 main printing."
+    },
+    {
+      "date": "2027-09-03",
+      "ordotools_title": "S. Pii X Papæ et Confessoris",
+      "ordotools_id": "piix",
+      "rank": "Duplex",
+      "season": "Pentecoste_Post_Pentecosten",
+      "status": "post_1942_absent",
+      "feast_in_1942": false,
+      "citation": "",
+      "commune": "Confessoris_Pontificis",
+      "note": "S. Pius X canonized in 1954 (absent from 1942 printing). On 3 September the 1942 Breviary keeps the Feria."
+    }
+  ],
+  "months": [
+    "2026-12",
+    "2027-01",
+    "2027-02",
+    "2027-03",
+    "2027-04",
+    "2027-05",
+    "2027-06",
+    "2027-07",
+    "2027-08",
+    "2027-09",
+    "2027-10",
+    "2027-11",
+    "2027-12"
+  ]
+}

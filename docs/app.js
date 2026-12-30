@@ -1,5 +1,5 @@
-import { createHorarium } from "./horarium.js?v=ec6d22a3f9";
-import { emblemFor } from "./emblems.js?v=ec6d22a3f9";
+import { createHorarium } from "./horarium.js?v=1aab5da7c0";
+import { emblemFor } from "./emblems.js?v=1aab5da7c0";
 
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office
@@ -44,6 +44,7 @@ const $ = (id) => document.getElementById(id);
 
 const state = {
   view: "office",
+  edition: store.get("brv-edition", "1942"),
   calendar: {},
   index: null,
   first: null,
@@ -316,12 +317,18 @@ function pagesHTML(pages, label) {
   }).join("");
 }
 
-/* ——— The whole Office, from Divinum Officium's engine (tools/build_office_texts.py) ——— */
+/* ——— The whole Office: 1942 Scanned Corpus vs 1954 Divinum Officium ——— */
 const officeMonths = new Map();
 function officeMonth(iso) {
   const ym = iso.slice(0, 7);
   if (!officeMonths.has(ym)) officeMonths.set(ym, getJSON(`data/office/${ym}.json`));
   return officeMonths.get(ym);
+}
+const office1942Months = new Map();
+function office1942Month(iso) {
+  const ym = iso.slice(0, 7);
+  if (!office1942Months.has(ym)) office1942Months.set(ym, getJSON(`data/office_1942/${ym}.json`));
+  return office1942Months.get(ym);
 }
 // the shards hold only <i>/<b> with a few known classes; anything else is shown as text
 const SAFE_TAG = /<(\/?)(i|b)(?: class="(rb|mk|x|ast|ini)")?>/g;
@@ -416,9 +423,15 @@ async function wholeHour(iso, hour) {
   const m = await officeMonth(iso);
   const d = m?.days?.[iso];
   if (!d?.[hour]?.length) return null;
-  // the next month is fetched quietly near the end of this one
   if (+iso.slice(8) > 24) officeMonth(shift(iso, 10));
-  return { parts: fullParts(d[hour], m.strings), head: d.head };
+  return { parts: fullParts(d[hour], m.strings), head: d.head, edition: "1954" };
+}
+async function wholeHour1942(iso, hour) {
+  const m = await office1942Month(iso);
+  const d = m?.days?.[iso];
+  if (!d?.[hour]?.length) return null;
+  if (+iso.slice(8) > 24) office1942Month(shift(iso, 10));
+  return { parts: fullParts(d[hour], m.strings), head: d.head, validation: d.validation || null, edition: "1942" };
 }
 
 let textsReady = Promise.resolve();
@@ -476,8 +489,35 @@ async function buildOffice() {
     if (ord.marian_antiphons?.[mk]) parts.push(part("antiphona", "Antiphona finalis B. M. V.", setText(ord.marian_antiphons[mk]), "initial"));
   }
 
-  const whole = await wholeHour(state.date, H.key);
-  if (whole) parts.splice(0, parts.length, ...whole.parts);
+  const ed = state.edition || "1942";
+  const [whole42, whole54] = await Promise.all([
+    ed === "1942" || ed === "compare" ? wholeHour1942(state.date, H.key) : Promise.resolve(null),
+    ed === "1954" || ed === "compare" ? wholeHour(state.date, H.key) : Promise.resolve(null),
+  ]);
+  const whole = ed === "1942" ? whole42 : ed === "1954" ? whole54 : (whole42 || whole54);
+  if (ed !== "compare" && whole) parts.splice(0, parts.length, ...whole.parts);
+  const valNote = whole42?.validation?.note ? `<span class="ed-val-note">${esc(whole42.validation.note)}</span>` : "";
+  const valBadge = whole42?.validation?.status ? `<span class="ed-badge is-${esc(whole42.validation.status)}">${esc(whole42.validation.status.replace(/_/g, " "))}</span>` : "";
+
+  const edBanner = ed === "1942"
+    ? `<div class="ed-banner is-1942"><div class="ed-banner-top"><strong>1942 Breviarium Romanum</strong> (Scanned Corpus · ordotools)${valBadge}</div>${valNote}<div class="ed-banner-acts"><button type="button" class="ed-link" data-set-ed="compare">Compare beside 1954 (DO)</button> · <button type="button" class="ed-link" data-set-ed="1954">Switch to 1954</button> · <a class="ed-link" href="proofing.html">Proofing</a></div></div>`
+    : ed === "1954"
+    ? `<div class="ed-banner is-1954"><div class="ed-banner-top"><strong>1954 Divino Afflatu</strong> (Divinum Officium Reference)</div><span class="ed-val-note">Reference edition from Divinum Officium; switch to 1942 for the direct scan-assembled text.</span><div class="ed-banner-acts"><button type="button" class="ed-link" data-set-ed="1942">Switch to 1942 Scans</button> · <button type="button" class="ed-link" data-set-ed="compare">Compare side-by-side</button></div></div>`
+    : `<div class="ed-banner is-compare"><div class="ed-banner-top"><strong>Side-by-Side Comparison</strong> · 1942 Scanned Corpus vs 1954 Divinum Officium${valBadge}</div>${valNote}</div>`;
+
+  const bodyHTML = ed === "compare"
+    ? `<div class="compare-grid">
+        <div class="compare-col is-1942">
+          <h3 class="compare-col-h">1942 Breviarium Romanum <small>Scanned Corpus (ordotools)</small></h3>
+          ${whole42 ? whole42.parts.map((p) => p.html).join("") : `<p class="src-note">1942 scan assembly not yet built for this date.</p>`}
+        </div>
+        <div class="compare-col is-1954">
+          <h3 class="compare-col-h">1954 Divino Afflatu <small>Divinum Officium Reference</small></h3>
+          ${whole54 ? whole54.parts.map((p) => p.html).join("") : `<p class="src-note">Divinum Officium shard not loaded for this date.</p>`}
+        </div>
+      </div>`
+    : parts.map((p) => p.html).join("");
+
   const pool = (seasonal?.length ? seasonal : psalterPages) || [];
   let sources = "";
   if (!whole) sources += `<p class="src-note whole-missing">The complete text of this Hour is not yet set for this date; what follows is assembled from the Ordinary and the Psalter.</p>`;
@@ -494,9 +534,10 @@ async function buildOffice() {
       <h2 lang="la">${H.la}</h2>
       <p>${H.key} · ${fmtDate(state.date)}</p>
     </header>
+    ${edBanner}
     ${ordoHTML(H.key)}
-    ${parts.map((p) => p.html).join("")}
-    ${whole ? `<p class="whole-src">Text of the Hour from <a href="https://divinumofficium.com">Divinum Officium</a>, rubrics of Divino Afflatu (1954).</p>` : ""}
+    ${bodyHTML}
+    ${ed === "1954" && whole54 ? `<p class="whole-src">Text of the Hour from <a href="https://divinumofficium.com">Divinum Officium</a>, rubrics of Divino Afflatu (1954).</p>` : ed === "1942" && whole42 ? `<p class="whole-src">Text assembled directly from the 1942 <i>Breviarium Romanum</i> scans via <code>ordotools</code> · <a href="proofing.html">Proofing &amp; recertification</a>.</p>` : ""}
     <div class="finis">
       <svg class="rule-orn" viewBox="0 0 120 10" aria-hidden="true"><path d="M0 3h52M68 3h52M0 7h52M68 7h52"/><path d="m60 1 4 4-4 4-4-4z"/></svg>
       <div class="finis-acts">
@@ -630,8 +671,9 @@ async function renderOffice({ animate = true, scroll = false, instant = false } 
       openHour(HOURS[i + 1].key, { scroll: true });
     });
     watchParts();
-    $("office").querySelector("details.ordo")?.addEventListener("toggle", (e) => store.set("brv-ordo", e.target.open ? "open" : "closed"));
-    $("office").querySelector("details.mart")?.addEventListener("toggle", (e) => { store.set("brv-mart", e.target.open ? "open" : "closed"); progress(); });
+  $("office").querySelector("details.ordo")?.addEventListener("toggle", (e) => store.set("brv-ordo", e.target.open ? "open" : "closed"));
+  $("office").querySelector("details.mart")?.addEventListener("toggle", (e) => { store.set("brv-mart", e.target.open ? "open" : "closed"); progress(); });
+  $("office").querySelectorAll("[data-set-ed]").forEach((b) => b.addEventListener("click", () => setEdition(b.dataset.setEd)));
     // following the index to the Martyrology opens it
     $("parts").querySelectorAll("a").forEach((a) => a.addEventListener("click", () => { const t = document.getElementById(a.getAttribute("href").slice(1)); if (t?.matches("details")) t.open = true; }));
     $("office").querySelectorAll(".cite").forEach((a) => a.addEventListener("click", (e) => {
@@ -1009,12 +1051,31 @@ function offerResume() {
   head.appendChild(b);
 }
 
+function syncEditionUI() {
+  document.body.dataset.edition = state.edition;
+  document.querySelectorAll("#ed-bar button[data-ed]").forEach((b) => {
+    const active = b.dataset.ed === state.edition;
+    b.setAttribute("aria-checked", String(active));
+    b.classList.toggle("on", active);
+  });
+  if ($("ed-seg")) segSet($("ed-seg"), state.edition);
+}
+function setEdition(ed) {
+  if (!["1942", "1954", "compare"].includes(ed)) return;
+  state.edition = ed;
+  store.set("brv-edition", ed);
+  syncEditionUI();
+  if (state.view === "office" && state.date) renderOffice();
+}
+
 /* ——— Start ——— */
 async function init() {
   const t0 = performance.now();
   hz = createHorarium({ root: $("hz"), hours: HOURS, reduced, onOpen: (k) => enterHour(k), onHover: () => paintPray(), onLive: () => paintPray() });
   $("pray-btn").addEventListener("click", () => enterHour(hz.selected()));
   $("back-dash").addEventListener("click", leaveHour);
+  document.querySelectorAll("#ed-bar button[data-ed]").forEach((b) => b.addEventListener("click", () => setEdition(b.dataset.ed)));
+  syncEditionUI();
   if (document.fullscreenEnabled) {
     const fs = $("fs-btn"); fs.hidden = false;
     fs.addEventListener("click", () => (document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen()).catch(() => {}));
@@ -1022,6 +1083,7 @@ async function init() {
   }
   segSet($("ground-seg"), state.pref);
   wireSeg($("ground-seg"), (v, b) => setGround(v, b));
+  if ($("ed-seg")) { segSet($("ed-seg"), state.edition); wireSeg($("ed-seg"), (v) => { setEdition(v); $("sheet").hidePopover?.(); }); }
   wireSeg($("view-seg"), (v) => { if (v !== state.view) { setView(v); $("sheet").hidePopover?.(); } });
   setSize(state.size);
   $("size-dec").addEventListener("click", () => setSize(state.size - 1));
@@ -1041,7 +1103,7 @@ async function init() {
   const sheet = $("sheet");
   sheet.addEventListener("toggle", (e) => {
     $("set-btn").setAttribute("aria-expanded", String(e.newState === "open"));
-    if (e.newState === "open") { segSet($("ground-seg"), state.pref); segSet($("view-seg"), state.view); }
+    if (e.newState === "open") { segSet($("ground-seg"), state.pref); segSet($("view-seg"), state.view); if ($("ed-seg")) segSet($("ed-seg"), state.edition); }
   });
   matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { if (state.pref === "auto") setGround("auto"); });
 
