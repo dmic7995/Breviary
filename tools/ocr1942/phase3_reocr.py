@@ -94,19 +94,22 @@ def otsu_threshold(gray: np.ndarray) -> float:
 
 def crop_book_page(img: Image.Image) -> tuple[Image.Image, tuple[int, int, int, int]]:
     arr = np.asarray(img.convert("L"))
+    H, W = arr.shape
     # All 4 volumes sit on the right half of the letter-size scan (~890x1800 px).
-    # Use 1.5% ink projection so stray scanner specks outside the page never inflate the crop.
-    ink = arr < 155
+    # Restrict search to x >= 45% so smudges on the blank left scanner bed NEVER skew the crop.
+    x_min = int(W * 0.45) if W > 1800 else 0
+    sub = arr[:, x_min:]
+    ink = sub < 155
     ys = np.where(ink.mean(axis=1) > 0.015)[0]
     if len(ys) == 0:
-        return img, (0, 0, img.width, img.height)
+        return img.crop((x_min, 0, W, H)), (x_min, 0, W, H)
     xs = np.where(ink[ys[0] : ys[-1] + 1].mean(axis=0) > 0.015)[0]
     if len(xs) == 0:
-        return img, (0, 0, img.width, img.height)
-    x0 = max(0, int(xs[0]) - 25)
-    x1 = min(img.width, int(xs[-1]) + 25)
-    y0 = max(0, int(ys[0]) - 25)
-    y1 = min(img.height, int(ys[-1]) + 25)
+        return img.crop((x_min, int(ys[0]), W, int(ys[-1]))), (x_min, int(ys[0]), W, int(ys[-1]))
+    x0 = max(x_min, x_min + int(xs[0]) - 22)
+    x1 = min(W, x_min + int(xs[-1]) + 22)
+    y0 = max(0, int(ys[0]) - 22)
+    y1 = min(H, int(ys[-1]) + 22)
     return img.crop((x0, y0, x1, y1)), (x0, y0, x1, y1)
 
 
@@ -271,7 +274,7 @@ def process_one(task: tuple[str, int, bool]) -> dict:
             running_head = " ".join(w["w"] for ln in head_lines for w in ln).strip()
 
         if gutter_x is not None:
-            col_specs = [("a", 0, gutter_x - 4), ("b", gutter_x + 4, W)]
+            col_specs = [("a", 0, gutter_x - 2), ("b", gutter_x + 2, W)]
         else:
             col_specs = [("a", 0, W)]
 
@@ -367,7 +370,7 @@ def process_one(task: tuple[str, int, bool]) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["pilot", "priority", "genuine", "zero_out"], default="genuine")
+    ap.add_argument("--mode", choices=["pilot", "priority", "genuine", "zero_out", "fix_pipes"], default="genuine")
     ap.add_argument("--limit", type=int, default=0, help="Optional cap on number of pages")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
@@ -376,6 +379,25 @@ def main():
     targets = []
     if args.mode == "pilot":
         targets = [("pars-hiemalis", p, True) for p in range(264, 284)]
+    elif args.mode == "fix_pipes":
+        seen = set()
+        ordered = []
+        # Always include all 33 Ordinarium pages of Pars Hiemalis (pp. 94-126) + every pipe-smudged reocr page
+        for p in range(94, 127):
+            seen.add(("pars-hiemalis", p))
+            ordered.append(("pars-hiemalis", p))
+        for f in sorted(REOCR_DIR.glob("*.jsonl")):
+            for line in open(f, encoding="utf-8"):
+                r = json.loads(line)
+                cols = set(x["col"] for x in (r.get("lines") or []))
+                pipes = sum(1 for x in (r.get("lines") or []) if "|" in x["text"])
+                key = (r["volume"], r["pdf_page"])
+                if (pipes >= 4 or cols == {"b"}) and key not in seen:
+                    seen.add(key)
+                    ordered.append(key)
+        if args.limit > 0:
+            ordered = ordered[: args.limit]
+        targets = [(v, p, False) for (v, p) in ordered]
     elif args.mode == "zero_out":
         # Target EVERY remaining heavy_misreads, empty, or unsplit-column page from ocr_1942_pages.csv
         seen = set()

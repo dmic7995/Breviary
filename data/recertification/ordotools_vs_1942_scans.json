@@ -2,9 +2,9 @@
   "edition": "Breviarium Romanum (1942) — Scan-Native Assembly",
   "days_total": 396,
   "validation_counts": {
-    "confirmed_1942": 336,
+    "confirmed_1942": 335,
     "feria_psalter": 39,
-    "commune_fallback": 17,
+    "commune_fallback": 18,
     "confirmed_1942_plus_supplement": 3,
     "post_1942_absent": 1
   },
@@ -434,9 +434,9 @@
       "season": "Nativitas",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, p. 484",
+      "citation": "Pars Hiemalis, p. 460",
       "commune": "Unius_Martyris",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 484)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, p. 460; keyword hits: octaua, stephani)."
     },
     "2027-01-03": {
       "ordotools_title": "Ssmi Nominis Jesu",
@@ -467,9 +467,9 @@
       "season": "Nativitas",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, pp. 460–472",
+      "citation": "Pars Hiemalis, pp. 462–565",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Hiemalis, pp. 460–472)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Hiemalis, pp. 462–565)."
     },
     "2027-01-06": {
       "ordotools_title": "Epiphania D. N. J. C.",
@@ -522,9 +522,9 @@
       "season": "Epiphania",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, pp. 766–771",
+      "citation": "Pars Hiemalis, p. 460",
       "commune": "BMV",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, pp. 766–771)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 460)."
     },
     "2027-01-11": {
       "ordotools_title": "De VI die infra Octavam Epiphaniæ",
@@ -1578,9 +1578,9 @@
       "season": "Pascha",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Verna, pp. 854–855",
+      "citation": "Pars Verna, pp. 834–837",
       "commune": null,
-      "note": "Located in 1942 Proprium Sanctorum (Pars Verna, pp. 854–855)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Verna, pp. 834–837)."
     },
     "2027-04-17": {
       "ordotools_title": "De IV die infra Solemnitas S. Joseph",
@@ -1765,9 +1765,9 @@
       "season": "Pascha",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Verna, pp. 914–922",
+      "citation": "Pars Verna, pp. 915–923",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Verna, pp. 914–926; keyword hits: inuentione, crucis)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Verna, pp. 915–926; keyword hits: inuentione, crucis)."
     },
     "2027-05-04": {
       "ordotools_title": "S. Monicæ Virginis",
@@ -2808,11 +2808,11 @@
       "ordotools_id": "transfiguratione",
       "rank": "Duplex II classis",
       "season": "Pentecoste_Post_Pentecosten",
-      "status": "confirmed_1942",
-      "feast_in_1942": true,
-      "citation": "Pars Aestiva, p. 846",
+      "status": "commune_fallback",
+      "feast_in_1942": false,
+      "citation": "",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Aestiva, p. 846; keyword hits: 08-06)."
+      "note": "No dedicated 1942 Sancti running-head found for 08-06 (In Transfiguratione D. N. J. C.); assembled from 1942 Ordinarium, Psalter, and Commune."
     },
     "2027-08-07": {
       "ordotools_title": "S. Cajetani Confessoris",

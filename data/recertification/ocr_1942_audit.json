@@ -3,17 +3,18 @@
  "pages_in_site_data": 5375,
  "pages_scanned": 5375,
  "grades": {
-  "rubrics (no reference text)": 1030,
-  "minor (dictionary repair)": 2764,
-  "clean": 1581
+  "rubrics (no reference text)": 1046,
+  "minor (dictionary repair)": 2740,
+  "clean": 1581,
+  "heavy misreads": 8
  },
  "labels": {
-  "checked": 236,
+  "checked": 235,
   "wrong": 60
  },
  "error_classes": {
   "other unknown word (mostly fragments of mixed columns)": {
-   "count": 466988,
+   "count": 466767,
    "examples": [
     "mine",
     "runt",
@@ -26,20 +27,20 @@
    ]
   },
   "l read as I or 1": {
-   "count": 15914,
+   "count": 16055,
    "examples": [
     "1",
     "11",
-    "i11",
     "1l",
-    "l1",
+    "i11",
     "e1",
     "il1",
+    "l1",
     "Ib"
    ]
   },
   "u read as n": {
-   "count": 14269,
+   "count": 14179,
    "examples": [
     "niam",
     "nis",
@@ -52,7 +53,7 @@
    ]
   },
   "e read as c": {
-   "count": 3995,
+   "count": 3954,
    "examples": [
     "ci",
     "cia",
@@ -65,7 +66,7 @@
    ]
   },
   "word split at a line end": {
-   "count": 3662,
+   "count": 3669,
    "examples": [
     "cite",
     "tus",
@@ -78,7 +79,7 @@
    ]
   },
   "m read as 'rn'": {
-   "count": 3619,
+   "count": 3611,
    "examples": [
     "rnum",
     "rnam",
@@ -87,11 +88,11 @@
     "rni",
     "rnus",
     "rnium",
-    "rneis"
+    "rnat"
    ]
   },
   "æ read as 're'": {
-   "count": 2139,
+   "count": 2134,
    "examples": [
     "ret",
     "cere",
@@ -104,29 +105,29 @@
    ]
   },
   "initial letter dropped (drop cap)": {
-   "count": 916,
+   "count": 901,
    "examples": [
     "Inv",
     "Ost",
     "Ist",
     "Omini",
     "EMus",
-    "Civit",
     "Emini",
-    "Aulus"
+    "Aulus",
+    "Civit"
    ]
   },
   "æ/œ read as 'a:'/'o:'": {
-   "count": 17,
+   "count": 16,
    "examples": [
     "Pap:",
     "san:",
-    "public:",
     "uterqu:",
     "ir:",
+    "Man:",
     "unic:",
     "dilu:",
-    "Prop:"
+    "Apt:"
    ]
   }
  },

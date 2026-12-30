@@ -134,6 +134,10 @@ def load_best_pages() -> tuple[list[dict], dict]:
                 rec = json.loads(line)
                 if not rec.get("words") or rec["words"] < 20:
                     continue
+                cols = set(x.get("col") for x in (rec.get("lines") or []))
+                pipes = sum(1 for x in (rec.get("lines") or []) if "|" in x.get("text", ""))
+                if pipes >= 4 or cols == {"b"}:
+                    continue
                 key = (rec["volume"], rec["pdf_page"])
                 prev = overrides.get(key)
                 if prev is None:

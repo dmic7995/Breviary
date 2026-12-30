@@ -126,8 +126,51 @@ def load_corpus():
     return corpus
 
 
-def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list: list[str], max_lines: int = 80) -> list:
-    """Convert 1942 scanned page lines into compact reader blocks (r/v/p) with string-table interning."""
+# Clean OCR liturgical sign artifacts into canonical ℣. / ℟. and strip stray column-rule pipes
+V_ARTIFACT_RE = re.compile(r"^(?:\^[9»]|7v|1v|iV|‘V|'\s*V|V/|»)\.\s*")
+R_ARTIFACT_RE = re.compile(r"^(?:\?&|\?\$|2\$|€t|\?t|1&|1lt|R/|~)\s*[.,]\s*")
+V_TEXT_START = re.compile(r"^(?:Deus,?\s+in\s+adjut|Dóminus\s+vobíscum|Dómine,?\s+(?:exáudi|lábia)|Benedicámus|Custódi\s+nos|Adjutórium|Convérte\s+nos|Pretiósa|Jube,?\s+domne|Exsúrge|Veni,?\s+Dómine|Ab\s+occúltis|Ora\s+pro\s+nobis)", re.I)
+R_TEXT_START = re.compile(r"^(?:Et\s+cum\s+spíritu|Deo\s+grátias|Amen\.?$|Et\s+clamor|Et\s+os\s+meum|Et\s+osténde|Sed\s+líbera|Qui\s+fecit|Et\s+avérte|Mors\s+Sanctórum|Sub\s+umbra|Et\s+líbera|Reláxa|Ut\s+digni)", re.I)
+
+HOUR_START_PAT = {
+    "Matins": re.compile(r"\bAd\s+Matutinum\b", re.I),
+    "Lauds": re.compile(r"\bAd\s+Laudes\b", re.I),
+    "Prime": re.compile(r"\bAd\s+Primam\b", re.I),
+    "Terce": re.compile(r"\bAd\s+Tertiam\b", re.I),
+    "Sext": re.compile(r"\bAd\s+Sextam\b", re.I),
+    "None": re.compile(r"\bAd\s+Nonam\b", re.I),
+    "Vespers": re.compile(r"\bAd\s+Vesperas\b", re.I),
+    "Compline": re.compile(r"\bAd\s+Completorium\b", re.I),
+}
+
+NEW_BLOCK_RE = re.compile(
+    r"^(?:℣\.|℟\.|Ant\.|Hymnus\b|Capitulum\b|Cap\.|Oratio\b|Lectio\s+[ivx1-9]+|Psalmus\s+\d+|"
+    r"Ad\s+(?:Matut|Laud|Prim|Tert|Sext|Non|Vesp|Complet)|In\s+(?:I|II|III|1|2|3)\.?\s*Noct|"
+    r"Invitatorium\b|Commemoratio\b|Absolutio\b|Benedictio\b|Preces\b|Suffragium\b|Per\s+Annum\b|In\s+Officio\b)",
+    re.I,
+)
+
+
+def clean_line_text(txt: str) -> str:
+    txt = re.sub(r"\s*\|\s*", " ", txt).strip()
+    txt = re.sub(r"\s{2,}", " ", txt)
+    if V_ARTIFACT_RE.match(txt):
+        rest = V_ARTIFACT_RE.sub("", txt)
+        txt = ("℟. " if R_TEXT_START.match(rest) else "℣. ") + rest
+    elif R_ARTIFACT_RE.match(txt):
+        rest = R_ARTIFACT_RE.sub("", txt)
+        txt = ("℣. " if V_TEXT_START.match(rest) else "℟. ") + rest
+    elif re.match(r"^[^A-Za-zÀ-ÿæœÆŒ℣℟]{1,4}\s+", txt):
+        rest = re.sub(r"^[^A-Za-zÀ-ÿæœÆŒ℣℟]{1,4}\s+", "", txt)
+        if V_TEXT_START.match(rest):
+            txt = "℣. " + rest
+        elif R_TEXT_START.match(rest):
+            txt = "℟. " + rest
+    return txt.strip()
+
+
+def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list: list[str], max_paras: int = 28, start_pat: re.Pattern | None = None) -> list:
+    """Reflow narrow 1942 column lines into clean, flowing, prayable paragraphs/rubrics/versicles."""
     def intern(s: str) -> int:
         i = str_idx.get(s)
         if i is None:
@@ -136,32 +179,77 @@ def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list:
             str_list.append(s)
         return i
 
-    blocks = []
-    count = 0
+    # Flatten cleaned lines, optionally starting at the Hour's own heading (e.g. 'Ad Primam')
+    flat = []
+    started = start_pat is None
     for pg in pages:
         for ln in pg.get("lines") or []:
-            if count >= max_lines:
-                break
-            txt = ln["t"].strip()
-            if not txt:
+            txt = clean_line_text(ln["t"])
+            if not txt or len(txt) < 2:
                 continue
-            esc_txt = H.escape(txt)
-            m_vr = VR_START_RE.match(txt)
-            if m_vr:
-                mk = H.escape(m_vr.group(1))
-                rest = H.escape(m_vr.group(2))
-                blocks.append(["v", intern(f'<i class="mk">{mk}</i> {rest}')])
-            elif ln.get("r") or re.match(r"^(?:Ant\.|Hymnus|Capitulum|Oratio|Lectio\s+[ivx1-9]+|Ad\s+(?:Matut|Laud|Prim|Tert|Sext|Non|Vesp|Complet)|In\s+[I1-3]+\.?\s*Noct|Psalmus\s+\d+|Commemoratio)", txt, re.I):
-                if re.match(r"^Ant\.\s+", txt):
-                    rest = H.escape(re.sub(r"^Ant\.\s+", "", txt))
-                    blocks.append(["p", intern(f'<i class="rb">Ant.</i> {rest}')])
+            # Skip stray running head echoes inside body
+            if re.match(r"^\d+\s+Ordinarium\s+divini\s+Officii", txt, re.I):
+                continue
+            if not started:
+                if start_pat.search(txt):
+                    started = True
                 else:
-                    blocks.append(["r", intern(f'<i class="rb">{esc_txt}</i>')])
+                    continue
+            flat.append((bool(ln.get("r", False)), txt))
+    if not flat and start_pat is not None:
+        return format_lines_to_blocks(pages, str_idx, str_list, max_paras=max_paras, start_pat=None)
+
+    # Reflow consecutive lines of the same kind (rubric vs body) into flowing paragraphs
+    blocks = []
+    buf_kind = None  # "r" | "v" | "p"
+    buf_parts: list[str] = []
+
+    def flush():
+        nonlocal buf_kind, buf_parts
+        if not buf_parts:
+            return
+        joined = " ".join(buf_parts).strip()
+        joined = re.sub(r"([A-Za-zæœÆŒ])-\s+([a-zà-ÿæœǽ])", r"\1\2", joined)
+        esc_txt = H.escape(joined)
+        if buf_kind == "v":
+            m_vr = VR_START_RE.match(joined)
+            if m_vr:
+                blocks.append(["v", intern(f'<i class="mk">{H.escape(m_vr.group(1))}</i> {H.escape(m_vr.group(2))}')])
             else:
                 blocks.append(["p", intern(esc_txt)])
-            count += 1
-        if count >= max_lines:
+        elif buf_kind == "r":
+            blocks.append(["r", intern(f'<i class="rb">{esc_txt}</i>')])
+        else:
+            if re.match(r"^Ant\.\s+", joined):
+                rest = H.escape(re.sub(r"^Ant\.\s+", "", joined))
+                blocks.append(["p", intern(f'<i class="rb">Ant.</i> {rest}')])
+            else:
+                blocks.append(["p", intern(esc_txt)])
+        buf_kind = None
+        buf_parts = []
+
+    for is_red, txt in flat:
+        if len(blocks) >= max_paras:
             break
+        m_vr = VR_START_RE.match(txt)
+        is_head = bool(NEW_BLOCK_RE.match(txt))
+        kind = "v" if m_vr else ("r" if is_red else "p")
+
+        # Start a new paragraph on kind change, explicit heading/versicle, or sentence break after >= 160 chars
+        if buf_parts and (
+            kind != buf_kind
+            or is_head
+            or m_vr
+            or (len(" ".join(buf_parts)) >= 160 and re.search(r"[.?!:]$", buf_parts[-1]) and txt[:1].isupper())
+        ):
+            flush()
+            if len(blocks) >= max_paras:
+                break
+        buf_kind = kind
+        buf_parts.append(txt)
+
+    if len(blocks) < max_paras:
+        flush()
     return blocks
 
 
@@ -415,7 +503,7 @@ def main():
                     }])
                     blocks.append(["r", intern(f'<i class="rb">{H.escape(val["note"])}</i>')])
 
-                # 2. Ordinarium (1942 scanned non-changing skeleton for this Hour)
+                # 2. Ordinarium (1942 scanned non-changing skeleton for this Hour, sliced cleanly at Hour start)
                 ord_pages = corpus["Ordinarium"].get(hour, {}).get("pages", [])
                 if ord_pages:
                     blocks.append(["h", f"Ordinarium · {hour}", "1942 Scanned Skeleton", {
@@ -423,7 +511,7 @@ def main():
                         "source": "1942",
                         "cite": cite_span(ord_pages),
                     }])
-                    blocks.extend(format_lines_to_blocks(ord_pages[:2], str_idx, str_list, max_lines=45))
+                    blocks.extend(format_lines_to_blocks(ord_pages, str_idx, str_list, max_paras=16, start_pat=HOUR_START_PAT.get(hour)))
 
                 # 3. Weekly Psalter (1942 scanned Psalterium for the ordotools-assigned weekday & Hour)
                 p_raw = psalt_map.get(hour)
@@ -435,7 +523,7 @@ def main():
                         "source": "1942",
                         "cite": cite_span(ps_pages),
                     }])
-                    blocks.extend(format_lines_to_blocks(ps_pages[:3], str_idx, str_list, max_lines=75))
+                    blocks.extend(format_lines_to_blocks(ps_pages[:4], str_idx, str_list, max_paras=26))
 
                 # 4. Proper of the Day (1942 scanned Sancti / Tempora)
                 if val["proper_pages"]:
@@ -447,7 +535,7 @@ def main():
                         "source": val["source"],
                         "cite": cite_span(val["proper_pages"]),
                     }])
-                    blocks.extend(format_lines_to_blocks(val["proper_pages"][:3], str_idx, str_list, max_lines=95))
+                    blocks.extend(format_lines_to_blocks(val["proper_pages"][:4], str_idx, str_list, max_paras=30))
 
                 # 5. Bound-in Supplement (if applicable, clearly segregated)
                 if val["supplement_pages"] and val["proper_pages"] != val["supplement_pages"]:
@@ -456,7 +544,7 @@ def main():
                         "source": "supplement",
                         "cite": cite_span(val["supplement_pages"]),
                     }])
-                    blocks.extend(format_lines_to_blocks(val["supplement_pages"][:2], str_idx, str_list, max_lines=55))
+                    blocks.extend(format_lines_to_blocks(val["supplement_pages"][:3], str_idx, str_list, max_paras=20))
 
                 # 6. Commune Sanctorum (if feast draws from Common)
                 if val["commune_class"] and val["commune_class"] in corpus["Commune"]:
@@ -467,7 +555,7 @@ def main():
                             "source": "1942",
                             "cite": cite_span(c_pages),
                         }])
-                        blocks.extend(format_lines_to_blocks(c_pages[:2], str_idx, str_list, max_lines=45))
+                        blocks.extend(format_lines_to_blocks(c_pages[:3], str_idx, str_list, max_paras=16))
 
                 # 7. Prime Martyrology explicit note (per DIGITIZATION.md §8)
                 if hour == "Prime":

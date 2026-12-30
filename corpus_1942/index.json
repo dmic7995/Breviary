@@ -1,9 +1,9 @@
 {
   "edition": "Breviarium Romanum (1942)",
   "merge_stats": {
-    "reocr_accepted": 478,
+    "reocr_accepted": 366,
     "total_pages": 5375,
-    "reocr_kept_acrobat": 117
+    "reocr_kept_acrobat": 82
   },
   "ordinarium_pages": {
     "Ante_Post": 3,
@@ -27,22 +27,22 @@
   },
   "tempora_pages": {
     "Adventus": 305,
-    "Nativitas": 59,
+    "Nativitas": 58,
     "Pascha": 166,
     "Epiphania": 97,
-    "Pentecoste_Post_Pentecosten": 735,
-    "Septuagesima_Quadragesima": 405
+    "Pentecoste_Post_Pentecosten": 736,
+    "Septuagesima_Quadragesima": 406
   },
   "sancti_dates_count": 253,
   "sancti_by_month": {
-    "01": 22,
+    "01": 23,
     "02": 17,
     "03": 12,
     "04": 15,
     "05": 26,
     "06": 23,
     "07": 26,
-    "08": 28,
+    "08": 27,
     "09": 21,
     "10": 23,
     "11": 22,
@@ -51,9 +51,9 @@
   "commune_pages": {
     "Unius_Martyris": 3,
     "Plurimorum_Martyrum": 20,
-    "Confessoris_Pontificis": 30,
-    "Confessoris_non_Pontificis": 17,
-    "Virginum": 30,
+    "Confessoris_Pontificis": 36,
+    "Confessoris_non_Pontificis": 15,
+    "Virginum": 26,
     "nec_Virginum": 8,
     "Dedicationis": 19,
     "BMV": 12

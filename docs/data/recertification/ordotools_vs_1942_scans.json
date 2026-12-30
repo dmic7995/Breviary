@@ -2,9 +2,9 @@
   "edition": "Breviarium Romanum (1942) — Scan-Native Assembly",
   "days_total": 396,
   "validation_counts": {
-    "confirmed_1942": 336,
+    "confirmed_1942": 335,
     "feria_psalter": 39,
-    "commune_fallback": 17,
+    "commune_fallback": 18,
     "confirmed_1942_plus_supplement": 3,
     "post_1942_absent": 1
   },
