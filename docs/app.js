@@ -1,5 +1,5 @@
-import { createHorarium } from "./horarium.js?v=1aab5da7c0";
-import { emblemFor } from "./emblems.js?v=1aab5da7c0";
+import { createHorarium } from "./horarium.js?v=91dd958bf6";
+import { emblemFor } from "./emblems.js?v=91dd958bf6";
 
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office

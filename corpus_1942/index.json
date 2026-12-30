@@ -1,9 +1,9 @@
 {
   "edition": "Breviarium Romanum (1942)",
   "merge_stats": {
+    "reocr_accepted": 478,
     "total_pages": 5277,
-    "reocr_kept_acrobat": 26,
-    "reocr_accepted": 480
+    "reocr_kept_acrobat": 117
   },
   "ordinarium_pages": {
     "Ante_Post": 3,
@@ -26,12 +26,12 @@
     "Sabbato": 42
   },
   "tempora_pages": {
-    "Adventus": 304,
-    "Nativitas": 58,
+    "Adventus": 305,
+    "Nativitas": 59,
     "Pascha": 166,
     "Epiphania": 97,
-    "Pentecoste_Post_Pentecosten": 731,
-    "Septuagesima_Quadragesima": 403
+    "Pentecoste_Post_Pentecosten": 735,
+    "Septuagesima_Quadragesima": 405
   },
   "sancti_dates_count": 253,
   "sancti_by_month": {
@@ -45,8 +45,8 @@
     "08": 28,
     "09": 21,
     "10": 23,
-    "11": 23,
-    "12": 17
+    "11": 22,
+    "12": 18
   },
   "commune_pages": {
     "Unius_Martyris": 3,

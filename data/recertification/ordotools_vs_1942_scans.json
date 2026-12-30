@@ -170,9 +170,9 @@
       "season": "Adventus",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, p. 426",
+      "citation": "Pars Hiemalis, p. 305",
       "commune": "BMV",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 426)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 305)."
     },
     "2026-12-10": {
       "ordotools_title": "De III die infra Octavam Conceptionis Immaculatæ B. M. V.",
@@ -203,9 +203,9 @@
       "season": "Adventus",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, p. 426",
+      "citation": "Pars Hiemalis, p. 305",
       "commune": "BMV",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 426)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 305)."
     },
     "2026-12-13": {
       "ordotools_title": "Dominica III Adventus",
@@ -236,9 +236,9 @@
       "season": "Adventus",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, p. 426",
+      "citation": "Pars Hiemalis, p. 305",
       "commune": "BMV",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 426)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, p. 305; keyword hits: octaua, conceptionis)."
     },
     "2026-12-16": {
       "ordotools_title": "S. Eusebii Episcopi et Martyris",
@@ -304,7 +304,7 @@
       "feast_in_1942": true,
       "citation": "Pars Hiemalis, pp. 749–751",
       "commune": "Apostolorum",
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, pp. 749–751; keyword hits: thomae)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, pp. 749–751; keyword hits: 12-21)."
     },
     "2026-12-22": {
       "ordotools_title": "Feria III",
@@ -907,9 +907,9 @@
       "season": "Septuagesima_Quadragesima",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Verna, pp. 353–414",
+      "citation": "Pars Verna, pp. 340–414",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 353–414)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 340–414)."
     },
     "2027-02-15": {
       "ordotools_title": "Feria II",
@@ -984,9 +984,9 @@
       "season": "Septuagesima_Quadragesima",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Verna, pp. 353–414",
+      "citation": "Pars Verna, pp. 340–414",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 353–414)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 340–414)."
     },
     "2027-02-22": {
       "ordotools_title": "In Cathedra S. Petri Apostoli",
@@ -1061,9 +1061,9 @@
       "season": "Septuagesima_Quadragesima",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Verna, pp. 353–379",
+      "citation": "Pars Verna, pp. 367–380",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 353–379)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 367–380)."
     },
     "2027-03-01": {
       "ordotools_title": "Feria II",
@@ -1138,9 +1138,9 @@
       "season": "Septuagesima_Quadragesima",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Verna, pp. 353–414",
+      "citation": "Pars Verna, pp. 340–414",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 353–414)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Verna, pp. 340–414)."
     },
     "2027-03-08": {
       "ordotools_title": "S. Joannis a Deo Confessoris",
@@ -1734,7 +1734,7 @@
       "feast_in_1942": true,
       "citation": "Pars Verna, pp. 868–871",
       "commune": "Virginum",
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Verna, pp. 868–871; keyword hits: senensis, uirginis)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Verna, pp. 868–871; keyword hits: catharinae, senensis, uirginis)."
     },
     "2027-05-01": {
       "ordotools_title": "SS. Philippi et Jacobi App",
@@ -2777,9 +2777,9 @@
       "season": "Pentecoste_Post_Pentecosten",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Aestiva, pp. 827–831",
+      "citation": "Pars Aestiva, pp. 827–830",
       "commune": "Unius_Martyris",
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Aestiva, pp. 827–831; keyword hits: inuentione, stephani)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Aestiva, pp. 827–830; keyword hits: inuentione, stephani)."
     },
     "2027-08-04": {
       "ordotools_title": "S. Dominici Confessoris",
@@ -3448,9 +3448,9 @@
       "season": "Pentecoste_Post_Pentecosten",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Autumnalis, pp. 449–452 · Pars Aestiva, pp. 399–410",
+      "citation": "Pars Autumnalis, pp. 449–452 · Pars Aestiva, pp. 399–401",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Autumnalis, pp. 449–452 · Pars Aestiva, pp. 399–410)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Autumnalis, pp. 449–452 · Pars Aestiva, pp. 399–401)."
     },
     "2027-10-04": {
       "ordotools_title": "S. Francisci Confessoris",
@@ -3525,9 +3525,9 @@
       "season": "Pentecoste_Post_Pentecosten",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Autumnalis, pp. 451–466 · Pars Aestiva, pp. 399–400",
+      "citation": "Pars Autumnalis, pp. 453–466 · Pars Aestiva, pp. 399–401",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Autumnalis, pp. 451–466 · Pars Aestiva, pp. 399–400)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Autumnalis, pp. 453–466 · Pars Aestiva, pp. 399–401)."
     },
     "2027-10-11": {
       "ordotools_title": "In Maternitate B. M. V.",
@@ -3602,9 +3602,9 @@
       "season": "Pentecoste_Post_Pentecosten",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Autumnalis, pp. 453–456 · Pars Aestiva, pp. 399–400",
+      "citation": "Pars Autumnalis, pp. 454–456 · Pars Aestiva, pp. 399–401",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium de Tempore (Pars Autumnalis, pp. 453–456 · Pars Aestiva, pp. 399–400)."
+      "note": "Confirmed in 1942 Proprium de Tempore (Pars Autumnalis, pp. 454–456 · Pars Aestiva, pp. 399–401)."
     },
     "2027-10-18": {
       "ordotools_title": "S. Lucæ Evangelistæ",
@@ -3745,9 +3745,9 @@
       "season": "Pentecoste_Post_Pentecosten",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Autumnalis, pp. 607–611",
+      "citation": "Pars Autumnalis, pp. 642–643",
       "commune": null,
-      "note": "Located in 1942 Proprium Sanctorum (Pars Autumnalis, pp. 607–611)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Autumnalis, pp. 642–643)."
     },
     "2027-10-31": {
       "ordotools_title": "In Festo D. N. J. C. Regis",
@@ -3811,9 +3811,9 @@
       "season": "Pentecoste_Post_Pentecosten",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Autumnalis, p. 762",
+      "citation": "Pars Autumnalis, pp. 393–731",
       "commune": null,
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Autumnalis, p. 762; keyword hits: 11-05)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Autumnalis, pp. 393–731)."
     },
     "2027-11-06": {
       "ordotools_title": "De VI die infra Octavam Omnium Sanctorum",
@@ -4185,9 +4185,9 @@
       "season": "Adventus",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, p. 426",
+      "citation": "Pars Hiemalis, p. 305",
       "commune": "BMV",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 426)."
+      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 305)."
     },
     "2027-12-10": {
       "ordotools_title": "De III die infra Octavam Conceptionis Immaculatæ B. M. V.",
@@ -4251,9 +4251,9 @@
       "season": "Adventus",
       "status": "confirmed_1942",
       "feast_in_1942": true,
-      "citation": "Pars Hiemalis, p. 426",
+      "citation": "Pars Hiemalis, p. 305",
       "commune": "BMV",
-      "note": "Located in 1942 Proprium Sanctorum (Pars Hiemalis, p. 426)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, p. 305; keyword hits: octaua, conceptionis)."
     },
     "2027-12-16": {
       "ordotools_title": "S. Eusebii Episcopi et Martyris",
@@ -4319,7 +4319,7 @@
       "feast_in_1942": true,
       "citation": "Pars Hiemalis, pp. 749–751",
       "commune": "Apostolorum",
-      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, pp. 749–751; keyword hits: thomae)."
+      "note": "Confirmed in 1942 Proprium Sanctorum (Pars Hiemalis, pp. 749–751; keyword hits: 12-21)."
     },
     "2027-12-22": {
       "ordotools_title": "Feria IV",

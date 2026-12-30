@@ -1,26 +1,23 @@
 {
  "reference": "Divinum Officium Latin (web/www/horas/Latin), MIT",
- "pages_in_site_data": 5513,
+ "pages_in_site_data": 5277,
  "pages_scanned": 5375,
  "grades": {
-  "minor (dictionary repair)": 2928,
-  "columns mixed": 849,
-  "empty or near-empty": 30,
-  "heavy misreads": 113,
-  "clean": 1440,
-  "rubrics (no reference text)": 153
+  "rubrics (no reference text)": 1030,
+  "minor (dictionary repair)": 2750,
+  "clean": 1497
  },
  "labels": {
-  "checked": 225,
+  "checked": 223,
   "wrong": 47
  },
  "error_classes": {
   "other unknown word (mostly fragments of mixed columns)": {
-   "count": 475031,
+   "count": 456958,
    "examples": [
     "mine",
-    "mini",
     "runt",
+    "mini",
     "sti",
     "nem",
     "tus",
@@ -29,20 +26,20 @@
    ]
   },
   "l read as I or 1": {
-   "count": 15848,
+   "count": 15218,
    "examples": [
     "1",
     "11",
-    "eIeison",
-    "1l",
     "i11",
+    "1l",
+    "l1",
     "e1",
-    "E1",
-    "il1"
+    "il1",
+    "Ib"
    ]
   },
   "u read as n": {
-   "count": 14829,
+   "count": 14024,
    "examples": [
     "niam",
     "nis",
@@ -55,33 +52,20 @@
    ]
   },
   "e read as c": {
-   "count": 5004,
+   "count": 3866,
    "examples": [
     "ci",
-    "cr",
     "cia",
+    "cr",
     "cat",
-    "cas",
     "cam",
-    "ct",
-    "prec"
-   ]
-  },
-  "word split at a line end": {
-   "count": 3843,
-   "examples": [
-    "cite",
-    "tus",
-    "mur",
-    "stia",
-    "ntur",
-    "eri",
-    "runt",
-    "eculum"
+    "cas",
+    "prec",
+    "cl"
    ]
   },
   "m read as 'rn'": {
-   "count": 3325,
+   "count": 3509,
    "examples": [
     "rnum",
     "rnam",
@@ -93,8 +77,21 @@
     "rneis"
    ]
   },
+  "word split at a line end": {
+   "count": 3458,
+   "examples": [
+    "cite",
+    "tus",
+    "mur",
+    "stia",
+    "ntur",
+    "eri",
+    "runt",
+    "mine"
+   ]
+  },
   "æ read as 're'": {
-   "count": 2859,
+   "count": 2065,
    "examples": [
     "ret",
     "cere",
@@ -102,47 +99,34 @@
     "requi",
     "redem",
     "lere",
-    "reternales",
-    "Redem"
+    "Redem",
+    "crel"
    ]
   },
   "initial letter dropped (drop cap)": {
-   "count": 1856,
+   "count": 916,
    "examples": [
-    "Yrie",
     "Inv",
     "Ost",
-    "Ixit",
     "Ist",
     "Omini",
-    "Etrus",
+    "EMus",
+    "Civit",
+    "Emini",
     "Aulus"
    ]
   },
   "æ/œ read as 'a:'/'o:'": {
-   "count": 19,
+   "count": 17,
    "examples": [
+    "Pap:",
     "san:",
     "public:",
-    "dilu:",
     "uterqu:",
-    "ens:",
     "ir:",
     "unic:",
-    "sen:"
-   ]
-  },
-  "Æ read as 'lE'": {
-   "count": 16,
-   "examples": [
-    "lEgypti",
-    "lEterna",
-    "lEgypto",
-    "lEdificavit",
-    "lEdificavitque",
-    "lEstimatus",
-    "lEgris",
-    "lEternus"
+    "dilu:",
+    "Prop:"
    ]
   }
  },
@@ -182,5 +166,5 @@
    "gaps": []
   }
  },
- "regions": 38
+ "regions": 0
 }

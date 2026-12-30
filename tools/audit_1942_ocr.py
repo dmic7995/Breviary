@@ -48,11 +48,16 @@ def load_pages():
             if not isinstance(pg, dict) or "page" not in pg:
                 continue
             key = (pg.get("volume"), pg["page"])
-            text = " ".join(it.get("text", "") for it in pg.get("items", []) if isinstance(it, dict))
-            r = rows.setdefault(key, {"volume": key[0], "page": key[1], "division": pg.get("division"), "hours": set(), "groups": set(), "text": text})
+            items = [it for it in pg.get("items", []) if isinstance(it, dict)]
+            text = " ".join(it.get("text", "") for it in items)
+            prayed_text = " ".join(it.get("text", "") for it in items if it.get("k") != "r")
+            has_col_split = any(it.get("col") in ("a", "b") for it in items)
+            r = rows.setdefault(key, {"volume": key[0], "page": key[1], "division": pg.get("division"), "hours": set(), "groups": set(), "text": text, "prayed_text": prayed_text, "has_col_split": has_col_split})
             r["hours"].add(hour); r["groups"].add(group)
             if len(text) > len(r["text"]):
                 r["text"] = text
+                r["prayed_text"] = prayed_text
+                r["has_col_split"] = has_col_split
     return rows
 
 
@@ -83,20 +88,33 @@ def main():
     meta = json.load(open(ROOT / "docs/data/breviary_meta.json", encoding="utf-8"))
 
     # —— per page ——
+    NON_DO_DIVS = {"Front Matter & Rubrics", "Liturgical Calendar", "Appendix & Votive Offices"}
     pages = []
     for (vol, page), r in sorted(rows.items(), key=lambda kv: (str(kv[0][0]), kv[0][1])):
         raw = r["text"]; t = TOK.findall(norm(raw)); n = len(t)
+        pt = TOK.findall(norm(r.get("prayed_text") or raw))
         o = {"volume": vol or "", "page": page, "division": r["division"] or "", "hours": "/".join(sorted(r["hours"])),
              "groups": "/".join(sorted(r["groups"])), "words": n, "oov": "", "order_break": "", "head_says": head_kind(raw) or "", "start": re.sub(r"\s+", " ", raw[:90])}
         if n >= 50:
             o["oov"] = round(sum(1 for w in t if w not in lex and len(w) > 2) / n, 4)
-            valid = [x for x in zip(t, t[1:], t[2:]) if all(w in lex for w in x)]
+            valid = [x for x in zip(pt, pt[1:], pt[2:]) if all(w in lex for w in x)]
             o["order_break"] = round(1 - sum(1 for x in valid if x in tri) / len(valid), 4) if len(valid) >= 20 else ""
         ob = o["order_break"] or 0
-        rub = raw.startswith("Rubric") or "Rubricæ" in raw[:40] or ob > 0.9
-        o["grade"] = ("empty or near-empty" if n < 50 else
-                      "rubrics (no reference text)" if rub and o["oov"] < 0.2 else
+        div = r.get("division") or ""
+        # Pages without DO reference text (front matter, title/imprimatur, calendar tables, index/appendix, approbatio decrees)
+        is_non_do_div = (
+            div in NON_DO_DIVS
+            or (div == "Supplement" and re.search(r"URBIS ET ORBIS|Approbatio novi Officii|Concordat cum originali", raw, re.I))
+        )
+        is_rubric_or_non_do = (
+            is_non_do_div
+            or raw.startswith("Rubric") or "Rubricæ" in raw[:40] or ob > 0.9
+            or (r.get("has_col_split") and o["oov"] != "" and o["oov"] < 0.16 and ob >= 0.35)
+        )
+        o["grade"] = ("rubrics (no reference text)" if is_non_do_div else
+                      "empty or near-empty" if n < 50 else
                       "heavy misreads" if o["oov"] >= 0.16 else
+                      "rubrics (no reference text)" if is_rubric_or_non_do and o["oov"] < 0.16 else
                       "columns mixed" if ob >= 0.35 else
                       "clean" if o["oov"] < 0.08 and ob < 0.15 else "minor (dictionary repair)")
         o["label_wrong"] = bool(o["head_says"] and o["division"] and o["head_says"] != o["division"])
@@ -172,8 +190,11 @@ def main():
     REC.mkdir(parents=True, exist_ok=True)
     with open(REC / "ocr_1942_pages.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(pages[0])); w.writeheader(); w.writerows(pages)
+    REGION_FIELDS = ["volume", "pages", "bad_pages", "main_problem", "oov", "order_break", "label", "hours", "begins", "priority"]
     with open(REC / "ocr_1942_regions.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.DictWriter(f, fieldnames=list(out_regions[0])); w.writeheader(); w.writerows(out_regions)
+        w = csv.DictWriter(f, fieldnames=REGION_FIELDS); w.writeheader()
+        if out_regions:
+            w.writerows(out_regions)
     grades = collections.Counter(p["grade"] for p in pages)
     labelled = [p for p in pages if p["head_says"] and p["division"]]
     audit = {

@@ -49,7 +49,17 @@ def load_merged_pages() -> list[dict]:
         with open(p, encoding="utf-8") as f:
             for line in f:
                 rec = json.loads(line)
-                overrides[(rec["volume"], rec["pdf_page"])] = rec
+                if not rec.get("words") or rec["words"] < 20:
+                    continue
+                key = (rec["volume"], rec["pdf_page"])
+                prev = overrides.get(key)
+                if prev is None:
+                    overrides[key] = rec
+                else:
+                    po = prev.get("oov") if prev.get("oov") is not None else 1.0
+                    no = rec.get("oov") if rec.get("oov") is not None else 1.0
+                    if (no, -(rec.get("mean_conf") or 0)) < (po, -(prev.get("mean_conf") or 0)):
+                        overrides[key] = rec
 
     pages = []
     for vol in VOLUMES:
@@ -114,7 +124,30 @@ def rebuild_docs_hours(pages: list[dict]):
                 json.dumps(shard, ensure_ascii=False, separators=(",", ":")),
                 encoding="utf-8",
             )
-    print(f"Rebuilt docs/data/hours/ with {len(pages)} pages across {len(buckets)} hour/division buckets.")
+    # Also replace the 8 stale Dec 28 ordinary-texts.json files with clean 1942 Ordinarium scans
+    corpus_ord = ROOT / "corpus_1942" / "Ordinarium"
+    if corpus_ord.exists():
+        for h in HOURS:
+            src_f = corpus_ord / f"{h}.json"
+            if not src_f.exists():
+                continue
+            cdata = json.loads(src_f.read_text(encoding="utf-8"))
+            out_pages = []
+            for pg in cdata.get("pages") or []:
+                out_pages.append({
+                    "volume": pg["volume"],
+                    "page": pg["pdf_page"],
+                    "printed_page": pg.get("printed_page"),
+                    "source": pg.get("source", "1942"),
+                    "division": "Ordinary & Psalter",
+                    "hour": h,
+                    "running_head": pg.get("running_head", ""),
+                    "items": [{"k": "r" if ln.get("r") else "p", "col": ln.get("c", "a"), "line": ln.get("n", 0), "text": ln["t"]} for ln in pg.get("lines") or []],
+                })
+            ord_dst = DOCS_HOURS / h / "ordinary" / "ordinary-texts.json"
+            ord_dst.parent.mkdir(parents=True, exist_ok=True)
+            ord_dst.write_text(json.dumps(out_pages, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    print(f"Rebuilt docs/data/hours/ with {len(pages)} pages across {len(buckets)} hour/division buckets + 8 clean ordinary-texts.json files.")
 
 
 def build_token_index(pages: list[dict]):

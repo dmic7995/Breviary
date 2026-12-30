@@ -212,8 +212,15 @@ def extract_page_image(pdf_path: Path, pdf_page: int, tmpdir: str) -> Image.Imag
     return Image.open(imgs[0]).convert("RGB")
 
 
-def ocr_column(crop: Image.Image, tmp_png: str) -> list[dict]:
-    crop.save(tmp_png)
+def ocr_column(crop: Image.Image, tmp_png: str, psm: int = 6) -> list[dict]:
+    # Gentle local contrast stretch (2nd-98th pct) if scan is faded
+    arr = np.asarray(crop).astype(np.float32)
+    p2v, p98v = np.percentile(arr, (2, 98))
+    if p98v - p2v < 170 and p98v > p2v + 15:
+        arr = np.clip((arr - p2v) * (245.0 / (p98v - p2v)), 0, 255).astype(np.uint8)
+        Image.fromarray(arr).save(tmp_png)
+    else:
+        crop.save(tmp_png)
     cmd = [
         TESSERACT,
         tmp_png,
@@ -223,7 +230,7 @@ def ocr_column(crop: Image.Image, tmp_png: str) -> list[dict]:
         "-l",
         "lat",
         "--psm",
-        "6",
+        str(psm),
         "--oem",
         "1",
         "-c",
@@ -279,7 +286,11 @@ def process_one(task: tuple[str, int, bool]) -> dict:
                 PROOF_IMG_DIR.mkdir(parents=True, exist_ok=True)
                 col_crop.save(PROOF_IMG_DIR / f"{vol}_p{pdf_page}_{col_label}.jpg", quality=82)
             padded = ImageOps.expand(col_crop, border=PAD, fill=(242, 236, 224))
-            t_lines = ocr_column(padded, os.path.join(tmpdir, f"col_{col_label}.png"))
+            t_lines = ocr_column(padded, os.path.join(tmpdir, f"col_{col_label}.png"), psm=6)
+            if sum(len(ws) for ws in t_lines) < 20:
+                t_lines_alt = ocr_column(padded, os.path.join(tmpdir, f"col_{col_label}_3.png"), psm=3)
+                if sum(len(ws) for ws in t_lines_alt) > sum(len(ws) for ws in t_lines):
+                    t_lines = t_lines_alt
             for li, ws in enumerate(t_lines):
                 words_out = []
                 red_words = 0
@@ -356,7 +367,7 @@ def process_one(task: tuple[str, int, bool]) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["pilot", "priority", "genuine"], default="genuine")
+    ap.add_argument("--mode", choices=["pilot", "priority", "genuine", "zero_out"], default="genuine")
     ap.add_argument("--limit", type=int, default=0, help="Optional cap on number of pages")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
@@ -365,6 +376,32 @@ def main():
     targets = []
     if args.mode == "pilot":
         targets = [("pars-hiemalis", p, True) for p in range(264, 284)]
+    elif args.mode == "zero_out":
+        # Target EVERY remaining heavy_misreads, empty, or unsplit-column page from ocr_1942_pages.csv
+        seen = set()
+        ordered = []
+        audit_csv = ROOT / "data" / "recertification" / "ocr_1942_pages.csv"
+        rep_cols = {}
+        for vol_f in sorted(REPAIRED_DIR.glob("pars-*.jsonl")):
+            for line in open(vol_f, encoding="utf-8"):
+                r = json.loads(line)
+                rep_cols[(r["volume"], r["pdf_page"])] = r.get("cols_count", 2)
+        with open(audit_csv, encoding="utf-8") as cf_in:
+            for r in csv.DictReader(cf_in):
+                vol = r["volume"].strip()
+                if not vol:
+                    continue
+                pp = int(r["page"])
+                key = (vol, pp)
+                if key in seen:
+                    continue
+                g = r["grade"]
+                if g in ("heavy misreads", "empty or near-empty") or (g == "columns mixed" and rep_cols.get(key, 2) == 1):
+                    seen.add(key)
+                    ordered.append(key)
+        if args.limit > 0:
+            ordered = ordered[: args.limit]
+        targets = [(v, p, False) for (v, p) in ordered]
     elif args.mode == "genuine":
         seen = set()
         ordered = []

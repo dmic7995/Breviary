@@ -132,7 +132,18 @@ def load_best_pages() -> tuple[list[dict], dict]:
         with open(p, encoding="utf-8") as f:
             for line in f:
                 rec = json.loads(line)
-                overrides[(rec["volume"], rec["pdf_page"])] = rec
+                if not rec.get("words") or rec["words"] < 20:
+                    continue
+                key = (rec["volume"], rec["pdf_page"])
+                prev = overrides.get(key)
+                if prev is None:
+                    overrides[key] = rec
+                else:
+                    # Keep whichever re-OCR pass has lower OOV (or higher mean_conf on tie)
+                    po = prev.get("oov") if prev.get("oov") is not None else 1.0
+                    no = rec.get("oov") if rec.get("oov") is not None else 1.0
+                    if (no, -(rec.get("mean_conf") or 0)) < (po, -(prev.get("mean_conf") or 0)):
+                        overrides[key] = rec
 
     pages = []
     stats = collections.Counter()

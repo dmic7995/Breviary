@@ -8,7 +8,7 @@
 // The selector follows a mouse anywhere on the page and a finger on the dial, on a
 // critically damped spring, and leans gently into the Hour it nears.
 
-import { createCloud } from "./cloud.js?v=1aab5da7c0";
+import { createCloud } from "./cloud.js?v=91dd958bf6";
 
 const TAU = Math.PI * 2;
 // clockwise from the top; typical hour of prayer (Divino Afflatu horarium, as kept in choir)
@@ -203,20 +203,27 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
       return `<path class="hz-seg${prayed.has(L.key) ? " on" : ""}" data-h="${L.key}" d="${arc(R - 13, a - SLOT / 2 + gap, a + SLOT / 2 - gap)}"/>`;
     }).join("");
     let ticks = "";
-    for (let k = 0; k < 48; k++) {
-      const a = k * TAU / 48, major = k % 6 === 0;
-      const r0 = R - (major ? 30 : 27), r1 = R - 24;
-      ticks += `<line class="hz-tick${major ? " maj" : ""}" x1="${(R + r0 * Math.sin(a)).toFixed(1)}" y1="${(R - r0 * Math.cos(a)).toFixed(1)}" x2="${(R + r1 * Math.sin(a)).toFixed(1)}" y2="${(R - r1 * Math.cos(a)).toFixed(1)}"/>`;
+    for (let k = 0; k < 96; k++) {
+      const a = k * TAU / 96, major = k % 12 === 0, med = k % 3 === 0;
+      const r0 = R - (major ? 31 : med ? 27.5 : 25.8), r1 = R - 24;
+      ticks += `<line class="hz-tick${major ? " maj" : med ? "" : " sub"}" x1="${(R + r0 * Math.sin(a)).toFixed(1)}" y1="${(R - r0 * Math.cos(a)).toFixed(1)}" x2="${(R + r1 * Math.sin(a)).toFixed(1)}" y2="${(R - r1 * Math.cos(a)).toFixed(1)}"/>`;
     }
     svg.innerHTML = `
-      <circle class="hz-frame" cx="${R}" cy="${R}" r="${R - 2}"/><circle class="hz-frame" cx="${R}" cy="${R}" r="${R - 6}"/>
+      <circle class="hz-frame" cx="${R}" cy="${R}" r="${R - 2}"/><circle class="hz-frame hz-frame-in" cx="${R}" cy="${R}" r="${R - 6.5}"/>
       ${segs}
       <circle class="hz-rim" cx="${R}" cy="${R}" r="${G.Rk}"/>
       ${ticks}
 `;
   }
 
-  function nowH() { const d = new Date(); return d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600; }
+// True synodic moon phase (0 = new, 0.5 = full, 1 = new) for horological moonphase complication
+function lunarPhase(date = new Date()) {
+  const SYNODIC = 29.530588853;
+  const ref = Date.UTC(2000, 0, 6, 18, 14, 0);
+  const days = (date.getTime() - ref) / 86400000;
+  return (((days / SYNODIC) % 1) + 1) % 1;
+}
+function nowH() { const d = new Date(); return d.getHours() + d.getMinutes() / 60 + d.getSeconds() / 3600 + d.getMilliseconds() / 3600000; }
 
   // —— the hand ——
   function buildHand() {
@@ -257,8 +264,12 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
         <radialGradient id="hh-bub" cx=".38" cy=".32" r=".75">
           <stop offset="0" style="stop-color:var(--hh-g0);stop-opacity:.55"/><stop offset=".6" style="stop-color:var(--hh-g1);stop-opacity:.16"/><stop offset="1" style="stop-color:var(--hh-g2);stop-opacity:.08"/>
         </radialGradient>
-        <filter id="hh-sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="${(R * 0.006).toFixed(2)}" stdDeviation="${(R * 0.006).toFixed(2)}" flood-color="#000" flood-opacity=".32"/></filter>
+        <filter id="hh-sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow class="hh-sh-fe" dx="0" dy="${(R * 0.006).toFixed(2)}" stdDeviation="${(R * 0.007).toFixed(2)}" flood-color="#000" flood-opacity=".36"/></filter>
       </defs>
+      <g class="hh-sec" opacity="0">
+        <line x1="0" y1="${(rb * 1.9).toFixed(1)}" x2="0" y2="${(-G.Rk * 0.88).toFixed(1)}" stroke="var(--hh-g1)" stroke-width="${Math.max(0.8, R * 0.0038).toFixed(2)}" stroke-linecap="round"/>
+        <circle cx="0" cy="${(rb * 1.9).toFixed(1)}" r="${Math.max(1.8, R * 0.009).toFixed(2)}" fill="var(--hh-g1)"/>
+      </g>
       <g class="hh-body" filter="url(#hh-sh)">
         <g class="hh-rot">
           <path class="hh-g" d="${tailPath}"/>
@@ -282,7 +293,8 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
       </g>`;
     H = { R, Rs, rt, s, dr, rot: handSvg.querySelector(".hh-rot"), tip: handSvg.querySelector(".hh-tip"), bub: handSvg.querySelector(".hh-bubble"), pierce: handSvg.querySelector(".hh-pierce"),
           neck: handSvg.querySelector(".hh-neck"), bead: handSvg.querySelector(".hh-bead"), boss: handSvg.querySelector(".hh-boss"),
-          body: handSvg.querySelector(".hh-body"), sun: handSvg.querySelector(".hh-sun"), moon: handSvg.querySelector(".hh-moon") };
+          body: handSvg.querySelector(".hh-body"), sun: handSvg.querySelector(".hh-sun"), moon: handSvg.querySelector(".hh-moon"),
+          secHand: handSvg.querySelector(".hh-sec"), shFe: handSvg.querySelector(".hh-sh-fe"), gilt: handSvg.querySelector("#hh-gilt") };
     H.boss.setAttribute("transform", `translate(${R} ${R})`);
     handKey = "";
     drawHand(performance.now() / 1000);
@@ -308,6 +320,29 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     root.classList.toggle("has-hand", isToday);
     if (!isToday) return;
     const a = angleOfTime(h);
+    // Live 4 Hz (28,800 vph) mechanical chronometer sweep-second needle + dynamic luminary shadow
+    if (H.secHand) {
+      if (live && isToday && !reduced.matches) {
+        const dNow = new Date();
+        const sQuant = Math.floor((dNow.getSeconds() + dNow.getMilliseconds() / 1000) * 4) / 4; // 4 Hz beat
+        const sDeg = (sQuant / 60) * 360;
+        H.secHand.setAttribute("transform", `translate(${H.R} ${H.R}) rotate(${sDeg.toFixed(2)})`);
+        H.secHand.setAttribute("opacity", "0.52");
+      } else {
+        H.secHand.setAttribute("opacity", "0");
+      }
+    }
+    if (H.shFe) {
+      const shDist = H.R * 0.011;
+      H.shFe.setAttribute("dx", (-Math.sin(theta) * shDist).toFixed(2));
+      H.shFe.setAttribute("dy", (Math.cos(theta) * shDist + H.R * 0.004).toFixed(2));
+    }
+    if (H.gilt) {
+      const gx = 0.5 + 0.45 * Math.sin(theta - a);
+      const gy = 0.5 - 0.45 * Math.cos(theta - a);
+      H.gilt.setAttribute("x1", gx.toFixed(2)); H.gilt.setAttribute("y1", gy.toFixed(2));
+      H.gilt.setAttribute("x2", (1 - gx).toFixed(2)); H.gilt.setAttribute("y2", (1 - gy).toFixed(2));
+    }
     const { b: raw, at } = bloomAt(h);
     const b = raw * raw * (3 - 2 * raw);
     const breathe = b > 0.9 && !reduced.matches ? 1 + 0.03 * Math.sin(sec * 1.6) : 1;
@@ -427,15 +462,53 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     const lg = ctx.createLinearGradient(0, 0, 0, S);
     lg.addColorStop(0, rgba(zen)); lg.addColorStop(0.62, rgba(mix(zen, hor, 0.55))); lg.addColorStop(1, rgba(hor));
     ctx.fillStyle = lg; ctx.fillRect(0, 0, S, S);
-    // the luminary rides with the selector
+    // Subtle engine-turned guilloché sunburst sheen rotating with light angle
+    ctx.save();
+    ctx.translate(c, c);
+    ctx.rotate(theta * 0.35);
+    const sheenCol = day > 0.5 ? [255, 250, 236] : mix(pal.acc, [255, 245, 220], 0.4);
+    for (let k = 0; k < 2; k++) {
+      ctx.rotate(Math.PI);
+      const sg = ctx.createLinearGradient(0, -r, 0, r * 0.2);
+      sg.addColorStop(0, rgba(sheenCol, day > 0.5 ? 0.075 : 0.045));
+      sg.addColorStop(0.5, rgba(sheenCol, 0));
+      ctx.fillStyle = sg;
+      ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, r, -Math.PI * 0.62, -Math.PI * 0.38); ctx.closePath(); ctx.fill();
+    }
+    ctx.restore();
+    // the luminary rides with the selector: true solar disc or synodic lunar phase disc
     const la = theta, lr = r * 0.76;   // outside the words in the centre
     const lx = c + lr * Math.sin(la), ly = c - lr * Math.cos(la);
     const sunUp = day > 0.02 || twi > 0.3;
     const glowCol = sunUp ? mix(pal.warm, [255, 248, 230], day) : mix(pal.acc, pal.ink, 0.5);
-    const glow = ctx.createRadialGradient(lx, ly, 0, lx, ly, r * (sunUp ? 0.9 : 0.55));
-    glow.addColorStop(0, rgba(glowCol, sunUp ? 0.55 * Math.max(day, twi) : 0.16));
+    const glow = ctx.createRadialGradient(lx, ly, 0, lx, ly, r * (sunUp ? 0.92 : 0.58));
+    glow.addColorStop(0, rgba(glowCol, sunUp ? 0.58 * Math.max(day, twi) : 0.18));
+    glow.addColorStop(0.42, rgba(glowCol, sunUp ? 0.18 * Math.max(day, twi) : 0.06));
     glow.addColorStop(1, rgba(glowCol, 0));
     ctx.fillStyle = glow; ctx.fillRect(0, 0, S, S);
+    if (sunUp) {
+      // Soft limb-darkened solar disc
+      const sr = r * (0.048 + 0.014 * twi);
+      const sg2 = ctx.createRadialGradient(lx, ly, 0, lx, ly, sr);
+      sg2.addColorStop(0, rgba([255, 253, 242], 0.85 * Math.max(day, twi)));
+      sg2.addColorStop(0.7, rgba(mix(pal.warm, [255, 236, 185], day), 0.55 * Math.max(day, twi)));
+      sg2.addColorStop(1, rgba(pal.warm, 0));
+      ctx.fillStyle = sg2; ctx.beginPath(); ctx.arc(lx, ly, sr, 0, TAU); ctx.fill();
+    } else if (night > 0.25) {
+      // Real horological moonphase complication (synodic lunar disc)
+      const mr = r * 0.042, ph = lunarPhase();
+      ctx.save(); ctx.translate(lx, ly);
+      ctx.beginPath(); ctx.arc(0, 0, mr, 0, TAU); ctx.clip();
+      ctx.fillStyle = rgba(mix(pal.n0, [10, 14, 24], 0.5), 0.65 * night); ctx.fillRect(-mr, -mr, mr * 2, mr * 2);
+      const illum = Math.cos(ph * TAU); // +1 new, -1 full
+      ctx.fillStyle = rgba([245, 240, 224], 0.82 * night);
+      ctx.beginPath();
+      const waxing = ph < 0.5;
+      ctx.arc(0, 0, mr, waxing ? -Math.PI / 2 : Math.PI / 2, waxing ? Math.PI / 2 : -Math.PI / 2, false);
+      ctx.ellipse(0, 0, Math.abs(illum) * mr, mr, 0, waxing ? Math.PI / 2 : -Math.PI / 2, waxing ? -Math.PI / 2 : Math.PI / 2, (waxing ? illum > 0 : illum < 0));
+      ctx.closePath(); ctx.fill();
+      ctx.restore();
+    }
     // a quiet scrim behind the centre words
     const scr = ctx.createRadialGradient(c, c, 0, c, c, r * 0.5);
     const scrim = day > 0.5 ? [255, 255, 255] : mix(pal.n0, [0, 0, 0], 0.3);
@@ -474,8 +547,17 @@ export function createHorarium({ root, hours, onOpen, onHover, onLive, reduced }
     const lightSky = day > 0.5;
     const starCol = pal.ink.map((v) => v / 255), nodeCol = mix(pal.ink, pal.acc, 0.3).map((v) => v / 255);
     const px = dpr * Math.min(1.8, Math.max(0.75, G.R / 260));
-    if (!cloud.gpu) cloud.drawFallback(ctx, c, r, { now: nowMs, skyRot, dpr: px, starCol, nodeCol, additive: !lightSky });
-    else cloud.draw({ now: nowMs, skyRot, px, starCol, nodeCol, additive: !lightSky });
+    // Live light direction from the moving sun/moon for sculptural 3D relief shading on the pointcloud emblem
+    const lightDir = [Math.sin(theta) * 0.64, Math.cos(theta) * 0.64, 0.76];
+    if (!cloud.gpu) cloud.drawFallback(ctx, c, r, { now: nowMs, skyRot, dpr: px, starCol, nodeCol, additive: !lightSky, lightDir });
+    else cloud.draw({ now: nowMs, skyRot, px, starCol, nodeCol, additive: !lightSky, lightDir });
+    // Domed sapphire crystal specular crescent + recessed chapter-ring inner shadow
+    const dome = ctx.createRadialGradient(c - r * 0.34, c - r * 0.36, r * 0.04, c, c, r);
+    dome.addColorStop(0, `rgba(255,255,255,${day > 0.5 ? 0.14 : 0.06})`);
+    dome.addColorStop(0.38, "rgba(255,255,255,0)");
+    dome.addColorStop(0.86, "rgba(0,0,0,0)");
+    dome.addColorStop(1, `rgba(0,0,0,${day > 0.5 ? 0.14 : 0.28})`);
+    ctx.fillStyle = dome; ctx.fillRect(0, 0, S, S);
     ctx.restore();
     // words on the dial take the ink that reads against this sky
     const bg = mix(zen, hor, 0.45);

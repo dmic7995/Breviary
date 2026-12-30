@@ -41,6 +41,81 @@ def strip_accents_keep_lig(s: str) -> str:
     return "".join(c for c in nfkd if not unicodedata.combining(c))
 
 
+# Canonical 1942 Breviary front-matter, calendar, rubric & appendix Latin vocabulary
+EXTRA_LATIN = {
+    "kalendarium", "epactarum", "epacta", "epactae", "dominicalis", "dominicales", "cyclus",
+    "aureus", "indictio", "martyrologium", "rubrica", "rubricae", "rubricarum", "breviarii",
+    "breviarium", "breviario", "tridentini", "prandium", "prandii", "mensae", "mensam", "coenam",
+    "persolvendi", "persolvendum", "clericis", "ordinarium", "matutinum", "completorium",
+    "antiphona", "antiphonae", "capitulum", "responsorium", "versiculus", "benedictio",
+    "absolutio", "suffragium", "itinerarium", "litaniae", "psalterium", "proprium", "commune",
+    "duplex", "semiduplex", "simplex", "feria", "feriae", "vigilia", "dominica", "sabbato",
+    "hebdomada", "hebdomadam", "hebdomadae", "quadragesima", "quadragesimae", "septuagesima",
+    "sexagesima", "quinquagesima", "pentecosten", "pentecostes", "adventus", "nativitatis",
+    "epiphaniae", "paschae", "ascensionis", "trinitatis", "corporis", "sacratissimi",
+    "immaculatae", "assumptionis", "januarii", "februarii", "martii", "aprilis", "maii",
+    "junii", "julii", "augusti", "septembris", "octobris", "novembris", "decembris",
+    "bulla", "bullae", "constitutio", "apostolica", "apostolicae", "tabula", "tabulae",
+    "paschalis", "paschales", "computus", "bissextilis", "embolismalis", "concurrentia",
+    "occurrentia", "translatio", "commemoratio", "commemoratione", "octava", "octavam",
+    "octavae", "infra", "extra", "tempore", "paschali", "chorum", "choro", "sacris",
+    "constitutis", "recitandum", "recitandi", "dicitur", "dicuntur", "omittitur", "omittuntur",
+    "repetitur", "repetuntur", "inchoatur", "terminatur", "concluditur", "absolutis",
+    "precibus", "preces", "congruentibus", "prouti", "occurrens", "occurrentis", "sequens",
+    "sequentes", "praeparatio", "gratiarum", "actio", "missam", "missae", "sacerdos",
+    "benedicturus", "mensam", "incipit", "benedicite", "potus", "cibi", "lectio", "lectione",
+    "lectiones", "evangelica", "societatem", "civium", "supernorum", "perducat", "angelorum",
+    "index", "indices", "psalmorum", "canticorum", "hymnorum", "festorum", "pagina",
+    "paginae", "volumen", "pars", "hiemalis", "verna", "aestiva", "autumnalis", "editio",
+    "typica", "juxta", "ritum", "romanum", "decreto", "sacrosancti", "concilii", "restitutum",
+}
+
+_DEL1_INDEX = None
+
+
+def build_del1_index(lex):
+    """SymSpell-style 1-deletion index over high-frequency Latin words for unambiguous edit-dist-1 repair."""
+    global _DEL1_INDEX
+    if _DEL1_INDEX is not None:
+        return _DEL1_INDEX
+    idx = collections.defaultdict(set)
+    for w, cnt in lex.items():
+        if len(w) >= 5 and cnt >= 8:
+            for i in range(len(w)):
+                idx[w[:i] + w[i + 1 :]].add(w)
+    _DEL1_INDEX = idx
+    return idx
+
+
+def unique_ed1(k: str, lex) -> str | None:
+    if len(k) < 5:
+        return None
+    idx = build_del1_index(lex)
+    cands = set()
+    # 1. Deletion from k matches a word in lex (extra char in OCR)
+    for i in range(len(k)):
+        d = k[:i] + k[i + 1 :]
+        if d in lex and lex[d] >= 8:
+            cands.add(d)
+        # 2. Substitution (1 deletion from k == 1 deletion from w)
+        for w in idx.get(d, ()):
+            if len(w) == len(k):
+                # verify hamming distance 1
+                if sum(1 for a, b in zip(k, w) if a != b) == 1:
+                    cands.add(w)
+    # 3. Insertion into k (k is 1 deletion of w)
+    for w in idx.get(k, ()):
+        if len(w) == len(k) + 1:
+            cands.add(w)
+    if len(cands) == 1:
+        return next(iter(cands))
+    if len(cands) > 1:
+        ranked = sorted(cands, key=lambda w: -lex[w])
+        if lex[ranked[0]] >= 8 * max(1, lex[ranked[1]]):
+            return ranked[0]
+    return None
+
+
 def build_reference():
     lex = collections.Counter()
     tri = set()
@@ -56,6 +131,10 @@ def build_reference():
         for w in word_re.findall(raw):
             if len(w) >= 2:
                 acc_forms[norm(w)][w.lower()] += 1
+    for ew in EXTRA_LATIN:
+        k = norm(ew)
+        if lex[k] < 10:
+            lex[k] = 10
 
     # Dominant (>=80%) accented form per normalized key
     dom_acc = {}
@@ -139,6 +218,24 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
         candidates.append(("I->l", re.sub(r"(?<=[a-z])I|I(?=[a-z])", "l", tok)))
     if "1" in tok:
         candidates.append(("1->l", tok.replace("1", "l")))
+    if "0" in tok:
+        candidates.append(("0->o", tok.replace("0", "o")))
+    if "6" in tok:
+        candidates.append(("6->ó", tok.replace("6", "ó")))
+    if "cl" in tok:
+        candidates.append(("cl->d", tok.replace("cl", "d")))
+    if "c" in tok:
+        candidates.append(("c->e", tok.replace("c", "e", 1)))
+    if "e" in tok:
+        candidates.append(("e->c", tok.replace("e", "c", 1)))
+    if "n" in tok:
+        candidates.append(("n->u", tok.replace("n", "u", 1)))
+    if "u" in tok:
+        candidates.append(("u->n", tok.replace("u", "n", 1)))
+    if "f" in tok:
+        candidates.append(("f->s", tok.replace("f", "s", 1)))
+    if "h" in tok:
+        candidates.append(("h->b", tok.replace("h", "b", 1)))
 
     for rule_name, cand in candidates:
         ck = norm(cand.rstrip(":"))
@@ -154,6 +251,20 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
         final = match_case(tok, dom_acc.get(tk, target))
         return final, {"rule": "learned", "from": tok, "to": final}, None
 
+    # 3b. Drop-cap initial restoration (capitalized word missing its ornate initial, e.g. Eus->Deus, Yrie->Kyrie)
+    if tok[:1].isupper() and len(k) >= 3:
+        dc_cands = [c + k for c in "dfkscpabglmnortv" if (c + k) in lex and lex[c + k] >= 25]
+        if len(dc_cands) == 1:
+            dk = dc_cands[0]
+            final = match_case(tok, dom_acc.get(dk, dk))
+            return final, {"rule": "drop_cap", "from": tok, "to": final}, None
+
+    # 3c. Unambiguous single-edit Latin lexicon repair (len >= 5)
+    ed1 = unique_ed1(k, lex)
+    if ed1:
+        final = match_case(tok, dom_acc.get(ed1, ed1))
+        return final, {"rule": "ed1_lex", "from": tok, "to": final}, None
+
     # 4. Unknown: keep OCR reading and flag
     return tok, None, "OCR_CHECK"
 
@@ -161,6 +272,27 @@ def repair_token(tok: str, lex, dom_acc, ambiguous_acc, learned):
 def repair_line_text(text: str, lex, dom_acc, ambiguous_acc, learned):
     repairs = []
     flags = []
+
+    # Step 0: Deterministic split-word rejoining (prev + cur in lex when either is unknown)
+    parts = text.split(" ")
+    if len(parts) > 1:
+        merged = []
+        i = 0
+        while i < len(parts):
+            if i + 1 < len(parts):
+                a, b = parts[i], parts[i + 1]
+                ka, kb = norm(re.sub(r"[^A-Za-zÀ-ÿæœÆŒǽǼ]", "", a)), norm(re.sub(r"[^A-Za-zÀ-ÿæœÆŒǽǼ]", "", b))
+                if ka and kb and len(ka) >= 2 and len(kb) >= 2 and (ka not in lex or kb not in lex):
+                    kab = ka + kb
+                    if kab in lex and lex[kab] >= 5 and re.fullmatch(r"[A-Za-zÀ-ÿæœÆŒǽǼ\-·]+", a) and re.match(r"^[a-zà-ÿæœǽ]", b):
+                        joined = a.rstrip("-·") + b
+                        repairs.append({"rule": "split_join", "from": f"{a} {b}", "to": joined})
+                        merged.append(joined)
+                        i += 2
+                        continue
+            merged.append(parts[i])
+            i += 1
+        text = " ".join(merged)
 
     def repl(m):
         tok = m.group(1)
