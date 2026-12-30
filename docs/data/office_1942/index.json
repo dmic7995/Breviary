@@ -5,8 +5,8 @@
     "confirmed_1942": 336,
     "feria_psalter": 39,
     "commune_fallback": 17,
-    "post_1942_absent": 2,
-    "confirmed_1942_plus_supplement": 2
+    "confirmed_1942_plus_supplement": 3,
+    "post_1942_absent": 1
   },
   "discrepancies_count": 4,
   "discrepancies": [
@@ -16,11 +16,11 @@
       "ordotools_id": "mariaevirginisreginae",
       "rank": "Duplex II classis",
       "season": "Pentecoste_Post_Pentecosten",
-      "status": "post_1942_absent",
-      "feast_in_1942": false,
-      "citation": "Pars Verna, pp. 1025–1028 · Pars Aestiva, p. 596",
+      "status": "confirmed_1942_plus_supplement",
+      "feast_in_1942": true,
+      "citation": "Pars Verna, pp. 1025–1028 · Pars Aestiva, pp. 596–598",
       "commune": "BMV",
-      "note": "Feast of the Queenship of B.M.V. instituted in 1954 (absent from 1942 printing; 2011 printouts excluded). On 5 June the 1942 Breviary prints S. Bonifatii Ep. et Mart."
+      "note": "Feast of the Queenship of B.M.V. (instituted 1954) is digitized from the 98 bound-in printout pages (Pars Verna PDF pp. 1051–1104 & Pars Aestiva PDF pp. 623–666), shown alongside the 1942 main printing's feast for this date (S. Bonifatii on 5 June)."
     },
     {
       "date": "2027-08-15",

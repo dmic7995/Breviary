@@ -50,15 +50,15 @@ PSALTER_KEY_MAP = {
     "Saturday": "Sabbato",
 }
 
-# Known post-1942 calendar items present in 1954 ordotools/DO but absent from the 1942 printing
+# Known post-1942 calendar items present in 1954 ordotools/DO but absent from the 1942 main printing
 POST_1942_IDS = {
-    "mariaevirginisreginae": "Feast of the Queenship of B.M.V. instituted in 1954 (absent from 1942 printing; 2011 printouts excluded). On 5 June the 1942 Breviary prints S. Bonifatii Ep. et Mart.",
     "piix": "S. Pius X canonized in 1954 (absent from 1942 printing). On 3 September the 1942 Breviary keeps the Feria.",
 }
 
 SUPPLEMENT_IDS = {
     "assumptione": ("Assumption_1950", "Pars Aestiva contains both the 1942 Assumption Office (main body) and the bound-in 1950 Assumption Supplement (PDF pp. 975–997)."),
     "immaculaticordis": ("Immaculate_Heart", "Feast of the Immaculate Heart (22 Aug.) is in the bound-in post-1942 Supplement of Pars Aestiva (PDF pp. 1022–1028), not the 1942 main printing."),
+    "mariaevirginisreginae": ("Queenship_BMV_1954", "Feast of the Queenship of B.M.V. (instituted 1954) is digitized from the 98 bound-in printout pages (Pars Verna PDF pp. 1051–1104 & Pars Aestiva PDF pp. 623–666), shown alongside the 1942 main printing's feast for this date (S. Bonifatii on 5 June)."),
 }
 
 STOPWORDS = {"in", "de", "ad", "et", "cum", "pro", "post", "ante", "die", "festo", "infra", "octavam", "octava", "sancti", "sanctae", "sanctorum", "beatae", "mariae", "virginis", "domini", "nostri", "jesu", "christi", "episcopi", "confessoris", "martyris", "martyrum", "papae", "abbatis", "doctoris", "ecclesiae", "apostoli", "evangelistae", "feria", "dominica", "sabbato", "duplex", "semiduplex", "simplex", "classis", "majus", "minor"}
@@ -183,7 +183,7 @@ def cite_span(pages: list[dict]) -> str:
         else:
             lo, hi = min(x["pdf_page"] for x in vpages), max(x["pdf_page"] for x in vpages)
             pg = f"PDF p. {lo}" if lo == hi else f"PDF pp. {lo}–{hi}"
-        prefix = "Supplement · " if p0.get("source") == "supplement" else ""
+        prefix = "Bound Insert · " if p0.get("source") == "bound_insert" else "Supplement · " if p0.get("source") == "supplement" else ""
         parts.append(f"{prefix}{vt}, {pg}")
     return " · ".join(parts)
 

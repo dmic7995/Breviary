@@ -1,19 +1,20 @@
 {
  "reference": "Divinum Officium Latin (web/www/horas/Latin), MIT",
- "pages_in_site_data": 5277,
+ "pages_in_site_data": 5375,
  "pages_scanned": 5375,
  "grades": {
   "rubrics (no reference text)": 1030,
-  "minor (dictionary repair)": 2750,
-  "clean": 1497
+  "minor (dictionary repair)": 2768,
+  "clean": 1575,
+  "empty or near-empty": 2
  },
  "labels": {
-  "checked": 223,
-  "wrong": 47
+  "checked": 236,
+  "wrong": 60
  },
  "error_classes": {
   "other unknown word (mostly fragments of mixed columns)": {
-   "count": 456958,
+   "count": 467674,
    "examples": [
     "mine",
     "runt",
@@ -26,7 +27,7 @@
    ]
   },
   "l read as I or 1": {
-   "count": 15218,
+   "count": 16325,
    "examples": [
     "1",
     "11",
@@ -39,46 +40,33 @@
    ]
   },
   "u read as n": {
-   "count": 14024,
+   "count": 14269,
    "examples": [
     "niam",
     "nis",
     "nti",
     "nta",
-    "nit",
     "nia",
+    "nit",
     "nter",
     "nda"
    ]
   },
   "e read as c": {
-   "count": 3866,
+   "count": 3995,
    "examples": [
     "ci",
     "cia",
     "cr",
     "cat",
-    "cam",
     "cas",
+    "cam",
     "prec",
     "cl"
    ]
   },
-  "m read as 'rn'": {
-   "count": 3509,
-   "examples": [
-    "rnum",
-    "rnam",
-    "rna",
-    "rne",
-    "rni",
-    "rnus",
-    "rnium",
-    "rneis"
-   ]
-  },
   "word split at a line end": {
-   "count": 3458,
+   "count": 3662,
    "examples": [
     "cite",
     "tus",
@@ -90,16 +78,29 @@
     "mine"
    ]
   },
+  "m read as 'rn'": {
+   "count": 3619,
+   "examples": [
+    "rnum",
+    "rnam",
+    "rna",
+    "rne",
+    "rni",
+    "rnus",
+    "rnium",
+    "rneis"
+   ]
+  },
   "æ read as 're'": {
-   "count": 2065,
+   "count": 2139,
    "examples": [
     "ret",
     "cere",
     "mere",
     "requi",
     "redem",
-    "lere",
     "Redem",
+    "lere",
     "crel"
    ]
   },
@@ -138,26 +139,16 @@
    "gaps": []
   },
   "pars-verna": {
-   "present": 1400,
+   "present": 1454,
    "total": 1454,
-   "missing": 54,
-   "gaps": [
-    [
-     1051,
-     1104
-    ]
-   ]
+   "missing": 0,
+   "gaps": []
   },
   "pars-aestiva": {
-   "present": 1322,
+   "present": 1366,
    "total": 1366,
-   "missing": 44,
-   "gaps": [
-    [
-     623,
-     666
-    ]
-   ]
+   "missing": 0,
+   "gaps": []
   },
   "pars-autumnalis": {
    "present": 1208,

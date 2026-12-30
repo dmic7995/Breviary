@@ -621,6 +621,50 @@ pars-aestiva,619,Proprium de Tempore,Matins,Proprium_de_Tempore,246,0.065,0.16,,
 pars-aestiva,620,Proprium de Tempore,Matins,Proprium_de_Tempore,270,0.0296,0.1561,,"Lectio vi Caritate erga próximum C singuláriter en Huit; nam sæpe noctes ducebat insomnes,",minor (dictionary repair),False
 pars-aestiva,621,Proprium de Tempore,Lauds,Proprium_de_Tempore,242,0.0496,0.3238,,"--------- rum decem virgínibus, de Communi Virgo 1 loco. [122] AD LAUDES 1\1. Diffúsa est ",minor (dictionary repair),False
 pars-aestiva,622,Proprium de Tempore,Matins,Proprium_de_Tempore,248,0.1008,0.2253,,"Die 31 Maji S. Angelæ Mericiæ Virginis [Ill] Duplex ':'il. pecic tua et. , d Magnis. Ant. ",minor (dictionary repair),False
+pars-aestiva,623,Supplement,Matins,Supplement,246,0.0285,0.1233,,Beatae Mariae Virginis Regina Duplex II classis ex [C11] Tempora Feria Tertia in Rogationi,clean,False
+pars-aestiva,624,Supplement,Matins,Supplement,308,0.0227,0.1453,,"Invitatorium {Antiphona ex Proprio Sanctórum} Ant. Christum Regem, qui suam coronávit Matr",clean,False
+pars-aestiva,625,Supplement,Matins,Supplement,372,0.0134,0.0891,,Tibíque sume gratulans Quod fúndimus præcónium. Jesu tibi sit gloria Qui natus es de Vírgi,clean,False
+pars-aestiva,626,Supplement,Matins,Supplement,383,0.0157,0.0736,,"18:15 Dómine, adjútor meus, * et redémptor meus. V. Glória Patri, et Fílio, * et Spirítui ",clean,False
+pars-aestiva,627,Supplement,Matins,Supplement,303,0.0165,0.0828,,V. Tu autem Dómine miserére nobis. R. Deo grátias. R. Beáta es Maria quæ credidísti Domino,clean,False
+pars-aestiva,628,Supplement,Matins,Supplement,422,0.0118,0.0513,,"R. Corónam glóriæ pósuit super caput ejus. Allelúja. V. Glória Patri, et Fílio, * et Spirí",clean,False
+pars-aestiva,629,Supplement,Matins,Supplement,389,0.0154,0.0777,,"45:11 Dóminus virtútum nobíscum: * suscéptor noster Deus Jacob. V. Glória Patri, et Fílio,",clean,False
+pars-aestiva,630,Supplement,Matins,Supplement,385,0.0156,0.0732,,* Ecce concípies et páries Deum páriter et hóminem. Allelúja V. Et Regina vocáberis super ,clean,False
+pars-aestiva,631,Supplement,Matins,Supplement,424,0.0118,0.0462,,"* Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódeci",clean,False
+pars-aestiva,632,Supplement,Matins,Supplement,380,0.0184,0.0637,Ordinary & Psalter,Psalmus 97 [9] 97:1 Cantáte Dómino cánticum novum * quia mirabília fecit. 97:2 Salvávit si,clean,True
+pars-aestiva,633,Supplement,Matins,Supplement,318,0.0157,0.0459,,"ei communicet thronum regálem; unde Virgo Maria, quia concépit eum, qui habet in fémore sc",clean,False
+pars-aestiva,634,Supplement,Matins,Supplement,255,0.0196,0.0826,,V. Jube domne benedícere. Benedictio. Ad societátem civium supernórum perdúcat nos Rex Ang,clean,False
+pars-aestiva,635,Supplement,Matins,Supplement,256,0.0273,0.1266,,"Sequens versus dicitur flexis genibus Te ergo quǽsumus, tuis famúlis súbveni, quos pretiós",clean,False
+pars-aestiva,636,Supplement,Matins,Supplement,361,0.0166,0.1681,,"Incipit P ater noster, qui es in cælis, sanctificétur nomen tuum advéniat regnum tuum fiat",minor (dictionary repair),False
+pars-aestiva,637,Supplement,Matins,Supplement,405,0.0123,0.0561,,"Ant. Nigra sum, * sed formósa, fíliæ Jerúsalem ideo diléxit me Rex, et introdúxit me in cu",clean,False
+pars-aestiva,638,Supplement,Matins,Supplement,322,0.0155,0.0948,,"3:74 Benedícite, Ananía, Azaría, Mísaël, Dómino: * laudáte et superexaltáte eum in sǽcula.",clean,False
+pars-aestiva,639,Supplement,Matins,Supplement,270,0.0185,0.0739,,"Tu regis alti janua, Et aula lucis fúlgida Vitam datam per Vírginem Gentes redemptae pláud",clean,False
+pars-aestiva,640,Supplement,Matins,Supplement,256,0.0312,0.1538,,Oratio {ex Proprio Sanctórum} V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te vén,minor (dictionary repair),False
+pars-aestiva,641,Supplement,Matins,Supplement,287,0.0279,0.0981,,"R regina cæli, lætáre, allelúja; Quia quem meruísti portáre, allelúia, Resurréxit, sicut d",clean,False
+pars-aestiva,642,Supplement,Matins,Supplement,208,0.024,0.1128,,"Hymnus {Doxology Nat} J am lucis orto sidere, Deum precémur súpplices, Ut in diúrnis actib",clean,False
+pars-aestiva,643,Supplement,Matins,Supplement,374,0.0134,0.0499,Ordinary & Psalter,Psalmus 118(2-16) [2] 118:2 (Aleph) Beáti immaculáti in via * qui ámbulant in lege Dómini.,clean,True
+pars-aestiva,644,Supplement,Matins,Supplement,199,0.0302,0.2186,,Capitulum Responsorium Versus {ex Psalterio secúndum diem} 1 Tim. 1:17 R egi sæculórum imm,minor (dictionary repair),False
+pars-aestiva,645,Supplement,Matins,Supplement,343,0.0262,0.1887,,Martyrologium (anticipated) K aléndis Junii Luna vicésima nona Anno 2011 Dómini V uigilia ,minor (dictionary repair),False
+pars-aestiva,646,Supplement,Matins,Supplement,330,0.0242,0.1205,,V. Pretiósa in conspéctu Dómini. R. Mors Sanctórum ejus. S aucta Maria et omnes Sancti int,clean,False
+pars-aestiva,647,Supplement,Matins,Supplement,276,0.0254,0.1401,,Conclusio V. Adjutorium nostrum + in nómine Dómini. R. Qui fecit cælum et terram. V. Bened,clean,False
+pars-aestiva,648,Supplement,Matins,Supplement,403,0.0124,0.0487,Ordinary & Psalter,"Amen. Psalmi {Psalmi Dominica, antiphonae ex Commune aut Festo} Ant. Læva ejus Psalmus 118",clean,True
+pars-aestiva,649,Supplement,Matins,Supplement,316,0.0158,0.0833,Ordinary & Psalter,"Psalmus 118(65-80) [3] 118:65 (Teth) Bonitátem fecísti cum servo tuo, Dómine, * secúndum v",clean,True
+pars-aestiva,650,Supplement,Matins,Supplement,283,0.0283,0.1264,,Oratio {ex Proprio Sanctórum} V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te vén,clean,False
+pars-aestiva,651,Supplement,Matins,Supplement,259,0.0232,0.0782,,"Hymnus {Doxology Nat} R ector potens verax Deus, Qui témperas rerum vices, Splendore mane ",clean,False
+pars-aestiva,652,Supplement,Matins,Supplement,400,0.0125,0.0362,Ordinary & Psalter,"Psalmus 118(97-112) [2] 118:97 (Mem) Quómodo diléxi legem tuam, Dómine? * tota die meditát",clean,True
+pars-aestiva,653,Supplement,Matins,Supplement,261,0.0268,0.1529,,"Capitulum Responsorium Versus {ex Proprio Sanctórum} Sir 24, 9-11 I n omni terra steti et ",minor (dictionary repair),False
+pars-aestiva,654,Supplement,Matins,Supplement,302,0.0232,0.1025,,"Incipit P ater noster, qui es in cælis, sanctificétur nomen tuum advéniat regnum tuum fiat",clean,False
+pars-aestiva,655,Supplement,Matins,Supplement,423,0.0118,0.0293,,118:140 Ignítum elóquium tuum veheménter: * et servus tuus diléxit illud. 118:141 Adolescé,clean,False
+pars-aestiva,656,Supplement,Matins,Supplement,230,0.0261,0.1916,,"118:175 Vivet ánima mea, et laudábit te * et judícia tua adjuvábunt me. 118:176 Errávi, si",minor (dictionary repair),False
+pars-aestiva,657,Supplement,Matins,Supplement,354,0.0198,0.1164,,Conclusio V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te véniat. V. Benedicámus ,clean,False
+pars-aestiva,658,Supplement,Matins,Supplement,394,0.0127,0.105,Ordinary & Psalter,"Ant. Læva ejus * sub cápite meo, et déxtera illíus amplexábitur me. Allelúja Psalmus 112 [",clean,True
+pars-aestiva,659,Supplement,Matins,Supplement,248,0.0202,0.1121,,"Ant. Jam hiems tránsiit * imber abiit, et recéssit surge amíca mea, et veni. Allelúja Ant.",clean,False
+pars-aestiva,660,Supplement,Matins,Supplement,217,0.023,0.098,,"Virgo singuláris, Inter omnes mitis, Nos culpis solútos Mites fac et castos. Vitam præsta ",clean,False
+pars-aestiva,661,Supplement,Matins,Supplement,269,0.0297,0.17,,Oratio {ex Proprio Sanctórum} V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te vén,minor (dictionary repair),False
+pars-aestiva,662,Supplement,Matins,Supplement,360,0.0167,0.1134,,"Lectio brevis 1 Pet 5:8-9 Fratres Sóbrii estóte, et vigiláte quia adversárius vester diábo",clean,False
+pars-aestiva,663,Supplement,Matins,Supplement,316,0.0158,0.0561,,"4:10 Quóniam tu, Dómine, singuláriter in spe * constituísti me. V. Glória Patri, et Fílio,",clean,False
+pars-aestiva,664,Supplement,Matins,Supplement,233,0.0215,0.1773,,"Hymnus {Doxology Nat} T e lucis ante términum, Rerum Creátor, póscimus, Ut pro tua clemént",minor (dictionary repair),False
+pars-aestiva,665,Supplement,Matins,Supplement,334,0.0269,0.1294,,"Preces Dominicales{omittitur} Oratio secunda Dómine exáudi omittitur O remus. V ista, quǽs",clean,False
+pars-aestiva,666,Supplement,Matins,Supplement,29,0.1724,,,"Credo in Spíritum Sanctum, sanctam Ecclésiam cathólicam, peccatórum, carnis resurrectiónem",empty or near-empty,False
 pars-aestiva,667,Proprium de Tempore,Matins,Proprium_de_Tempore,260,0.0885,0.1846,,"elscI ampléxa, evangélicam paupertátem virginitátis laudi conjunxit. ~. Propter veritátem,",minor (dictionary repair),False
 pars-aestiva,668,Proprium de Tempore,Matins,Proprium_de_Tempore,272,0.0331,0.124,,"vo similtimum persevereivito Demum in sanctæ Afræ templo inter ceteras, qui bus illud abún",clean,False
 pars-aestiva,669,Proprium Sanctorum,Matins,Proprium_Sanctorum,239,0.0837,0.5189,,ginurn catálogo eam adscripsit. Te Deum laudámus. In III Nocturno Homilia in Ev. Símile er,rubrics (no reference text),False
@@ -1321,7 +1365,7 @@ pars-aestiva,1363,Appendix & Votive Offices,Matins,Appendix_Votive_Offices,195,0
 pars-aestiva,1364,Appendix & Votive Offices,Matins,Appendix_Votive_Offices,285,0.1368,0.9012,,Philippi Benitii Conf. . . . . . Philippi Nerii Conf. . . . . . PiillPapeetMart. . . . . .,rubrics (no reference text),False
 pars-aestiva,1365,Appendix & Votive Offices,Matins,Appendix_Votive_Offices,160,0.15,0.84,,VI. — Index Approbatio Ordinarii . . . . Summa Bullarum Summorum Po: Deannoetejus partibus,rubrics (no reference text),False
 pars-aestiva,1366,Appendix & Votive Offices,Matins,Appendix_Votive_Offices,67,0.3284,,,LITANUE Litanie de sanctissimo Nómine Jesu . Litanie de sacratíssimo Corde Jesu . . Litani,rubrics (no reference text),False
-pars-autumnalis,1,Front Matter & Rubrics,Matins,Front_Matter_Rubrics,44,,,,RESTITUTUM S. Díí V. Pontífíriía eoarími JUSSU ÉDITUM ALIORUMQUE PONTIFICUM CURA RECÓGNITU,rubrics (no reference text),False
+pars-autumnalis,1,Front Matter & Rubrics,Matins,Front_Matter_Rubrics,44,0.3409,,,RESTITUTUM S. Díí V. Pontífíriía eoarími JUSSU ÉDITUM ALIORUMQUE PONTIFICUM CURA RECÓGNITU,rubrics (no reference text),False
 pars-autumnalis,2,Front Matter & Rubrics,Matins,Front_Matter_Rubrics,207,0.2512,0.9351,,RAS FN se spécie | zm f a QS dix (9 m A. Rusrcus] jh 38s] C ete s CUT E (7 2A v | g/ Tnrub,rubrics (no reference text),False
 pars-autumnalis,3,Front Matter & Rubrics,Matins,Front_Matter_Rubrics,322,0.1242,0.9381,,"SUMMORUM PONTIFICUM PRO EDITIONE HUJUS BREVIARII JUS V Bulla, quæ incipit : « Quod a nobis",rubrics (no reference text),False
 pars-autumnalis,4,Front Matter & Rubrics,Matins,Front_Matter_Rubrics,94,0.1596,0.9623,,"vms, qui alia quad am ratióne Psalterium per hebdomadam disponerent, caute quidem ne de Sa",rubrics (no reference text),False
@@ -4926,6 +4970,60 @@ pars-verna,1047,Proprium de Tempore,Matins,Proprium_de_Tempore,226,0.0442,0.2737
 pars-verna,1048,Proprium de Tempore,Matins,Proprium_de_Tempore,263,0.0684,0.1304,,"Lectio v ms igne divíni amó- ris sestuábat, ut, ei feréndo impar, ingésta aqua pectus refr",clean,False
 pars-verna,1049,Proprium de Tempore,Matins,Proprium_de_Tempore,260,0.0346,0.3304,,"virtl1tum exemplar pu.debuit. Adeo casta fuit, ut, quidquid puritátem crédere posset, péni",minor (dictionary repair),False
 pars-verna,1050,Proprium de Tempore,Matins,Proprium_de_Tempore,253,0.083,0.3231,,"I lectio iii Felix ~omanus, patre F Constantio, Aureliáno imperatóre praefuit Ecclesiæ. Co",minor (dictionary repair),False
+pars-verna,1051,Supplement,Matins,Supplement,236,0.0297,0.1659,,Capitulum Responsorium Versus {ex Psalterio secúndum temporum} 1 Pet 3:18 C christus semel,minor (dictionary repair),False
+pars-verna,1052,Supplement,Matins,Supplement,398,0.0151,0.1152,,"Incipit P ater noster, qui es in cælis, sanctificétur nomen tuum advéniat regnum tuum fiat",clean,False
+pars-verna,1053,Supplement,Matins,Supplement,406,0.0123,0.0967,,"Ant. Nigra sum, * sed formósa, fíliæ Jerúsalem ideo diléxit me Rex, et introdúxit me in cu",clean,False
+pars-verna,1054,Supplement,Matins,Supplement,144,0.0347,0.1496,,"Ant. Speciósa * facta es et suávis in deliciis tuis, sancta Capitulum Hymnus Versus {ex Pr",clean,False
+pars-verna,1055,Supplement,Matins,Supplement,248,0.0242,0.1422,,"Amen. V. Salve, Regina misericórdiæ. R. Ex qua natus est Christus, Rex noster. Canticum Ma",clean,False
+pars-verna,1056,Supplement,Matins,Supplement,303,0.0231,0.1303,,Conclusio V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te véniat. V. Benedicámus ,clean,False
+pars-verna,1057,Supplement,Matins,Supplement,394,0.0127,0.0656,,"V. Convérte nos +++ Deus, salutáris noster. R. Et avérte iram tuam a nobis. V. Deus + in a",clean,False
+pars-verna,1058,Supplement,Matins,Supplement,232,0.0216,0.1826,Ordinary & Psalter,"R. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen. Psalmus 13",minor (dictionary repair),True
+pars-verna,1059,Supplement,Matins,Supplement,267,0.0262,0.1492,,Canticum Nunc dimittis Ant. Salva nos (Canticum Simeonis * Luc. 2:29-32) 2:29 Nunc dimítti,clean,False
+pars-verna,1060,Supplement,Matins,Supplement,175,0.04,0.0705,,"R. Amen. P ater noster, qui es in cælis, sanctificétur nomen tuum advéniat regnum tuum fia",clean,False
+pars-verna,1061,Supplement,Matins,Supplement,246,0.0285,0.1233,,Beatae Mariae Virginis Regina Duplex II classis ex [C11] Tempora Feria Tertia in Rogationi,clean,False
+pars-verna,1062,Supplement,Matins,Supplement,308,0.0227,0.1453,,"Invitatorium {Antiphona ex Proprio Sanctórum} Ant. Christum Regem, qui suam coronávit Matr",clean,False
+pars-verna,1063,Supplement,Matins,Supplement,372,0.0134,0.0891,,Tibíque sume gratulans Quod fúndimus præcónium. Jesu tibi sit gloria Qui natus es de Vírgi,clean,False
+pars-verna,1064,Supplement,Matins,Supplement,383,0.0157,0.0736,,"18:15 Dómine, adjútor meus, * et redémptor meus. V. Glória Patri, et Fílio, * et Spirítui ",clean,False
+pars-verna,1065,Supplement,Matins,Supplement,303,0.0165,0.0828,,V. Tu autem Dómine miserére nobis. R. Deo grátias. R. Beáta es Maria quæ credidísti Domino,clean,False
+pars-verna,1066,Supplement,Matins,Supplement,422,0.0118,0.0513,,"R. Corónam glóriæ pósuit super caput ejus. Allelúja. V. Glória Patri, et Fílio, * et Spirí",clean,False
+pars-verna,1067,Supplement,Matins,Supplement,389,0.0154,0.0777,,"45:11 Dóminus virtútum nobíscum: * suscéptor noster Deus Jacob. V. Glória Patri, et Fílio,",clean,False
+pars-verna,1068,Supplement,Matins,Supplement,385,0.0156,0.0732,,* Ecce concípies et páries Deum páriter et hóminem. Allelúja V. Et Regina vocáberis super ,clean,False
+pars-verna,1069,Supplement,Matins,Supplement,424,0.0118,0.0462,,"* Múlier amícta sole, et luna sub pédibus ejus, et in cápite ejus coróna stellárum duódeci",clean,False
+pars-verna,1070,Supplement,Matins,Supplement,380,0.0184,0.0637,Ordinary & Psalter,Psalmus 97 [9] 97:1 Cantáte Dómino cánticum novum * quia mirabília fecit. 97:2 Salvávit si,clean,True
+pars-verna,1071,Supplement,Matins,Supplement,318,0.0157,0.0459,,"ei communicet thronum regálem; unde Virgo Maria, quia concépit eum, qui habet in fémore sc",clean,False
+pars-verna,1072,Supplement,Matins,Supplement,255,0.0196,0.0826,,V. Jube domne benedícere. Benedictio. Ad societátem civium supernórum perdúcat nos Rex Ang,clean,False
+pars-verna,1073,Supplement,Matins,Supplement,256,0.0273,0.1266,,"Sequens versus dicitur flexis genibus Te ergo quǽsumus, tuis famúlis súbveni, quos pretiós",clean,False
+pars-verna,1074,Supplement,Matins,Supplement,361,0.0166,0.1681,,"Incipit P ater noster, qui es in cælis, sanctificétur nomen tuum advéniat regnum tuum fiat",minor (dictionary repair),False
+pars-verna,1075,Supplement,Matins,Supplement,405,0.0123,0.0561,,"Ant. Nigra sum, * sed formósa, fíliæ Jerúsalem ideo diléxit me Rex, et introdúxit me in cu",clean,False
+pars-verna,1076,Supplement,Matins,Supplement,322,0.0155,0.0948,,"3:74 Benedícite, Ananía, Azaría, Mísaël, Dómino: * laudáte et superexaltáte eum in sǽcula.",clean,False
+pars-verna,1077,Supplement,Matins,Supplement,270,0.0185,0.0739,,"Tu regis alti janua, Et aula lucis fúlgida Vitam datam per Vírginem Gentes redemptae pláud",clean,False
+pars-verna,1078,Supplement,Matins,Supplement,256,0.0312,0.1538,,Oratio {ex Proprio Sanctórum} V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te vén,minor (dictionary repair),False
+pars-verna,1079,Supplement,Matins,Supplement,287,0.0279,0.0981,,"R regina cæli, lætáre, allelúja; Quia quem meruísti portáre, allelúia, Resurréxit, sicut d",clean,False
+pars-verna,1080,Supplement,Matins,Supplement,208,0.024,0.1128,,"Hymnus {Doxology Nat} J am lucis orto sidere, Deum precémur súpplices, Ut in diúrnis actib",clean,False
+pars-verna,1081,Supplement,Matins,Supplement,374,0.0134,0.0499,Ordinary & Psalter,Psalmus 118(2-16) [2] 118:2 (Aleph) Beáti immaculáti in via * qui ámbulant in lege Dómini.,clean,True
+pars-verna,1082,Supplement,Matins,Supplement,199,0.0302,0.2186,,Capitulum Responsorium Versus {ex Psalterio secúndum diem} 1 Tim. 1:17 R egi sæculórum imm,minor (dictionary repair),False
+pars-verna,1083,Supplement,Matins,Supplement,343,0.0262,0.1887,,Martyrologium (anticipated) K aléndis Junii Luna vicésima nona Anno 2011 Dómini V uigilia ,minor (dictionary repair),False
+pars-verna,1084,Supplement,Matins,Supplement,330,0.0242,0.1205,,V. Pretiósa in conspéctu Dómini. R. Mors Sanctórum ejus. S aucta Maria et omnes Sancti int,clean,False
+pars-verna,1085,Supplement,Matins,Supplement,276,0.0254,0.1401,,Conclusio V. Adjutorium nostrum + in nómine Dómini. R. Qui fecit cælum et terram. V. Bened,clean,False
+pars-verna,1086,Supplement,Matins,Supplement,403,0.0124,0.0487,Ordinary & Psalter,"Amen. Psalmi {Psalmi Dominica, antiphonae ex Commune aut Festo} Ant. Læva ejus Psalmus 118",clean,True
+pars-verna,1087,Supplement,Matins,Supplement,316,0.0158,0.0833,Ordinary & Psalter,"Psalmus 118(65-80) [3] 118:65 (Teth) Bonitátem fecísti cum servo tuo, Dómine, * secúndum v",clean,True
+pars-verna,1088,Supplement,Matins,Supplement,283,0.0283,0.1264,,Oratio {ex Proprio Sanctórum} V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te vén,clean,False
+pars-verna,1089,Supplement,Matins,Supplement,259,0.0232,0.0782,,"Hymnus {Doxology Nat} R ector potens verax Deus, Qui témperas rerum vices, Splendore mane ",clean,False
+pars-verna,1090,Supplement,Matins,Supplement,400,0.0125,0.0362,Ordinary & Psalter,"Psalmus 118(97-112) [2] 118:97 (Mem) Quómodo diléxi legem tuam, Dómine? * tota die meditát",clean,True
+pars-verna,1091,Supplement,Matins,Supplement,261,0.0268,0.1529,,"Capitulum Responsorium Versus {ex Proprio Sanctórum} Sir 24, 9-11 I n omni terra steti et ",minor (dictionary repair),False
+pars-verna,1092,Supplement,Matins,Supplement,302,0.0232,0.1025,,"Incipit P ater noster, qui es in cælis, sanctificétur nomen tuum advéniat regnum tuum fiat",clean,False
+pars-verna,1093,Supplement,Matins,Supplement,423,0.0118,0.0293,,118:140 Ignítum elóquium tuum veheménter: * et servus tuus diléxit illud. 118:141 Adolescé,clean,False
+pars-verna,1094,Supplement,Matins,Supplement,230,0.0261,0.1916,,"118:175 Vivet ánima mea, et laudábit te * et judícia tua adjuvábunt me. 118:176 Errávi, si",minor (dictionary repair),False
+pars-verna,1095,Supplement,Matins,Supplement,354,0.0198,0.1164,,Conclusio V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te véniat. V. Benedicámus ,clean,False
+pars-verna,1096,Supplement,Matins,Supplement,394,0.0127,0.105,Ordinary & Psalter,"Ant. Læva ejus * sub cápite meo, et déxtera illíus amplexábitur me. Allelúja Psalmus 112 [",clean,True
+pars-verna,1097,Supplement,Matins,Supplement,248,0.0202,0.1121,,"Ant. Jam hiems tránsiit * imber abiit, et recéssit surge amíca mea, et veni. Allelúja Ant.",clean,False
+pars-verna,1098,Supplement,Matins,Supplement,217,0.023,0.098,,"Virgo singuláris, Inter omnes mitis, Nos culpis solútos Mites fac et castos. Vitam præsta ",clean,False
+pars-verna,1099,Supplement,Matins,Supplement,269,0.0297,0.17,,Oratio {ex Proprio Sanctórum} V. Dómine exáudi oratiónem meam. R. Et clamor meus ad te vén,minor (dictionary repair),False
+pars-verna,1100,Supplement,Matins,Supplement,360,0.0167,0.1134,,"Lectio brevis 1 Pet 5:8-9 Fratres Sóbrii estóte, et vigiláte quia adversárius vester diábo",clean,False
+pars-verna,1101,Supplement,Matins,Supplement,316,0.0158,0.0561,,"4:10 Quóniam tu, Dómine, singuláriter in spe * constituísti me. V. Glória Patri, et Fílio,",clean,False
+pars-verna,1102,Supplement,Matins,Supplement,233,0.0215,0.1773,,"Hymnus {Doxology Nat} T e lucis ante términum, Rerum Creátor, póscimus, Ut pro tua clemént",minor (dictionary repair),False
+pars-verna,1103,Supplement,Matins,Supplement,334,0.0269,0.1294,,"Preces Dominicales{omittitur} Oratio secunda Dómine exáudi omittitur O remus. V ista, quǽs",clean,False
+pars-verna,1104,Supplement,Matins,Supplement,29,0.1724,,,"Credo in Spíritum Sanctum, sanctam Ecclésiam cathólicam, peccatórum, carnis resurrectiónem",empty or near-empty,False
 pars-verna,1105,Proprium de Tempore,Matins,Proprium_de_Tempore,275,0.0582,0.1957,,"rat, sédula sepsit. Ab omni muliebri ornatu abhorrens, egregiam vultus formam pulchnimque ",minor (dictionary repair),False
 pars-verna,1106,Proprium de Tempore,Matins,Proprium_de_Tempore,269,0.0669,0.0711,,"~. Dilexísti justítiam, et odísti iniquitátem : * Proptérea unxit te Deus, Deus tuus, óleo",clean,False
 pars-verna,1107,Proprium de Tempore,Matins,Proprium_de_Tempore,259,0.0425,0.2315,,"f1ageilis frequenter usa, et oratióni indesinenter dédita. Paternis bonis abdicatis, ac re",minor (dictionary repair),False

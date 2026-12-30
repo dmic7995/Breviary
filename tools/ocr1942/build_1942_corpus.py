@@ -242,7 +242,7 @@ def main():
     tempora = collections.defaultdict(list)
     sancti = collections.defaultdict(lambda: collections.defaultdict(list))
     commune = collections.defaultdict(list)
-    supplements = {"Assumption_1950": [], "Immaculate_Heart": []}
+    supplements = {"Assumption_1950": [], "Immaculate_Heart": [], "Queenship_BMV_1954": []}
 
     # Track last seen weekday/hour in Hiemalis Psalter & last seen Sancti date in Proprium Sanctorum
     cur_psalt_day = "Dominica"
@@ -258,7 +258,10 @@ def main():
         rh = rec.get("running_head") or ""
         body_head = " ".join(l["text"] for l in (rec.get("lines") or [])[:5])
 
-        # 1. Supplements (strictly segregated)
+        # 1. Supplements & Bound-in Inserts (clearly tagged & preserved)
+        if src == "bound_insert":
+            supplements["Queenship_BMV_1954"].append(compact_page(rec))
+            continue
         if src == "supplement":
             cp = compact_page(rec)
             if 975 <= pdf_p <= 997:

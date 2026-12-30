@@ -37,17 +37,17 @@ COMMUNE_START = {
 
 
 def load_non_1942():
-    excluded = set()
+    inserts = {}
     supplements = {}
     with open(REC_OCR / "non_1942_pages.csv", encoding="utf-8") as f:
         for r in csv.DictReader(f):
             key = (r["volume"].strip(), int(r["pdf_page"]))
             what = r["what"].strip()
             if "excluded" in what.lower() or "printout" in what.lower():
-                excluded.add(key)
+                inserts[key] = "Queenship of B.M.V. (1954) — bound-in 2011 Divinum Officium insert"
             else:
                 supplements[key] = what
-    return excluded, supplements
+    return inserts, supplements
 
 
 def load_printed_pages():
@@ -73,7 +73,7 @@ def head_kind(s: str):
 
 
 def infer_division(vol: str, pdf_page: int, printed_page, running_head: str, body_start: str, source: str) -> str:
-    if source == "supplement":
+    if source in ("supplement", "bound_insert"):
         return "Supplement"
     # Front matter: before body pagination starts
     if pdf_page < 36 or (vol == "pars-hiemalis" and pdf_page < 94):
@@ -135,6 +135,11 @@ def process_page(p: dict, printed_page, source: str, supplement_what: str | None
             if is_head:
                 head_parts.append(t.strip())
             else:
+                # Strip web-printout timestamp/URL footer artifacts on bound-in inserts (keeping Latin text intact)
+                if source == "bound_insert":
+                    if re.search(r"http://|divinumofficium\.com|[O0]5-3[01]-2011|\bof\s+\d+\s+[O0]5-3[01]", t, re.I):
+                        head_parts.append(t.strip())
+                        continue
                 raw_lines.append({"col": col_label, "line": li + 1, "y": y, "ocr": t, "text": t})
 
     # Rejoin line-end hyphenations within same column and across col a -> col b
@@ -178,7 +183,7 @@ def process_page(p: dict, printed_page, source: str, supplement_what: str | None
 
 def main():
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    excluded, supplements = load_non_1942()
+    inserts, supplements = load_non_1942()
     printed_map = load_printed_pages()
 
     total_pages = 0
@@ -194,9 +199,9 @@ def main():
         with open(out_path, "w", encoding="utf-8") as out_f:
             for p in raw_pages:
                 key = (vol, p["page"])
-                if key in excluded:
-                    continue
-                if key in supplements:
+                if key in inserts:
+                    src, sup = "bound_insert", inserts[key]
+                elif key in supplements:
                     src, sup = "supplement", supplements[key]
                 else:
                     src, sup = "1942", None
@@ -218,7 +223,7 @@ def main():
 
     pct = (contradictions / checked * 100) if checked else 0.0
     print(f"\nGate 1 Summary:")
-    print(f"  Total recovered pages: {total_pages} (expected 5277)")
+    print(f"  Total recovered pages: {total_pages} (expected 5375)")
     print(f"  By source: {dict(by_source)}")
     print(f"  By division: {dict(by_div)}")
     print(f"  Label check: {contradictions}/{checked} contradictions ({pct:.2f}%, gate < 2.0%)")
