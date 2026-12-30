@@ -95,7 +95,7 @@ def main():
         pt = TOK.findall(norm(r.get("prayed_text") or raw))
         o = {"volume": vol or "", "page": page, "division": r["division"] or "", "hours": "/".join(sorted(r["hours"])),
              "groups": "/".join(sorted(r["groups"])), "words": n, "oov": "", "order_break": "", "head_says": head_kind(raw) or "", "start": re.sub(r"\s+", " ", raw[:90])}
-        if n >= 20:
+        if n >= 12:
             o["oov"] = round(sum(1 for w in t if w not in lex and len(w) > 2) / n, 4)
             valid = [x for x in zip(pt, pt[1:], pt[2:]) if all(w in lex for w in x)]
             o["order_break"] = round(1 - sum(1 for x in valid if x in tri) / len(valid), 4) if len(valid) >= 20 else ""
@@ -112,7 +112,7 @@ def main():
             or (r.get("has_col_split") and o["oov"] != "" and o["oov"] < 0.16 and ob >= 0.35)
         )
         o["grade"] = ("rubrics (no reference text)" if is_non_do_div else
-                      "empty or near-empty" if n < 20 or (n < 50 and (o["oov"] == "" or o["oov"] >= 0.08)) else
+                      "empty or near-empty" if n < 12 or (n < 50 and (o["oov"] == "" or o["oov"] >= 0.08)) else
                       "heavy misreads" if o["oov"] >= 0.16 else
                       "rubrics (no reference text)" if is_rubric_or_non_do and o["oov"] < 0.16 else
                       "columns mixed" if ob >= 0.35 else

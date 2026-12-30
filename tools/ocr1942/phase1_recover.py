@@ -137,7 +137,7 @@ def process_page(p: dict, printed_page, source: str, supplement_what: str | None
             else:
                 # Strip web-printout timestamp/URL footer artifacts on bound-in inserts (keeping Latin text intact)
                 if source == "bound_insert":
-                    if re.search(r"http://|divinumofficium\.com|[O0]5-3[01]-2011|\bof\s+\d+\s+[O0]5-3[01]", t, re.I):
+                    if re.search(r"http://|file:///|Users/John|divinumofficium\.com|\.html\s*\(\d+\s+of\s+\d+\)|\[\d+/\d+/201\d|[O0]5-3[01]-2011|\bof\s+\d+\s+[O0]5-3[01]", t, re.I):
                         head_parts.append(t.strip())
                         continue
                 raw_lines.append({"col": col_label, "line": li + 1, "y": y, "ocr": t, "text": t})

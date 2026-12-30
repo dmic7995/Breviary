@@ -42,6 +42,16 @@
   {
     "date": "2026-12-01",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-01",
+    "hour": "Prime",
     "part": "Capitulum Responsorium Versus",
     "score": 0.706,
     "cite": "Pars Verna, p. 18, col. a, ll. 21–33",
@@ -113,7 +123,7 @@
     "date": "2026-12-01",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.805,
+    "score": 0.8,
     "cite": "Pars Autumnalis, p. 127, col. a",
     "volume": "pars-autumnalis",
     "pdf_page": 161,
@@ -153,7 +163,7 @@
     "date": "2026-12-02",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.789,
+    "score": 0.783,
     "cite": "Pars Hiemalis, p. 156, col. b",
     "volume": "pars-hiemalis",
     "pdf_page": 248,
@@ -187,6 +197,16 @@
     "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–29",
     "volume": "pars-hiemalis",
     "pdf_page": 126,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-02",
+    "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
     "col": "a"
   },
   {
@@ -233,7 +253,7 @@
     "date": "2026-12-02",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.79,
+    "score": 0.771,
     "cite": "Pars Aestiva, p. 295, col. b",
     "volume": "pars-aestiva",
     "pdf_page": 329,
@@ -283,20 +303,10 @@
     "date": "2026-12-03",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.818,
-    "cite": "Pars Hiemalis, p. 197, col. b, ll. 8–28",
-    "volume": "pars-hiemalis",
-    "pdf_page": 289,
-    "col": "b"
-  },
-  {
-    "date": "2026-12-03",
-    "hour": "Lauds",
-    "part": "Psalmi",
-    "score": 0.842,
-    "cite": "Pars Hiemalis, p. 203, col. b",
-    "volume": "pars-hiemalis",
-    "pdf_page": 295,
+    "score": 0.819,
+    "cite": "Pars Autumnalis, p. 169, col. b, ll. 4–24",
+    "volume": "pars-autumnalis",
+    "pdf_page": 203,
     "col": "b"
   },
   {
@@ -322,6 +332,16 @@
   {
     "date": "2026-12-03",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-03",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.848,
     "cite": "Pars Hiemalis, p. 218, col. b",
@@ -334,9 +354,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -367,16 +387,6 @@
     "cite": "Pars Verna, p. 240, col. a",
     "volume": "pars-verna",
     "pdf_page": 274,
-    "col": "a"
-  },
-  {
-    "date": "2026-12-03",
-    "hour": "Sext",
-    "part": "Capitulum Responsorium Versus",
-    "score": 0.679,
-    "cite": "Pars Autumnalis, p. 102, col. a, ll. 16–28",
-    "volume": "pars-autumnalis",
-    "pdf_page": 1017,
     "col": "a"
   },
   {
@@ -433,7 +443,7 @@
     "date": "2026-12-04",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.8,
+    "score": 0.812,
     "cite": "Pars Hiemalis, p. 237, col. a, ll. 17–38",
     "volume": "pars-hiemalis",
     "pdf_page": 329,
@@ -462,6 +472,16 @@
   {
     "date": "2026-12-04",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-04",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.829,
     "cite": "Pars Aestiva, p. 218, col. a",
@@ -474,9 +494,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -488,16 +508,6 @@
     "volume": "pars-hiemalis",
     "pdf_page": 353,
     "col": "b"
-  },
-  {
-    "date": "2026-12-04",
-    "hour": "Sext",
-    "part": "Psalmi",
-    "score": 0.813,
-    "cite": "Pars Aestiva, p. 226, col. a",
-    "volume": "pars-aestiva",
-    "pdf_page": 260,
-    "col": "a"
   },
   {
     "date": "2026-12-04",
@@ -513,7 +523,7 @@
     "date": "2026-12-04",
     "hour": "Vespers",
     "part": "Canticum: Magnificat",
-    "score": 0.825,
+    "score": 0.734,
     "cite": "Pars Verna, PDF p. 1055, col. a, ll. 8–12",
     "volume": "pars-verna",
     "pdf_page": 1055,
@@ -577,6 +587,16 @@
     "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–29",
     "volume": "pars-hiemalis",
     "pdf_page": 126,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-05",
+    "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
     "col": "a"
   },
   {
@@ -661,16 +681,6 @@
   },
   {
     "date": "2026-12-05",
-    "hour": "Vespers",
-    "part": "Canticum: Magnificat",
-    "score": 0.725,
-    "cite": "Pars Verna, p. 75, col. b",
-    "volume": "pars-verna",
-    "pdf_page": 109,
-    "col": "b"
-  },
-  {
-    "date": "2026-12-05",
     "hour": "Compline",
     "part": "Incipit",
     "score": 0.769,
@@ -732,11 +742,21 @@
   {
     "date": "2026-12-06",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-06",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -823,7 +843,7 @@
     "date": "2026-12-07",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.758,
+    "score": 0.755,
     "cite": "Pars Autumnalis, p. 702, col. b",
     "volume": "pars-autumnalis",
     "pdf_page": 736,
@@ -852,11 +872,21 @@
   {
     "date": "2026-12-07",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-07",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -914,26 +944,16 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
-  },
-  {
-    "date": "2026-12-08",
-    "hour": "Matins",
-    "part": "Psalmi cum lectionibus",
-    "score": 0.843,
-    "cite": "Pars Hiemalis, p. 702, col. b, ll. 17–38",
-    "volume": "pars-hiemalis",
-    "pdf_page": 794,
-    "col": "b"
   },
   {
     "date": "2026-12-08",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.827,
+    "score": 0.839,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -962,11 +982,21 @@
   {
     "date": "2026-12-08",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-08",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1034,16 +1064,16 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
     "date": "2026-12-09",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.79,
+    "score": 0.782,
     "cite": "Pars Hiemalis, p. 156, col. b",
     "volume": "pars-hiemalis",
     "pdf_page": 248,
@@ -1082,6 +1112,16 @@
   {
     "date": "2026-12-09",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-09",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.789,
     "cite": "Pars Aestiva, p. 148, col. a, ll. 22–40",
@@ -1094,9 +1134,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1184,16 +1224,16 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
     "date": "2026-12-10",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.781,
+    "score": 0.793,
     "cite": "Pars Verna, p. 213, col. a, ll. 16–35",
     "volume": "pars-verna",
     "pdf_page": 247,
@@ -1232,6 +1272,16 @@
   {
     "date": "2026-12-10",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-10",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.848,
     "cite": "Pars Hiemalis, p. 218, col. b",
@@ -1244,9 +1294,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1333,7 +1383,7 @@
     "date": "2026-12-11",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.8,
+    "score": 0.801,
     "cite": "Pars Hiemalis, p. 237, col. a, ll. 22–40",
     "volume": "pars-hiemalis",
     "pdf_page": 329,
@@ -1372,6 +1422,16 @@
   {
     "date": "2026-12-11",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-11",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.829,
     "cite": "Pars Aestiva, p. 218, col. a",
@@ -1384,9 +1444,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1398,16 +1458,6 @@
     "volume": "pars-hiemalis",
     "pdf_page": 353,
     "col": "b"
-  },
-  {
-    "date": "2026-12-11",
-    "hour": "Sext",
-    "part": "Psalmi",
-    "score": 0.813,
-    "cite": "Pars Aestiva, p. 226, col. a",
-    "volume": "pars-aestiva",
-    "pdf_page": 260,
-    "col": "a"
   },
   {
     "date": "2026-12-11",
@@ -1454,9 +1504,9 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
@@ -1502,11 +1552,21 @@
   {
     "date": "2026-12-12",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-12",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1551,16 +1611,6 @@
   },
   {
     "date": "2026-12-12",
-    "hour": "Vespers",
-    "part": "Canticum: Magnificat",
-    "score": 0.748,
-    "cite": "Pars Verna, p. 75, col. b",
-    "volume": "pars-verna",
-    "pdf_page": 109,
-    "col": "b"
-  },
-  {
-    "date": "2026-12-12",
     "hour": "Compline",
     "part": "Incipit",
     "score": 0.769,
@@ -1587,16 +1637,6 @@
     "cite": "Pars Verna, p. 749, col. a",
     "volume": "pars-verna",
     "pdf_page": 783,
-    "col": "a"
-  },
-  {
-    "date": "2026-12-13",
-    "hour": "Lauds",
-    "part": "Psalmi",
-    "score": 0.84,
-    "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–22",
-    "volume": "pars-verna",
-    "pdf_page": 1074,
     "col": "a"
   },
   {
@@ -1632,11 +1672,21 @@
   {
     "date": "2026-12-13",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-13",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1704,16 +1754,16 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
     "date": "2026-12-14",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.808,
+    "score": 0.815,
     "cite": "Pars Hiemalis, p. 79, col. b, ll. 24–40",
     "volume": "pars-hiemalis",
     "pdf_page": 171,
@@ -1752,11 +1802,21 @@
   {
     "date": "2026-12-14",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-14",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1783,7 +1843,7 @@
     "date": "2026-12-14",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.784,
+    "score": 0.807,
     "cite": "Pars Aestiva, p. 92, col. b",
     "volume": "pars-aestiva",
     "pdf_page": 126,
@@ -1834,20 +1894,20 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
     "date": "2026-12-15",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.746,
-    "cite": "Pars Autumnalis, p. 100, col. a",
-    "volume": "pars-autumnalis",
-    "pdf_page": 134,
-    "col": "a"
+    "score": 0.749,
+    "cite": "Pars Verna, p. 125, col. b, ll. 13–40",
+    "volume": "pars-verna",
+    "pdf_page": 159,
+    "col": "b"
   },
   {
     "date": "2026-12-15",
@@ -1872,6 +1932,16 @@
   {
     "date": "2026-12-15",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-15",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.79,
     "cite": "Pars Hiemalis, p. 135, col. a, ll. 25–41",
@@ -1884,9 +1954,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -1923,7 +1993,7 @@
     "date": "2026-12-15",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.764,
+    "score": 0.768,
     "cite": "Pars Autumnalis, p. 127, col. a",
     "volume": "pars-autumnalis",
     "pdf_page": 161,
@@ -1993,7 +2063,7 @@
     "date": "2026-12-16",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.81,
+    "score": 0.802,
     "cite": "Pars Hiemalis, p. 156, col. b",
     "volume": "pars-hiemalis",
     "pdf_page": 248,
@@ -2027,6 +2097,16 @@
     "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–29",
     "volume": "pars-hiemalis",
     "pdf_page": 126,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-16",
+    "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
     "col": "a"
   },
   {
@@ -2127,6 +2207,16 @@
     "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–29",
     "volume": "pars-hiemalis",
     "pdf_page": 126,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-17",
+    "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
     "col": "a"
   },
   {
@@ -2282,6 +2372,16 @@
   {
     "date": "2026-12-18",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-18",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.85,
     "cite": "Pars Hiemalis, p. 254, col. b",
@@ -2407,6 +2507,16 @@
     "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–29",
     "volume": "pars-hiemalis",
     "pdf_page": 126,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-19",
+    "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
     "col": "a"
   },
   {
@@ -2542,6 +2652,16 @@
   {
     "date": "2026-12-20",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-20",
+    "hour": "Prime",
     "part": "Lectio brevis",
     "score": 0.737,
     "cite": "Pars Hiemalis, p. 302, col. a",
@@ -2557,16 +2677,6 @@
     "cite": "Pars Hiemalis, p. 374, col. a",
     "volume": "pars-hiemalis",
     "pdf_page": 466,
-    "col": "a"
-  },
-  {
-    "date": "2026-12-20",
-    "hour": "Vespers",
-    "part": "Psalmi",
-    "score": 0.833,
-    "cite": "Pars Verna, PDF p. 1052, col. a, ll. 16–21",
-    "volume": "pars-verna",
-    "pdf_page": 1052,
     "col": "a"
   },
   {
@@ -2603,7 +2713,7 @@
     "date": "2026-12-21",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.803,
+    "score": 0.785,
     "cite": "Pars Verna, PDF p. 1063, col. a, ll. 27–31",
     "volume": "pars-verna",
     "pdf_page": 1063,
@@ -2613,7 +2723,7 @@
     "date": "2026-12-21",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.829,
+    "score": 0.807,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -2642,11 +2752,21 @@
   {
     "date": "2026-12-21",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-21",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -2722,6 +2842,16 @@
   {
     "date": "2026-12-22",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-22",
+    "hour": "Prime",
     "part": "Capitulum Responsorium Versus",
     "score": 0.706,
     "cite": "Pars Verna, p. 18, col. a, ll. 21–33",
@@ -2783,7 +2913,7 @@
     "date": "2026-12-22",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.805,
+    "score": 0.8,
     "cite": "Pars Autumnalis, p. 127, col. a",
     "volume": "pars-autumnalis",
     "pdf_page": 161,
@@ -2793,7 +2923,7 @@
     "date": "2026-12-22",
     "hour": "Vespers",
     "part": "Canticum: Magnificat",
-    "score": 0.725,
+    "score": 0.792,
     "cite": "Pars Verna, PDF p. 1055, col. a, ll. 8–12",
     "volume": "pars-verna",
     "pdf_page": 1055,
@@ -2833,7 +2963,7 @@
     "date": "2026-12-23",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.759,
+    "score": 0.757,
     "cite": "Pars Hiemalis, p. 156, col. b",
     "volume": "pars-hiemalis",
     "pdf_page": 248,
@@ -2872,6 +3002,16 @@
   {
     "date": "2026-12-23",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-23",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.832,
     "cite": "Pars Aestiva, p. 148, col. a, ll. 22–40",
@@ -2903,7 +3043,7 @@
     "date": "2026-12-23",
     "hour": "Sext",
     "part": "Psalmi",
-    "score": 0.846,
+    "score": 0.848,
     "cite": "Pars Hiemalis, p. 183, col. b",
     "volume": "pars-hiemalis",
     "pdf_page": 275,
@@ -2974,9 +3114,9 @@
     "hour": "Matins",
     "part": "Invitatorium",
     "score": 0.672,
-    "cite": "Pars Aestiva, PDF p. 624, col. a, ll. 5–8",
-    "volume": "pars-aestiva",
-    "pdf_page": 624,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
@@ -2993,7 +3133,7 @@
     "date": "2026-12-24",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.8,
+    "score": 0.822,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -3032,11 +3172,21 @@
   {
     "date": "2026-12-24",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-24",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3073,7 +3223,7 @@
     "date": "2026-12-24",
     "hour": "Vespers",
     "part": "Canticum: Magnificat",
-    "score": 0.825,
+    "score": 0.734,
     "cite": "Pars Verna, PDF p. 1055, col. a, ll. 8–12",
     "volume": "pars-verna",
     "pdf_page": 1055,
@@ -3123,7 +3273,7 @@
     "date": "2026-12-25",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.832,
+    "score": 0.837,
     "cite": "Pars Hiemalis, p. 448, col. a",
     "volume": "pars-hiemalis",
     "pdf_page": 540,
@@ -3133,7 +3283,7 @@
     "date": "2026-12-25",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.8,
+    "score": 0.819,
     "cite": "Pars Verna, p. 49, col. b, ll. 28–42",
     "volume": "pars-verna",
     "pdf_page": 83,
@@ -3162,11 +3312,21 @@
   {
     "date": "2026-12-25",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-25",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3243,17 +3403,17 @@
     "date": "2026-12-26",
     "hour": "Matins",
     "part": "Invitatorium",
-    "score": 0.755,
-    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–9",
-    "volume": "pars-verna",
-    "pdf_page": 1062,
+    "score": 0.759,
+    "cite": "Pars Aestiva, p. 209, col. a",
+    "volume": "pars-aestiva",
+    "pdf_page": 1281,
     "col": "a"
   },
   {
     "date": "2026-12-26",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.772,
+    "score": 0.775,
     "cite": "Pars Verna, p. 749, col. a, ll. 28–42",
     "volume": "pars-verna",
     "pdf_page": 783,
@@ -3263,7 +3423,7 @@
     "date": "2026-12-26",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.794,
+    "score": 0.83,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -3282,11 +3442,21 @@
   {
     "date": "2026-12-26",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-26",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3363,7 +3533,7 @@
     "date": "2026-12-27",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.779,
+    "score": 0.76,
     "cite": "Pars Verna, PDF p. 1063, col. a, ll. 27–31",
     "volume": "pars-verna",
     "pdf_page": 1063,
@@ -3373,7 +3543,7 @@
     "date": "2026-12-27",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.833,
+    "score": 0.809,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -3402,11 +3572,21 @@
   {
     "date": "2026-12-27",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-27",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3483,7 +3663,7 @@
     "date": "2026-12-28",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.778,
+    "score": 0.788,
     "cite": "Pars Aestiva, p. 51, col. a, ll. 18–37",
     "volume": "pars-aestiva",
     "pdf_page": 1123,
@@ -3493,7 +3673,7 @@
     "date": "2026-12-28",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.842,
+    "score": 0.839,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -3522,11 +3702,21 @@
   {
     "date": "2026-12-28",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-28",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3613,11 +3803,11 @@
     "date": "2026-12-29",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.789,
-    "cite": "Pars Autumnalis, p. 100, col. a",
-    "volume": "pars-autumnalis",
-    "pdf_page": 134,
-    "col": "a"
+    "score": 0.791,
+    "cite": "Pars Verna, p. 125, col. b, ll. 13–40",
+    "volume": "pars-verna",
+    "pdf_page": 159,
+    "col": "b"
   },
   {
     "date": "2026-12-29",
@@ -3642,6 +3832,16 @@
   {
     "date": "2026-12-29",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-29",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.79,
     "cite": "Pars Hiemalis, p. 135, col. a, ll. 25–41",
@@ -3654,9 +3854,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3743,7 +3943,7 @@
     "date": "2026-12-30",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.822,
+    "score": 0.823,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–22",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -3762,11 +3962,21 @@
   {
     "date": "2026-12-30",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-30",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3788,16 +3998,6 @@
     "volume": "pars-verna",
     "pdf_page": 1052,
     "col": "a"
-  },
-  {
-    "date": "2026-12-30",
-    "hour": "Vespers",
-    "part": "Canticum: Magnificat",
-    "score": 0.725,
-    "cite": "Pars Verna, p. 75, col. b",
-    "volume": "pars-verna",
-    "pdf_page": 109,
-    "col": "b"
   },
   {
     "date": "2026-12-30",
@@ -3844,19 +4044,9 @@
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
     "score": 0.778,
-    "cite": "Pars Hiemalis, p. 197, col. b, ll. 8–28",
-    "volume": "pars-hiemalis",
-    "pdf_page": 289,
-    "col": "b"
-  },
-  {
-    "date": "2026-12-31",
-    "hour": "Lauds",
-    "part": "Psalmi",
-    "score": 0.842,
-    "cite": "Pars Hiemalis, p. 203, col. b",
-    "volume": "pars-hiemalis",
-    "pdf_page": 295,
+    "cite": "Pars Autumnalis, p. 169, col. b, ll. 4–24",
+    "volume": "pars-autumnalis",
+    "pdf_page": 203,
     "col": "b"
   },
   {
@@ -3882,6 +4072,16 @@
   {
     "date": "2026-12-31",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2026-12-31",
+    "hour": "Prime",
     "part": "Psalmi",
     "score": 0.848,
     "cite": "Pars Hiemalis, p. 218, col. b",
@@ -3894,9 +4094,9 @@
     "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -3933,7 +4133,7 @@
     "date": "2026-12-31",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.762,
+    "score": 0.753,
     "cite": "Pars Hiemalis, p. 402, col. a, ll. 12–24",
     "volume": "pars-hiemalis",
     "pdf_page": 494,
@@ -3943,7 +4143,7 @@
     "date": "2026-12-31",
     "hour": "Vespers",
     "part": "Canticum: Magnificat",
-    "score": 0.83,
+    "score": 0.73,
     "cite": "Pars Verna, PDF p. 1055, col. a, ll. 8–12",
     "volume": "pars-verna",
     "pdf_page": 1055,
@@ -3993,7 +4193,7 @@
     "date": "2027-01-01",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.779,
+    "score": 0.806,
     "cite": "Pars Hiemalis, p. 448, col. a",
     "volume": "pars-hiemalis",
     "pdf_page": 540,
@@ -4003,7 +4203,7 @@
     "date": "2027-01-01",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.82,
+    "score": 0.821,
     "cite": "Pars Verna, p. 49, col. b, ll. 28–41",
     "volume": "pars-verna",
     "pdf_page": 83,
@@ -4022,11 +4222,21 @@
   {
     "date": "2027-01-01",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2027-01-01",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -4043,7 +4253,7 @@
     "date": "2027-01-01",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.762,
+    "score": 0.753,
     "cite": "Pars Hiemalis, p. 402, col. a, ll. 12–24",
     "volume": "pars-hiemalis",
     "pdf_page": 494,
@@ -4093,17 +4303,17 @@
     "date": "2027-01-02",
     "hour": "Matins",
     "part": "Invitatorium",
-    "score": 0.755,
-    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–9",
-    "volume": "pars-verna",
-    "pdf_page": 1062,
+    "score": 0.759,
+    "cite": "Pars Aestiva, p. 209, col. a",
+    "volume": "pars-aestiva",
+    "pdf_page": 1281,
     "col": "a"
   },
   {
     "date": "2027-01-02",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.828,
+    "score": 0.829,
     "cite": "Pars Hiemalis, p. 279, col. a, ll. 18–41",
     "volume": "pars-hiemalis",
     "pdf_page": 371,
@@ -4132,11 +4342,21 @@
   {
     "date": "2027-01-02",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2027-01-02",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -4203,10 +4423,10 @@
     "date": "2027-01-03",
     "hour": "Matins",
     "part": "Invitatorium",
-    "score": 0.721,
-    "cite": "Pars Aestiva, p. 209, col. a",
-    "volume": "pars-aestiva",
-    "pdf_page": 1281,
+    "score": 0.717,
+    "cite": "Pars Verna, PDF p. 1062, col. a, ll. 5–8",
+    "volume": "pars-verna",
+    "pdf_page": 1062,
     "col": "a"
   },
   {
@@ -4223,21 +4443,11 @@
     "date": "2027-01-03",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.798,
+    "score": 0.804,
     "cite": "Pars Verna, p. 753, col. b, ll. 20–40",
     "volume": "pars-verna",
     "pdf_page": 787,
     "col": "b"
-  },
-  {
-    "date": "2027-01-03",
-    "hour": "Lauds",
-    "part": "Psalmi",
-    "score": 0.813,
-    "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–22",
-    "volume": "pars-verna",
-    "pdf_page": 1074,
-    "col": "a"
   },
   {
     "date": "2027-01-03",
@@ -4262,11 +4472,21 @@
   {
     "date": "2027-01-03",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2027-01-03",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -4297,16 +4517,6 @@
     "cite": "Pars Verna, PDF p. 1052, col. a, ll. 16–21",
     "volume": "pars-verna",
     "pdf_page": 1052,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-03",
-    "hour": "Vespers",
-    "part": "Canticum: Magnificat",
-    "score": 0.752,
-    "cite": "Pars Verna, PDF p. 1055, col. a, ll. 8–12",
-    "volume": "pars-verna",
-    "pdf_page": 1055,
     "col": "a"
   },
   {
@@ -4353,7 +4563,7 @@
     "date": "2027-01-04",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.818,
+    "score": 0.806,
     "cite": "Pars Hiemalis, p. 79, col. b, ll. 24–40",
     "volume": "pars-hiemalis",
     "pdf_page": 171,
@@ -4392,11 +4602,21 @@
   {
     "date": "2027-01-04",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2027-01-04",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -4413,21 +4633,11 @@
     "date": "2027-01-04",
     "hour": "Vespers",
     "part": "Psalmi",
-    "score": 0.838,
+    "score": 0.835,
     "cite": "Pars Verna, PDF p. 1052, col. a, ll. 16–23",
     "volume": "pars-verna",
     "pdf_page": 1052,
     "col": "a"
-  },
-  {
-    "date": "2027-01-04",
-    "hour": "Vespers",
-    "part": "Canticum: Magnificat",
-    "score": 0.725,
-    "cite": "Pars Verna, p. 75, col. b",
-    "volume": "pars-verna",
-    "pdf_page": 109,
-    "col": "b"
   },
   {
     "date": "2027-01-04",
@@ -4473,7 +4683,7 @@
     "date": "2027-01-05",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.804,
+    "score": 0.802,
     "cite": "Pars Aestiva, p. 869, col. b, ll. 14–32",
     "volume": "pars-aestiva",
     "pdf_page": 947,
@@ -4483,7 +4693,7 @@
     "date": "2027-01-05",
     "hour": "Lauds",
     "part": "Psalmi",
-    "score": 0.818,
+    "score": 0.824,
     "cite": "Pars Verna, PDF p. 1074, col. a, ll. 16–22",
     "volume": "pars-verna",
     "pdf_page": 1074,
@@ -4502,11 +4712,21 @@
   {
     "date": "2027-01-05",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2027-01-05",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -4583,7 +4803,7 @@
     "date": "2027-01-06",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.81,
+    "score": 0.816,
     "cite": "Pars Autumnalis, p. 75, col. a",
     "volume": "pars-autumnalis",
     "pdf_page": 109,
@@ -4603,7 +4823,7 @@
     "date": "2027-01-06",
     "hour": "Lauds",
     "part": "Canticum: Benedictus",
-    "score": 0.845,
+    "score": 0.836,
     "cite": "Pars Verna, PDF p. 1077, col. a, ll. 17–19",
     "volume": "pars-verna",
     "pdf_page": 1077,
@@ -4622,11 +4842,21 @@
   {
     "date": "2027-01-06",
     "hour": "Prime",
+    "part": "Incipit",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
+    "volume": "pars-hiemalis",
+    "pdf_page": 94,
+    "col": "a"
+  },
+  {
+    "date": "2027-01-06",
+    "hour": "Prime",
     "part": "Oratio",
     "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
+    "cite": "Pars Verna, PDF p. 1082, col. a, ll. 20–23",
+    "volume": "pars-verna",
+    "pdf_page": 1082,
     "col": "a"
   },
   {
@@ -4733,7 +4963,7 @@
     "date": "2027-01-07",
     "hour": "Matins",
     "part": "Psalmi cum lectionibus",
-    "score": 0.79,
+    "score": 0.797,
     "cite": "Pars Autumnalis, p. 75, col. a",
     "volume": "pars-autumnalis",
     "pdf_page": 109,
@@ -4762,241 +4992,11 @@
   {
     "date": "2027-01-07",
     "hour": "Prime",
-    "part": "Oratio",
-    "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "Sext",
-    "part": "Capitulum Responsorium Versus",
-    "score": 0.683,
-    "cite": "Pars Hiemalis, p. 506, col. b, ll. 10–21",
-    "volume": "pars-hiemalis",
-    "pdf_page": 598,
-    "col": "b"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "None",
-    "part": "Capitulum Responsorium Versus",
-    "score": 0.696,
-    "cite": "Pars Hiemalis, p. 506, col. b, ll. 32–42",
-    "volume": "pars-hiemalis",
-    "pdf_page": 598,
-    "col": "b"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "Vespers",
-    "part": "Psalmi",
-    "score": 0.809,
-    "cite": "Pars Verna, PDF p. 1052, col. a, ll. 16–23",
-    "volume": "pars-verna",
-    "pdf_page": 1052,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "Vespers",
-    "part": "Capitulum Hymnus Versus",
-    "score": 0.844,
-    "cite": "Pars Hiemalis, p. 510, col. a, ll. 12–32",
-    "volume": "pars-hiemalis",
-    "pdf_page": 602,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "Compline",
     "part": "Incipit",
-    "score": 0.769,
-    "cite": "Pars Hiemalis, p. 193, col. a, ll. 29–32",
+    "score": 0.835,
+    "cite": "Pars Hiemalis, p. 2, col. a, ll. 9–25",
     "volume": "pars-hiemalis",
-    "pdf_page": 285,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "Compline",
-    "part": "Oratio",
-    "score": 0.783,
-    "cite": "Pars Verna, PDF p. 1059, col. a, ll. 17–20",
-    "volume": "pars-verna",
-    "pdf_page": 1059,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-07",
-    "hour": "Compline",
-    "part": "Antiphona finalis B.M.V.",
-    "score": 0.775,
-    "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–19",
-    "volume": "pars-hiemalis",
-    "pdf_page": 126,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Matins",
-    "part": "Invitatorium",
-    "score": 0.837,
-    "cite": "Pars Verna, p. 233, col. a",
-    "volume": "pars-verna",
-    "pdf_page": 1369,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Matins",
-    "part": "Hymnus",
-    "score": 0.809,
-    "cite": "Pars Hiemalis, p. 510, col. a, ll. 18–36",
-    "volume": "pars-hiemalis",
-    "pdf_page": 602,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Matins",
-    "part": "Psalmi cum lectionibus",
-    "score": 0.775,
-    "cite": "Pars Autumnalis, p. 75, col. a",
-    "volume": "pars-autumnalis",
-    "pdf_page": 109,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Lauds",
-    "part": "Conclusio",
-    "score": 0.817,
-    "cite": "Pars Verna, PDF p. 1051, col. a, ll. 26–34",
-    "volume": "pars-verna",
-    "pdf_page": 1051,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Prime",
-    "part": "Oratio",
-    "score": 0.679,
-    "cite": "Pars Aestiva, PDF p. 644, col. a, ll. 20–23",
-    "volume": "pars-aestiva",
-    "pdf_page": 644,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Sext",
-    "part": "Capitulum Responsorium Versus",
-    "score": 0.683,
-    "cite": "Pars Hiemalis, p. 506, col. b, ll. 10–21",
-    "volume": "pars-hiemalis",
-    "pdf_page": 598,
-    "col": "b"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "None",
-    "part": "Capitulum Responsorium Versus",
-    "score": 0.696,
-    "cite": "Pars Hiemalis, p. 506, col. b, ll. 32–42",
-    "volume": "pars-hiemalis",
-    "pdf_page": 598,
-    "col": "b"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Vespers",
-    "part": "Psalmi",
-    "score": 0.809,
-    "cite": "Pars Verna, PDF p. 1052, col. a, ll. 16–23",
-    "volume": "pars-verna",
-    "pdf_page": 1052,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Vespers",
-    "part": "Capitulum Hymnus Versus",
-    "score": 0.844,
-    "cite": "Pars Hiemalis, p. 510, col. a, ll. 12–32",
-    "volume": "pars-hiemalis",
-    "pdf_page": 602,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Compline",
-    "part": "Incipit",
-    "score": 0.769,
-    "cite": "Pars Hiemalis, p. 193, col. a, ll. 29–32",
-    "volume": "pars-hiemalis",
-    "pdf_page": 285,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Compline",
-    "part": "Oratio",
-    "score": 0.783,
-    "cite": "Pars Verna, PDF p. 1059, col. a, ll. 17–20",
-    "volume": "pars-verna",
-    "pdf_page": 1059,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-08",
-    "hour": "Compline",
-    "part": "Antiphona finalis B.M.V.",
-    "score": 0.775,
-    "cite": "Pars Hiemalis, p. 34, col. a, ll. 8–19",
-    "volume": "pars-hiemalis",
-    "pdf_page": 126,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-09",
-    "hour": "Matins",
-    "part": "Invitatorium",
-    "score": 0.837,
-    "cite": "Pars Verna, p. 233, col. a",
-    "volume": "pars-verna",
-    "pdf_page": 1369,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-09",
-    "hour": "Matins",
-    "part": "Hymnus",
-    "score": 0.809,
-    "cite": "Pars Hiemalis, p. 510, col. a, ll. 18–36",
-    "volume": "pars-hiemalis",
-    "pdf_page": 602,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-09",
-    "hour": "Matins",
-    "part": "Psalmi cum lectionibus",
-    "score": 0.781,
-    "cite": "Pars Autumnalis, p. 75, col. a",
-    "volume": "pars-autumnalis",
-    "pdf_page": 109,
-    "col": "a"
-  },
-  {
-    "date": "2027-01-09",
-    "hour": "Lauds",
-    "part": "Conclusio",
-    "score": 0.817,
-    "cite": "Pars Verna, PDF p. 1051, col. a, ll. 26–34",
-    "volume": "pars-verna",
-    "pdf_page": 1051,
+    "pdf_page": 94,
     "col": "a"
   }
 ]

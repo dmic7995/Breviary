@@ -4,9 +4,8 @@
  "pages_scanned": 5375,
  "grades": {
   "rubrics (no reference text)": 1030,
-  "minor (dictionary repair)": 2768,
-  "clean": 1575,
-  "empty or near-empty": 2
+  "minor (dictionary repair)": 2764,
+  "clean": 1581
  },
  "labels": {
   "checked": 236,
@@ -14,7 +13,7 @@
  },
  "error_classes": {
   "other unknown word (mostly fragments of mixed columns)": {
-   "count": 467674,
+   "count": 466988,
    "examples": [
     "mine",
     "runt",
@@ -27,7 +26,7 @@
    ]
   },
   "l read as I or 1": {
-   "count": 16325,
+   "count": 15914,
    "examples": [
     "1",
     "11",
