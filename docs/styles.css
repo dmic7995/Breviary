@@ -601,6 +601,10 @@ body[data-scene="hour"] .reader { min-height: calc(100svh - var(--bar-h) - var(-
 
 /* the whole Office, as Divinum Officium sets it: red for what is done, black for what is said */
 .whole .part-note { margin: -.45em 0 1em; text-align: center; font: italic 400 .78em/1.4 var(--ui); color: color-mix(in srgb, var(--ink-2) 78%, transparent); }
+.whole .part-cite { margin: -.3em 0 .9em; text-align: center; font: 400 .72rem/1.3 var(--ui); letter-spacing: .02em; color: var(--mute); }
+.whole .part-cite.is-sup { color: var(--rubric); }
+.whole .part-cite.is-flag a { color: var(--rubric); text-decoration: underline; }
+.whole .part-cite.is-do { opacity: .72; font-style: italic; }
 .whole .gap { display: block; height: .55em; }
 .whole .ini { color: var(--rubric); font-weight: 600; font-size: 1.12em; line-height: 1; }
 .whole i.rb { color: var(--rubric); }

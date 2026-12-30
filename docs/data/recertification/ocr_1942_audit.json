@@ -1,0 +1,186 @@
+{
+ "reference": "Divinum Officium Latin (web/www/horas/Latin), MIT",
+ "pages_in_site_data": 5513,
+ "pages_scanned": 5375,
+ "grades": {
+  "minor (dictionary repair)": 2842,
+  "columns mixed": 862,
+  "empty or near-empty": 31,
+  "heavy misreads": 197,
+  "clean": 1422,
+  "rubrics (no reference text)": 159
+ },
+ "labels": {
+  "checked": 217,
+  "wrong": 40
+ },
+ "error_classes": {
+  "other unknown word (mostly fragments of mixed columns)": {
+   "count": 470953,
+   "examples": [
+    "mine",
+    "mini",
+    "runt",
+    "sti",
+    "nem",
+    "ntes",
+    "tus",
+    "ntur"
+   ]
+  },
+  "l read as I or 1": {
+   "count": 16018,
+   "examples": [
+    "1",
+    "11",
+    "eIeison",
+    "1l",
+    "i11",
+    "e1",
+    "il1",
+    "l1"
+   ]
+  },
+  "u read as n": {
+   "count": 14576,
+   "examples": [
+    "niam",
+    "nis",
+    "nti",
+    "nta",
+    "nit",
+    "nia",
+    "nter",
+    "nda"
+   ]
+  },
+  "e read as c": {
+   "count": 5104,
+   "examples": [
+    "ci",
+    "cr",
+    "cia",
+    "cat",
+    "cas",
+    "cam",
+    "ct",
+    "prec"
+   ]
+  },
+  "word split at a line end": {
+   "count": 4149,
+   "examples": [
+    "cite",
+    "tus",
+    "mur",
+    "stia",
+    "ntur",
+    "eri",
+    "runt",
+    "eculum"
+   ]
+  },
+  "m read as 'rn'": {
+   "count": 3262,
+   "examples": [
+    "rnum",
+    "rnam",
+    "rna",
+    "rni",
+    "rne",
+    "rnus",
+    "rnium",
+    "rneis"
+   ]
+  },
+  "æ read as 're'": {
+   "count": 2852,
+   "examples": [
+    "ret",
+    "mere",
+    "cere",
+    "requi",
+    "redem",
+    "reterne",
+    "reternales",
+    "Redem"
+   ]
+  },
+  "initial letter dropped (drop cap)": {
+   "count": 1831,
+   "examples": [
+    "Yrie",
+    "Inv",
+    "Ost",
+    "Ixit",
+    "Ist",
+    "Omini",
+    "Aulus",
+    "EMus"
+   ]
+  },
+  "æ/œ read as 'a:'/'o:'": {
+   "count": 25,
+   "examples": [
+    "di:",
+    "san:",
+    "dilu:",
+    "San:",
+    "ips:",
+    "Ordin:",
+    "integr:",
+    "ir:"
+   ]
+  },
+  "Æ read as 'lE'": {
+   "count": 16,
+   "examples": [
+    "lEgypti",
+    "lEterna",
+    "lEgypto",
+    "lEdificavit",
+    "lEdificavitque",
+    "lEstimatus",
+    "lEgris",
+    "lEternus"
+   ]
+  }
+ },
+ "missing": {
+  "pars-hiemalis": {
+   "present": 1347,
+   "total": 1347,
+   "missing": 0,
+   "gaps": []
+  },
+  "pars-verna": {
+   "present": 1400,
+   "total": 1454,
+   "missing": 54,
+   "gaps": [
+    [
+     1051,
+     1104
+    ]
+   ]
+  },
+  "pars-aestiva": {
+   "present": 1322,
+   "total": 1366,
+   "missing": 44,
+   "gaps": [
+    [
+     623,
+     666
+    ]
+   ]
+  },
+  "pars-autumnalis": {
+   "present": 1208,
+   "total": 1208,
+   "missing": 0,
+   "gaps": []
+  }
+ },
+ "regions": 48
+}

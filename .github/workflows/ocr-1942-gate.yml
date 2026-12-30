@@ -1,0 +1,27 @@
+name: 1942 OCR Audit Gate
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'docs/data/hours/**'
+      - 'docs/data/office/**'
+      - 'tools/audit_1942_ocr.py'
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run 1942 OCR audit
+        run: |
+          if [ -d sources/divinum-officium/web/www/horas/Latin ]; then
+            python3 tools/audit_1942_ocr.py --do sources/divinum-officium
+          else
+            echo "Divinum Officium submodule not present; skipping."
+          fi

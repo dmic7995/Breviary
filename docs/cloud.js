@@ -10,7 +10,7 @@
 // shader evaluates the spring in closed form. The CPU only re-aims the points when the Hour or the
 // day changes. Without WebGL2 the same points are drawn, fewer of them, on the 2D sky.
 
-import { emblemPoints, FULL } from "./emblems.js?v=77ad8ecdbb";
+import { emblemPoints, FULL } from "./emblems.js?v=ec6d22a3f9";
 
 const TAU = Math.PI * 2;
 const W = 8.5;                    // spring: settles in about 0.7 s, no overshoot

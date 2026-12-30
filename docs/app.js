@@ -1,5 +1,5 @@
-import { createHorarium } from "./horarium.js?v=77ad8ecdbb";
-import { emblemFor } from "./emblems.js?v=77ad8ecdbb";
+import { createHorarium } from "./horarium.js?v=ec6d22a3f9";
+import { emblemFor } from "./emblems.js?v=ec6d22a3f9";
 
 // Breviarium Romanum — Horarium reader.
 // Reads the static data in data/ (built by tools/build_pages_site.py) and sets the Office
@@ -361,14 +361,14 @@ function fullParts(day, S) {
   const parts = [];
   let cur = null, stanza = null, n = 0;
   const close = () => { if (stanza) { cur.body.push(`<p class="stanza">${stanza.join("<br>")}</p>`); stanza = null; } };
-  const open = (title, note) => {
+  const open = (title, note, meta) => {
     close();
-    cur = { id: `pt-${++n}`, title, note, body: [], hymn: /Hymnus|Invitatorium/.test(title) && !/Psalm/.test(title), subs: [] };
+    cur = { id: `pt-${++n}`, title, note, meta: meta || null, body: [], hymn: /Hymnus|Invitatorium/.test(title) && !/Psalm/.test(title), subs: [] };
     parts.push(cur);
   };
   for (const b of day) {
     const k = b[0];
-    if (k === "h") { open(b[1], b[2]); continue; }
+    if (k === "h") { open(b[1], b[2], b[3]); continue; }
     if (!cur) open("Incipit", "");
     if (k === "b") { if (stanza) close(); else cur.body.push('<span class="gap" aria-hidden="true"></span>'); continue; }
     if (k === "ro") { close(); cur.body.push(`<div class="rep" role="group" aria-label="Said ${b[1]} times">`); continue; }
@@ -397,13 +397,20 @@ function fullParts(day, S) {
     }
   }
   close();
-  return parts.map((p) => ({
-    id: p.id, title: p.title, subs: p.subs,
-    html: /^Martyrolog/.test(p.title)
-      // the Martyrology can be folded away within the Hour; the choice is remembered
-      ? `<details class="part whole mart" id="${p.id}" lang="la"${store.get("brv-mart", "open") === "open" ? " open" : ""}><summary><h3>${esc(p.title)}</h3>${p.note ? `<span class="part-note">${esc(p.note)}</span>` : ""}<span class="mart-tog" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="mart-body">${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</div></details>`
-      : `<section class="part whole" id="${p.id}" lang="la"><h3>${esc(p.title)}</h3>${p.note ? `<p class="part-note">${esc(p.note)}</p>` : ""}${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</section>`,
-  }));
+  return parts.map((p) => {
+    const citeHTML = p.meta?.cite
+      ? `<p class="part-cite${p.meta.source === "supplement" ? " is-sup" : p.meta.status === "flagged" ? " is-flag" : ""}">${esc(p.meta.cite)}${p.meta.status === "flagged" ? ` · <a href="proofing.html">check</a>` : ""}</p>`
+      : p.meta?.status === "do_fallback"
+      ? `<p class="part-cite is-do">Divinum Officium (1954) · interim</p>`
+      : "";
+    return {
+      id: p.id, title: p.title, subs: p.subs,
+      html: /^Martyrolog/.test(p.title)
+        // the Martyrology can be folded away within the Hour; the choice is remembered
+        ? `<details class="part whole mart" id="${p.id}" lang="la"${store.get("brv-mart", "open") === "open" ? " open" : ""}><summary><h3>${esc(p.title)}</h3>${p.note ? `<span class="part-note">${esc(p.note)}</span>` : ""}<span class="mart-tog" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="mart-body">${citeHTML}${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</div></details>`
+        : `<section class="part whole" id="${p.id}" lang="la"><h3>${esc(p.title)}</h3>${p.note ? `<p class="part-note">${esc(p.note)}</p>` : ""}${citeHTML}${p.body.join("").replace(/(<span class="gap"[^>]*><\/span>)+$/, "")}</section>`,
+    };
+  });
 }
 async function wholeHour(iso, hour) {
   const m = await officeMonth(iso);

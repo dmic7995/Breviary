@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en" data-ground="dies">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1942 Breviarium Romanum · Proofing &amp; Recertification</title>
+<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .proof-wrap { max-width: 1120px; margin: 0 auto; padding: 28px 20px 64px; }
+  .proof-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 1px solid var(--rule); padding-bottom: 16px; margin-bottom: 24px; }
+  .proof-head h1 { font: 600 1.65rem/1.2 var(--disp); color: var(--ink); margin: 0; }
+  .proof-back { font: 500 .88rem/1 var(--ui); color: var(--rubric); text-decoration: none; }
+  .proof-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 28px; }
+  .p-card { background: var(--ground-2); border: 1px solid var(--hair); border-radius: 10px; padding: 14px 16px; }
+  .p-card .k { font: 500 .75rem/1.2 var(--ui); text-transform: uppercase; letter-spacing: .06em; color: var(--mute); }
+  .p-card .v { font: 600 1.45rem/1.2 var(--disp); color: var(--ink); margin-top: 4px; }
+  .proof-controls { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 18px; align-items: center; }
+  .proof-controls select, .proof-controls input { font: 400 .88rem/1.3 var(--ui); padding: 7px 11px; border-radius: 8px; border: 1px solid var(--rule); background: var(--ground-2); color: var(--ink); }
+  .flag-list { display: grid; gap: 14px; }
+  .flag-item { background: var(--ground-2); border: 1px solid var(--hair); border-radius: 10px; padding: 16px; display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: start; }
+  .flag-item h3 { margin: 0 0 4px; font: 600 1.02rem/1.3 var(--serif); color: var(--ink); }
+  .flag-meta { font: 400 .82rem/1.4 var(--ui); color: var(--mute); }
+  .flag-badge { font: 600 .78rem/1 var(--ui); padding: 4px 9px; border-radius: 999px; background: color-mix(in srgb, var(--rubric) 12%, transparent); color: var(--rubric); }
+  .crop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-top: 28px; }
+  .crop-card { background: var(--ground-2); border: 1px solid var(--hair); border-radius: 10px; padding: 10px; }
+  .crop-card img { width: 100%; height: auto; border-radius: 6px; border: 1px solid var(--hair); }
+  .crop-card figcaption { font: 400 .78rem/1.3 var(--ui); color: var(--mute); margin-top: 6px; }
+</style>
+</head>
+<body>
+<div class="proof-wrap">
+  <header class="proof-head">
+    <div>
+      <h1>1942 Breviarium Romanum · Proofing Queue</h1>
+      <p class="flag-meta">Flagged parts (65–85% similarity) and [OCR_CHECK] items for hand verification against the 1942 scans.</p>
+    </div>
+    <a class="proof-back" href="./">← Return to Breviary</a>
+  </header>
+
+  <section class="proof-stats" id="stats"></section>
+
+  <div class="proof-controls">
+    <select id="hour-filter"><option value="">All Hours</option></select>
+    <select id="vol-filter">
+      <option value="">All Volumes</option>
+      <option value="pars-hiemalis">Pars Hiemalis</option>
+      <option value="pars-verna">Pars Verna</option>
+      <option value="pars-aestiva">Pars Aestiva</option>
+      <option value="pars-autumnalis">Pars Autumnalis</option>
+    </select>
+    <input id="q-filter" type="search" placeholder="Filter by part or date…">
+  </div>
+
+  <div class="flag-list" id="flag-list"></div>
+</div>
+<script>
+(async function () {
+  const [flagged, audit] = await Promise.all([
+    fetch("data/office/flagged_parts.json").then(r => r.ok ? r.json() : []).catch(() => []),
+    fetch("data/recertification/ocr_1942_audit.json").then(r => r.ok ? r.json() : null).catch(() => null),
+  ]);
+  const stats = document.getElementById("stats");
+  const cards = [];
+  if (audit) {
+    cards.push(["Pages in Data", audit.pages_in_site_data]);
+    cards.push(["Clean Pages", audit.grades?.clean ?? "—"]);
+    cards.push(["Minor Repairs", audit.grades?.["minor (dictionary repair)"] ?? "—"]);
+    cards.push(["Columns Mixed", audit.grades?.["columns mixed"] ?? "—"]);
+  }
+  cards.push(["Flagged Parts", flagged.length]);
+  stats.innerHTML = cards.map(([k, v]) => `<div class="p-card"><div class="k">${k}</div><div class="v">${v}</div></div>`).join("");
+
+  const hours = [...new Set(flagged.map(x => x.hour))];
+  const hSel = document.getElementById("hour-filter");
+  hours.forEach(h => { const o = document.createElement("option"); o.value = h; o.textContent = h; hSel.appendChild(o); });
+
+  const vSel = document.getElementById("vol-filter");
+  const qIn = document.getElementById("q-filter");
+  const list = document.getElementById("flag-list");
+
+  function render() {
+    const h = hSel.value, v = vSel.value, q = qIn.value.trim().toLowerCase();
+    const items = flagged.filter(x =>
+      (!h || x.hour === h) &&
+      (!v || x.volume === v) &&
+      (!q || x.part.toLowerCase().includes(q) || x.date.includes(q) || (x.cite || "").toLowerCase().includes(q))
+    ).slice(0, 120);
+    list.innerHTML = items.length ? items.map(x => `
+      <article class="flag-item">
+        <div>
+          <h3>${x.part}</h3>
+          <div class="flag-meta">${x.date} · ${x.hour} · Citation: <strong>${x.cite || "Unlocated"}</strong></div>
+        </div>
+        <span class="flag-badge">${Math.round((x.score || 0) * 100)}% match</span>
+      </article>`).join("") : `<p class="flag-meta">No flagged parts match the current filter.</p>`;
+  }
+  hSel.onchange = vSel.onchange = qIn.oninput = render;
+  render();
+})();
+</script>
+</body>
+</html>
