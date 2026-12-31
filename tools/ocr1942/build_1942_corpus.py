@@ -17,6 +17,7 @@ Mirrors Divinum Officium's modular folder structure, sourced 100% from the digit
 """
 from __future__ import annotations
 import collections
+import difflib
 import json
 import re
 import unicodedata
@@ -126,6 +127,63 @@ def norm(s: str) -> str:
     return s.replace("æ", "ae").replace("œ", "oe").replace("j", "i").replace("v", "u")
 
 
+def recover_swallowed_running_head_lines(acr_rec: dict, ov: dict) -> tuple[list[dict], str]:
+    """When Tesseract 5's header crop swallowed top-of-column body lines into running_head,
+    recover those exact top lines from the same 1942 scan page's Acrobat layer (zero external text)."""
+    ov_rh = ov.get("running_head") or ""
+    acr_rh = acr_rec.get("running_head") or ""
+    ov_lines = list(ov.get("lines") or [])
+    if len(ov_rh) <= 48:
+        chosen_rh = ov_rh if len(ov_rh) >= 5 else acr_rh
+        return ov_lines, chosen_rh
+
+    rh_norm = norm(ov_rh)
+    rh_words = set(re.findall(r"[a-z]{3,}", rh_norm))
+    acr_lines = acr_rec.get("lines") or []
+
+    # Separate ov_lines by column preserving exact order
+    ov_by_col = {"a": [l for l in ov_lines if l.get("col") == "a"], "b": [l for l in ov_lines if l.get("col") == "b"]}
+    acr_by_col = {"a": [l for l in acr_lines if l.get("col") == "a"], "b": [l for l in acr_lines if l.get("col") == "b"]}
+
+    rebuilt = []
+    for col in ("a", "b"):
+        tess_col = ov_by_col[col]
+        acr_col = acr_by_col[col]
+        tess_first_n = norm(tess_col[0]["text"]) if tess_col else ""
+        recovered = []
+        for al in acr_col[:5]:
+            al_t = al.get("text", "").strip()
+            al_n = norm(al_t)
+            if not al_n:
+                continue
+            # Stop as soon as we reach the line already present at the top of Tesseract's column
+            if tess_first_n and (
+                al_n == tess_first_n
+                or difflib.SequenceMatcher(None, al_n, tess_first_n).ratio() >= 0.62
+                or (len(al_n) >= 6 and (al_n in tess_first_n or tess_first_n in al_n))
+            ):
+                break
+            al_words = re.findall(r"[a-z]{3,}", al_n)
+            overlap = sum(1 for w in al_words if w in rh_words or any(w[:4] in rw for rw in rh_words if len(w) >= 4))
+            if al_words and overlap >= 1:
+                recovered.append({
+                    "col": col,
+                    "line": 0,
+                    "rubric": bool(al.get("rubric", False)),
+                    "text": al_t,
+                })
+            else:
+                break
+        col_merged = recovered + tess_col
+        # Re-number lines sequentially 1..N per column so downstream slicers (p. 33, p. 35) remain consistent
+        for idx, item in enumerate(col_merged, 1):
+            rebuilt.append({**item, "line": idx})
+
+    # Clean running_head: keep Acrobat's clean running head if sensible, else truncate ov_rh
+    clean_rh = acr_rh.replace(" / ", " ").strip() if 5 <= len(acr_rh) <= 55 else ov_rh[:48].strip()
+    return rebuilt, clean_rh
+
+
 def load_best_pages() -> tuple[list[dict], dict]:
     """Merge Phase 2 repaired pages with Phase 3 tessdata_best re-OCR, never regressing quality."""
     overrides = {}
@@ -164,11 +222,14 @@ def load_best_pages() -> tuple[list[dict], dict]:
                     # Accept Phase 3 if it improves OOV, recovers an empty/1-col page, or is Ordinarium/Supplement with reasonable OOV
                     is_priority = (vol == "pars-hiemalis" and 94 <= rec["pdf_page"] <= 126) or rec.get("source") == "supplement"
                     if (new_oov <= old_oov + 0.015) or (rec.get("cols_count", 2) == 1) or (rec.get("grade") == "empty") or (is_priority and new_oov <= 0.14):
-                        for k in ("lines", "grade", "words", "oov", "order_break", "mean_conf", "crop_box", "deskew_deg"):
+                        recovered_lines, clean_rh = recover_swallowed_running_head_lines(rec, ov)
+                        if len(recovered_lines) > len(ov.get("lines") or []):
+                            stats["swallowed_headers_recovered"] += 1
+                        for k in ("grade", "words", "oov", "order_break", "mean_conf", "crop_box", "deskew_deg"):
                             if k in ov:
                                 rec[k] = ov[k]
-                        if ov.get("running_head") and len(ov["running_head"]) >= 5:
-                            rec["running_head"] = ov["running_head"]
+                        rec["lines"] = recovered_lines
+                        rec["running_head"] = clean_rh
                         rec["ocr_engine"] = "tesseract5_best"
                         stats["reocr_accepted"] += 1
                     else:
@@ -181,8 +242,127 @@ def load_best_pages() -> tuple[list[dict], dict]:
     return pages, dict(stats)
 
 
+# Cross-line OCR repair rules applied across adjacent lines (t0 + " " + t1) inside compact_page()
+CROSSLINE_PAIR_FIXES: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"\b(?:dE)\s+tui\s+omní-?\s*potens\b"), "Misereátur tui omnípotens"),
+    (re.compile(r"\b(?:4\s+LSSDe|\(itr)\s+vestri\s+omní-?\s*potens\b"), "Misereátur vestri omnípotens"),
+    (re.compile(r"\b(?:lb|\(peser)\s+nostri\s+omní-?\s*potens\b"), "Misereátur nostri omnípotens"),
+    (re.compile(r"\bMisereatur\s+tui\s+omnípo(?:Qq|m)\s*tens\b"), "Misereátur tui omnípotens"),
+    (re.compile(r"(?:TNisteentim|TNeeisentism|INdulgéntiam|\[Ne\s+decem),\s*(?:\.J\s*)?absolutió-?\s*(?:\.J\s*)?\.?nem\b"), "Indulgéntiam, absolutiónem"),
+    (re.compile(r"\bUne\s+dimíttis\s+servum\s+DE\s+Dómine\b"), "Nunc dimíttis servum tuum, Dómine"),
+    (re.compile(r"\bse\.\s*quǽsumus,\s*Dó-?\s*mine\b"), "Vísita, quǽsumus, Dómine"),
+    (re.compile(r"\bGrátiam\s+tuam,\s*quésu\(X\s+aus\.?\s*Dómine\b"), "Grátiam tuam, quǽsumus, Dómine"),
+    (re.compile(r"\bDeus,\s*qui\s+salútis\s+(?:aetérD|ætér-?)\s+n[aæ],\s*(?:beatae|beátæ)\b"), "Deus, qui salútis ætérnæ, beátæ"),
+    (re.compile(r"\bpræestití-?\s*Sti\b"), "præstitísti"),
+    (re.compile(r"\bConcéde,\s*miséricors\s+G\s+Deus\b"), "Concéde, miséricors Deus"),
+    (re.compile(r"\bAntiphon[aeæs]+\s+final[ie]s\s+Beats:\s*Mariæ\b"), "Antiphonæ finales Beatæ Maríæ"),
+    (re.compile(r"\bnuntiávit\s+María\."), "nuntiávit Maríæ."),
+    (re.compile(r"\bconcl-?\s*pit\b"), "concépit"),
+    (re.compile(r"\bspí-?\s*rium\s+meum\b"), "spíritum meum"),
+    (re.compile(r"\brequiéscam-?\s*mus\b"), "requiescámus"),
+    (re.compile(r"\bindú-?\s*eas\b|\bjuda-?\s*eas\b"), "indúcas"),
+    (re.compile(r"\bSed\s+Líbera\s+nos\b"), "Sed líbera nos"),
+    (re.compile(r"\bin\s+æ-?\s*cula\b"), "in sǽcula"),
+    (re.compile(r"\bBénedic-?\s*eat\b"), "Benedícat"),
+    (re.compile(r"\bfirmaménto\s+cali\b"), "firmaménto cæli"),
+    (re.compile(r"\bplebis\s+tue\b"), "plebis tuæ"),
+    (re.compile(r"\bvel,\s*s\s+(Preces|post)\b"), r"vel, si \1"),
+    (re.compile(r"\bAntiphona\s+pos\s+Nunc\b"), "Antiphona post Nunc"),
+    (re.compile(r"\bstatim\s+dici\s+tur\b"), "statim dicitur"),
+    (re.compile(r"\bdicte\s+sint\s+Preces\b"), "dictæ sint Preces"),
+    (re.compile(r"\bvel-?\s*niat\b"), "véniat"),
+    (re.compile(r"\bCongregatió-?\s*vis\b"), "Congregatiónis"),
+    (re.compile(r"\bpá-?\s*scuz\b"), "páscuæ"),
+    (re.compile(r"\bquó-?\s*viam\b"), "quóniam"),
+    (re.compile(r"\bvánitas-?\s*tem\b"), "vanitátem"),
+    (re.compile(r"\bRequié-?\s*Scant\b"), "Requiéscant"),
+    (re.compile(r"\brequié-?\s*Scant\b"), "requiéscant"),
+    (re.compile(r"\bPotestá-?\s*ies\b"), "Potestátes"),
+    (re.compile(r"\bde\s+Tuda,\s*et\s+dux\s+de\s+se-?\s*more\b"), "de Juda, et dux de fémore"),
+    (re.compile(r"\bVEL,\s*María,\s*grátia\s+pleH\s*na\b"), "Ave, María, grátia plena"),
+    (re.compile(r"\bPatrem\s+C\s+omnipoténtem\b"), "Patrem omnipoténtem"),
+    (re.compile(r"\bUne,\s*Sancte,\s*nobis,\s*D\s+Spíritus\b"), "Nunc, Sancte, nobis, Spíritus"),
+    (re.compile(r"\bDr\s+potens,\s*verax\s+Deus\b"), "Rector potens, verax Deus"),
+    (re.compile(r"\bEgi\s+sæculórum\s+immorR\s*tali\b"), "Regi sæculórum immortáli"),
+    (re.compile(r"\bPacem\s+et\s+veritátem\s+diP\s*ligite\b"), "Pacem et veritátem dilígite"),
+    (re.compile(r"\ber\s+Acrosanctre\s+et\s+indivi\.?lJ\s+dure\b"), "Sacrosánctæ et indivíduæ"),
+    (re.compile(r"\bPer\s+eúmdem\s+Christum\s+Dominum\b"), "Per eúmdem Christum Dóminum"),
+    (re.compile(r"\bPer\s+eumdem\s+Christum\s+Dominum\b"), "Per eúmdem Christum Dóminum"),
+    (re.compile(r"\bbeátæ\s+Marie\b|\bbeatæ\s+Marie\b|\bbeáte\s+Marie\b"), "beátæ Maríæ"),
+    (re.compile(r"\bKm\s+invocárem\s+exub\s+audívit\b"), "Cum invocárem exaudívit"),
+    (re.compile(r"\bexub\s+audívit\b"), "exaudívit"),
+    (re.compile(r"\bqua&?-?\s*ritis\b"), "quǽritis"),
+    (re.compile(r"\bvel-?\s*ritas\b"), "véritas"),
+    (re.compile(r"\bvini,\s*et\s+lei\s+sui\b"), "vini, et ólei sui"),
+    (re.compile(r"\bin\s+reDei\s+peccatórum\b"), "in remissiónem peccatórum"),
+    (re.compile(r"\bin\s+reDei\s+nostri\b"), "in remissiónem peccatórum eórum : * Per víscera misericórdiæ Dei nostri"),
+    (re.compile(r"\bPer\s+víscera\s+misericórdiæ\s+nostri\b"), "Per víscera misericórdiæ Dei nostri"),
+    (re.compile(r"\bpsit\s+T\s+Dóminus\b"), "Benedíctus Dóminus"),
+    (re.compile(r"\bflammárum\s+ni«\^\s*gros\b"), "flammárum nigros"),
+    (re.compile(r"\bDómini\.\s*℣\.\s*Mors\b"), "Dómini. ℟. Mors"),
+    (re.compile(r"\bcaptívis\.\s*℣\.\s*Líbera\b"), "captívis. ℟. Líbera"),
+    (re.compile(r"\btentatiónem\.\s*℣\.\s*Sed\b"), "tentatiónem. ℟. Sed"),
+    (re.compile(r"\bmeam\.\s*℣\.\s*Et\s+clamor\b"), "meam. ℟. Et clamor"),
+    (re.compile(r"\bnostro\s+N\.\s*℣\.\s*Dóminus\b"), "nostro N. ℟. Dóminus"),
+    (re.compile(r"\btuam\.\s*℟\.\s*Qui\s+coró"), "tuam. ℣. Qui coró"),
+]
+
+
+def repair_crossline_splits(lines: list[dict]) -> list[dict]:
+    """Repair line-end hyphens and cross-line OCR drop-cap splits while keeping line metadata clean."""
+    if len(lines) < 2:
+        return lines
+    out = [dict(x) for x in lines]
+    i = 0
+    while i < len(out) - 1:
+        t0 = out[i]["t"]
+        t1 = out[i + 1]["t"]
+        # 1. Rejoin standard line-end hyphenated word across consecutive lines (e.g. 'omní-' + 'potens Deus')
+        if re.search(r"[A-Za-zÀ-ÿæœÆŒǽǼ]\-$", t0) and re.match(r"^(?:\.J\s+|\.)?[A-Za-zÀ-ÿæœÆŒǽǼ]", t1):
+            t1_clean = re.sub(r"^(?:\.J\s+|\.)", "", t1)
+            first, sep, rest = t1_clean.partition(" ")
+            # Only rejoin when continuation starts lowercase OR is a known OCR mid-word uppercase slip (Sti, Scant, tali, etc.)
+            if first and (first[0].islower() or first in ("Sti", "Sti,", "Sti:", "Scant", "tali")):
+                merged_t0 = clean_1942_text(t0[:-1] + first)
+                out[i]["t"] = merged_t0
+                if rest.strip():
+                    out[i + 1]["t"] = clean_1942_text(rest.strip())
+                else:
+                    out.pop(i + 1)
+                    continue
+
+        # 2. Apply cross-line OCR pair fixes spanning end of line i and start of line i+1
+        t0 = out[i]["t"]
+        t1 = out[i + 1]["t"]
+        comb = f"{t0} {t1}"
+        fixed = comb
+        for pat, repl in CROSSLINE_PAIR_FIXES:
+            fixed = pat.sub(repl, fixed)
+        if fixed != comb:
+            # Re-clean and keep the repaired phrase cleanly on line i, shifting overflow back to line i+1
+            fixed = clean_1942_text(fixed)
+            # Split near original word boundary length
+            words = fixed.split(" ")
+            n0 = max(1, min(len(words), len(t0.split(" "))))
+            if n0 >= len(words):
+                out[i]["t"] = fixed
+                out.pop(i + 1)
+                continue
+            out[i]["t"] = " ".join(words[:n0])
+            out[i + 1]["t"] = " ".join(words[n0:])
+        i += 1
+    # Final per-line polish pass
+    cleaned = []
+    for ln in out:
+        t = clean_1942_text(ln["t"])
+        if t:
+            ln["t"] = t
+            cleaned.append(ln)
+    return cleaned
+
+
 def compact_page(rec: dict) -> dict:
-    """Compact citable page representation for the modular corpus (cleaned via clean_1942_text)."""
+    """Compact citable page representation for the modular corpus (cleaned via clean_1942_text + cross-line repair)."""
     vol = rec["volume"]
     vt = VOL_TITLE.get(vol, vol)
     prt = rec.get("printed_page")
@@ -198,6 +378,7 @@ def compact_page(rec: dict) -> dict:
             "r": bool(l.get("rubric", False)),
             "t": txt,
         })
+    lines = repair_crossline_splits(lines)
     return {
         "volume": vol,
         "vol_title": vt,
@@ -235,12 +416,20 @@ def slice_ordinarium_pages(ord_raw_pages: list[dict]) -> dict[str, list[dict]]:
         if prt == 3 and cur_hour == "Ante_Post":
             cur_hour = "Matins"
 
-        # Special 2-section page p. 33: top half of BOTH cols (a:01..22 + b:01..25) = Compline finale;
-        # bottom half of BOTH cols (a:23..40 + b:26..41) = Post singulas Horas (Ante_Post)
+        # Special 2-section page p. 33: top half of BOTH cols = Compline finale (up to 'Post sing' / 'ulas Horas');
+        # bottom half of BOTH cols = Post singulas Horas (Ante_Post)
         if prt == 33:
-            comp_lines = [ln for ln in cp["lines"] if (ln["c"] == "a" and ln["n"] <= 22) or (ln["c"] == "b" and ln["n"] <= 25)]
-            post_lines = [ln for ln in cp["lines"] if (ln["c"] == "a" and ln["n"] >= 23) or (ln["c"] == "b" and ln["n"] >= 26)]
-            # Re-add Benedicámus Dómino before col b:01 ℟. Deo grátias. (lost at col a bottom cut)
+            comp_lines, post_lines = [], []
+            in_post = {"a": False, "b": False}
+            for ln in cp["lines"]:
+                col = ln["c"]
+                t = ln["t"].strip()
+                if re.match(r"^(?:Post\s+sing|ulas\s+Horas)", t, re.I):
+                    in_post[col] = True
+                if in_post[col]:
+                    post_lines.append(ln)
+                else:
+                    comp_lines.append(ln)
             if comp_lines:
                 out["Compline"].append({**cp, "lines": comp_lines})
             if post_lines:
@@ -248,12 +437,45 @@ def slice_ordinarium_pages(ord_raw_pages: list[dict]) -> dict[str, list[dict]]:
             cur_hour = "Ante_Post"
             continue
 
-        # Special p. 35: col a:01..09 concludes Ave Regina Caelorum (Compline Marian Antiphons); rest is Sacrosanctae (Ante_Post)
+        # Special p. 34: mark seasonal Marian Antiphon subheadings as rubrics so they never fuse into prayer text
+        if prt == 34:
+            fixed_p34 = []
+            for ln in cp["lines"]:
+                t = ln["t"].strip()
+                if re.match(r"^(?:in\s+Adventu|A\s+I\s+Vesperis\s+Nativitatis|Dómini\s+et\s+deinceps|Antiphonæ\s+finales|Beatæ\s+Maríæ\s+Vírginis)$", t, re.I):
+                    fixed_p34.append({**ln, "r": True})
+                else:
+                    fixed_p34.append(ln)
+            cp = {**cp, "lines": fixed_p34}
+
+        # Special p. 35: col a up to 'Post divinum' concludes Ave Regina Caelorum (Compline Marian Antiphons);
+        # col b top ('Absolúta vero Antiphona... Amen.') precedes 'Post divinum' so Sacrosánctæ reads uninterrupted!
         if prt == 35:
-            marian_tail = [ln for ln in cp["lines"] if ln["c"] == "a" and ln["n"] <= 9 and not re.match(r"^[-—]{3,}$", ln["t"].strip())]
+            marian_tail, post_div_a, col_b_pre, col_b_sac = [], [], [], []
+            in_post_div = False
+            in_sac_b = False
+            for ln in cp["lines"]:
+                t = ln["t"].strip()
+                if re.match(r"^[-—]{3,}$", t):
+                    continue
+                if ln["c"] == "a":
+                    if re.match(r"^Post\s+divinum", t, re.I):
+                        in_post_div = True
+                    if in_post_div:
+                        post_div_a.append(ln)
+                    else:
+                        marian_tail.append(ln)
+                else:
+                    if re.match(r"^Officium$", t, re.I):
+                        in_sac_b = True
+                        continue
+                    if in_sac_b:
+                        col_b_sac.append(ln)
+                    else:
+                        col_b_pre.append(ln)
             if marian_tail:
                 out["Compline"].append({**cp, "lines": marian_tail})
-            out["Ante_Post"].append(cp)
+            out["Ante_Post"].append({**cp, "lines": marian_tail + col_b_pre + post_div_a + col_b_sac})
             continue
 
         # Split page lines whenever a standalone Hour heading occurs mid-page
@@ -408,6 +630,31 @@ def main():
             json.dumps({"hour": h_name, "source": "1942", "pages": plist}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
+        # Synchronize clean Ordinarium into BOTH docs/data/hours/<Hour>/ordinary/ordinary-texts.json
+        # AND hours/<Hour>/ordinary/ordinary-texts.json so Browse/Sections mode has zero stale pre-repair OCR
+        if h_name != "Ante_Post":
+            ord_pages_out = []
+            for pg in plist:
+                ord_pages_out.append({
+                    "volume": pg["volume"],
+                    "page": pg["pdf_page"],
+                    "printed_page": pg.get("printed_page"),
+                    "source": pg.get("source", "1942"),
+                    "division": "Ordinary & Psalter",
+                    "hour": h_name,
+                    "running_head": pg.get("running_head", ""),
+                    "items": [
+                        {"k": "r" if ln.get("r") else "p", "col": ln.get("c", "a"), "line": ln.get("n", 0), "text": ln["t"]}
+                        for ln in (pg.get("lines") or [])
+                    ],
+                })
+            for dst_root in (ROOT / "docs" / "data" / "hours", ROOT / "hours"):
+                ord_dst = dst_root / h_name / "ordinary" / "ordinary-texts.json"
+                ord_dst.parent.mkdir(parents=True, exist_ok=True)
+                ord_dst.write_text(
+                    json.dumps(ord_pages_out, ensure_ascii=False, separators=(",", ":")),
+                    encoding="utf-8",
+                )
 
     # Write Psalterium
     for wd, hours_dict in psalterium.items():

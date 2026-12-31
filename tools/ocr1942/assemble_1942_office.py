@@ -189,6 +189,7 @@ HOUR_START_PAT = {
 
 PSALTER_COMPLINE_START = re.compile(r"^(?:Ant\.|Psalmus\s+\d+)", re.I)
 PSALTER_COMPLINE_STOP = re.compile(r"^(?:Hymnus\b|T\s+lucis|Te\s+lucis|Capitulum\b)", re.I)
+COMPLINE_HYMN_SPLIT_PAT = re.compile(r"^(?:Repetita\s+integre\s+post\s+últimum|Hymnus\b)", re.I)
 
 
 def clean_line_text(txt: str) -> str:
@@ -595,38 +596,80 @@ def main():
                     }])
                     blocks.append(["r", intern(f'<i class="rb">{H.escape(val["note"])}</i>')])
 
-                # 2. Ordinarium (1942 scanned non-changing skeleton for this Hour, sliced cleanly at exact Hour boundaries)
+                # 2 & 3. Ordinarium + Weekly Psalter
+                # For Compline (BRV-1942-H08 / BRV-1954-H08), interleave Psalterium (H08-050) directly
+                # after Deus in adjutorium (H08-040) and before Hymnus / Te lucis (H08-060), matching both
+                # the 1942 p. 31 rubric and the 1954 Divino Afflatu Completorium skeleton!
                 ord_pages = corpus["Ordinarium"].get(hour, {}).get("pages", [])
                 h_sid = hour_serial_map.get(hour, "")
                 active_slots = hour_slot_seqs.get(hour) or []
                 prof_short = prof_id.replace("BRV-1942-", "")
-                if ord_pages:
+                p_raw = psalt_map.get(hour)
+                p_key = PSALTER_KEY_MAP.get(p_raw, wk_fallback)
+                ps_pages = corpus["Psalterium"].get(p_key, {}).get("hours", {}).get(hour, [])
+                ps_sid = f"BRV-1942-{psalt_serial_map.get(p_key, 'P01')}-{h_sid.split('-')[-1]}" if h_sid else ""
+
+                if hour == "Compline" and ord_pages:
                     mode_tag = "Macroscopic Override" if prof_obj.get("macroscopic_change") else "Modular Baseline/Cycle"
-                    blocks.append(["h", f"Ordinarium · {hour}", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
+                    # Pars I: Incipit, Lectio brevis, Adjutorium, Confiteor (Choral & Private), Converte nos, Deus in adjutorium
+                    blocks.append(["h", "Ordinarium · Compline (Incipit & Confiteor)", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
                         "status": "verified",
                         "source": "1942",
                         "serial_id": h_sid,
                         "office_profile_id": prof_id,
                         "slot_sequence": active_slots,
-                        "cite": cite_span(ord_pages),
+                        "cite": cite_span(ord_pages[:2]),
                     }])
-                    blocks.extend(format_lines_to_blocks(ord_pages, str_idx, str_list, max_paras=140, start_pat=HOUR_START_PAT.get(hour)))
-
-                # 3. Weekly Psalter (1942 scanned Psalterium for the ordotools-assigned weekday & Hour)
-                p_raw = psalt_map.get(hour)
-                p_key = PSALTER_KEY_MAP.get(p_raw, wk_fallback)
-                ps_pages = corpus["Psalterium"].get(p_key, {}).get("hours", {}).get(hour, [])
-                ps_sid = f"BRV-1942-{psalt_serial_map.get(p_key, 'P01')}-{h_sid.split('-')[-1]}" if h_sid else ""
-                if ps_pages:
-                    blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"{ps_sid} · 1942 Scanned Psalter ({hour})", {
+                    blocks.extend(format_lines_to_blocks(
+                        ord_pages, str_idx, str_list, max_paras=80,
+                        start_pat=HOUR_START_PAT.get("Compline"),
+                        stop_pat=COMPLINE_HYMN_SPLIT_PAT,
+                    ))
+                    # Interleaved Slot H08-050: Weekly Psalter Compline Psalms (e.g. Ps. 4, 90, 133)
+                    if ps_pages:
+                        blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"{ps_sid} · BRV-1942-H08-050 · 1942 Scanned Psalter (Compline)", {
+                            "status": "verified",
+                            "source": "1942",
+                            "serial_id": ps_sid,
+                            "cite": cite_span(ps_pages),
+                        }])
+                        blocks.extend(format_lines_to_blocks(
+                            ps_pages[:4], str_idx, str_list, max_paras=36,
+                            start_pat=PSALTER_COMPLINE_START, stop_pat=PSALTER_COMPLINE_STOP,
+                        ))
+                    # Pars II: Hymnus (Te lucis), Capitulum, In manus tuas, Nunc dimittis, Preces, Visita, Conclusio & Antiphona finalis
+                    blocks.append(["h", "Ordinarium · Compline (Hymnus, Canticum & Conclusio)", f"{h_sid} · H08-060..120 · {prof_short}", {
                         "status": "verified",
                         "source": "1942",
-                        "serial_id": ps_sid,
-                        "cite": cite_span(ps_pages),
+                        "serial_id": h_sid,
+                        "office_profile_id": prof_id,
+                        "cite": cite_span(ord_pages[1:]),
                     }])
-                    ps_start = PSALTER_COMPLINE_START if hour == "Compline" else None
-                    ps_stop = PSALTER_COMPLINE_STOP if hour == "Compline" else None
-                    blocks.extend(format_lines_to_blocks(ps_pages[:4], str_idx, str_list, max_paras=36, start_pat=ps_start, stop_pat=ps_stop))
+                    blocks.extend(format_lines_to_blocks(
+                        ord_pages, str_idx, str_list, max_paras=120,
+                        start_pat=COMPLINE_HYMN_SPLIT_PAT,
+                    ))
+                else:
+                    if ord_pages:
+                        mode_tag = "Macroscopic Override" if prof_obj.get("macroscopic_change") else "Modular Baseline/Cycle"
+                        blocks.append(["h", f"Ordinarium · {hour}", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
+                            "status": "verified",
+                            "source": "1942",
+                            "serial_id": h_sid,
+                            "office_profile_id": prof_id,
+                            "slot_sequence": active_slots,
+                            "cite": cite_span(ord_pages),
+                        }])
+                        blocks.extend(format_lines_to_blocks(ord_pages, str_idx, str_list, max_paras=260, start_pat=HOUR_START_PAT.get(hour)))
+
+                    if ps_pages:
+                        blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"{ps_sid} · 1942 Scanned Psalter ({hour})", {
+                            "status": "verified",
+                            "source": "1942",
+                            "serial_id": ps_sid,
+                            "cite": cite_span(ps_pages),
+                        }])
+                        blocks.extend(format_lines_to_blocks(ps_pages[:4], str_idx, str_list, max_paras=36))
 
                 # 4. Proper of the Day (1942 scanned Sancti / Tempora)
                 # Per BRV-1942-H08, Compline never loads Proprium/Commune except on macroscopic overrides

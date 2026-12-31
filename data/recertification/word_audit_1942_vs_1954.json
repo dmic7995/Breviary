@@ -1,0 +1,1961 @@
+{
+  "generated_at": "2026-12-31T15:20:26Z",
+  "reference_edition": "1954 Divino Afflatu (BRV-1954 / Divinum Officium)",
+  "target_edition": "1942 Breviarium Romanum (BRV-1942 / Scan-Native)",
+  "summary_by_layer": {
+    "corpus_1942": {
+      "prayers_audited": 45,
+      "prayers_zero_ocr_corruptions": 45,
+      "total_reference_words": 2198,
+      "ocr_corruptions": 0,
+      "accent_diffs": 1,
+      "valid_1942_diffs": 30
+    },
+    "docs_hours": {
+      "prayers_audited": 38,
+      "prayers_zero_ocr_corruptions": 38,
+      "total_reference_words": 1655,
+      "ocr_corruptions": 0,
+      "accent_diffs": 0,
+      "valid_1942_diffs": 23
+    },
+    "office_1942": {
+      "prayers_audited": 41,
+      "prayers_zero_ocr_corruptions": 41,
+      "total_reference_words": 1984,
+      "ocr_corruptions": 0,
+      "accent_diffs": 0,
+      "valid_1942_diffs": 24
+    }
+  },
+  "ordinarium_raw_anomalies_count": 4,
+  "ordinarium_raw_anomalies": [
+    {
+      "hour": "Matins",
+      "printed_page": 7,
+      "col": "a",
+      "line": 15,
+      "rubric": true,
+      "text": "Bened. Cujus (vel Quorum"
+    },
+    {
+      "hour": "Matins",
+      "printed_page": 7,
+      "col": "a",
+      "line": 17,
+      "rubric": false,
+      "text": "cólimus, ipse (vel ipsa aut"
+    },
+    {
+      "hour": "Matins",
+      "printed_page": 8,
+      "col": "a",
+      "line": 22,
+      "rubric": true,
+      "text": "Bened. Cujus (vel Quorum"
+    },
+    {
+      "hour": "Matins",
+      "printed_page": 8,
+      "col": "a",
+      "line": 24,
+      "rubric": false,
+      "text": "cólimus, ipse (vel ipsa aut"
+    }
+  ],
+  "layers": {
+    "corpus_1942": [
+      {
+        "id": "BRV-1954-H08-010.a",
+        "hour": "Compline",
+        "name": "Jube domne & Noctem quietam",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-015",
+        "hour": "Compline",
+        "name": "Lectio brevis (1 Petr 5:8-9)",
+        "status": "CLEAN",
+        "ref_words": 28,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-020",
+        "hour": "Compline",
+        "name": "Adjutorium nostrum",
+        "status": "CLEAN",
+        "ref_words": 10,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.a",
+        "hour": "Compline",
+        "name": "Confiteor (Choral — Hebdomadarius)",
+        "status": "CLEAN",
+        "ref_words": 66,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-030.b",
+        "hour": "Compline",
+        "name": "Misereatur tui (Chorus response)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.c",
+        "hour": "Compline",
+        "name": "Misereatur vestri (Hebdomadarius)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.d",
+        "hour": "Compline",
+        "name": "Indulgentiam (Choral)",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.e",
+        "hour": "Compline",
+        "name": "Confiteor (Extra Chorum / Private)",
+        "status": "CLEAN",
+        "ref_words": 62,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-030.f",
+        "hour": "Compline",
+        "name": "Misereatur nostri (Private)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.g",
+        "hour": "Compline",
+        "name": "Indulgentiam (Private)",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-035",
+        "hour": "Compline",
+        "name": "Converte nos",
+        "status": "CLEAN",
+        "ref_words": 11,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-060",
+        "hour": "Compline",
+        "name": "Hymnus: Te lucis ante terminum",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-070.a",
+        "hour": "Compline",
+        "name": "Capitulum: Tu autem in nobis es",
+        "status": "CLEAN",
+        "ref_words": 20,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-070.b",
+        "hour": "Compline",
+        "name": "Responsorium breve: In manus tuas",
+        "status": "CLEAN",
+        "ref_words": 36,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "comméndo",
+            "got": "Comméndo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-070.c",
+        "hour": "Compline",
+        "name": "Versus: Custodi nos",
+        "status": "CLEAN",
+        "ref_words": 12,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-080.a",
+        "hour": "Compline",
+        "name": "Canticum Simeonis: Nunc dimittis",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-080.b",
+        "hour": "Compline",
+        "name": "Antiphona: Salva nos",
+        "status": "CLEAN",
+        "ref_words": 15,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-090",
+        "hour": "Compline",
+        "name": "Preces Dominicales ad Completorium",
+        "status": "CLEAN",
+        "ref_words": 103,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-100",
+        "hour": "Compline",
+        "name": "Oratio: Visita quaesumus Domine",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-110",
+        "hour": "Compline",
+        "name": "Benedictio finalis: Benedicat et custodiat",
+        "status": "CLEAN",
+        "ref_words": 15,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-120.a",
+        "hour": "Compline",
+        "name": "Alma Redemptoris Mater (in Adventu)",
+        "status": "CLEAN",
+        "ref_words": 77,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelus",
+            "got": "Angelus"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelo",
+            "got": "Angelo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.b",
+        "hour": "Compline",
+        "name": "Alma Redemptoris (post Nativitatem: Deus qui salutis)",
+        "status": "CLEAN",
+        "ref_words": 43,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Génetrix",
+            "got": "Génitrix"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.c",
+        "hour": "Compline",
+        "name": "Ave Regina caelorum & Oratio Concede",
+        "status": "CLEAN",
+        "ref_words": 69,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Genetrícis",
+            "got": "Genitrícis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P01-H08.Ps4",
+        "hour": "Psalter_Compline_Dom",
+        "name": "Psalmus 4: Cum invocarem",
+        "status": "CLEAN",
+        "ref_words": 106,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-P01-H08.Ps90",
+        "hour": "Psalter_Compline_Dom",
+        "name": "Psalmus 90: Qui habitat",
+        "status": "CLEAN",
+        "ref_words": 186,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelis",
+            "got": "Angelis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P01-H08.Ps133",
+        "hour": "Psalter_Compline_Dom",
+        "name": "Psalmus 133: Ecce nunc",
+        "status": "CLEAN",
+        "ref_words": 37,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H00-010.a",
+        "hour": "Ante_Post",
+        "name": "Pater noster (p. 2)",
+        "status": "CLEAN",
+        "ref_words": 50,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 5,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "advéniat",
+            "got": "Advéniat"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "fiat",
+            "got": "Fiat"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "cotidiánum",
+            "got": "quotidiánum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "et",
+            "got": "Et"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "et",
+            "got": "Et"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H00-010.b",
+        "hour": "Ante_Post",
+        "name": "Ave Maria (p. 2)",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H00-010.c",
+        "hour": "Ante_Post",
+        "name": "Credo in Deum (p. 2)",
+        "status": "CLEAN",
+        "ref_words": 76,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H00-020",
+        "hour": "Ante_Post",
+        "name": "Oratio post Officium: Sacrosanctae (p. 35)",
+        "status": "CLEAN",
+        "ref_words": 57,
+        "ocr_corruptions": 0,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "fœcúndæ",
+            "got": "fecúndæ"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Vírginis",
+            "got": "Virginis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H01-080",
+        "hour": "Matins",
+        "name": "Te Deum laudamus",
+        "status": "CLEAN",
+        "ref_words": 194,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H02-060",
+        "hour": "Lauds",
+        "name": "Canticum Zachariae: Benedictus",
+        "status": "CLEAN",
+        "ref_words": 137,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 5,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "prophetárum",
+            "got": "Prophetárum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Jusjurándum",
+            "got": "jusjurándum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ábraham",
+            "got": "Abraham"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "óriens",
+            "got": "Óriens"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-020",
+        "hour": "Prime",
+        "name": "Hymnus: Jam lucis orto sidere",
+        "status": "CLEAN",
+        "ref_words": 70,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-040.a",
+        "hour": "Prime",
+        "name": "Capitulum: Regi saeculorum",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-040.b",
+        "hour": "Prime",
+        "name": "Capitulum: Pacem et veritatem",
+        "status": "CLEAN",
+        "ref_words": 7,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-060.a",
+        "hour": "Prime",
+        "name": "Confiteor (Choral — Prime)",
+        "status": "CLEAN",
+        "ref_words": 66,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-060.b",
+        "hour": "Prime",
+        "name": "Misereatur vestri & Indulgentiam (Prime Choral)",
+        "status": "CLEAN",
+        "ref_words": 27,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-060.c",
+        "hour": "Prime",
+        "name": "Confiteor (Private — Prime)",
+        "status": "CLEAN",
+        "ref_words": 62,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-060.d",
+        "hour": "Prime",
+        "name": "Misereatur nostri & Indulgentiam (Prime Private)",
+        "status": "CLEAN",
+        "ref_words": 27,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-070",
+        "hour": "Prime",
+        "name": "Oratio: Domine Deus omnipotens",
+        "status": "CLEAN",
+        "ref_words": 37,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-090",
+        "hour": "Prime",
+        "name": "Oratio: Dirigere et sanctificare",
+        "status": "CLEAN",
+        "ref_words": 52,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H04-020",
+        "hour": "Terce",
+        "name": "Hymnus: Nunc Sancte nobis Spiritus",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H05-020",
+        "hour": "Sext",
+        "name": "Hymnus: Rector potens verax Deus",
+        "status": "CLEAN",
+        "ref_words": 40,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H06-020",
+        "hour": "None",
+        "name": "Hymnus: Rerum Deus tenax vigor",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H07-060",
+        "hour": "Vespers",
+        "name": "Canticum B.M.V.: Magnificat",
+        "status": "CLEAN",
+        "ref_words": 89,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ábraham",
+            "got": "Abraham"
+          }
+        ]
+      }
+    ],
+    "docs_hours": [
+      {
+        "id": "BRV-1954-H08-010.a",
+        "hour": "Compline",
+        "name": "Jube domne & Noctem quietam",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-015",
+        "hour": "Compline",
+        "name": "Lectio brevis (1 Petr 5:8-9)",
+        "status": "CLEAN",
+        "ref_words": 28,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-020",
+        "hour": "Compline",
+        "name": "Adjutorium nostrum",
+        "status": "CLEAN",
+        "ref_words": 10,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.a",
+        "hour": "Compline",
+        "name": "Confiteor (Choral — Hebdomadarius)",
+        "status": "CLEAN",
+        "ref_words": 66,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-030.b",
+        "hour": "Compline",
+        "name": "Misereatur tui (Chorus response)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.c",
+        "hour": "Compline",
+        "name": "Misereatur vestri (Hebdomadarius)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.d",
+        "hour": "Compline",
+        "name": "Indulgentiam (Choral)",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.e",
+        "hour": "Compline",
+        "name": "Confiteor (Extra Chorum / Private)",
+        "status": "CLEAN",
+        "ref_words": 62,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-030.f",
+        "hour": "Compline",
+        "name": "Misereatur nostri (Private)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.g",
+        "hour": "Compline",
+        "name": "Indulgentiam (Private)",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-035",
+        "hour": "Compline",
+        "name": "Converte nos",
+        "status": "CLEAN",
+        "ref_words": 11,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-060",
+        "hour": "Compline",
+        "name": "Hymnus: Te lucis ante terminum",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-070.a",
+        "hour": "Compline",
+        "name": "Capitulum: Tu autem in nobis es",
+        "status": "CLEAN",
+        "ref_words": 20,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-070.b",
+        "hour": "Compline",
+        "name": "Responsorium breve: In manus tuas",
+        "status": "CLEAN",
+        "ref_words": 36,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "comméndo",
+            "got": "Comméndo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-070.c",
+        "hour": "Compline",
+        "name": "Versus: Custodi nos",
+        "status": "CLEAN",
+        "ref_words": 12,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-080.a",
+        "hour": "Compline",
+        "name": "Canticum Simeonis: Nunc dimittis",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-080.b",
+        "hour": "Compline",
+        "name": "Antiphona: Salva nos",
+        "status": "CLEAN",
+        "ref_words": 15,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-090",
+        "hour": "Compline",
+        "name": "Preces Dominicales ad Completorium",
+        "status": "CLEAN",
+        "ref_words": 103,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-100",
+        "hour": "Compline",
+        "name": "Oratio: Visita quaesumus Domine",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-110",
+        "hour": "Compline",
+        "name": "Benedictio finalis: Benedicat et custodiat",
+        "status": "CLEAN",
+        "ref_words": 15,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-120.a",
+        "hour": "Compline",
+        "name": "Alma Redemptoris Mater (in Adventu)",
+        "status": "CLEAN",
+        "ref_words": 77,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelus",
+            "got": "Angelus"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelo",
+            "got": "Angelo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.b",
+        "hour": "Compline",
+        "name": "Alma Redemptoris (post Nativitatem: Deus qui salutis)",
+        "status": "CLEAN",
+        "ref_words": 43,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Génetrix",
+            "got": "Génitrix"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.c",
+        "hour": "Compline",
+        "name": "Ave Regina caelorum & Oratio Concede",
+        "status": "CLEAN",
+        "ref_words": 69,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Genetrícis",
+            "got": "Genitrícis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H01-080",
+        "hour": "Matins",
+        "name": "Te Deum laudamus",
+        "status": "CLEAN",
+        "ref_words": 194,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H02-060",
+        "hour": "Lauds",
+        "name": "Canticum Zachariae: Benedictus",
+        "status": "CLEAN",
+        "ref_words": 137,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 5,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "prophetárum",
+            "got": "Prophetárum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Jusjurándum",
+            "got": "jusjurándum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ábraham",
+            "got": "Abraham"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "óriens",
+            "got": "Óriens"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-020",
+        "hour": "Prime",
+        "name": "Hymnus: Jam lucis orto sidere",
+        "status": "CLEAN",
+        "ref_words": 70,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-040.a",
+        "hour": "Prime",
+        "name": "Capitulum: Regi saeculorum",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-040.b",
+        "hour": "Prime",
+        "name": "Capitulum: Pacem et veritatem",
+        "status": "CLEAN",
+        "ref_words": 7,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-060.a",
+        "hour": "Prime",
+        "name": "Confiteor (Choral — Prime)",
+        "status": "CLEAN",
+        "ref_words": 66,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-060.b",
+        "hour": "Prime",
+        "name": "Misereatur vestri & Indulgentiam (Prime Choral)",
+        "status": "CLEAN",
+        "ref_words": 27,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-060.c",
+        "hour": "Prime",
+        "name": "Confiteor (Private — Prime)",
+        "status": "CLEAN",
+        "ref_words": 62,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-060.d",
+        "hour": "Prime",
+        "name": "Misereatur nostri & Indulgentiam (Prime Private)",
+        "status": "CLEAN",
+        "ref_words": 27,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-070",
+        "hour": "Prime",
+        "name": "Oratio: Domine Deus omnipotens",
+        "status": "CLEAN",
+        "ref_words": 37,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-090",
+        "hour": "Prime",
+        "name": "Oratio: Dirigere et sanctificare",
+        "status": "CLEAN",
+        "ref_words": 52,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H04-020",
+        "hour": "Terce",
+        "name": "Hymnus: Nunc Sancte nobis Spiritus",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H05-020",
+        "hour": "Sext",
+        "name": "Hymnus: Rector potens verax Deus",
+        "status": "CLEAN",
+        "ref_words": 40,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H06-020",
+        "hour": "None",
+        "name": "Hymnus: Rerum Deus tenax vigor",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H07-060",
+        "hour": "Vespers",
+        "name": "Canticum B.M.V.: Magnificat",
+        "status": "CLEAN",
+        "ref_words": 89,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ábraham",
+            "got": "Abraham"
+          }
+        ]
+      }
+    ],
+    "office_1942": [
+      {
+        "id": "BRV-1954-H08-010.a",
+        "hour": "Compline",
+        "name": "Jube domne & Noctem quietam",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-015",
+        "hour": "Compline",
+        "name": "Lectio brevis (1 Petr 5:8-9)",
+        "status": "CLEAN",
+        "ref_words": 28,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-020",
+        "hour": "Compline",
+        "name": "Adjutorium nostrum",
+        "status": "CLEAN",
+        "ref_words": 10,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.a",
+        "hour": "Compline",
+        "name": "Confiteor (Choral — Hebdomadarius)",
+        "status": "CLEAN",
+        "ref_words": 66,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-030.b",
+        "hour": "Compline",
+        "name": "Misereatur tui (Chorus response)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.c",
+        "hour": "Compline",
+        "name": "Misereatur vestri (Hebdomadarius)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.d",
+        "hour": "Compline",
+        "name": "Indulgentiam (Choral)",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.e",
+        "hour": "Compline",
+        "name": "Confiteor (Extra Chorum / Private)",
+        "status": "CLEAN",
+        "ref_words": 62,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-030.f",
+        "hour": "Compline",
+        "name": "Misereatur nostri (Private)",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-030.g",
+        "hour": "Compline",
+        "name": "Indulgentiam (Private)",
+        "status": "CLEAN",
+        "ref_words": 13,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-035",
+        "hour": "Compline",
+        "name": "Converte nos",
+        "status": "CLEAN",
+        "ref_words": 11,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-060",
+        "hour": "Compline",
+        "name": "Hymnus: Te lucis ante terminum",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-070.a",
+        "hour": "Compline",
+        "name": "Capitulum: Tu autem in nobis es",
+        "status": "CLEAN",
+        "ref_words": 20,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-070.b",
+        "hour": "Compline",
+        "name": "Responsorium breve: In manus tuas",
+        "status": "CLEAN",
+        "ref_words": 36,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "comméndo",
+            "got": "Comméndo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-070.c",
+        "hour": "Compline",
+        "name": "Versus: Custodi nos",
+        "status": "CLEAN",
+        "ref_words": 12,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-080.a",
+        "hour": "Compline",
+        "name": "Canticum Simeonis: Nunc dimittis",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-080.b",
+        "hour": "Compline",
+        "name": "Antiphona: Salva nos",
+        "status": "CLEAN",
+        "ref_words": 15,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-090",
+        "hour": "Compline",
+        "name": "Preces Dominicales ad Completorium",
+        "status": "CLEAN",
+        "ref_words": 103,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-100",
+        "hour": "Compline",
+        "name": "Oratio: Visita quaesumus Domine",
+        "status": "CLEAN",
+        "ref_words": 31,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-110",
+        "hour": "Compline",
+        "name": "Benedictio finalis: Benedicat et custodiat",
+        "status": "CLEAN",
+        "ref_words": 15,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H08-120.a",
+        "hour": "Compline",
+        "name": "Alma Redemptoris Mater (in Adventu)",
+        "status": "CLEAN",
+        "ref_words": 77,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelus",
+            "got": "Angelus"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelo",
+            "got": "Angelo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.b",
+        "hour": "Compline",
+        "name": "Alma Redemptoris (post Nativitatem: Deus qui salutis)",
+        "status": "CLEAN",
+        "ref_words": 43,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Génetrix",
+            "got": "Génitrix"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.c",
+        "hour": "Compline",
+        "name": "Ave Regina caelorum & Oratio Concede",
+        "status": "CLEAN",
+        "ref_words": 69,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Genetrícis",
+            "got": "Genitrícis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P01-H08.Ps4",
+        "hour": "Psalter_Compline_Dom",
+        "name": "Psalmus 4: Cum invocarem",
+        "status": "CLEAN",
+        "ref_words": 106,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-P01-H08.Ps90",
+        "hour": "Psalter_Compline_Dom",
+        "name": "Psalmus 90: Qui habitat",
+        "status": "CLEAN",
+        "ref_words": 186,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelis",
+            "got": "Angelis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P01-H08.Ps133",
+        "hour": "Psalter_Compline_Dom",
+        "name": "Psalmus 133: Ecce nunc",
+        "status": "CLEAN",
+        "ref_words": 37,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H01-080",
+        "hour": "Matins",
+        "name": "Te Deum laudamus",
+        "status": "CLEAN",
+        "ref_words": 194,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H02-060",
+        "hour": "Lauds",
+        "name": "Canticum Zachariae: Benedictus",
+        "status": "CLEAN",
+        "ref_words": 137,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 5,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "prophetárum",
+            "got": "Prophetárum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Jusjurándum",
+            "got": "jusjurándum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ábraham",
+            "got": "Abraham"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "óriens",
+            "got": "Óriens"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-020",
+        "hour": "Prime",
+        "name": "Hymnus: Jam lucis orto sidere",
+        "status": "CLEAN",
+        "ref_words": 70,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-040.a",
+        "hour": "Prime",
+        "name": "Capitulum: Regi saeculorum",
+        "status": "CLEAN",
+        "ref_words": 14,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-040.b",
+        "hour": "Prime",
+        "name": "Capitulum: Pacem et veritatem",
+        "status": "CLEAN",
+        "ref_words": 7,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-060.a",
+        "hour": "Prime",
+        "name": "Confiteor (Choral — Prime)",
+        "status": "CLEAN",
+        "ref_words": 66,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-060.b",
+        "hour": "Prime",
+        "name": "Misereatur vestri & Indulgentiam (Prime Choral)",
+        "status": "CLEAN",
+        "ref_words": 27,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-060.c",
+        "hour": "Prime",
+        "name": "Confiteor (Private — Prime)",
+        "status": "CLEAN",
+        "ref_words": 62,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ídeo",
+            "got": "Ideo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H03-060.d",
+        "hour": "Prime",
+        "name": "Misereatur nostri & Indulgentiam (Prime Private)",
+        "status": "CLEAN",
+        "ref_words": 27,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-070",
+        "hour": "Prime",
+        "name": "Oratio: Domine Deus omnipotens",
+        "status": "CLEAN",
+        "ref_words": 37,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H03-090",
+        "hour": "Prime",
+        "name": "Oratio: Dirigere et sanctificare",
+        "status": "CLEAN",
+        "ref_words": 52,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": []
+      },
+      {
+        "id": "BRV-1954-H04-020",
+        "hour": "Terce",
+        "name": "Hymnus: Nunc Sancte nobis Spiritus",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H05-020",
+        "hour": "Sext",
+        "name": "Hymnus: Rector potens verax Deus",
+        "status": "CLEAN",
+        "ref_words": 40,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H06-020",
+        "hour": "None",
+        "name": "Hymnus: Rerum Deus tenax vigor",
+        "status": "CLEAN",
+        "ref_words": 41,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Únice",
+            "got": "Unice"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H07-060",
+        "hour": "Vespers",
+        "name": "Canticum B.M.V.: Magnificat",
+        "status": "CLEAN",
+        "ref_words": 89,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ábraham",
+            "got": "Abraham"
+          }
+        ]
+      }
+    ]
+  }
+}

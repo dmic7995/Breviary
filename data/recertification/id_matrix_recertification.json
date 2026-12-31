@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T04:24:01Z",
+  "generated_at": "2026-12-31T15:19:34Z",
   "registry_integrity": {
     "counts": {
       "hours_including_ante_post": 9,
@@ -56,30 +56,33 @@
   },
   "office_1942_audit": {
     "shards_audited": 13,
-    "total_strings_in_shards": 31019,
-    "unique_strings_audited": 6856,
-    "total_assembled_sections": 10257,
+    "total_strings_in_shards": 32264,
+    "unique_strings_audited": 6933,
+    "total_assembled_sections": 10653,
     "missing_serial_id_sections": 0,
     "unique_defect_totals": {
-      "stray_ocr_symbol": 1034,
+      "stray_ocr_symbol": 1038,
       "midword_digit_ocr": 256
     },
-    "total_unique_defect_hits": 1290,
+    "total_unique_defect_hits": 1294,
     "by_namespace": {
       "C (Commune Sanctorum)": {
         "stray_ocr_symbol": 18,
         "midword_digit_ocr": 6
+      },
+      "H (Hours & Slots)": {
+        "stray_ocr_symbol": 2
       },
       "P (Weekly Psalter)": {
         "stray_ocr_symbol": 158,
         "midword_digit_ocr": 28
       },
       "S (Sancti Propers)": {
-        "stray_ocr_symbol": 611,
+        "stray_ocr_symbol": 614,
         "midword_digit_ocr": 167
       },
       "T (Tempora Propers)": {
-        "stray_ocr_symbol": 247,
+        "stray_ocr_symbol": 246,
         "midword_digit_ocr": 55
       }
     },
@@ -90,14 +93,6 @@
         "defects": {
           "stray_ocr_symbol": 11,
           "midword_digit_ocr": 2
-        }
-      },
-      {
-        "serial_id": "BRV-1942-T05-010",
-        "total_hits": 13,
-        "defects": {
-          "stray_ocr_symbol": 12,
-          "midword_digit_ocr": 1
         }
       },
       {
@@ -122,6 +117,14 @@
         "defects": {
           "midword_digit_ocr": 3,
           "stray_ocr_symbol": 10
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T05-010",
+        "total_hits": 12,
+        "defects": {
+          "stray_ocr_symbol": 11,
+          "midword_digit_ocr": 1
         }
       },
       {
@@ -387,6 +390,14 @@
         },
         {
           "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "[",
+          "snippet": "tútum. VenL ll'. Osténde [<iciem tuam, et salvi érimus. Dómin"
+        },
+        {
+          "shard": "2026-12.json",
           "serial_id": "BRV-1942-P03-H02",
           "namespace": "P (Weekly Psalter)",
           "hour": "Lauds",
@@ -432,14 +443,6 @@
           "hour": "Prime",
           "match": "~",
           "snippet": "us tribulatiónibus suis. ~! Quando ad Laudes dictus fúerit Ps"
-        },
-        {
-          "shard": "2026-12.json",
-          "serial_id": "BRV-1942-P03-H03",
-          "namespace": "P (Weekly Psalter)",
-          "hour": "Prime",
-          "match": "~",
-          "snippet": "1 d' t'Wb t A n t . n a, ~e s a un 1 1 montes dUlcedlllem, et"
         }
       ],
       "midword_digit_ocr": [
@@ -667,6 +670,12 @@
         },
         {
           "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "[",
+          "snippet": ". VenL ll'. Osténde [<iciem tuam, et salvi érimus. Dómin"
+        },
+        {
+          "defect": "stray_ocr_symbol",
           "serial_id": "BRV-1942-T01-020",
           "match": "~",
           "snippet": "sicut a princípio di~­ rum æternitátis, et magmficabitur"
@@ -682,12 +691,20 @@
           "serial_id": "BRV-1942-T01-020",
           "match": "~",
           "snippet": "maris ómnia peccáta ~o~tra. ---:- QU~­ viam. Gloria Patn"
+        }
+      ],
+      "H (Hours & Slots)": [
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-H04",
+          "match": "\\",
+          "snippet": " líbera nos a malo.1\\? Dómine, Deus virtútum, convérte v"
         },
         {
           "defect": "stray_ocr_symbol",
-          "serial_id": "BRV-1942-T01-020",
-          "match": "~",
-          "snippet": "licitúdine prredicam~s, décimi 1!1~I}­ sis celebrándum e"
+          "serial_id": "BRV-1942-H07",
+          "match": "\\",
+          "snippet": "cti tui exsúltent. 1\\? Oremus pro beatlssimo Papa nostro"
         }
       ],
       "S (Sancti Propers)": [
@@ -817,16 +834,16 @@
     },
     "shards": {
       "2026-12.json": {
-        "strings": 2395,
+        "strings": 2493,
         "days": 31,
-        "defect_hits": 278,
+        "defect_hits": 281,
         "breakdown": {
-          "stray_ocr_symbol": 237,
+          "stray_ocr_symbol": 240,
           "midword_digit_ocr": 41
         }
       },
       "2027-01.json": {
-        "strings": 2439,
+        "strings": 2526,
         "days": 31,
         "defect_hits": 311,
         "breakdown": {
@@ -835,7 +852,7 @@
         }
       },
       "2027-02.json": {
-        "strings": 2339,
+        "strings": 2438,
         "days": 28,
         "defect_hits": 306,
         "breakdown": {
@@ -844,92 +861,92 @@
         }
       },
       "2027-03.json": {
-        "strings": 2353,
+        "strings": 2455,
         "days": 31,
-        "defect_hits": 277,
+        "defect_hits": 284,
         "breakdown": {
-          "midword_digit_ocr": 41,
-          "stray_ocr_symbol": 236
+          "midword_digit_ocr": 42,
+          "stray_ocr_symbol": 242
         }
       },
       "2027-04.json": {
-        "strings": 2305,
+        "strings": 2397,
         "days": 30,
-        "defect_hits": 287,
+        "defect_hits": 293,
         "breakdown": {
-          "stray_ocr_symbol": 237,
-          "midword_digit_ocr": 50
+          "stray_ocr_symbol": 242,
+          "midword_digit_ocr": 51
         }
       },
       "2027-05.json": {
-        "strings": 2110,
+        "strings": 2207,
         "days": 31,
-        "defect_hits": 255,
+        "defect_hits": 257,
         "breakdown": {
-          "stray_ocr_symbol": 205,
+          "stray_ocr_symbol": 207,
           "midword_digit_ocr": 50
         }
       },
       "2027-06.json": {
-        "strings": 2479,
+        "strings": 2576,
         "days": 30,
-        "defect_hits": 318,
+        "defect_hits": 320,
         "breakdown": {
-          "stray_ocr_symbol": 257,
+          "stray_ocr_symbol": 259,
           "midword_digit_ocr": 61
         }
       },
       "2027-07.json": {
-        "strings": 2477,
+        "strings": 2574,
         "days": 31,
-        "defect_hits": 312,
+        "defect_hits": 314,
         "breakdown": {
-          "stray_ocr_symbol": 258,
+          "stray_ocr_symbol": 260,
           "midword_digit_ocr": 54
         }
       },
       "2027-08.json": {
-        "strings": 2575,
+        "strings": 2670,
         "days": 31,
-        "defect_hits": 332,
+        "defect_hits": 336,
         "breakdown": {
-          "stray_ocr_symbol": 271,
+          "stray_ocr_symbol": 275,
           "midword_digit_ocr": 61
         }
       },
       "2027-09.json": {
-        "strings": 2336,
+        "strings": 2431,
         "days": 30,
-        "defect_hits": 275,
+        "defect_hits": 279,
         "breakdown": {
-          "stray_ocr_symbol": 224,
+          "stray_ocr_symbol": 228,
           "midword_digit_ocr": 51
         }
       },
       "2027-10.json": {
-        "strings": 2379,
+        "strings": 2472,
         "days": 31,
-        "defect_hits": 294,
+        "defect_hits": 297,
         "breakdown": {
-          "stray_ocr_symbol": 243,
+          "stray_ocr_symbol": 246,
           "midword_digit_ocr": 51
         }
       },
       "2027-11.json": {
-        "strings": 2415,
+        "strings": 2510,
         "days": 30,
-        "defect_hits": 311,
+        "defect_hits": 313,
         "breakdown": {
           "midword_digit_ocr": 55,
-          "stray_ocr_symbol": 256
+          "stray_ocr_symbol": 258
         }
       },
       "2027-12.json": {
-        "strings": 2417,
+        "strings": 2515,
         "days": 31,
-        "defect_hits": 281,
+        "defect_hits": 284,
         "breakdown": {
-          "stray_ocr_symbol": 240,
+          "stray_ocr_symbol": 243,
           "midword_digit_ocr": 41
         }
       }

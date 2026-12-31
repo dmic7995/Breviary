@@ -1051,20 +1051,20 @@
       "latin_name": "Ad Nonam",
       "english_name": "None",
       "ordinarium_1942": {
-        "citation": "Pars Hiemalis, pp. 24–25",
-        "total_pages": 2,
+        "citation": "Pars Hiemalis, pp. 24–26",
+        "total_pages": 3,
         "spans": [
           {
             "volume": "pars-hiemalis",
             "source": "1942",
-            "page_count": 2,
+            "page_count": 3,
             "printed_pages": [
               24,
-              25
+              26
             ],
             "pdf_pages": [
               116,
-              117
+              118
             ]
           }
         ]

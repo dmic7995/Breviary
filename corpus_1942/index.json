@@ -3,7 +3,8 @@
   "merge_stats": {
     "reocr_accepted": 381,
     "total_pages": 5375,
-    "reocr_kept_acrobat": 62
+    "reocr_kept_acrobat": 62,
+    "swallowed_headers_recovered": 113
   },
   "ordinarium_pages": {
     "Ante_Post": 4,
@@ -12,7 +13,7 @@
     "Prime": 7,
     "Terce": 3,
     "Sext": 3,
-    "None": 2,
+    "None": 3,
     "Vespers": 5,
     "Compline": 6
   },
@@ -26,12 +27,12 @@
     "Sabbato": 42
   },
   "tempora_pages": {
-    "Adventus": 304,
-    "Nativitas": 57,
+    "Adventus": 306,
+    "Nativitas": 58,
     "Pascha": 166,
     "Epiphania": 97,
-    "Pentecoste_Post_Pentecosten": 734,
-    "Septuagesima_Quadragesima": 406
+    "Pentecoste_Post_Pentecosten": 737,
+    "Septuagesima_Quadragesima": 407
   },
   "sancti_dates_count": 252,
   "sancti_by_month": {

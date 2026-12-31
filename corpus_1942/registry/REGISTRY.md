@@ -164,7 +164,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H05-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio]` |
 | `BRV-1942-H05-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Sexta` |
 
-### `BRV-1942-H06` — None (*Ad Nonam*) · Pars Hiemalis, pp. 24–25
+### `BRV-1942-H06` — None (*Ad Nonam*) · Pars Hiemalis, pp. 24–26
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|

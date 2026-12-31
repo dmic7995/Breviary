@@ -441,12 +441,12 @@
       ],
       "scan_1942": {
         "citation": "Pars Hiemalis, pp. 752–755",
-        "total_pages": 3,
+        "total_pages": 2,
         "spans": [
           {
             "volume": "pars-hiemalis",
             "source": "1942",
-            "page_count": 3,
+            "page_count": 2,
             "printed_pages": [
               752,
               755
@@ -8300,7 +8300,7 @@
       ],
       "scan_1942": {
         "citation": "Pars Verna, p. 1030 · Pars Aestiva, pp. 600–602",
-        "total_pages": 4,
+        "total_pages": 3,
         "spans": [
           {
             "volume": "pars-verna",
@@ -8318,7 +8318,7 @@
           {
             "volume": "pars-aestiva",
             "source": "1942",
-            "page_count": 3,
+            "page_count": 2,
             "printed_pages": [
               600,
               602
@@ -12128,12 +12128,12 @@
       ],
       "scan_1942": {
         "citation": "Pars Aestiva, pp. 814–832",
-        "total_pages": 6,
+        "total_pages": 5,
         "spans": [
           {
             "volume": "pars-aestiva",
             "source": "1942",
-            "page_count": 6,
+            "page_count": 5,
             "printed_pages": [
               814,
               832
@@ -12285,20 +12285,20 @@
         "BRV-1942-H07-080"
       ],
       "scan_1942": {
-        "citation": "Pars Aestiva, pp. 827–831",
-        "total_pages": 5,
+        "citation": "Pars Aestiva, pp. 827–830",
+        "total_pages": 4,
         "spans": [
           {
             "volume": "pars-aestiva",
             "source": "1942",
-            "page_count": 5,
+            "page_count": 4,
             "printed_pages": [
               827,
-              831
+              830
             ],
             "pdf_pages": [
               905,
-              909
+              908
             ]
           }
         ]
@@ -20359,7 +20359,7 @@
       ],
       "scan_1942": {
         "citation": "Pars Hiemalis, pp. 684–685 · Pars Autumnalis, pp. 875–877",
-        "total_pages": 5,
+        "total_pages": 4,
         "spans": [
           {
             "volume": "pars-hiemalis",
@@ -20377,7 +20377,7 @@
           {
             "volume": "pars-autumnalis",
             "source": "1942",
-            "page_count": 3,
+            "page_count": 2,
             "printed_pages": [
               875,
               877
@@ -21791,12 +21791,12 @@
       "ordotools_ids": [],
       "roman_yaml_ids": [],
       "day_kind": "feast",
-      "title_la": "Die 27 Dec. — S. Joannis Apost. et Evang. 413 DIE 27 DECEMBRIS S. Toannis Apostoli et Evaneelistz",
+      "title_la": "Die 27 Dec. - S. Joannis Apost. et Evang. 413",
       "title_en": "",
       "rank": "",
       "rank_code": "",
       "color": "",
-      "commune_serial_id": "BRV-1942-C01",
+      "commune_serial_id": null,
       "supplement_serial_id": null,
       "edition_1942_status": "confirmed_1942",
       "proper_hour_slots": [
@@ -21839,7 +21839,7 @@
       "ordotools_ids": [],
       "roman_yaml_ids": [],
       "day_kind": "feast",
-      "title_la": "Die 28 Dec. — Ss. Innocentium Martyrum 419 X. br. Nimis honoráti| ?. Valde honorándus est sunt * Amíci tui, Deus. |beítus Joánnes. X. Qui Nimis. ». Nimis confortá- | supra pectus Dómini in",
+      "title_la": "Die 28 Dec. - Ss. Innocentium Martyrum 419",
       "title_en": "",
       "rank": "",
       "rank_code": "",

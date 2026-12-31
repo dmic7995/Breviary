@@ -1551,7 +1551,7 @@
         "BRV-1942-H07-080"
       ],
       "scan_1942": {
-        "citation": "Pars Hiemalis, pp. 407–477 · Pars Aestiva, p. 959",
+        "citation": "Pars Hiemalis, pp. 407–477 · Pars Aestiva, p. 831",
         "total_pages": 6,
         "spans": [
           {
@@ -1572,12 +1572,12 @@
             "source": "1942",
             "page_count": 1,
             "printed_pages": [
-              959,
-              959
+              831,
+              831
             ],
             "pdf_pages": [
-              1068,
-              1068
+              909,
+              909
             ]
           }
         ]
@@ -3263,20 +3263,20 @@
         "BRV-1942-H07-080"
       ],
       "scan_1942": {
-        "citation": "Pars Hiemalis, pp. 512–543",
-        "total_pages": 2,
+        "citation": "Pars Hiemalis, p. 512",
+        "total_pages": 1,
         "spans": [
           {
             "volume": "pars-hiemalis",
             "source": "1942",
-            "page_count": 2,
+            "page_count": 1,
             "printed_pages": [
               512,
-              543
+              512
             ],
             "pdf_pages": [
               604,
-              635
+              604
             ]
           }
         ]
@@ -6801,7 +6801,7 @@
         "BRV-1942-H07-080"
       ],
       "scan_1942": {
-        "citation": "Pars Verna, pp. 795–809",
+        "citation": "Pars Verna, pp. 700–809",
         "total_pages": 6,
         "spans": [
           {
@@ -6809,11 +6809,11 @@
             "source": "1942",
             "page_count": 6,
             "printed_pages": [
-              795,
+              700,
               809
             ],
             "pdf_pages": [
-              829,
+              734,
               843
             ]
           }

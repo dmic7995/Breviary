@@ -1,0 +1,751 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "Breviarium Romanum (1954 Divino Afflatu — Divinum Officium)",
+  "prefix": "BRV-1954",
+  "hours": [
+    {
+      "serial_id": "BRV-1954-H00",
+      "brv_1942_hour_id": "BRV-1942-H00",
+      "hour": "Ante_Post",
+      "do_source": "Latin/Psalterium/Common/Prayers.txt",
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H00-010",
+          "brv_1942_slot_id": "BRV-1942-H00-010",
+          "do_header": "[Ante]",
+          "slot": "ante_officium",
+          "directives": [
+            "$Ante"
+          ],
+          "description": "Aperi, Domine, os meum"
+        },
+        {
+          "serial_id": "BRV-1954-H00-020",
+          "brv_1942_slot_id": "BRV-1942-H00-020",
+          "do_header": "[Post]",
+          "slot": "post_officium",
+          "directives": [
+            "$Post"
+          ],
+          "description": "Sacrosanctae et individuae Trinitati"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H01",
+      "brv_1942_hour_id": "BRV-1942-H01",
+      "hour": "Matins",
+      "do_source": "Ordinarium/Matutinum.txt",
+      "slot_count": 6,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H01-010",
+          "brv_1942_slot_id": "BRV-1942-H01-010",
+          "do_header": "#Incipit",
+          "slot": "opening_secret",
+          "directives": [
+            "$rubrica Secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$Credo",
+            "$rubrica Clara voce",
+            "$Domine labia",
+            "&Alleluia"
+          ],
+          "description": "Pater, Ave, Credo; Domine labia; Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H01-020",
+          "brv_1942_slot_id": "BRV-1942-H01-040",
+          "do_header": "#Invitatorium",
+          "slot": "invitatory",
+          "directives": [],
+          "description": "Invitatorium & Psalmus 94"
+        },
+        {
+          "serial_id": "BRV-1954-H01-030",
+          "brv_1942_slot_id": "BRV-1942-H01-050",
+          "do_header": "#Hymnus",
+          "slot": "hymn",
+          "directives": [],
+          "description": "Hymnus ad Matutinum"
+        },
+        {
+          "serial_id": "BRV-1954-H01-040",
+          "brv_1942_slot_id": "BRV-1942-H01-060",
+          "do_header": "#Psalmi cum lectionibus",
+          "slot": "nocturn_1_to_3",
+          "directives": [
+            "$rubrica Matutinum"
+          ],
+          "description": "Nocturns I–III (Psalms, Versicles, Absolutions, Blessings, Lessons, Responsories, Te Deum)"
+        },
+        {
+          "serial_id": "BRV-1954-H01-050",
+          "brv_1942_slot_id": "BRV-1942-H01-100",
+          "do_header": "#Oratio",
+          "slot": "conclusion_if_separated",
+          "directives": [],
+          "description": "Oratio & Conclusion (if separated from Lauds)"
+        },
+        {
+          "serial_id": "BRV-1954-H01-060",
+          "brv_1942_slot_id": null,
+          "do_header": "#Conclusio",
+          "slot": "conclusio",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$Pater totum secreto"
+          ],
+          "description": "Conclusio"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H02",
+      "brv_1942_hour_id": "BRV-1942-H02",
+      "hour": "Lauds",
+      "do_source": "Ordinarium/Laudes.txt",
+      "slot_count": 9,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H02-010",
+          "brv_1942_slot_id": "BRV-1942-H02-010",
+          "do_header": "#Incipit",
+          "slot": "deus_in_adjutorium",
+          "directives": [
+            "$rubrica Secreto a Laudibus",
+            "$Pater noster",
+            "$Ave Maria",
+            "$rubrica Secus absolute",
+            "&Alleluia"
+          ],
+          "description": "Deus in adjutorium & Alleluia / Laus tibi"
+        },
+        {
+          "serial_id": "BRV-1954-H02-020",
+          "brv_1942_slot_id": "BRV-1942-H02-020",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "5 Antiphons & Psalms / OT Canticle (Lauds I or II)"
+        },
+        {
+          "serial_id": "BRV-1954-H02-030",
+          "brv_1942_slot_id": "BRV-1942-H02-030",
+          "do_header": "#Capitulum Hymnus Versus",
+          "slot": "capitulum_hymn_versus",
+          "directives": [],
+          "description": "Capitulum, Hymnus & Versus ad Laudes"
+        },
+        {
+          "serial_id": "BRV-1954-H02-040",
+          "brv_1942_slot_id": "BRV-1942-H02-060",
+          "do_header": "#Canticum: Benedictus",
+          "slot": "benedictus",
+          "directives": [],
+          "description": "Antiphona & Canticum Zachariæ (Benedictus)"
+        },
+        {
+          "serial_id": "BRV-1954-H02-050",
+          "brv_1942_slot_id": "BRV-1942-H02-070",
+          "do_header": "#Preces Feriales",
+          "slot": "preces",
+          "directives": [],
+          "description": "Preces Feriales"
+        },
+        {
+          "serial_id": "BRV-1954-H02-060",
+          "brv_1942_slot_id": "BRV-1942-H02-080",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [],
+          "description": "Dominus vobiscum & Oratio (Collecta)"
+        },
+        {
+          "serial_id": "BRV-1954-H02-070",
+          "brv_1942_slot_id": "BRV-1942-H02-090",
+          "do_header": "#Suffragium",
+          "slot": "commemorations_suffrage",
+          "directives": [],
+          "description": "Commemorationes & Suffragium / Comm. de Cruce"
+        },
+        {
+          "serial_id": "BRV-1954-H02-080",
+          "brv_1942_slot_id": "BRV-1942-H02-100",
+          "do_header": "#Conclusio",
+          "slot": "conclusion",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$Fidelium animae",
+            "$Pater totum secreto",
+            "$Dominus det"
+          ],
+          "description": "Dominus vobiscum, Benedicamus, Fidelium"
+        },
+        {
+          "serial_id": "BRV-1954-H02-090",
+          "brv_1942_slot_id": null,
+          "do_header": "#Antiphona finalis",
+          "slot": "antiphona_finalis",
+          "directives": [],
+          "description": "Antiphona finalis"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H03",
+      "brv_1942_hour_id": "BRV-1942-H03",
+      "hour": "Prime",
+      "do_source": "Ordinarium/Prima.txt",
+      "slot_count": 12,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H03-010",
+          "brv_1942_slot_id": "BRV-1942-H03-010",
+          "do_header": "#Incipit",
+          "slot": "opening_secret",
+          "directives": [
+            "$rubrica Secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$Credo",
+            "$rubrica Clara voce",
+            "&Alleluia"
+          ],
+          "description": "Pater, Ave, Credo; Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H03-020",
+          "brv_1942_slot_id": "BRV-1942-H03-020",
+          "do_header": "#Hymnus",
+          "slot": "hymn",
+          "directives": [],
+          "description": "Jam lucis orto sidere"
+        },
+        {
+          "serial_id": "BRV-1954-H03-030",
+          "brv_1942_slot_id": "BRV-1942-H03-030",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "Antiphon, Prime Psalms & Quicumque (when prescribed)"
+        },
+        {
+          "serial_id": "BRV-1954-H03-040",
+          "brv_1942_slot_id": "BRV-1942-H03-040",
+          "do_header": "#Capitulum Responsorium Versus",
+          "slot": "capitulum_resp_versus",
+          "directives": [],
+          "description": "Capitulum (Regi/Pacem) & Short Responsory (Christe Fili)"
+        },
+        {
+          "serial_id": "BRV-1954-H03-050",
+          "brv_1942_slot_id": "BRV-1942-H03-060",
+          "do_header": "#Preces Dominicales",
+          "slot": "preces_dominicales",
+          "directives": [],
+          "description": "Preces Dominicales (Kyrie, Pater, Credo, Confiteor, Misereatur, Indulgentiam)"
+        },
+        {
+          "serial_id": "BRV-1954-H03-060",
+          "brv_1942_slot_id": "BRV-1942-H03-060",
+          "do_header": "#Preces Feriales",
+          "slot": "preces_feriales",
+          "directives": [],
+          "description": "Preces Feriales (expanded versicles + Confiteor)"
+        },
+        {
+          "serial_id": "BRV-1954-H03-070",
+          "brv_1942_slot_id": "BRV-1942-H03-070",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [
+            "&Dominus_vobiscum1",
+            "$Conclusio cisterciensis"
+          ],
+          "description": "Domine Deus omnipotens & Benedicamus"
+        },
+        {
+          "serial_id": "BRV-1954-H03-080",
+          "brv_1942_slot_id": "BRV-1942-H03-080.01",
+          "do_header": "#Martyrologium",
+          "slot": "martyrologium",
+          "directives": [
+            "$Oremus"
+          ],
+          "description": "Martyrologium Romanum"
+        },
+        {
+          "serial_id": "BRV-1954-H03-090",
+          "brv_1942_slot_id": "BRV-1942-H03-080.03",
+          "do_header": "#Lectio brevis",
+          "slot": "officium_capituli",
+          "directives": [],
+          "description": "Pretiosa, Sancta Maria, Dirigere, Lectio brevis & Conclusion"
+        },
+        {
+          "serial_id": "BRV-1954-H03-100",
+          "brv_1942_slot_id": null,
+          "do_header": "#Regula vel Lectio brevis",
+          "slot": "regula_vel_lectio_brevis",
+          "directives": [],
+          "description": "Regula vel Lectio brevis"
+        },
+        {
+          "serial_id": "BRV-1954-H03-110",
+          "brv_1942_slot_id": null,
+          "do_header": "#Conclusio",
+          "slot": "conclusio",
+          "directives": [
+            "$Adjutorium nostrum",
+            "$Benedicite",
+            "$benedictio Prima2",
+            "$Amen",
+            "$rubrica Pater post",
+            "$Pater noster"
+          ],
+          "description": "Conclusio"
+        },
+        {
+          "serial_id": "BRV-1954-H03-120",
+          "brv_1942_slot_id": null,
+          "do_header": "#Commemoratio defunctorum",
+          "slot": "commemoratio_defunctorum",
+          "directives": [],
+          "description": "Commemoratio defunctorum"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H04",
+      "brv_1942_hour_id": "BRV-1942-H04",
+      "hour": "Terce",
+      "do_source": "Ordinarium/Minor.txt",
+      "slot_count": 7,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H04-010",
+          "brv_1942_slot_id": "BRV-1942-H04-010",
+          "do_header": "#Incipit",
+          "slot": "opening_secret",
+          "directives": [
+            "$rubrica Secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$rubrica Clara voce",
+            "&Alleluia"
+          ],
+          "description": "Pater, Ave; Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H04-020",
+          "brv_1942_slot_id": "BRV-1942-H04-020",
+          "do_header": "#Hymnus",
+          "slot": "hymn",
+          "directives": [],
+          "description": "Hymnus ad Terce"
+        },
+        {
+          "serial_id": "BRV-1954-H04-030",
+          "brv_1942_slot_id": "BRV-1942-H04-030",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "Antiphona & 3 Divisiones Psalmorum (Terce)"
+        },
+        {
+          "serial_id": "BRV-1954-H04-040",
+          "brv_1942_slot_id": "BRV-1942-H04-040",
+          "do_header": "#Capitulum Responsorium Versus",
+          "slot": "capitulum_resp_versus",
+          "directives": [],
+          "description": "Capitulum, Responsorium breve & Versus (Terce)"
+        },
+        {
+          "serial_id": "BRV-1954-H04-050",
+          "brv_1942_slot_id": "BRV-1942-H04-060",
+          "do_header": "#Preces Feriales",
+          "slot": "preces",
+          "directives": [],
+          "description": "Preces Feriales"
+        },
+        {
+          "serial_id": "BRV-1954-H04-060",
+          "brv_1942_slot_id": "BRV-1942-H04-070",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [],
+          "description": "Dominus vobiscum & Oratio"
+        },
+        {
+          "serial_id": "BRV-1954-H04-070",
+          "brv_1942_slot_id": "BRV-1942-H04-080",
+          "do_header": "#Conclusio",
+          "slot": "conclusion",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$Fidelium animae",
+            "$rubrica Pater post",
+            "$Pater noster"
+          ],
+          "description": "Dominus vobiscum, Benedicamus, Fidelium"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H05",
+      "brv_1942_hour_id": "BRV-1942-H05",
+      "hour": "Sext",
+      "do_source": "Ordinarium/Minor.txt",
+      "slot_count": 7,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H05-010",
+          "brv_1942_slot_id": "BRV-1942-H05-010",
+          "do_header": "#Incipit",
+          "slot": "opening_secret",
+          "directives": [
+            "$rubrica Secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$rubrica Clara voce",
+            "&Alleluia"
+          ],
+          "description": "Pater, Ave; Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H05-020",
+          "brv_1942_slot_id": "BRV-1942-H05-020",
+          "do_header": "#Hymnus",
+          "slot": "hymn",
+          "directives": [],
+          "description": "Hymnus ad Sext"
+        },
+        {
+          "serial_id": "BRV-1954-H05-030",
+          "brv_1942_slot_id": "BRV-1942-H05-030",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "Antiphona & 3 Divisiones Psalmorum (Sext)"
+        },
+        {
+          "serial_id": "BRV-1954-H05-040",
+          "brv_1942_slot_id": "BRV-1942-H05-040",
+          "do_header": "#Capitulum Responsorium Versus",
+          "slot": "capitulum_resp_versus",
+          "directives": [],
+          "description": "Capitulum, Responsorium breve & Versus (Sext)"
+        },
+        {
+          "serial_id": "BRV-1954-H05-050",
+          "brv_1942_slot_id": "BRV-1942-H05-060",
+          "do_header": "#Preces Feriales",
+          "slot": "preces",
+          "directives": [],
+          "description": "Preces Feriales"
+        },
+        {
+          "serial_id": "BRV-1954-H05-060",
+          "brv_1942_slot_id": "BRV-1942-H05-070",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [],
+          "description": "Dominus vobiscum & Oratio"
+        },
+        {
+          "serial_id": "BRV-1954-H05-070",
+          "brv_1942_slot_id": "BRV-1942-H05-080",
+          "do_header": "#Conclusio",
+          "slot": "conclusion",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$Fidelium animae",
+            "$rubrica Pater post",
+            "$Pater noster"
+          ],
+          "description": "Dominus vobiscum, Benedicamus, Fidelium"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H06",
+      "brv_1942_hour_id": "BRV-1942-H06",
+      "hour": "None",
+      "do_source": "Ordinarium/Minor.txt",
+      "slot_count": 7,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H06-010",
+          "brv_1942_slot_id": "BRV-1942-H06-010",
+          "do_header": "#Incipit",
+          "slot": "opening_secret",
+          "directives": [
+            "$rubrica Secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$rubrica Clara voce",
+            "&Alleluia"
+          ],
+          "description": "Pater, Ave; Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H06-020",
+          "brv_1942_slot_id": "BRV-1942-H06-020",
+          "do_header": "#Hymnus",
+          "slot": "hymn",
+          "directives": [],
+          "description": "Hymnus ad None"
+        },
+        {
+          "serial_id": "BRV-1954-H06-030",
+          "brv_1942_slot_id": "BRV-1942-H06-030",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "Antiphona & 3 Divisiones Psalmorum (None)"
+        },
+        {
+          "serial_id": "BRV-1954-H06-040",
+          "brv_1942_slot_id": "BRV-1942-H06-040",
+          "do_header": "#Capitulum Responsorium Versus",
+          "slot": "capitulum_resp_versus",
+          "directives": [],
+          "description": "Capitulum, Responsorium breve & Versus (None)"
+        },
+        {
+          "serial_id": "BRV-1954-H06-050",
+          "brv_1942_slot_id": "BRV-1942-H06-060",
+          "do_header": "#Preces Feriales",
+          "slot": "preces",
+          "directives": [],
+          "description": "Preces Feriales"
+        },
+        {
+          "serial_id": "BRV-1954-H06-060",
+          "brv_1942_slot_id": "BRV-1942-H06-070",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [],
+          "description": "Dominus vobiscum & Oratio"
+        },
+        {
+          "serial_id": "BRV-1954-H06-070",
+          "brv_1942_slot_id": "BRV-1942-H06-080",
+          "do_header": "#Conclusio",
+          "slot": "conclusion",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$Fidelium animae",
+            "$rubrica Pater post",
+            "$Pater noster"
+          ],
+          "description": "Dominus vobiscum, Benedicamus, Fidelium"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H07",
+      "brv_1942_hour_id": "BRV-1942-H07",
+      "hour": "Vespers",
+      "do_source": "Ordinarium/Vespera.txt",
+      "slot_count": 8,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H07-010",
+          "brv_1942_slot_id": "BRV-1942-H07-010",
+          "do_header": "#Incipit",
+          "slot": "opening_secret",
+          "directives": [
+            "$rubrica Secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$rubrica Clara voce",
+            "&Alleluia"
+          ],
+          "description": "Pater, Ave; Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H07-020",
+          "brv_1942_slot_id": "BRV-1942-H07-020",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "5 Antiphons & Psalms ad Vesperas"
+        },
+        {
+          "serial_id": "BRV-1954-H07-030",
+          "brv_1942_slot_id": "BRV-1942-H07-030",
+          "do_header": "#Capitulum Hymnus Versus",
+          "slot": "capitulum_hymn_versus",
+          "directives": [],
+          "description": "Capitulum, Hymnus & Versus ad Vesperas"
+        },
+        {
+          "serial_id": "BRV-1954-H07-040",
+          "brv_1942_slot_id": "BRV-1942-H07-060",
+          "do_header": "#Canticum: Magnificat",
+          "slot": "magnificat",
+          "directives": [],
+          "description": "Antiphona & Canticum B.M.V. (Magnificat)"
+        },
+        {
+          "serial_id": "BRV-1954-H07-050",
+          "brv_1942_slot_id": "BRV-1942-H07-070",
+          "do_header": "#Preces Feriales",
+          "slot": "preces",
+          "directives": [],
+          "description": "Preces Feriales"
+        },
+        {
+          "serial_id": "BRV-1954-H07-060",
+          "brv_1942_slot_id": "BRV-1942-H07-080",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [],
+          "description": "Dominus vobiscum & Oratio"
+        },
+        {
+          "serial_id": "BRV-1954-H07-070",
+          "brv_1942_slot_id": "BRV-1942-H07-090",
+          "do_header": "#Suffragium",
+          "slot": "commemorations_suffrage",
+          "directives": [],
+          "description": "Commemorationes & Suffragium"
+        },
+        {
+          "serial_id": "BRV-1954-H07-080",
+          "brv_1942_slot_id": "BRV-1942-H07-100",
+          "do_header": "#Conclusio",
+          "slot": "conclusion",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$Fidelium animae",
+            "$rubrica Pater post V",
+            "$Pater noster"
+          ],
+          "description": "Dominus vobiscum, Benedicamus, Fidelium"
+        }
+      ]
+    },
+    {
+      "serial_id": "BRV-1954-H08",
+      "brv_1942_hour_id": "BRV-1942-H08",
+      "hour": "Compline",
+      "do_source": "Ordinarium/Completorium.txt",
+      "slot_count": 10,
+      "slots": [
+        {
+          "serial_id": "BRV-1954-H08-010",
+          "brv_1942_slot_id": "BRV-1942-H08-010",
+          "do_header": "#Incipit",
+          "slot": "jube_noctem",
+          "directives": [
+            "$benedictio Completorium",
+            "$Amen"
+          ],
+          "description": "Jube domne, Noctem quietam, Amen"
+        },
+        {
+          "serial_id": "BRV-1954-H08-020",
+          "brv_1942_slot_id": "BRV-1942-H08-020",
+          "do_header": "#Lectio brevis",
+          "slot": "lectio_confiteor_opening",
+          "directives": [
+            "$Adjutorium nostrum",
+            "$Pater noster",
+            "$Confiteor",
+            "$Misereatur",
+            "$Indulgentiam",
+            "&Alleluia"
+          ],
+          "description": "Lectio brevis (Fratres: Sobrii), Adjutorium, Pater, Confiteor, Misereatur, Indulgentiam, Converte nos, Deus in adjutorium"
+        },
+        {
+          "serial_id": "BRV-1954-H08-030",
+          "brv_1942_slot_id": "BRV-1942-H08-050",
+          "do_header": "#Psalmi",
+          "slot": "psalmody",
+          "directives": [],
+          "description": "Antiphon & Compline Psalms (Ps. 4, 90, 133 on Dominica or weekday Psalter)"
+        },
+        {
+          "serial_id": "BRV-1954-H08-040",
+          "brv_1942_slot_id": "BRV-1942-H08-060",
+          "do_header": "#Hymnus",
+          "slot": "hymn",
+          "directives": [],
+          "description": "Te lucis ante terminum"
+        },
+        {
+          "serial_id": "BRV-1954-H08-050",
+          "brv_1942_slot_id": "BRV-1942-H08-070",
+          "do_header": "#Capitulum Responsorium Versus",
+          "slot": "capitulum_resp_versus",
+          "directives": [],
+          "description": "Tu autem, In manus tuas, Custodi nos"
+        },
+        {
+          "serial_id": "BRV-1954-H08-060",
+          "brv_1942_slot_id": "BRV-1942-H08-080",
+          "do_header": "#Canticum: Nunc dimittis",
+          "slot": "nunc_dimittis",
+          "directives": [],
+          "description": "Ant. Salva nos & Canticum Simeonis (Nunc dimittis)"
+        },
+        {
+          "serial_id": "BRV-1954-H08-070",
+          "brv_1942_slot_id": "BRV-1942-H08-090",
+          "do_header": "#Preces Dominicales",
+          "slot": "preces",
+          "directives": [],
+          "description": "Preces ad Completorium"
+        },
+        {
+          "serial_id": "BRV-1954-H08-080",
+          "brv_1942_slot_id": "BRV-1942-H08-100",
+          "do_header": "#Oratio",
+          "slot": "oratio",
+          "directives": [
+            "&Dominus_vobiscum1"
+          ],
+          "description": "Dominus vobiscum & Oratio (Visita quaesumus)"
+        },
+        {
+          "serial_id": "BRV-1954-H08-090",
+          "brv_1942_slot_id": "BRV-1942-H08-110",
+          "do_header": "#Conclusio",
+          "slot": "conclusion_blessing",
+          "directives": [
+            "&Dominus_vobiscum",
+            "&Benedicamus_Domino",
+            "$benedictio Completorium Final",
+            "$Amen"
+          ],
+          "description": "Dominus vobiscum, Benedicamus, Benedictio (Benedicat et custodiat)"
+        },
+        {
+          "serial_id": "BRV-1954-H08-100",
+          "brv_1942_slot_id": "BRV-1942-H08-120",
+          "do_header": "#Antiphona finalis",
+          "slot": "marian_antiphon",
+          "directives": [
+            "$rubrica Deinde secreto",
+            "$Pater noster",
+            "$Ave Maria",
+            "$Credo",
+            "$rubrica PAC ad Completorium"
+          ],
+          "description": "Final Antiphon of B.M.V., Divinum auxilium, Pater/Ave/Credo"
+        }
+      ]
+    }
+  ]
+}

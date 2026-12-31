@@ -1,0 +1,707 @@
+{
+  "schema_version": "1.0.0",
+  "source": "Divinum Officium Latin/Psalterium/Common/Prayers.txt (1954 Divino Afflatu)",
+  "count": 100,
+  "entries": [
+    {
+      "serial_id": "BRV-1954-PRY-001",
+      "do_section": "Pater noster",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum cotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.",
+      "word_count": 50
+    },
+    {
+      "serial_id": "BRV-1954-PRY-002",
+      "do_section": "Pater noster Et",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Pater noster, qui es in cælis, sanctificétur nomen tuum: advéniat regnum tuum: fiat volúntas tua, sicut in cælo et in terra. Panem nostrum cotidiánum da nobis hódie: et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris: ℣. Et ne nos indúcas in tentatiónem: ℟. Sed líbera nos a malo.",
+      "word_count": 49
+    },
+    {
+      "serial_id": "BRV-1954-PRY-003",
+      "do_section": "Ave Maria",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Ave María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus. Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+      "word_count": 31
+    },
+    {
+      "serial_id": "BRV-1954-PRY-004",
+      "do_section": "Ave Maria Parvum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Ave María, grátia plena; Dóminus tecum: ℟. Benedícta tu in muliéribus, et benedíctus fructus ventris tui.",
+      "word_count": 15
+    },
+    {
+      "serial_id": "BRV-1954-PRY-005",
+      "do_section": "Credo",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Credo in Deum, Patrem omnipoténtem, Creatórem cæli et terræ. Et in Jesum Christum, Fílium ejus únicum, Dóminum nostrum: qui concéptus est de Spíritu Sancto, natus ex María Vírgine, passus sub Póntio Piláto, crucifíxus, mórtuus, et sepúltus: descéndit ad ínferos; tértia die resurréxit a mórtuis; ascéndit ad cælos; sedet ad déxteram Dei Patris omnipoténtis: inde ventúrus est judicáre vivos et mórtuos. Credo in Spíritum Sanctum, sanctam Ecclésiam cathólicam, Sanctórum communiónem, remissiónem peccatórum, carnis resurrectiónem, vitam ætérnam. Amen.",
+      "word_count": 76
+    },
+    {
+      "serial_id": "BRV-1954-PRY-006",
+      "do_section": "Credo Carnis",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Credo in Deum, Patrem omnipoténtem, Creatórem cæli et terræ. Et in Jesum Christum, Fílium ejus únicum, Dóminum nostrum: qui concéptus est de Spíritu Sancto, natus ex María Vírgine, passus sub Póntio Piláto, crucifíxus, mórtuus, et sepúltus: descéndit ad ínferos; tértia die resurréxit a mórtuis; ascéndit ad cælos; sedet ad déxteram Dei Patris omnipoténtis: inde ventúrus est judicáre vivos et mórtuos. Credo in Spíritum Sanctum, sanctam Ecclésiam cathólicam, Sanctórum communiónem, remissiónem peccatórum. ℣. Carnis resurrectiónem. ℟. Vitam ætérnam. Amen.",
+      "word_count": 76
+    },
+    {
+      "serial_id": "BRV-1954-PRY-007",
+      "do_section": "pater secreto",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-008",
+      "do_section": "Pater totum secreto",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-009",
+      "do_section": "credo secreto",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-010",
+      "do_section": "Pater post V",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-011",
+      "do_section": "Pater Ave",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-012",
+      "do_section": "Adjutorium nostrum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Adjutórium nostrum in nómine Dómini. ℟. Qui fecit cælum et terram.",
+      "word_count": 10
+    },
+    {
+      "serial_id": "BRV-1954-PRY-013",
+      "do_section": "Converte nos",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Convérte nos Deus, salutáris noster. ℟. Et avérte iram tuam a nobis.",
+      "word_count": 11
+    },
+    {
+      "serial_id": "BRV-1954-PRY-014",
+      "do_section": "Dominus det",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Dóminus det nobis suam pacem. ℟. Et vitam ætérnam. Amen.",
+      "word_count": 9
+    },
+    {
+      "serial_id": "BRV-1954-PRY-015",
+      "do_section": "Gloria",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Glória Patri, et Fílio, * et Spirítui Sancto. ℟. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
+      "word_count": 20
+    },
+    {
+      "serial_id": "BRV-1954-PRY-016",
+      "do_section": "Gloria1",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Glória Patri, et Fílio, * et Spirítui Sancto.",
+      "word_count": 7
+    },
+    {
+      "serial_id": "BRV-1954-PRY-017",
+      "do_section": "Gloria2",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-018",
+      "do_section": "Requiem",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Réquiem ætérnam * dona eis, Dómine. ℟. Et lux perpétua * lúceat eis. [Requiem] (rubrica cisterciensis) ℣. Réquiem ætérnam dona eis Dómine, * et lux perpétua lúceat eis.",
+      "word_count": 23
+    },
+    {
+      "serial_id": "BRV-1954-PRY-019",
+      "do_section": "Requiem2",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-020",
+      "do_section": "Alleluia",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Allelúja. Laus tibi, Dómine, Rex ætérnæ glóriæ.",
+      "word_count": 7
+    },
+    {
+      "serial_id": "BRV-1954-PRY-021",
+      "do_section": "Dominus",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Dóminus vobíscum. ℟. Et cum spíritu tuo. ℣. Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat.",
+      "word_count": 16
+    },
+    {
+      "serial_id": "BRV-1954-PRY-022",
+      "do_section": "Domine exaudi",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-023",
+      "do_section": "Confiteor_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, et ómnibus Sanctis, quia peccávi nimis, cogitatióne, verbo et ópere: mea culpa, mea culpa, mea máxima culpa. Ídeo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, et omnes Sanctos, oráre pro me ad Dóminum Deum nostrum.",
+      "word_count": 62
+    },
+    {
+      "serial_id": "BRV-1954-PRY-024",
+      "do_section": "Confiteor",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "[Confiteor] (rubrica Monastica) [Confiteor] (rubrica cisterciensis) [Confiteor] (rubrica Ordo Praedicatorum) Confíteor Deo omnipoténti, et beátæ Maríæ semper Vírgini, et beáto Domínico Patri nostro, et ómnibus Sanctis: quia peccávi nimis cogitatióne, locutióne, ópere et omissióne, mea culpa: precor beátam Maríam semper Vírginem, et beátum Domínicum Patrem nostrum, et omnes Sanctos oráre pro me.",
+      "word_count": 52
+    },
+    {
+      "serial_id": "BRV-1954-PRY-025",
+      "do_section": "Misereatur",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Misereátur nostri omnípotens Deus, et dimíssis peccátis nostris, perdúcat nos ad vitam ætérnam. Amen. [Misereatur] (rubrica Ordo Praedicatorum) Misereátur mei omnípotens Deus, et dimíttat mihi ómnia peccáta mea: líberet me ab omni malo, salvet et confírmet in omni ópere bono, et perdúcat me ad vitam ætérnam. Amen.",
+      "word_count": 47
+    },
+    {
+      "serial_id": "BRV-1954-PRY-026",
+      "do_section": "Indulgentiam",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Indulgéntiam, absolutiónem et remissiónem peccatórum nostrórum tríbuat nobis omnípotens et miséricors Dóminus. Amen.",
+      "word_count": 13
+    },
+    {
+      "serial_id": "BRV-1954-PRY-027",
+      "do_section": "Domine labia",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Dómine, lábia mea apéries. ℟. Et os meum annuntiábit laudem tuam. [Domine labia iij] (rubrica cisterciensis)",
+      "word_count": 15
+    },
+    {
+      "serial_id": "BRV-1954-PRY-028",
+      "do_section": "Dulce nomen",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Dulce nomen Dómini nostri Jesu Christi, et beatíssimæ Matris ejus, sit benedíctum in sæcula sæculórum. ℟. Amen.",
+      "word_count": 16
+    },
+    {
+      "serial_id": "BRV-1954-PRY-029",
+      "do_section": "Deus in adjutorium",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Deus in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. Glória Patri, et Fílio, * et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, * et in sǽcula sæculórum. Amen.",
+      "word_count": 30
+    },
+    {
+      "serial_id": "BRV-1954-PRY-030",
+      "do_section": "Deus in adjutorium tantum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-031",
+      "do_section": "Deus in adjutorium iij",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "[Deus in adjutorium iij] (rubrica cisterciensis)",
+      "word_count": 6
+    },
+    {
+      "serial_id": "BRV-1954-PRY-032",
+      "do_section": "Tu autem_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Tu autem, Dómine, miserére nobis. ℟. Deo grátias.",
+      "word_count": 7
+    },
+    {
+      "serial_id": "BRV-1954-PRY-033",
+      "do_section": "Tu autem",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "[Tu autem] (rubrica Ordo Praedicatorum)",
+      "word_count": 5
+    },
+    {
+      "serial_id": "BRV-1954-PRY-034",
+      "do_section": "Benedicamus Domino",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Benedicámus Dómino. ℟. Deo grátias.",
+      "word_count": 4
+    },
+    {
+      "serial_id": "BRV-1954-PRY-035",
+      "do_section": "Benedicamus Domino1",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Benedicámus Dómino, allelúja, allelúja. ℟. Deo grátias, allelúja, allelúja.",
+      "word_count": 8
+    },
+    {
+      "serial_id": "BRV-1954-PRY-036",
+      "do_section": "Deo gratias",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℟. Deo grátias.",
+      "word_count": 2
+    },
+    {
+      "serial_id": "BRV-1954-PRY-037",
+      "do_section": "Fidelium animae",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Fidélium ánimæ per misericórdiam Dei requiéscant in pace. ℟. Amen.",
+      "word_count": 9
+    },
+    {
+      "serial_id": "BRV-1954-PRY-038",
+      "do_section": "Amen",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℟. Amen.",
+      "word_count": 1
+    },
+    {
+      "serial_id": "BRV-1954-PRY-039",
+      "do_section": "Per Christum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Per Christum Dóminum nostrum.",
+      "word_count": 4
+    },
+    {
+      "serial_id": "BRV-1954-PRY-040",
+      "do_section": "Per eumdem Christum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Per eúmdem Christum Dóminum nostrum.",
+      "word_count": 5
+    },
+    {
+      "serial_id": "BRV-1954-PRY-041",
+      "do_section": "Qui tecum in",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Qui tecum vivit et regnat in sǽcula sæculórum.",
+      "word_count": 8
+    },
+    {
+      "serial_id": "BRV-1954-PRY-042",
+      "do_section": "Per eundem",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-043",
+      "do_section": "Per Dominum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 23
+    },
+    {
+      "serial_id": "BRV-1954-PRY-044",
+      "do_section": "Per Dominum eiusdem",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Per Dóminum nostrum Jesum Christum, Fílium tuum: qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 24
+    },
+    {
+      "serial_id": "BRV-1954-PRY-045",
+      "do_section": "Qui cum Patre",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Qui cum Patre et Spíritu Sancto vivis et regnas, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 16
+    },
+    {
+      "serial_id": "BRV-1954-PRY-046",
+      "do_section": "Per eumdem",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Per eúmdem Dóminum nostrum Jesum Christum Fílium tuum, qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 24
+    },
+    {
+      "serial_id": "BRV-1954-PRY-047",
+      "do_section": "Qui vivis",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Qui vivis et regnas cum Deo Patre, in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 18
+    },
+    {
+      "serial_id": "BRV-1954-PRY-048",
+      "do_section": "Qui tecum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Qui tecum vivit et regnat in unitáte Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 16
+    },
+    {
+      "serial_id": "BRV-1954-PRY-049",
+      "do_section": "Qui tecum eiusdem",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "r. Qui tecum vivit et regnat in unitáte ejúsdem Spíritus Sancti, Deus, per ómnia sǽcula sæculórum. ℟. Amen.",
+      "word_count": 17
+    },
+    {
+      "serial_id": "BRV-1954-PRY-050",
+      "do_section": "Te Deum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Te Deum laudámus: * te Dóminum confitémur. Te ætérnum Patrem * omnis terra venerátur. Tibi omnes Ángeli, * tibi Cæli, et univérsæ Potestátes: Tibi Chérubim et Séraphim * incessábili voce proclámant: Pleni sunt cæli et terra * majestátis glóriæ tuæ. Te gloriósus * Apostolórum chorus, Te Prophetárum * laudábilis númerus, Te Mártyrum candidátus * laudat exércitus. Te per orbem terrárum * sancta confitétur Ecclésia, Patrem * imménsæ majestátis; Venerándum tuum verum * et únicum Fílium; Sanctum quoque * Paráclitum Spíritum. Tu Rex glóriæ, * Christe. Tu Patris * sempitérnus es Fílius.",
+      "word_count": 77
+    },
+    {
+      "serial_id": "BRV-1954-PRY-051",
+      "do_section": "Ante",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Aperi Dómine, os meum ad benedicéndum nomen sanctum tuum: munda quoque cor meum ab ómnibus vanis, pervérsis et aliénis cogitatiónibus; intelléctum illúmina, afféctum inflámma, ut digne, atténte ac devóte hoc Offícium recitáre váleam, et exaudíri mérear ante conspéctum divínæ Majestátis tuæ. Per Christum Dóminum nostrum. ℟. Amen. Dómine, in unióne illíus divínæ intentiónis, qua ipse in terris laudes Deo persolvísti, has tibi Horas hanc tibi Horam persólvo.",
+      "word_count": 66
+    },
+    {
+      "serial_id": "BRV-1954-PRY-052",
+      "do_section": "Post",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Sacrosánctæ et indivíduæ Trinitáti, crucifíxi Dómini nostri Jesu Christi humanitáti, beatíssimæ et gloriosíssimæ sempérque Vírginis Maríæ fœcúndæ integritáti, et ómnium Sanctórum universitáti sit sempitérna laus, honor, virtus et glória ab omni creatúra, nobísque remíssio ómnium peccatórum, per infiníta sǽcula sæculórum. ℟. Amen. ℣. Beáta víscera Maríæ Vírginis, quæ portavérunt ætérni Patris Fílium. ℟. Et beáta úbera, quæ lactavérunt Christum Dóminum.",
+      "word_count": 57
+    },
+    {
+      "serial_id": "BRV-1954-PRY-053",
+      "do_section": "Conclmart",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Et álibi aliórum plurimórum sanctórum Mártyrum et Confessórum, atque sanctárum Vírginum.",
+      "word_count": 11
+    },
+    {
+      "serial_id": "BRV-1954-PRY-054",
+      "do_section": "Pretiosa",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Pretiósa in conspéctu Dómini. ℟. Mors Sanctórum ejus. Sancta María et omnes Sancti intercédant pro nobis ad Dóminum, ut nos mereámur ab eo adjuvári et salvári, qui vivit et regnat in sǽcula sæculórum.",
+      "word_count": 32
+    },
+    {
+      "serial_id": "BRV-1954-PRY-055",
+      "do_section": "pretiosa",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-056",
+      "do_section": "DefunctV",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "! Post Vesperas diei dicuntur %Vesperae Defunctorum%.",
+      "word_count": 6
+    },
+    {
+      "serial_id": "BRV-1954-PRY-057",
+      "do_section": "DefunctVC",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "! Post Vesperas diei dicuntur %Vesperae Defunctorum%.",
+      "word_count": 6
+    },
+    {
+      "serial_id": "BRV-1954-PRY-058",
+      "do_section": "DefunctLC",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "! Post Laudes diei dicuntur %Laudes Defunctorum%.",
+      "word_count": 6
+    },
+    {
+      "serial_id": "BRV-1954-PRY-059",
+      "do_section": "DefunctM",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "! Post Laudes diei dicuntur %Matutinum et Laudes Defunctorum%.",
+      "word_count": 8
+    },
+    {
+      "serial_id": "BRV-1954-PRY-060",
+      "do_section": "Oremus",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Orémus.",
+      "word_count": 1
+    },
+    {
+      "serial_id": "BRV-1954-PRY-061",
+      "do_section": "Te decet",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Te decet laus, te decet hymnus: tibi glória Deo Patri, et Fílio, cum Spíritu Sancto in sǽcula sæculórum. Amen.",
+      "word_count": 19
+    },
+    {
+      "serial_id": "BRV-1954-PRY-062",
+      "do_section": "Kyrie",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Kýrie, eléison. Christe, eléison. Kýrie, eléison.",
+      "word_count": 6
+    },
+    {
+      "serial_id": "BRV-1954-PRY-063",
+      "do_section": "mLitany",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-064",
+      "do_section": "mLitany2",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-065",
+      "do_section": "mLitany simplex",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-066",
+      "do_section": "rLitany simplex0",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-067",
+      "do_section": "rLitany simplex",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-068",
+      "do_section": "Divinum auxilium",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-069",
+      "do_section": "Alleluia Simplex",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": ", allelúja.",
+      "word_count": 1
+    },
+    {
+      "serial_id": "BRV-1954-PRY-070",
+      "do_section": "Alleluia Duplex",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Allelúja, allelúja.",
+      "word_count": 2
+    },
+    {
+      "serial_id": "BRV-1954-PRY-071",
+      "do_section": "Aportainferi",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. A porta ínferi. ℟. Erue, Dómine, ánimas eórum.",
+      "word_count": 7
+    },
+    {
+      "serial_id": "BRV-1954-PRY-072",
+      "do_section": "A porta inferi",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-073",
+      "do_section": "Oratio Visita_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Vísita, quǽsumus, Dómine, habitatiónem istam, et omnes insídias inimíci ab ea longe repélle: Ángeli tui sancti hábitent in ea, qui nos in pace custódiant; et benedíctio tua sit super nos semper.",
+      "word_count": 31
+    },
+    {
+      "serial_id": "BRV-1954-PRY-074",
+      "do_section": "oratio_Visita",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "[oratio_Visita] (rubrica Ordo Praedicatorum)",
+      "word_count": 5
+    },
+    {
+      "serial_id": "BRV-1954-PRY-075",
+      "do_section": "respice",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Réspice in servos tuos, Dómine, et in ópera tua, et dírige fílios eórum. ℟. Et sit splendor Dómini Dei nostri super nos, et ópera mánuum nostrárum dírige super nos, et opus mánuum nostrárum dírige.",
+      "word_count": 33
+    },
+    {
+      "serial_id": "BRV-1954-PRY-076",
+      "do_section": "dirigere",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Dirígere et sanctificáre, régere et gubernáre dignáre, Dómine Deus, Rex cæli et terræ, hódie corda et córpora nostra, sensus, sermónes et actus nostros in lege tua, et in opéribus mandatórum tuórum: ut hic et in ætérnum, te auxiliánte, salvi et líberi esse mereámur, Salvátor mundi: Qui vivis et regnas in sǽcula sæculórum.",
+      "word_count": 52
+    },
+    {
+      "serial_id": "BRV-1954-PRY-077",
+      "do_section": "benedictio Prima_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Benedictio. Dies et actus nostros in sua pace dispónat Dóminus omnípotens. ℟. Amen.",
+      "word_count": 12
+    },
+    {
+      "serial_id": "BRV-1954-PRY-078",
+      "do_section": "benedictio Prima",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-079",
+      "do_section": "benedictio Prima2",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Benedictio. Dóminus nos benedícat, et ab omni malo deféndat, et ad vitam perdúcat ætérnam. Et fidélium ánimæ per misericórdiam Dei requiéscant in pace.",
+      "word_count": 23
+    },
+    {
+      "serial_id": "BRV-1954-PRY-080",
+      "do_section": "Benedicite",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Benedícite. ℟. Deus.",
+      "word_count": 2
+    },
+    {
+      "serial_id": "BRV-1954-PRY-081",
+      "do_section": "commemoratio omnium_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "R.br. Commemorátio ómnium fratrum, familiárum Órdinis nostri, atque benefactórum nostrórum.",
+      "word_count": 11
+    },
+    {
+      "serial_id": "BRV-1954-PRY-082",
+      "do_section": "commemoratio omnium_C",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-083",
+      "do_section": "commemoratio omnium",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-084",
+      "do_section": "Requiescant",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Requiéscant in pace. ℟. Amen.",
+      "word_count": 4
+    },
+    {
+      "serial_id": "BRV-1954-PRY-085",
+      "do_section": "deus veniae_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Deus véniæ largítor et humánæ salútis amátor: quǽsumus cleméntiam tuam: ut nostræ congregatiónis fratres, propínquos et benefactóres, qui ex hoc sǽculo transiérunt, beáta María semper vírgine intercedénte cum ómnibus sanctis tuis ad perpétuæ beatitúdinis consórtium perveníre concédas.",
+      "word_count": 37
+    },
+    {
+      "serial_id": "BRV-1954-PRY-086",
+      "do_section": "deus veniae",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "[deus veniae] (rubrica cisterciensis)",
+      "word_count": 4
+    },
+    {
+      "serial_id": "BRV-1954-PRY-087",
+      "do_section": "oratio_Domine",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Dómine Deus omnípotens, qui ad princípium hujus diéi nos perveníre fecísti: tua nos hódie salva virtúte; ut in hac die ad nullum declinémus peccátum, sed semper ad tuam justítiam faciéndam nostra procédant elóquia, dirigántur cogitatiónes et ópera.",
+      "word_count": 37
+    },
+    {
+      "serial_id": "BRV-1954-PRY-088",
+      "do_section": "Benedictio Completorium_",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Benedictio. Noctem quiétam et finem perféctum concédat nobis Dóminus omnípotens.",
+      "word_count": 10
+    },
+    {
+      "serial_id": "BRV-1954-PRY-089",
+      "do_section": "benedictio Completorium",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "[benedictio Completorium] (rubrica Ordo Praedicatorum)",
+      "word_count": 5
+    },
+    {
+      "serial_id": "BRV-1954-PRY-090",
+      "do_section": "benedictio Completorium Final",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-091",
+      "do_section": "Benedictio Completorium2",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Benedictio. Benedícat et custódiat nos omnípotens et miséricors Dóminus, Pater, et Fílius, et Spíritus Sanctus. [Benedictio Completorium2] (rubrica Ordo Praedicatorum) Benedictio. Benedíctio Dei omnipoténtis Patris, et Fílii, et Spíritus Sancti descéndat super nos et máneat semper.",
+      "word_count": 36
+    },
+    {
+      "serial_id": "BRV-1954-PRY-092",
+      "do_section": "Jube domne",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Jube, domne, benedícere.",
+      "word_count": 3
+    },
+    {
+      "serial_id": "BRV-1954-PRY-093",
+      "do_section": "Conclusio cisterciensis",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Ant. Spíritus sanctus in te descéndet, María, ne tímeas, habébis in útero Fílium Dei. ℣. Ecce ancílla Dómini. ℟. Fiat mihi secúndum verbum tuum. Lætífica, et ádjuva nos, omnípotens et miséricors Deus, Domínicæ Conceptiónis gáudia recoléntes, et pia Dei Génitrix Virgo semper María (in cujus veneratióne hæc commemorámus) in cunctis necessitátibus nostris grátiam sancti Spíritus nobis ímpetret, et levámen. Per eúmdem Christum Dóminum nostrum.",
+      "word_count": 62
+    },
+    {
+      "serial_id": "BRV-1954-PRY-094",
+      "do_section": "Quorum animae",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "℣. Quorum ánimæ piis ádmodum reverendórum patrum ac religiosórum fratrum suffrágiis commendántur!",
+      "word_count": 11
+    },
+    {
+      "serial_id": "BRV-1954-PRY-095",
+      "do_section": "Lectio regulae",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "Lectio ex Regula S.P.N.Benedicti, Caput №",
+      "word_count": 8
+    },
+    {
+      "serial_id": "BRV-1954-PRY-096",
+      "do_section": "ant Alma Redemptoris Mater in Adventu",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-097",
+      "do_section": "ant Alma Redemptoris Mater post Partum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-098",
+      "do_section": "ant Ave Regina caelorum",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-099",
+      "do_section": "ant Regina caeli",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    },
+    {
+      "serial_id": "BRV-1954-PRY-100",
+      "do_section": "ant Salve Regina",
+      "do_file": "Latin/Psalterium/Common/Prayers.txt",
+      "text": "",
+      "word_count": 0
+    }
+  ]
+}
