@@ -1,63 +1,175 @@
 {
+  "serial_id": "BRV-1942-H07",
+  "hour_code": "H07",
   "order": 7,
   "latin_name": "Ad Vesperas",
+  "english_name": "Vespers (I & II)",
+  "ordinarium_1942": {
+    "citation": "Pars Hiemalis, pp. 26–29",
+    "total_pages": 4,
+    "spans": [
+      {
+        "volume": "pars-hiemalis",
+        "source": "1942",
+        "page_count": 4,
+        "printed_pages": [
+          26,
+          29
+        ],
+        "pdf_pages": [
+          118,
+          121
+        ]
+      }
+    ]
+  },
   "ordinary": [
     {
+      "serial_id": "BRV-1942-H07-010",
       "slot": "opening_secret",
-      "title": "Pater, Ave (secreto)",
-      "fixed": true
+      "title": "Pater, Ave (secreto) · ℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi",
+      "title_en": "Opening & Deus in adjutorium",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Vespers",
+      "ordotools_rule": "season_acclamation",
+      "do_section_ref": "Ordinarium/Vespera"
     },
     {
-      "slot": "deus_in_adjutorium",
-      "title": "℣. Deus, in adjutórium meum inténde.",
-      "fixed": true
-    },
-    {
+      "serial_id": "BRV-1942-H07-020",
       "slot": "psalmody",
-      "title": "5 Antiphonæ et 5 Psalmi",
+      "title": "5 Antiphonæ et 5 Psalmi ad Vesperas (I vel II Vesperæ)",
+      "title_en": "Vespers Psalmody (5 Antiphons & 5 Psalms)",
       "fixed": false,
-      "source": "propers/psalms_and_antiphons"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.vespers.n + office.vespers.psalter",
+      "do_section_ref": "[Ant Vespera]",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H07-020.01",
+          "slot": "vesp_ps1",
+          "title_la": "Antiphona I & Psalmus I",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Vespera]:1"
+        },
+        {
+          "serial_id": "BRV-1942-H07-020.02",
+          "slot": "vesp_ps2",
+          "title_la": "Antiphona II & Psalmus II",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Vespera]:2"
+        },
+        {
+          "serial_id": "BRV-1942-H07-020.03",
+          "slot": "vesp_ps3",
+          "title_la": "Antiphona III & Psalmus III",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Vespera]:3"
+        },
+        {
+          "serial_id": "BRV-1942-H07-020.04",
+          "slot": "vesp_ps4",
+          "title_la": "Antiphona IV & Psalmus IV",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Vespera]:4"
+        },
+        {
+          "serial_id": "BRV-1942-H07-020.05",
+          "slot": "vesp_ps5",
+          "title_la": "Antiphona V & Psalmus V (e.g. Ps. 116 / 138 / 147 in Festis)",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Vespera]:5"
+        }
+      ]
     },
     {
+      "serial_id": "BRV-1942-H07-030",
       "slot": "capitulum",
-      "title": "Capítulum",
+      "title": "Capítulum ad Vesperas (vel a Capítulo de sequenti in concurrentia)",
+      "title_en": "Vespers Little Chapter",
       "fixed": false,
-      "source": "propers/capitula"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.vespers.of",
+      "do_section_ref": "[Capitulum Vespera], [Capitulum Laudes]"
     },
     {
+      "serial_id": "BRV-1942-H07-040",
       "slot": "hymn",
-      "title": "Hymnus",
+      "title": "Hymnus ad Vesperas (cum Doxologia vespertina)",
+      "title_en": "Vespers Hymn",
       "fixed": false,
-      "source": "propers/hymns"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.vespers.of + office.doxology.evening",
+      "do_section_ref": "[Hymnus Vespera]"
     },
     {
+      "serial_id": "BRV-1942-H07-050",
       "slot": "versus",
-      "title": "℣. et ℟.",
+      "title": "Versus ad Vesperas (I Vesp: [Versum 1] / II Vesp: [Versum 3])",
+      "title_en": "Vespers Versicle",
       "fixed": false,
-      "source": "propers/verses"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.vespers.n",
+      "do_section_ref": "[Versum 1], [Versum 3]"
     },
     {
+      "serial_id": "BRV-1942-H07-060",
       "slot": "magnificat",
-      "title": "Antiphona ad Magníficat & Cánticum B. Mariæ Virg. (Luc. i. 46–55)",
+      "title": "Antiphona ad Magníficat & Canticum B. Mariæ Virg. (Luc. 1:46–55)",
+      "title_en": "Magnificat Antiphon & Canticle",
       "fixed": false,
-      "source": "propers/magnificat_antiphon"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.vespers.n (I Vesp=[Ant 1], II Vesp=[Ant 3])",
+      "do_section_ref": "[Ant 1], [Ant 3]"
     },
     {
+      "serial_id": "BRV-1942-H07-070",
       "slot": "preces",
-      "title": "Preces Feriales (when prescribed)",
+      "title": "Preces Feriales (quando præscribuntur)",
+      "title_en": "Ferial Preces",
       "fixed": false,
-      "source": "propers/preces"
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/Vespers",
+      "ordotools_rule": "office.prime.preces=='feriales'",
+      "do_section_ref": "Psalterium/Common/Prayers:Preces feriales"
     },
     {
+      "serial_id": "BRV-1942-H07-080",
       "slot": "oratio",
-      "title": "Dóminus vobíscum · Oratio (Collecta) & Commemorationes",
+      "title": "Dóminus vobíscum · Oratio (Collecta)",
+      "title_en": "Vespers Collect",
       "fixed": false,
-      "source": "propers/collects"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune",
+      "ordotools_rule": "office.vespers.of",
+      "do_section_ref": "[Oratio], [Oratio 3]"
     },
     {
+      "serial_id": "BRV-1942-H07-090",
+      "slot": "commemorations_suffrage",
+      "title": "Commemorationes (concurrentia) & Suffragium",
+      "title_en": "Vespers Commemorations & Suffrage",
+      "fixed": false,
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Ordinarium/Vespers",
+      "ordotools_rule": "office.vespers.coms + office.suffrage",
+      "do_section_ref": "commemorations + Suffragium"
+    },
+    {
+      "serial_id": "BRV-1942-H07-100",
       "slot": "conclusion",
-      "title": "Benedicámus Dómino · Fidélium ánimæ",
-      "fixed": true
+      "title": "Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ",
+      "title_en": "Conclusion of Vespers",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Vespers",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Vespera"
     }
   ]
 }

@@ -1,63 +1,160 @@
 {
+  "serial_id": "BRV-1942-H08",
+  "hour_code": "H08",
   "order": 8,
   "latin_name": "Ad Completorium",
+  "english_name": "Compline",
+  "ordinarium_1942": {
+    "citation": "Pars Hiemalis, pp. 30–32",
+    "total_pages": 3,
+    "spans": [
+      {
+        "volume": "pars-hiemalis",
+        "source": "1942",
+        "page_count": 3,
+        "printed_pages": [
+          30,
+          32
+        ],
+        "pdf_pages": [
+          122,
+          124
+        ]
+      }
+    ]
+  },
   "ordinary": [
     {
+      "serial_id": "BRV-1942-H08-010",
       "slot": "benedictio",
-      "title": "℣. Jube, domne, benedícere. Benedictio: Noctem quiétam...",
-      "fixed": true
+      "title": "℣. Jube, domne, benedícere · Benedictio: Noctem quiétam et finem perféctum",
+      "title_en": "Opening Blessing",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Completorium:Benedictio"
     },
     {
+      "serial_id": "BRV-1942-H08-020",
       "slot": "lectio_brevis",
-      "title": "Léctio brevis: Fratres, sóbrii estóte, et vigiláte (1 Petr. v. 8–9)",
-      "fixed": true
+      "title": "Lectio brevis: Fratres: Sóbrii estóte, et vigiláte (1 Petr. 5:8–9)",
+      "title_en": "Short Lesson",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Completorium:Lectio brevis"
     },
     {
+      "serial_id": "BRV-1942-H08-030",
       "slot": "confiteor",
       "title": "Adjutórium nostrum · Pater (secreto) · Confíteor · Misereátur · Indulgéntiam · Convérte nos",
-      "fixed": true
+      "title_en": "Confiteor & Absolution",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Completorium:Confiteor"
     },
     {
+      "serial_id": "BRV-1942-H08-040",
       "slot": "deus_in_adjutorium",
-      "title": "℣. Deus, in adjutórium meum inténde.",
-      "fixed": true
+      "title": "℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi",
+      "title_en": "Deus in adjutorium",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "season_acclamation",
+      "do_section_ref": "Psalterium/Common/Prayers:Deus in adjutorium"
     },
     {
+      "serial_id": "BRV-1942-H08-050",
       "slot": "psalmody",
-      "title": "Antiphona & Psalmi ad Completorium (Dominical/Ferial)",
+      "title": "Antiphona (Miserére / Allelúja T.P.) & 3 Psalmi ad Completorium (Completorium A vel B)",
+      "title_en": "Compline Antiphon & 3 Psalms",
       "fixed": false,
-      "source": "propers/psalms_and_antiphons"
+      "mutability": "weekly_psalter",
+      "source_layer": "Psalterium|Ordinarium/Compline",
+      "ordotools_rule": "office.compline (A=Dominica, B=weekday)",
+      "do_section_ref": "Psalterium/Psalmi Completorium"
     },
     {
+      "serial_id": "BRV-1942-H08-060",
       "slot": "hymn",
-      "title": "Hymnus: Te lucis ante términum",
-      "fixed": true
+      "title": "Hymnus: Te lucis ante términum (cum Doxologia vespertina)",
+      "title_en": "Compline Hymn Te lucis ante terminum",
+      "fixed": true,
+      "mutability": "fixed_with_doxology",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "office.doxology.evening",
+      "do_section_ref": "Psalterium/Common/Prayers:Hymnus Completorium"
     },
     {
+      "serial_id": "BRV-1942-H08-070",
       "slot": "capitulum",
-      "title": "Capítulum: Tu autem in nobis es, Dómine (Jerem. xiv. 9)",
-      "fixed": true
+      "title": "Capítulum: Tu autem in nobis es, Dómine (Jerem. 14:9)",
+      "title_en": "Compline Little Chapter",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Completorium:Capitulum"
     },
     {
+      "serial_id": "BRV-1942-H08-080",
       "slot": "responsorium_breve",
-      "title": "Responsorium breve: In manus tuas, Dómine · Custódi nos",
-      "fixed": true
+      "title": "Responsorium breve: In manus tuas, Dómine · ℣. Custódi nos, Dómine",
+      "title_en": "Short Responsory & Versicle",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "season_paschaltide_alleluia",
+      "do_section_ref": "Ordinarium/Completorium:Responsory"
     },
     {
+      "serial_id": "BRV-1942-H08-090",
       "slot": "nunc_dimittis",
-      "title": "Antiphona Salva nos & Cánticum Simeónis (Nunc dimíttis)",
-      "fixed": true
+      "title": "Antiphona Salva nos & Canticum Simeónis (Nunc dimíttis, Luc. 2:29–32)",
+      "title_en": "Nunc dimittis Antiphon & Canticle",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Completorium:Nunc dimittis"
     },
     {
+      "serial_id": "BRV-1942-H08-100",
       "slot": "preces_and_oratio",
-      "title": "Preces Dominicales (when prescribed) · Oratio: Vísita, quǽsumus, Dómine",
-      "fixed": true
+      "title": "Preces Dominicales (quando præscribuntur) · Dóminus vobíscum · Oratio: Vísita, quǽsumus, Dómine",
+      "title_en": "Preces & Compline Collect",
+      "fixed": true,
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "office.prime.preces",
+      "do_section_ref": "Ordinarium/Completorium:Oratio"
     },
     {
+      "serial_id": "BRV-1942-H08-110",
+      "slot": "conclusion",
+      "title": "Dóminus vobíscum · Benedicámus Dómino · Benedícat et custódiat nos omnípotens et miséricors Dóminus",
+      "title_en": "Compline Blessing & Dismissal",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Completorium:Conclusio"
+    },
+    {
+      "serial_id": "BRV-1942-H08-120",
       "slot": "marian_antiphon",
-      "title": "Antiphona B.M.V. pro Tempore (Alma Redemptoris / Ave Regina / Regina cæli / Salve Regina)",
+      "title": "Antiphona Finalis B.M.V. pro Tempore (Alma Redemptóris / Ave Regína / Regína cæli / Salve Regína) & Divínum auxílium",
+      "title_en": "Seasonal Marian Antiphon",
       "fixed": false,
-      "source": "propers/marian_antiphon"
+      "mutability": "seasonal_proper",
+      "source_layer": "Ordinarium/Compline",
+      "ordotools_rule": "season_marian_antiphon (Adv..Feb2=Alma; Feb2..WedHW=Ave; Easter..Trin=Regina; Trin..Adv=Salve)",
+      "do_section_ref": "Psalterium/Mariaant"
     }
   ]
 }

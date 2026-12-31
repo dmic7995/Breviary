@@ -142,7 +142,8 @@ LITURGICAL_FIXES = [
     (re.compile(r"(?:^|\s)(?:X4|XX|\?X|X|\?\$|2\$|\?&|\?:|1&|1lt|R/|€t|\?t|~)\s*[.,]\s*(Amen\b|Qui\s+fecit\b|Sed\s+[Ll]íbera\b|Et\s+cum\s+spíritu\b|Deo\s+grátias\b|Et\s+clamor\b|Et\s+os\s+meum\b|Et\s+osténde\b|Et\s+avérte\b|Et\s+líbera\b|Mors\s+Sanctórum\b)"), r" ℟. \1"),
     (re.compile(r"(?:^|\s)(?:\^[9»vV]|7v|1v|iV|W|\?&|~)\s*[.,]\s*(Deus,?\s+in\s+adjut|Dóminus\s+vobíscum|Dómine,?\s+exáudi|Benedicámus|Custódi|Adjutórium|Convérte|Et\s+ne\s+nos|Jube\b|Tube\b)"), r" ℣. \1"),
     # Specific verified 1942 Ordinarium OCR slips
-    (re.compile(r"\bTube,\s*domne,\s*b[eé]nedic\w*\b"), "Jube, domne, benedícere"),
+    (re.compile(r"\b(?:Tube|Jube),\s*domne,\s*b[eé]ned[ií]c[A-Za-zÀ-ÿæœǽ-]*\b"), "Jube, domne, benedícere"),
+    (re.compile(r"\bbened[ií]cereceæ\b"), "benedícere"),
     (re.compile(r"\bEt\s+ne\s+nos\s+jud[aeæ]+as\s+in\s+tentatiónem\b", re.I), "Et ne nos indúcas in tentatiónem"),
     (re.compile(r"\bSed\s+Líbera\s+nos\b"), "Sed líbera nos"),
     (re.compile(r"\bIne\s*:\s*Sóbrii\s+estóte\b"), "Fratres : Sóbrii estóte"),
@@ -255,6 +256,8 @@ def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list:
             return
         joined = " ".join(buf_parts).strip()
         joined = re.sub(r"([A-Za-zæœÆŒ])-\s+([a-zà-ÿæœǽ])", r"\1\2", joined)
+        for pat, repl in LITURGICAL_FIXES:
+            joined = pat.sub(repl, joined)
         esc_txt = H.escape(joined)
         if buf_kind == "v":
             m_vr = VR_START_RE.match(joined)
@@ -473,6 +476,24 @@ def main():
     DOCS_REC.mkdir(parents=True, exist_ok=True)
 
     corpus = load_corpus()
+    # Load canonical BRV-1942 serial ID maps if built
+    reg_dir = CORPUS_DIR / "registry"
+    oid_serial_map = json.loads((reg_dir / "ordotools_id_map.json").read_text(encoding="utf-8")) if (reg_dir / "ordotools_id_map.json").exists() else {}
+    hour_serial_map = {
+        "Matins": "BRV-1942-H01", "Lauds": "BRV-1942-H02", "Prime": "BRV-1942-H03",
+        "Terce": "BRV-1942-H04", "Sext": "BRV-1942-H05", "None": "BRV-1942-H06",
+        "Vespers": "BRV-1942-H07", "Compline": "BRV-1942-H08",
+    }
+    psalt_serial_map = {
+        "Dominica": "P01", "Feria_II": "P02", "Feria_III": "P03",
+        "Feria_IV": "P04", "Feria_V": "P05", "Feria_VI": "P06", "Sabbato": "P07",
+    }
+    comm_serial_map = {
+        "Apostolorum": "BRV-1942-C01", "Unius_Martyris": "BRV-1942-C02",
+        "Plurimorum_Martyrum": "BRV-1942-C03", "Confessoris_Pontificis": "BRV-1942-C04",
+        "Confessoris_non_Pontificis": "BRV-1942-C05", "Virginum": "BRV-1942-C06",
+        "nec_Virginum": "BRV-1942-C07", "Dedicationis": "BRV-1942-C08", "BMV": "BRV-1942-C09",
+    }
     # Load ordotools calendar days for Dec 2026 - Dec 2027 (matching docs/data/office/*.json)
     cal_days = {}
     for yr in ("2026", "2027"):
@@ -526,13 +547,18 @@ def main():
             psalt_map = office_spec.get("psalter") or {}
             wk_fallback = PSALTER_KEY_MAP.get(day.get("weekday", "Sunday"), "Dominica")
 
+            prim_serial = oid_serial_map.get(prim.get("id", ""))
+            comm_serial = comm_serial_map.get(val["commune_class"]) if val["commune_class"] else None
             day_out = {
                 "head": f"{prim.get('title', '')} · {prim.get('rank', '')}".strip(" ·"),
+                "serial_id": prim_serial,
+                "commune_serial_id": comm_serial,
                 "validation": {
                     "status": val["status"],
                     "note": val["note"],
                     "citation": cite_span(val["proper_pages"]),
                     "commune": val["commune_class"],
+                    "serial_id": prim_serial,
                 },
             }
 
@@ -550,10 +576,12 @@ def main():
 
                 # 2. Ordinarium (1942 scanned non-changing skeleton for this Hour, sliced cleanly at Hour start)
                 ord_pages = corpus["Ordinarium"].get(hour, {}).get("pages", [])
+                h_sid = hour_serial_map.get(hour, "")
                 if ord_pages:
-                    blocks.append(["h", f"Ordinarium · {hour}", "1942 Scanned Skeleton", {
+                    blocks.append(["h", f"Ordinarium · {hour}", f"{h_sid} · 1942 Scanned Skeleton", {
                         "status": "verified",
                         "source": "1942",
+                        "serial_id": h_sid,
                         "cite": cite_span(ord_pages),
                     }])
                     blocks.extend(format_lines_to_blocks(ord_pages, str_idx, str_list, max_paras=16, start_pat=HOUR_START_PAT.get(hour)))
@@ -562,10 +590,12 @@ def main():
                 p_raw = psalt_map.get(hour)
                 p_key = PSALTER_KEY_MAP.get(p_raw, wk_fallback)
                 ps_pages = corpus["Psalterium"].get(p_key, {}).get("hours", {}).get(hour, [])
+                ps_sid = f"BRV-1942-{psalt_serial_map.get(p_key, 'P01')}-{h_sid.split('-')[-1]}" if h_sid else ""
                 if ps_pages:
-                    blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"1942 Scanned Psalter ({hour})", {
+                    blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"{ps_sid} · 1942 Scanned Psalter ({hour})", {
                         "status": "verified",
                         "source": "1942",
+                        "serial_id": ps_sid,
                         "cite": cite_span(ps_pages),
                     }])
                     blocks.extend(format_lines_to_blocks(ps_pages[:4], str_idx, str_list, max_paras=26))
@@ -575,9 +605,11 @@ def main():
                     prop_title = "Proprium (1942 Scan · " + (prim.get("title") or "Feria") + ")"
                     if val["status"] == "post_1942_absent":
                         prop_title = f"Proprium in 1942 Scan ({iso[5:10]})"
-                    blocks.append(["h", prop_title, "1942 Scanned Proper", {
+                    sub_lbl = f"{prim_serial} · 1942 Scanned Proper" if prim_serial else "1942 Scanned Proper"
+                    blocks.append(["h", prop_title, sub_lbl, {
                         "status": "verified" if val["feast_in_1942"] else "flagged",
                         "source": val["source"],
+                        "serial_id": prim_serial,
                         "cite": cite_span(val["proper_pages"]),
                     }])
                     blocks.extend(format_lines_to_blocks(val["proper_pages"][:4], str_idx, str_list, max_paras=30))
@@ -595,9 +627,11 @@ def main():
                 if val["commune_class"] and val["commune_class"] in corpus["Commune"]:
                     c_pages = corpus["Commune"][val["commune_class"]].get("pages", [])
                     if c_pages:
-                        blocks.append(["h", f"Commune · {val['commune_class'].replace('_', ' ')}", "1942 Scanned Common", {
+                        c_lbl = f"{comm_serial} · 1942 Scanned Common" if comm_serial else "1942 Scanned Common"
+                        blocks.append(["h", f"Commune · {val['commune_class'].replace('_', ' ')}", c_lbl, {
                             "status": "verified",
                             "source": "1942",
+                            "serial_id": comm_serial,
                             "cite": cite_span(c_pages),
                         }])
                         blocks.extend(format_lines_to_blocks(c_pages[:3], str_idx, str_list, max_paras=16))

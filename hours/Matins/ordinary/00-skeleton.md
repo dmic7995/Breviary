@@ -1,13 +1,39 @@
-# Matins — Ordinary Skeleton (Ad Matutinum)
+# Matins — Canonical Serialized Skeleton (`BRV-1942-H01`)
 
-Pre-1955 Roman Breviary structural template. Variable slots (`[[...]]`) are populated from `../propers/` via `ordotools`.
+- **Latin:** Ad Matutinum
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 3–9
+- **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 
-1. **Pater, Ave, Credo (secreto)** *(FIXED)*
-2. **℣. Dómine, lábia mea apéries. ℟. Et os meum annuntiábit laudem tuam.** *(FIXED)*
-3. **℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. Glória Patri...** *(FIXED)*
-4. **Invitatorium & Psalmus 94 (Venite, exsultemus)** *(SLOT -> `propers/invitatory`)*
-5. **Hymnus** *(SLOT -> `propers/hymns`)*
-6. **In I. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones I–III** *(SLOT -> `propers/nocturns`)*
-7. **In II. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones IV–VI** *(SLOT -> `propers/nocturns`)*
-8. **In III. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones VII–IX** *(SLOT -> `propers/nocturns`)*
-9. **Te Deum laudámus (when prescribed)** *(FIXED)*
+| Serial ID | Slot | Liturgical Element | Mutability | Source Layer |
+|---|---|---|---|---|
+| `BRV-1942-H01-010` | `opening_secret` | Pater noster, Ave María, Credo (secreto) | `fixed_ordinary` | `Ordinarium/Matins` |
+| `BRV-1942-H01-020` | `domine_labia` | ℣. Dómine, lábia mea apéries. ℟. Et os meum annuntiábit laudem tuam. | `fixed_ordinary` | `Ordinarium/Matins` |
+| `BRV-1942-H01-030` | `deus_in_adjutorium` | ℣. Deus, in adjutórium · Glória Patri · Allelúja / Laus tibi, Dómine | `seasonal_ordinary` | `Ordinarium/Matins` |
+| `BRV-1942-H01-040` | `invitatory` | Invitatorium & Psalmus 94 (Veníte, exsultémus Dómino) | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-050` | `hymn` | Hymnus ad Matutinum | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060` | `nocturn_1` | In I. Nocturno (Antiphonæ, Psalmi, Versus, Absolutio, Benedictiones, Lectiones I–III & Responsoria I–III) | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.01` | `↳ n1_psalmody` | Antiphonæ & Psalmi I. Nocturni | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.02` | `↳ n1_versus` | Versus I. Nocturni (℣. et ℟.) | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.03` | `↳ n1_pater_absolutio` | Pater noster · Absolutio I (Exáudi, Dómine) | `weekly_ordinary` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.04` | `↳ n1_benedictiones` | Jube, domne · Benedictiones I–III | `weekly_ordinary` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.05` | `↳ lectio_1` | Lectio I (Scriptura occurrens / Propria) & Responsorium I | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.06` | `↳ lectio_2` | Lectio II & Responsorium II | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-060.07` | `↳ lectio_3` | Lectio III & Responsorium III | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070` | `nocturn_2` | In II. Nocturno (Antiphonæ, Psalmi, Versus, Absolutio, Benedictiones, Lectiones IV–VI & Responsoria IV–VI) | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.01` | `↳ n2_psalmody` | Antiphonæ & Psalmi II. Nocturni | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.02` | `↳ n2_versus` | Versus II. Nocturni (℣. et ℟.) | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.03` | `↳ n2_pater_absolutio` | Pater noster · Absolutio II (Ipsíus píetas) | `weekly_ordinary` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.04` | `↳ n2_benedictiones` | Jube, domne · Benedictiones IV–VI | `weekly_ordinary` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.05` | `↳ lectio_4` | Lectio IV (Sermo Patrum / Historia Sancti) & Responsorium IV | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.06` | `↳ lectio_5` | Lectio V & Responsorium V | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-070.07` | `↳ lectio_6` | Lectio VI & Responsorium VI | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080` | `nocturn_3` | In III. Nocturno (Antiphonæ, Psalmi, Versus, Absolutio, Benedictiones Evangelicæ, Lectiones VII–IX & Responsoria VII–IX) | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.01` | `↳ n3_psalmody` | Antiphonæ & Psalmi III. Nocturni | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.02` | `↳ n3_versus` | Versus III. Nocturni (℣. et ℟.) | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.03` | `↳ n3_pater_absolutio` | Pater noster · Absolutio III (A vínculis) | `weekly_ordinary` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.04` | `↳ n3_benedictiones` | Jube, domne · Benedictiones VII–IX (Evangélica léctio...) | `weekly_ordinary` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.05` | `↳ lectio_7` | Lectio VII (Evangélium & Homilía) & Responsorium VII | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.06` | `↳ lectio_8` | Lectio VIII & Responsorium VIII | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-080.07` | `↳ lectio_9` | Lectio IX (vel Lectio IX commemorata / contracta) & Responsorium IX (si non dicitur Te Deum) | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-090` | `te_deum` | Hymnus Te Deum laudámus (quando præscribitur) | `conditional_ordinary` | `Ordinarium/Matins` |
+| `BRV-1942-H01-100` | `conclusion_if_separated` | Conclusio Matutini (si separetur a Laudibus: Dóminus vobíscum · Oratio · Benedicámus) | `conditional_ordinary` | `Ordinarium/Matins` |

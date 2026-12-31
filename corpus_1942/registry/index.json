@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "Breviarium Romanum (1942, Divino Afflatu)",
+  "prefix": "BRV-1942",
+  "files": {
+    "hours_skeleton": "hours_skeleton.json",
+    "psalterium": "psalterium_registry.json",
+    "commune_and_supplements": "commune_registry.json",
+    "tempora_propers": "tempora_propers.json",
+    "sancti_propers": "sancti_propers.json",
+    "ordotools_id_map": "ordotools_id_map.json",
+    "documentation": "REGISTRY.md"
+  },
+  "counts": {
+    "hours_including_ante_post": 9,
+    "hour_slots_and_subslots": 114,
+    "psalter_blocks": 56,
+    "commune_classes": 12,
+    "supplements": 3,
+    "tempora_canonical_entries": 486,
+    "sancti_entries": 296,
+    "ordotools_ids_mapped": 1285
+  },
+  "verification": {
+    "total_unique_serial_ids": 983,
+    "duplicate_serial_ids": 0,
+    "calendar_days_total": 2191,
+    "calendar_days_resolved": 2191,
+    "calendar_coverage_pct": 100.0
+  }
+}

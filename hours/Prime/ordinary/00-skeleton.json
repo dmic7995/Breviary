@@ -1,61 +1,169 @@
 {
+  "serial_id": "BRV-1942-H03",
+  "hour_code": "H03",
   "order": 3,
   "latin_name": "Ad Primam",
+  "english_name": "Prime",
+  "ordinarium_1942": {
+    "citation": "Pars Hiemalis, pp. 14–19",
+    "total_pages": 6,
+    "spans": [
+      {
+        "volume": "pars-hiemalis",
+        "source": "1942",
+        "page_count": 6,
+        "printed_pages": [
+          14,
+          19
+        ],
+        "pdf_pages": [
+          106,
+          111
+        ]
+      }
+    ]
+  },
   "ordinary": [
     {
+      "serial_id": "BRV-1942-H03-010",
       "slot": "opening_secret",
-      "title": "Pater, Ave, Credo (secreto)",
-      "fixed": true
-    },
-    {
-      "slot": "deus_in_adjutorium",
-      "title": "℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.",
-      "fixed": true
-    },
-    {
-      "slot": "hymn",
-      "title": "Hymnus: Jam lucis orto sídere",
+      "title": "Pater, Ave, Credo (secreto) · ℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi",
+      "title_en": "Opening Prayers & Deus in adjutorium",
       "fixed": true,
-      "text": "Jam lucis orto sídere, Deum precémur súpplices, ut in diúrnis áctibus nos servet a nocéntibus..."
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Prime",
+      "ordotools_rule": "season_acclamation",
+      "do_section_ref": "Ordinarium/Prima"
     },
     {
+      "serial_id": "BRV-1942-H03-020",
+      "slot": "hymn",
+      "title": "Hymnus: Jam lucis orto sídere (cum Doxologia temporis)",
+      "title_en": "Prime Hymn Jam lucis orto sidere",
+      "fixed": true,
+      "mutability": "fixed_with_doxology",
+      "source_layer": "Ordinarium/Prime",
+      "ordotools_rule": "office.doxology.day",
+      "do_section_ref": "Psalterium/Common/Prayers:Hymnus Prima"
+    },
+    {
+      "serial_id": "BRV-1942-H03-030",
       "slot": "psalmody",
-      "title": "Antiphona & Psalmi ad Primam (e.g. Deus in nomine tuo, Confitemini / Beati immaculati, Retribue)",
+      "title": "Antiphona, Psalmi ad Primam & Symbolum Athanasianum (quando præscribitur)",
+      "title_en": "Prime Psalmody & Athanasian Creed",
       "fixed": false,
-      "source": "propers/psalms_and_antiphons"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Psalterium|Ordinarium/Prime",
+      "ordotools_rule": "office.psalter.Prime + office.prime.athanasian",
+      "do_section_ref": "[Ant Laudes]:1 + Psalterium/Psalmi Prima",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H03-030.01",
+          "slot": "prime_antiphon",
+          "title_la": "Antiphona ad Primam (1a Laudum in Festis, alias de Psalterio)",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Laudes]:1"
+        },
+        {
+          "serial_id": "BRV-1942-H03-030.02",
+          "slot": "prime_psalms",
+          "title_la": "Psalmi ad Primam (3 Psalmi/Divisiones juxta Schema A vel B)",
+          "mutability": "weekly_psalter",
+          "do_section_ref": "Psalterium/Psalmi"
+        },
+        {
+          "serial_id": "BRV-1942-H03-030.03",
+          "slot": "athanasian_creed",
+          "title_la": "Symbolum S. Athanasii: Quicúmque vult (Dominicis post Epiph./Pent. et Trinitatis)",
+          "mutability": "conditional_ordinary",
+          "do_section_ref": "Psalterium/Common/Prayers:Quicumque"
+        }
+      ]
     },
     {
+      "serial_id": "BRV-1942-H03-040",
       "slot": "capitulum",
-      "title": "Capítulum: 'Regi sæculórum' (Dominica/Festa) vel 'Pacem et veritátem' (Feria)",
+      "title": "Capítulum: Regi sæculórum (Dominica/Festa) vel Pacem et veritátem (Feria)",
+      "title_en": "Prime Little Chapter",
       "fixed": false,
-      "source": "propers/capitula"
+      "mutability": "scheme_ordinary",
+      "source_layer": "Ordinarium/Prime",
+      "ordotools_rule": "feast_or_sunday->Regi_saeculorum;feria->Pacem_et_veritatem",
+      "do_section_ref": "Ordinarium/Prima:Capitulum"
     },
     {
+      "serial_id": "BRV-1942-H03-050",
       "slot": "responsorium_breve",
-      "title": "Responsorium breve: Christe, Fili Dei vivi, miserére nobis",
-      "fixed": true
+      "title": "Responsorium breve: Christe, Fili Dei vivi (cum Versu mutabili mtv) & ℣. Exsúrge, Christe",
+      "title_en": "Prime Short Responsory (with seasonal versicle)",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Prime",
+      "ordotools_rule": "office.mtv",
+      "do_section_ref": "Ordinarium/Prima:Responsory"
     },
     {
+      "serial_id": "BRV-1942-H03-060",
       "slot": "preces",
-      "title": "Preces Dominicales / Feriales (Kyrie, Pater, Credo, Confiteor, Misereatur)",
+      "title": "Preces Dominicales vel Feriales (Kyrie, Pater, Credo, Confíteor, Misereátur, Indulgéntiam)",
+      "title_en": "Dominical or Ferial Preces at Prime",
       "fixed": false,
-      "source": "propers/preces"
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/Prime",
+      "ordotools_rule": "office.prime.preces",
+      "do_section_ref": "Ordinarium/Prima:Preces"
     },
     {
+      "serial_id": "BRV-1942-H03-070",
       "slot": "oratio",
-      "title": "Oratio: Dómine Deus omnípotens, qui ad princípium hujus diéi nos perveníre fecísti...",
-      "fixed": true
+      "title": "Dóminus vobíscum · Oratio: Dómine Deus omnípotens · Benedicámus Dómino",
+      "title_en": "Prime Collect",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Prime",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Prima:Oratio"
     },
     {
-      "slot": "martyrologium",
-      "title": "Martyrologium (in Choro / extra Chorum)",
+      "serial_id": "BRV-1942-H03-080",
+      "slot": "officium_capituli",
+      "title": "Officium Capituli (Martyrologium, Pretiósa, Sancta María, Dirígere, Lectio brevis, Conclusio)",
+      "title_en": "Office of the Chapter",
       "fixed": false,
-      "source": "propers/martyrology"
-    },
-    {
-      "slot": "pretiosa_and_office_of_chapter",
-      "title": "Pretiósa in conspéctu Dómini · Sancta María · Deus in adjutórium (ter) · Respice in servos · Dirígere et sanctificáre · Lectio brevis · Adjutórium nostrum · Benedicite",
-      "fixed": true
+      "mutability": "seasonal_or_proper",
+      "source_layer": "Ordinarium/Prime|Proprium|External_Martyrologium",
+      "ordotools_rule": "office.scheme + season",
+      "do_section_ref": "[Lectio Prima] + Martyrologium",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H03-080.01",
+          "slot": "martyrologium",
+          "title_la": "Martyrologium (ex libro separato Martyrologii Romani)",
+          "mutability": "external_martyrology",
+          "do_section_ref": "Martyrologium/MM-DD"
+        },
+        {
+          "serial_id": "BRV-1942-H03-080.02",
+          "slot": "pretiosa_dirigere",
+          "title_la": "Pretiósa · Sancta María · Deus in adjutórium (ter) · Réspice · Dirígere et sanctificáre",
+          "mutability": "fixed_ordinary",
+          "do_section_ref": "Ordinarium/Prima:Pretiosa"
+        },
+        {
+          "serial_id": "BRV-1942-H03-080.03",
+          "slot": "lectio_brevis",
+          "title_la": "Jube, domne · Benedictio (Dies et actus) · Lectio Brevis (de Tempore vel de Festo)",
+          "mutability": "seasonal_or_proper",
+          "do_section_ref": "[Lectio Prima]"
+        },
+        {
+          "serial_id": "BRV-1942-H03-080.04",
+          "slot": "prime_conclusion",
+          "title_la": "Adjutórium nostrum · Benedícite · Dóminus nos benedícat",
+          "mutability": "fixed_ordinary",
+          "do_section_ref": "Ordinarium/Prima:Conclusio"
+        }
+      ]
     }
   ]
 }

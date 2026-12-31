@@ -1,58 +1,175 @@
 {
+  "serial_id": "BRV-1942-H02",
+  "hour_code": "H02",
   "order": 2,
   "latin_name": "Ad Laudes",
+  "english_name": "Lauds",
+  "ordinarium_1942": {
+    "citation": "Pars Hiemalis, pp. 10–13",
+    "total_pages": 4,
+    "spans": [
+      {
+        "volume": "pars-hiemalis",
+        "source": "1942",
+        "page_count": 4,
+        "printed_pages": [
+          10,
+          13
+        ],
+        "pdf_pages": [
+          102,
+          105
+        ]
+      }
+    ]
+  },
   "ordinary": [
     {
+      "serial_id": "BRV-1942-H02-010",
       "slot": "deus_in_adjutorium",
-      "title": "℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína.",
-      "fixed": true
+      "title": "(Pater, Ave si separatur) · ℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi",
+      "title_en": "Opening & Deus in adjutorium",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Lauds",
+      "ordotools_rule": "season_acclamation",
+      "do_section_ref": "Psalterium/Common/Prayers:Deus in adjutorium"
     },
     {
+      "serial_id": "BRV-1942-H02-020",
       "slot": "psalmody",
-      "title": "5 Antiphonæ et 5 Psalmi / Canticum V.T.",
+      "title": "5 Antiphonæ et 5 Psalmi / Canticum Veteris Testamenti (Laudes I vel Laudes II)",
+      "title_en": "Lauds Psalmody (5 Antiphons, 4 Psalms & 1 OT Canticle)",
       "fixed": false,
-      "source": "propers/psalms_and_antiphons"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.psalter.Lauds (Scheme A=Dominica, Scheme B=weekday; penitential=Lauds II)",
+      "do_section_ref": "[Ant Laudes]",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H02-020.01",
+          "slot": "lauds_ps1",
+          "title_la": "Antiphona I & Psalmus I",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Laudes]:1"
+        },
+        {
+          "serial_id": "BRV-1942-H02-020.02",
+          "slot": "lauds_ps2",
+          "title_la": "Antiphona II & Psalmus II",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Laudes]:2"
+        },
+        {
+          "serial_id": "BRV-1942-H02-020.03",
+          "slot": "lauds_ps3",
+          "title_la": "Antiphona III & Psalmus III",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Laudes]:3"
+        },
+        {
+          "serial_id": "BRV-1942-H02-020.04",
+          "slot": "lauds_cant",
+          "title_la": "Antiphona IV & Canticum Veteris Testamenti",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Laudes]:4"
+        },
+        {
+          "serial_id": "BRV-1942-H02-020.05",
+          "slot": "lauds_ps5",
+          "title_la": "Antiphona V & Psalmus Laudate",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Laudes]:5"
+        }
+      ]
     },
     {
+      "serial_id": "BRV-1942-H02-030",
       "slot": "capitulum",
-      "title": "Capítulum",
+      "title": "Capítulum ad Laudes",
+      "title_en": "Little Chapter",
       "fixed": false,
-      "source": "propers/capitula"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "proper_else_commune_else_psalter",
+      "do_section_ref": "[Capitulum Laudes]"
     },
     {
+      "serial_id": "BRV-1942-H02-040",
       "slot": "hymn",
-      "title": "Hymnus",
+      "title": "Hymnus ad Laudes",
+      "title_en": "Lauds Hymn (with seasonal Doxology)",
       "fixed": false,
-      "source": "propers/hymns"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.doxology.day",
+      "do_section_ref": "[Hymnus Laudes]"
     },
     {
+      "serial_id": "BRV-1942-H02-050",
       "slot": "versus",
-      "title": "℣. et ℟.",
+      "title": "Versus ad Laudes (℣. et ℟.)",
+      "title_en": "Versicle and Response",
       "fixed": false,
-      "source": "propers/verses"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "proper_else_commune_else_psalter",
+      "do_section_ref": "[Versum 2]"
     },
     {
+      "serial_id": "BRV-1942-H02-060",
       "slot": "benedictus",
-      "title": "Antiphona ad Benedíctus & Cánticum Zachariæ (Luc. i. 68–79)",
+      "title": "Antiphona ad Benedíctus & Canticum Zachariæ (Luc. 1:68–79)",
+      "title_en": "Benedictus Antiphon & Canticle of Zachary",
       "fixed": false,
-      "source": "propers/benedictus_antiphon"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "proper_daily",
+      "do_section_ref": "[Ant 2]"
     },
     {
+      "serial_id": "BRV-1942-H02-070",
       "slot": "preces",
-      "title": "Preces Feriales (when prescribed)",
+      "title": "Preces Feriales (quando præscribuntur)",
+      "title_en": "Ferial Preces",
       "fixed": false,
-      "source": "propers/preces"
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/Lauds|Psalterium",
+      "ordotools_rule": "office.prime.preces=='feriales'",
+      "do_section_ref": "Psalterium/Common/Prayers:Preces feriales"
     },
     {
+      "serial_id": "BRV-1942-H02-080",
       "slot": "oratio",
-      "title": "Dóminus vobíscum · Oratio (Collecta) & Commemorationes",
+      "title": "Dóminus vobíscum · Oratio (Collecta diei)",
+      "title_en": "Collect of the Day",
       "fixed": false,
-      "source": "propers/collects"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune",
+      "ordotools_rule": "primary.id",
+      "do_section_ref": "[Oratio], [Oratio 2]"
     },
     {
+      "serial_id": "BRV-1942-H02-090",
+      "slot": "commemorations_suffrage",
+      "title": "Commemorationes & Suffragium de omnibus Sanctis / Commemoratio de Cruce",
+      "title_en": "Commemorations & Suffrage",
+      "fixed": false,
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Ordinarium/Lauds",
+      "ordotools_rule": "office.lauds_coms + office.suffrage",
+      "do_section_ref": "commemorations + Suffragium"
+    },
+    {
+      "serial_id": "BRV-1942-H02-100",
       "slot": "conclusion",
-      "title": "Benedicámus Dómino · Fidélium ánimæ",
-      "fixed": true
+      "title": "Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ · (Antiphona B.M.V. si terminatur Chorus)",
+      "title_en": "Conclusion of Lauds",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Lauds",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Laudes"
     }
   ]
 }

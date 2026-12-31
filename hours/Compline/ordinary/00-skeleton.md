@@ -1,15 +1,20 @@
-# Compline — Ordinary Skeleton (Ad Completorium)
+# Compline — Canonical Serialized Skeleton (`BRV-1942-H08`)
 
-Pre-1955 Roman Breviary structural template. Variable slots (`[[...]]`) are populated from `../propers/` via `ordotools`.
+- **Latin:** Ad Completorium
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 30–32
+- **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 
-1. **℣. Jube, domne, benedícere. Benedictio: Noctem quiétam...** *(FIXED)*
-2. **Léctio brevis: Fratres, sóbrii estóte, et vigiláte (1 Petr. v. 8–9)** *(FIXED)*
-3. **Adjutórium nostrum · Pater (secreto) · Confíteor · Misereátur · Indulgéntiam · Convérte nos** *(FIXED)*
-4. **℣. Deus, in adjutórium meum inténde.** *(FIXED)*
-5. **Antiphona & Psalmi ad Completorium (Dominical/Ferial)** *(SLOT -> `propers/psalms_and_antiphons`)*
-6. **Hymnus: Te lucis ante términum** *(FIXED)*
-7. **Capítulum: Tu autem in nobis es, Dómine (Jerem. xiv. 9)** *(FIXED)*
-8. **Responsorium breve: In manus tuas, Dómine · Custódi nos** *(FIXED)*
-9. **Antiphona Salva nos & Cánticum Simeónis (Nunc dimíttis)** *(FIXED)*
-10. **Preces Dominicales (when prescribed) · Oratio: Vísita, quǽsumus, Dómine** *(FIXED)*
-11. **Antiphona B.M.V. pro Tempore (Alma Redemptoris / Ave Regina / Regina cæli / Salve Regina)** *(SLOT -> `propers/marian_antiphon`)*
+| Serial ID | Slot | Liturgical Element | Mutability | Source Layer |
+|---|---|---|---|---|
+| `BRV-1942-H08-010` | `benedictio` | ℣. Jube, domne, benedícere · Benedictio: Noctem quiétam et finem perféctum | `fixed_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-020` | `lectio_brevis` | Lectio brevis: Fratres: Sóbrii estóte, et vigiláte (1 Petr. 5:8–9) | `fixed_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-030` | `confiteor` | Adjutórium nostrum · Pater (secreto) · Confíteor · Misereátur · Indulgéntiam · Convérte nos | `fixed_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-040` | `deus_in_adjutorium` | ℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi | `seasonal_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-050` | `psalmody` | Antiphona (Miserére / Allelúja T.P.) & 3 Psalmi ad Completorium (Completorium A vel B) | `weekly_psalter` | `Psalterium|Ordinarium/Compline` |
+| `BRV-1942-H08-060` | `hymn` | Hymnus: Te lucis ante términum (cum Doxologia vespertina) | `fixed_with_doxology` | `Ordinarium/Compline` |
+| `BRV-1942-H08-070` | `capitulum` | Capítulum: Tu autem in nobis es, Dómine (Jerem. 14:9) | `fixed_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-080` | `responsorium_breve` | Responsorium breve: In manus tuas, Dómine · ℣. Custódi nos, Dómine | `seasonal_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-090` | `nunc_dimittis` | Antiphona Salva nos & Canticum Simeónis (Nunc dimíttis, Luc. 2:29–32) | `fixed_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-100` | `preces_and_oratio` | Preces Dominicales (quando præscribuntur) · Dóminus vobíscum · Oratio: Vísita, quǽsumus, Dómine | `conditional_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-110` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Benedícat et custódiat nos omnípotens et miséricors Dóminus | `fixed_ordinary` | `Ordinarium/Compline` |
+| `BRV-1942-H08-120` | `marian_antiphon` | Antiphona Finalis B.M.V. pro Tempore (Alma Redemptóris / Ave Regína / Regína cæli / Salve Regína) & Divínum auxílium | `seasonal_proper` | `Ordinarium/Compline` |

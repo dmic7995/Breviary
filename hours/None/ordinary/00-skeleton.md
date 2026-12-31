@@ -1,11 +1,16 @@
-# None — Ordinary Skeleton (Ad Nonam)
+# None — Canonical Serialized Skeleton (`BRV-1942-H06`)
 
-Pre-1955 Roman Breviary structural template. Variable slots (`[[...]]`) are populated from `../propers/` via `ordotools`.
+- **Latin:** Ad Nonam
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 24–25
+- **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 
-1. **Pater, Ave (secreto)** *(FIXED)*
-2. **℣. Deus, in adjutórium meum inténde.** *(FIXED)*
-3. **Hymnus: Rerum Deus tenax vigor** *(FIXED)*
-4. **Antiphona & 3 Divisiones Psalmorum** *(SLOT -> `propers/psalms_and_antiphons`)*
-5. **Capítulum, Responsorium breve & ℣.** *(SLOT -> `propers/capitula`)*
-6. **Oratio (Collecta diei)** *(SLOT -> `propers/collects`)*
-7. **Benedicámus Dómino · Fidélium ánimæ** *(FIXED)*
+| Serial ID | Slot | Liturgical Element | Mutability | Source Layer |
+|---|---|---|---|---|
+| `BRV-1942-H06-010` | `opening_secret` | Pater, Ave (secreto) · ℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi | `seasonal_ordinary` | `Ordinarium/None` |
+| `BRV-1942-H06-020` | `hymn` | Hymnus: Rerum Deus tenax vigor (cum Doxologia) | `fixed_with_doxology` | `Ordinarium/None` |
+| `BRV-1942-H06-030` | `psalmody` | Antiphona (5a Laudum in Festis) & 3 Divisiones Psalmorum | `proper_or_psalter` | `Proprium|Psalterium` |
+| `BRV-1942-H06-040` | `capitulum` | Capítulum ad Nonam | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H06-050` | `responsorium_breve` | Responsorium breve & Versus ad Nonam | `proper_or_psalter` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H06-060` | `preces` | Preces Feriales (quando præscribuntur) | `conditional_ordinary` | `Ordinarium/None` |
+| `BRV-1942-H06-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `Proprium|Commune` |
+| `BRV-1942-H06-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `Ordinarium/None` |

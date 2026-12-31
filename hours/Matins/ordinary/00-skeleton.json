@@ -1,56 +1,291 @@
 {
+  "serial_id": "BRV-1942-H01",
+  "hour_code": "H01",
   "order": 1,
   "latin_name": "Ad Matutinum",
+  "english_name": "Matins",
+  "ordinarium_1942": {
+    "citation": "Pars Hiemalis, pp. 3–9",
+    "total_pages": 7,
+    "spans": [
+      {
+        "volume": "pars-hiemalis",
+        "source": "1942",
+        "page_count": 7,
+        "printed_pages": [
+          3,
+          9
+        ],
+        "pdf_pages": [
+          95,
+          101
+        ]
+      }
+    ]
+  },
   "ordinary": [
     {
+      "serial_id": "BRV-1942-H01-010",
       "slot": "opening_secret",
-      "title": "Pater, Ave, Credo (secreto)",
-      "fixed": true
+      "title": "Pater noster, Ave María, Credo (secreto)",
+      "title_en": "Silent Opening Prayers",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Matins",
+      "ordotools_rule": "omitted_triduum",
+      "do_section_ref": "Psalterium/Common/Prayers:Pater Ave Credo"
     },
     {
+      "serial_id": "BRV-1942-H01-020",
       "slot": "domine_labia",
       "title": "℣. Dómine, lábia mea apéries. ℟. Et os meum annuntiábit laudem tuam.",
-      "fixed": true
+      "title_en": "Opening Versicle of Matins",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/Matins",
+      "ordotools_rule": "omitted_triduum",
+      "do_section_ref": "Psalterium/Common/Prayers:Domine labia"
     },
     {
+      "serial_id": "BRV-1942-H01-030",
       "slot": "deus_in_adjutorium",
-      "title": "℣. Deus, in adjutórium meum inténde. ℟. Dómine, ad adjuvándum me festína. Glória Patri...",
-      "fixed": true
+      "title": "℣. Deus, in adjutórium · Glória Patri · Allelúja / Laus tibi, Dómine",
+      "title_en": "Deus in adjutorium & Seasonal Acclamation",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/Matins",
+      "ordotools_rule": "season:Septuagesima_to_Easter->Laus_tibi;else->Alleluia",
+      "do_section_ref": "Psalterium/Common/Prayers:Deus in adjutorium"
     },
     {
+      "serial_id": "BRV-1942-H01-040",
       "slot": "invitatory",
-      "title": "Invitatorium & Psalmus 94 (Venite, exsultemus)",
+      "title": "Invitatorium & Psalmus 94 (Veníte, exsultémus Dómino)",
+      "title_en": "Invitatory Antiphon & Psalm 94",
       "fixed": false,
-      "source": "propers/invitatory"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "proper_if_given_else_commune_else_psalter",
+      "do_section_ref": "[Invit]"
     },
     {
+      "serial_id": "BRV-1942-H01-050",
       "slot": "hymn",
-      "title": "Hymnus",
+      "title": "Hymnus ad Matutinum",
+      "title_en": "Matins Hymn (with seasonal Doxology when prescribed)",
       "fixed": false,
-      "source": "propers/hymns"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.doxology.day",
+      "do_section_ref": "[Hymnus Matutinum]"
     },
     {
+      "serial_id": "BRV-1942-H01-060",
       "slot": "nocturn_1",
-      "title": "In I. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones I–III",
+      "title": "In I. Nocturno (Antiphonæ, Psalmi, Versus, Absolutio, Benedictiones, Lectiones I–III & Responsoria I–III)",
+      "title_en": "First Nocturn",
       "fixed": false,
-      "source": "propers/nocturns"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.matins.nocturns>=1 (3 ps on feasts/Sundays noct I; 9 or 12 ps in 1-nocturn ferial/simple offices)",
+      "do_section_ref": "[Ant Matutinum], [Nocturn 1 Versum], [Lectio1..3], [Responsory1..3]",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H01-060.01",
+          "slot": "n1_psalmody",
+          "title_la": "Antiphonæ & Psalmi I. Nocturni",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Matutinum]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-060.02",
+          "slot": "n1_versus",
+          "title_la": "Versus I. Nocturni (℣. et ℟.)",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Nocturn 1 Versum]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-060.03",
+          "slot": "n1_pater_absolutio",
+          "title_la": "Pater noster · Absolutio I (Exáudi, Dómine)",
+          "mutability": "weekly_ordinary",
+          "do_section_ref": "Psalterium/Benedictions"
+        },
+        {
+          "serial_id": "BRV-1942-H01-060.04",
+          "slot": "n1_benedictiones",
+          "title_la": "Jube, domne · Benedictiones I–III",
+          "mutability": "weekly_ordinary",
+          "do_section_ref": "Psalterium/Benedictions"
+        },
+        {
+          "serial_id": "BRV-1942-H01-060.05",
+          "slot": "lectio_1",
+          "title_la": "Lectio I (Scriptura occurrens / Propria) & Responsorium I",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio1], [Responsory1]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-060.06",
+          "slot": "lectio_2",
+          "title_la": "Lectio II & Responsorium II",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio2], [Responsory2]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-060.07",
+          "slot": "lectio_3",
+          "title_la": "Lectio III & Responsorium III",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio3], [Responsory3]"
+        }
+      ]
     },
     {
+      "serial_id": "BRV-1942-H01-070",
       "slot": "nocturn_2",
-      "title": "In II. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones IV–VI",
+      "title": "In II. Nocturno (Antiphonæ, Psalmi, Versus, Absolutio, Benedictiones, Lectiones IV–VI & Responsoria IV–VI)",
+      "title_en": "Second Nocturn (9-lesson offices)",
       "fixed": false,
-      "source": "propers/nocturns"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.matins.nocturns==3",
+      "do_section_ref": "[Nocturn 2 Versum], [Lectio4..6], [Responsory4..6]",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H01-070.01",
+          "slot": "n2_psalmody",
+          "title_la": "Antiphonæ & Psalmi II. Nocturni",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Matutinum]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-070.02",
+          "slot": "n2_versus",
+          "title_la": "Versus II. Nocturni (℣. et ℟.)",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Nocturn 2 Versum]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-070.03",
+          "slot": "n2_pater_absolutio",
+          "title_la": "Pater noster · Absolutio II (Ipsíus píetas)",
+          "mutability": "weekly_ordinary",
+          "do_section_ref": "Psalterium/Benedictions"
+        },
+        {
+          "serial_id": "BRV-1942-H01-070.04",
+          "slot": "n2_benedictiones",
+          "title_la": "Jube, domne · Benedictiones IV–VI",
+          "mutability": "weekly_ordinary",
+          "do_section_ref": "Psalterium/Benedictions"
+        },
+        {
+          "serial_id": "BRV-1942-H01-070.05",
+          "slot": "lectio_4",
+          "title_la": "Lectio IV (Sermo Patrum / Historia Sancti) & Responsorium IV",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio4], [Responsory4]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-070.06",
+          "slot": "lectio_5",
+          "title_la": "Lectio V & Responsorium V",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio5], [Responsory5]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-070.07",
+          "slot": "lectio_6",
+          "title_la": "Lectio VI & Responsorium VI",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio6], [Responsory6]"
+        }
+      ]
     },
     {
+      "serial_id": "BRV-1942-H01-080",
       "slot": "nocturn_3",
-      "title": "In III. Nocturno: Antiphonæ, Psalmi, Versus, Pater, Absolutio, Benedictiones & Lectiones VII–IX",
+      "title": "In III. Nocturno (Antiphonæ, Psalmi, Versus, Absolutio, Benedictiones Evangelicæ, Lectiones VII–IX & Responsoria VII–IX)",
+      "title_en": "Third Nocturn (9-lesson offices)",
       "fixed": false,
-      "source": "propers/nocturns"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "office.matins.nocturns==3",
+      "do_section_ref": "[Nocturn 3 Versum], [Lectio7..9], [Lectio93], [Lectio94], [Responsory7..9]",
+      "subslots": [
+        {
+          "serial_id": "BRV-1942-H01-080.01",
+          "slot": "n3_psalmody",
+          "title_la": "Antiphonæ & Psalmi III. Nocturni",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Ant Matutinum]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-080.02",
+          "slot": "n3_versus",
+          "title_la": "Versus III. Nocturni (℣. et ℟.)",
+          "mutability": "proper_or_psalter",
+          "do_section_ref": "[Nocturn 3 Versum]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-080.03",
+          "slot": "n3_pater_absolutio",
+          "title_la": "Pater noster · Absolutio III (A vínculis)",
+          "mutability": "weekly_ordinary",
+          "do_section_ref": "Psalterium/Benedictions"
+        },
+        {
+          "serial_id": "BRV-1942-H01-080.04",
+          "slot": "n3_benedictiones",
+          "title_la": "Jube, domne · Benedictiones VII–IX (Evangélica léctio...)",
+          "mutability": "weekly_ordinary",
+          "do_section_ref": "Psalterium/Benedictions"
+        },
+        {
+          "serial_id": "BRV-1942-H01-080.05",
+          "slot": "lectio_7",
+          "title_la": "Lectio VII (Evangélium & Homilía) & Responsorium VII",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio7], [Responsory7]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-080.06",
+          "slot": "lectio_8",
+          "title_la": "Lectio VIII & Responsorium VIII",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio8], [Responsory8]"
+        },
+        {
+          "serial_id": "BRV-1942-H01-080.07",
+          "slot": "lectio_9",
+          "title_la": "Lectio IX (vel Lectio IX commemorata / contracta) & Responsorium IX (si non dicitur Te Deum)",
+          "mutability": "proper_daily",
+          "do_section_ref": "[Lectio9], [Lectio93], [Lectio94], [Responsory9]"
+        }
+      ]
     },
     {
+      "serial_id": "BRV-1942-H01-090",
       "slot": "te_deum",
-      "title": "Te Deum laudámus (when prescribed)",
-      "fixed": true
+      "title": "Hymnus Te Deum laudámus (quando præscribitur)",
+      "title_en": "Te Deum (omitted on penitential Sundays/Ferias/Vigils)",
+      "fixed": true,
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/Matins",
+      "ordotools_rule": "te_deum_rubric",
+      "do_section_ref": "Psalterium/Common/Prayers:Te Deum"
+    },
+    {
+      "serial_id": "BRV-1942-H01-100",
+      "slot": "conclusion_if_separated",
+      "title": "Conclusio Matutini (si separetur a Laudibus: Dóminus vobíscum · Oratio · Benedicámus)",
+      "title_en": "Conclusion of Matins (only when separated from Lauds)",
+      "fixed": true,
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/Matins",
+      "ordotools_rule": "if_separated_from_lauds",
+      "do_section_ref": "Ordinarium/Matutinum"
     }
   ]
 }

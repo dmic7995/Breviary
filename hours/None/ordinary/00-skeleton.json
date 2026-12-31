@@ -1,44 +1,116 @@
 {
+  "serial_id": "BRV-1942-H06",
+  "hour_code": "H06",
   "order": 6,
   "latin_name": "Ad Nonam",
+  "english_name": "None",
+  "ordinarium_1942": {
+    "citation": "Pars Hiemalis, pp. 24–25",
+    "total_pages": 2,
+    "spans": [
+      {
+        "volume": "pars-hiemalis",
+        "source": "1942",
+        "page_count": 2,
+        "printed_pages": [
+          24,
+          25
+        ],
+        "pdf_pages": [
+          116,
+          117
+        ]
+      }
+    ]
+  },
   "ordinary": [
     {
+      "serial_id": "BRV-1942-H06-010",
       "slot": "opening_secret",
-      "title": "Pater, Ave (secreto)",
-      "fixed": true
+      "title": "Pater, Ave (secreto) · ℣. Deus, in adjutórium · Glória · Allelúja / Laus tibi",
+      "title_en": "Opening & Deus in adjutorium",
+      "fixed": true,
+      "mutability": "seasonal_ordinary",
+      "source_layer": "Ordinarium/None",
+      "ordotools_rule": "season_acclamation",
+      "do_section_ref": "Ordinarium/Nona"
     },
     {
-      "slot": "deus_in_adjutorium",
-      "title": "℣. Deus, in adjutórium meum inténde.",
-      "fixed": true
-    },
-    {
+      "serial_id": "BRV-1942-H06-020",
       "slot": "hymn",
-      "title": "Hymnus: Rerum Deus tenax vigor",
-      "fixed": true
+      "title": "Hymnus: Rerum Deus tenax vigor (cum Doxologia)",
+      "title_en": "None Hymn",
+      "fixed": true,
+      "mutability": "fixed_with_doxology",
+      "source_layer": "Ordinarium/None",
+      "ordotools_rule": "office.doxology.day",
+      "do_section_ref": "Psalterium/Common/Prayers:Hymnus Nona"
     },
     {
+      "serial_id": "BRV-1942-H06-030",
       "slot": "psalmody",
-      "title": "Antiphona & 3 Divisiones Psalmorum",
+      "title": "Antiphona (5a Laudum in Festis) & 3 Divisiones Psalmorum",
+      "title_en": "None Antiphon & 3 Psalm Divisions",
       "fixed": false,
-      "source": "propers/psalms_and_antiphons"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Psalterium",
+      "ordotools_rule": "office.psalter.None",
+      "do_section_ref": "[Ant Laudes]:5 + Psalterium/Psalmi"
     },
     {
-      "slot": "capitulum_resp",
-      "title": "Capítulum, Responsorium breve & ℣.",
+      "serial_id": "BRV-1942-H06-040",
+      "slot": "capitulum",
+      "title": "Capítulum ad Nonam",
+      "title_en": "None Little Chapter",
       "fixed": false,
-      "source": "propers/capitula"
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "proper_else_commune_else_psalter",
+      "do_section_ref": "[Capitulum Nona]"
     },
     {
+      "serial_id": "BRV-1942-H06-050",
+      "slot": "responsorium_breve",
+      "title": "Responsorium breve & Versus ad Nonam",
+      "title_en": "None Short Responsory & Versicle",
+      "fixed": false,
+      "mutability": "proper_or_psalter",
+      "source_layer": "Proprium|Commune|Psalterium",
+      "ordotools_rule": "proper_else_commune_else_psalter",
+      "do_section_ref": "[Responsory Breve Nona]"
+    },
+    {
+      "serial_id": "BRV-1942-H06-060",
+      "slot": "preces",
+      "title": "Preces Feriales (quando præscribuntur)",
+      "title_en": "Ferial Preces",
+      "fixed": false,
+      "mutability": "conditional_ordinary",
+      "source_layer": "Ordinarium/None",
+      "ordotools_rule": "office.prime.preces=='feriales'",
+      "do_section_ref": "Psalterium/Common/Prayers:Preces feriales"
+    },
+    {
+      "serial_id": "BRV-1942-H06-070",
       "slot": "oratio",
-      "title": "Oratio (Collecta diei)",
+      "title": "Dóminus vobíscum · Oratio (Collecta diei)",
+      "title_en": "Collect of the Day",
       "fixed": false,
-      "source": "propers/collects"
+      "mutability": "proper_daily",
+      "source_layer": "Proprium|Commune",
+      "ordotools_rule": "primary.id",
+      "do_section_ref": "[Oratio]"
     },
     {
+      "serial_id": "BRV-1942-H06-080",
       "slot": "conclusion",
-      "title": "Benedicámus Dómino · Fidélium ánimæ",
-      "fixed": true
+      "title": "Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ",
+      "title_en": "Conclusion of None",
+      "fixed": true,
+      "mutability": "fixed_ordinary",
+      "source_layer": "Ordinarium/None",
+      "ordotools_rule": "always",
+      "do_section_ref": "Ordinarium/Nona"
     }
   ]
 }
