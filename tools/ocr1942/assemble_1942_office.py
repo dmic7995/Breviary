@@ -274,7 +274,7 @@ def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list:
         is_head = bool(NEW_BLOCK_RE.match(txt))
 
         # Key fix: a non-red continuation line immediately after a ℣./℟. line belongs to that SAME versicle,
-        # UNLESS the previous versicle already ended a complete canonical response (Amen. / Deo grátias. / tuo.)
+        # UNLESS the previous versicle already ended a complete canonical response (Amen. / Deo grátias. / tuo. / a malo.)
         # and the new line starts a brand-new prayer (Capital letter like Indulgéntiam / Credo / A I Vesperis).
         if buf_kind == "v" and not is_red and not m_vr and not is_head:
             prev_end = buf_parts[-1] if buf_parts else ""
@@ -282,6 +282,12 @@ def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list:
             if not (ends_complete_resp and txt[:1].isupper()):
                 buf_parts.append(txt)
                 continue
+
+        # Merge leading 'ad ℣.' onto the preceding rubric 'Pater noster secreto usque' so 'ad' isn't orphaned
+        if buf_kind == "r" and buf_parts and buf_parts[-1].endswith("usque") and re.match(r"^ad\s+℣\.\s+", txt):
+            buf_parts[-1] = buf_parts[-1] + " ad"
+            txt = re.sub(r"^ad\s+", "", txt)
+            m_vr = VR_START_RE.match(txt)
 
         kind = "v" if m_vr else ("r" if is_red else "p")
 

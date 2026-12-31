@@ -565,7 +565,10 @@ UNIVERSAL_FIXES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\bdicte\s+sint\s+Preces\b"), "dictæ sint Preces"),
     (re.compile(r"\bDómine,\s*exáudi\s+oratiónem\s+meam\.\s*véniat\."), "Dómine, exáudi oratiónem meam. ℟. Et clamor meus ad te véniat."),
     (re.compile(r"(?:^|\b)(?:Ine|Fus)\s*:\s*Sóbrii\s+estóte"), "Fratres : Sóbrii estóte"),
-    (re.compile(r"(?:^|(?<=\s))(?:\(Gonna|\(Our|\(Xoniiteor|S)\s+Deo\s+omnipoténti"), "Confíteor Deo omnipoténti"),
+    (re.compile(r"(?:^|(?<=\s))(?:\(Gonna|\(Our|\(Xoniiteor|S|[Oo]nnteor|C[Oo]nnteor)\s+Deo\s+omnipoténti"), "Confíteor Deo omnipoténti"),
+    (re.compile(r"\b(?:C[Oo]nnteor|Onnteor)\b"), "Confíteor"),
+    (re.compile(r"\b(?:connteor|onnteor)\b"), "confíteor"),
+    (re.compile(r"\bbeáte\s+Marfe\b"), "beátæ Maríæ"),
     (re.compile(r"(?:^|(?<=\s))dE\s+tui\s+omní-?\s*potens"), "Misereátur tui omnípotens"),
     (re.compile(r"(?:^|(?<=\s))dE\s+tui\s+omní-?$"), "Misereátur tui omní-"),
     (re.compile(r"\bMisereatur\s+tui\s+omnípo(?:Qq|m)\s*tens\b"), "Misereátur tui omnípotens"),
@@ -577,8 +580,9 @@ UNIVERSAL_FIXES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"(?:^|(?<=\s))(?:TNisteentim|TNeeisentism|INdulgéntiam|\[Ne\s+decem),\s*absolutió-?$"), "Indulgéntiam, absolutió-"),
     (re.compile(r"(?:^|(?<=\s))T:\s*lucis\s+ante\s+términum"), "Te lucis ante términum"),
     (re.compile(r"(?:^|(?<=\s))\"T\s+autem\s+in\s+nobis\s+es"), "Tu autem in nobis es"),
-    (re.compile(r"(?:^|(?<=\s))Une\s+dimíttis\s+servum\s+DE\s+Dómine"), "Nunc dimíttis servum tuum, Dómine"),
-    (re.compile(r"(?:^|(?<=\s))Une\s+dimíttis\s+servum$"), "Nunc dimíttis servum"),
+    (re.compile(r"(?:^|(?<=\s))Une\s+dim[ií]ttis\s+servum\s+DE\s+Dómine"), "Nunc dimíttis servum tuum, Dómine"),
+    (re.compile(r"(?:^|(?<=\s))Une\s+dim[ií]ttis\b"), "Nunc dimíttis"),
+    (re.compile(r"\bserVllm\b"), "servum"),
     (re.compile(r"^DE\s+Dómine,"), "tuum, Dómine,"),
     (re.compile(r"(?:^|(?<=\s))se\.\s*qu[eéǽ]sumus,\s*Dó-?\s*mine,\s*habitatiónem"), "Vísita, quǽsumus, Dómine, habitatiónem"),
     (re.compile(r"(?:^|(?<=\s))se\.\s*qu[eéǽ]sumus,\s*Dó-?$"), "Vísita, quǽsumus, Dó-"),
@@ -753,8 +757,8 @@ def clean_1942_text(txt: str) -> str:
 
 
 # Split a reflowed paragraph cleanly whenever a mid-line ℣., ℟., ℟. br., or Bened. starts a new liturgical element,
-# OR immediately after '℟. Amen.' when followed by a new prayer (e.g., Indulgéntiam, Credo, A I Vesperis)
-MID_SPLIT_RE = re.compile(r"(?:\s+(?=(?:℣\.|℟\.(?:\s*br\.)?|Bened\.)\s+)|(?<=℟\.\sAmen\.)\s+(?=[A-ZÀ-ÿÆŒ]))")
+# OR immediately after '℟. Amen.' / 'a malo.' when followed by a new prayer (e.g., Indulgéntiam, Credo, A I Vesperis)
+MID_SPLIT_RE = re.compile(r"(?:\s+(?=(?:℣\.|℟\.(?:\s*br\.)?|Bened\.)\s+)|(?<=℟\.\sAmen\.)\s+(?=[A-ZÀ-ÿÆŒ])|(?<=a\smalo\.)\s+(?=Credo\s+in\s+Deum))")
 
 
 def split_liturgical_segments(joined: str, default_kind: str) -> list[tuple[str, str]]:

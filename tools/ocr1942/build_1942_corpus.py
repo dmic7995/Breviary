@@ -351,13 +351,17 @@ def repair_crossline_splits(lines: list[dict]) -> list[dict]:
             out[i]["t"] = " ".join(words[:n0])
             out[i + 1]["t"] = " ".join(words[n0:])
         i += 1
-    # Final per-line polish pass
+    # Final per-line polish pass (attach stray punctuation-only lines like ':' or ';' to previous line)
     cleaned = []
     for ln in out:
         t = clean_1942_text(ln["t"])
-        if t:
-            ln["t"] = t
-            cleaned.append(ln)
+        if not t:
+            continue
+        if t in (":", ";", ".", ",") and cleaned:
+            cleaned[-1]["t"] = (cleaned[-1]["t"].rstrip() + (" " + t if t in (":", ";") else t)).strip()
+            continue
+        ln["t"] = t
+        cleaned.append(ln)
     return cleaned
 
 
@@ -693,6 +697,42 @@ def main():
             json.dumps({"supplement": sname, "source": "supplement", "pages": plist}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
+
+    # Also rebuild ALL docs/data/hours/<Hour>/seasons/<division>/pages-*.json from the SAME cleaned compact_page() pipeline
+    # so zero raw pre-repair OCR remains anywhere under docs/data/hours/!
+    docs_hours_root = ROOT / "docs" / "data" / "hours"
+    valid_hours = {"Matins", "Lauds", "Prime", "Terce", "Sext", "None", "Vespers", "Compline"}
+    for old_f in docs_hours_root.glob("*/seasons/*/*.json"):
+        old_f.unlink()
+    season_buckets = collections.defaultdict(list)
+    for rec in pages:
+        cp = compact_page(rec)
+        h = rec.get("hour") or "General"
+        target_hour = h if h in valid_hours else "Matins"
+        div_slug = re.sub(r"[^A-Za-z0-9]+", "_", rec.get("division") or "General").strip("_")
+        season_buckets[(target_hour, div_slug)].append({
+            "volume": cp["volume"],
+            "page": cp["pdf_page"],
+            "printed_page": cp.get("printed_page"),
+            "source": cp.get("source", "1942"),
+            "division": rec.get("division"),
+            "hour": h,
+            "running_head": cp.get("running_head", ""),
+            "items": [
+                {"k": "r" if ln.get("r") else "p", "col": ln.get("c", "a"), "line": ln.get("n", 0), "text": ln["t"]}
+                for ln in (cp.get("lines") or [])
+            ],
+        })
+    for (hour, div_slug), pg_list in season_buckets.items():
+        out_dir = docs_hours_root / hour / "seasons" / div_slug
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for si in range(0, len(pg_list), 250):
+            shard = pg_list[si : si + 250]
+            idx = si // 250 + 1
+            (out_dir / f"pages-{idx:02d}.json").write_text(
+                json.dumps(shard, ensure_ascii=False, separators=(",", ":")),
+                encoding="utf-8",
+            )
 
     index = {
         "edition": "Breviarium Romanum (1942)",

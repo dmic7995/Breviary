@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T15:19:34Z",
+  "generated_at": "2026-12-31T16:36:57Z",
   "registry_integrity": {
     "counts": {
       "hours_including_ante_post": 9,
@@ -56,8 +56,8 @@
   },
   "office_1942_audit": {
     "shards_audited": 13,
-    "total_strings_in_shards": 32264,
-    "unique_strings_audited": 6933,
+    "total_strings_in_shards": 32251,
+    "unique_strings_audited": 6932,
     "total_assembled_sections": 10653,
     "missing_serial_id_sections": 0,
     "unique_defect_totals": {
@@ -834,7 +834,7 @@
     },
     "shards": {
       "2026-12.json": {
-        "strings": 2493,
+        "strings": 2492,
         "days": 31,
         "defect_hits": 281,
         "breakdown": {
@@ -843,7 +843,7 @@
         }
       },
       "2027-01.json": {
-        "strings": 2526,
+        "strings": 2525,
         "days": 31,
         "defect_hits": 311,
         "breakdown": {
@@ -852,7 +852,7 @@
         }
       },
       "2027-02.json": {
-        "strings": 2438,
+        "strings": 2437,
         "days": 28,
         "defect_hits": 306,
         "breakdown": {
@@ -861,7 +861,7 @@
         }
       },
       "2027-03.json": {
-        "strings": 2455,
+        "strings": 2454,
         "days": 31,
         "defect_hits": 284,
         "breakdown": {
@@ -870,7 +870,7 @@
         }
       },
       "2027-04.json": {
-        "strings": 2397,
+        "strings": 2396,
         "days": 30,
         "defect_hits": 293,
         "breakdown": {
@@ -879,7 +879,7 @@
         }
       },
       "2027-05.json": {
-        "strings": 2207,
+        "strings": 2206,
         "days": 31,
         "defect_hits": 257,
         "breakdown": {
@@ -888,7 +888,7 @@
         }
       },
       "2027-06.json": {
-        "strings": 2576,
+        "strings": 2575,
         "days": 30,
         "defect_hits": 320,
         "breakdown": {
@@ -897,7 +897,7 @@
         }
       },
       "2027-07.json": {
-        "strings": 2574,
+        "strings": 2573,
         "days": 31,
         "defect_hits": 314,
         "breakdown": {
@@ -906,7 +906,7 @@
         }
       },
       "2027-08.json": {
-        "strings": 2670,
+        "strings": 2669,
         "days": 31,
         "defect_hits": 336,
         "breakdown": {
@@ -915,7 +915,7 @@
         }
       },
       "2027-09.json": {
-        "strings": 2431,
+        "strings": 2430,
         "days": 30,
         "defect_hits": 279,
         "breakdown": {
@@ -924,7 +924,7 @@
         }
       },
       "2027-10.json": {
-        "strings": 2472,
+        "strings": 2471,
         "days": 31,
         "defect_hits": 297,
         "breakdown": {
@@ -933,7 +933,7 @@
         }
       },
       "2027-11.json": {
-        "strings": 2510,
+        "strings": 2509,
         "days": 30,
         "defect_hits": 313,
         "breakdown": {
@@ -942,7 +942,7 @@
         }
       },
       "2027-12.json": {
-        "strings": 2515,
+        "strings": 2514,
         "days": 31,
         "defect_hits": 284,
         "breakdown": {

@@ -1,9 +1,9 @@
 # BRV-1942 ID Classification Matrix Recertification Report
 
-- **Generated:** `2026-12-31T15:19:34Z`
+- **Generated:** `2026-12-31T16:36:57Z`
 - **Registry Integrity:** `1018` unique IDs · `0` duplicates · `1` Office Profiles · `2191` calendar days checked (`0` unresolved)
 - **Mirror & Skeleton Parity:** `0` registry mirror mismatches · `0` broken profile slot refs · `0` hour skeleton issues
-- **Assembled 1942 Office Audit:** `13` monthly shards · `6,933` unique strings · `10,653` sections (`0` missing `BRV-1942-*` IDs)
+- **Assembled 1942 Office Audit:** `13` monthly shards · `6,932` unique strings · `10,653` sections (`0` missing `BRV-1942-*` IDs)
 
 ## Defect Totals Across Unique Assembled Strings
 

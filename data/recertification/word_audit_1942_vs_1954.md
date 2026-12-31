@@ -1,6 +1,6 @@
 # Word-by-Word Audit: 1942 Breviarium Romanum (`BRV-1942`) vs. 1954 Divino Afflatu (`BRV-1954`)
 
-- **Generated:** `2026-12-31T15:20:26Z`
+- **Generated:** `2026-12-31T16:36:53Z`
 - **Method:** `difflib.SequenceMatcher` word-by-word comparison against 1954 Divino Afflatu reference texts (`sources/divinum-officium/web/www/horas/Latin/Psalterium/`)
 - **Policy:** Strictly comparative audit (zero silent 1954 substitution into 1942).
 
