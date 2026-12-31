@@ -21,6 +21,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from clean_1942_text import clean_1942_text
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 REPAIRED_DIR = ROOT / "data" / "ocr1942" / "repaired"
@@ -181,14 +182,14 @@ def load_best_pages() -> tuple[list[dict], dict]:
 
 
 def compact_page(rec: dict) -> dict:
-    """Compact citable page representation for the modular corpus."""
+    """Compact citable page representation for the modular corpus (cleaned via clean_1942_text)."""
     vol = rec["volume"]
     vt = VOL_TITLE.get(vol, vol)
     prt = rec.get("printed_page")
     pg_str = f"p. {prt}" if prt is not None else f"PDF p. {rec['pdf_page']}"
     lines = []
     for l in rec.get("lines") or []:
-        txt = l["text"].strip()
+        txt = clean_1942_text(l["text"].strip())
         if not txt:
             continue
         lines.append({
@@ -210,6 +211,80 @@ def compact_page(rec: dict) -> dict:
         "citation": f"{vt}, {pg_str}",
         "lines": lines,
     }
+
+
+ORD_BOUNDARY_RE = [
+    ("Lauds", re.compile(r"^Ad\s+Laudes$", re.I)),
+    ("Prime", re.compile(r"^Ad\s+Primam$", re.I)),
+    ("Terce", re.compile(r"^Ad\s+Tertiam$", re.I)),
+    ("Sext", re.compile(r"^Ad\s+Sextam$", re.I)),
+    ("None", re.compile(r"^Ad\s+Nonam$", re.I)),
+    ("Vespers", re.compile(r"^Ad\s+Vesperas$", re.I)),
+    ("Compline", re.compile(r"^Ad\s+Completorium$", re.I)),
+    ("Ante_Post", re.compile(r"^(?:Post\s+sing|Post\s+divinum)", re.I)),
+]
+
+
+def slice_ordinarium_pages(ord_raw_pages: list[dict]) -> dict[str, list[dict]]:
+    """Slice Pars Hiemalis pp. 2–35 at exact Hour headings so no Hour bleeds or truncates mid-page."""
+    out: dict[str, list[dict]] = collections.defaultdict(list)
+    cur_hour = "Ante_Post"
+    for cp in sorted(ord_raw_pages, key=lambda x: x["pdf_page"]):
+        prt = cp.get("printed_page") or 0
+        # p. 3 starts Matins (heading 'Ad Matutinum' was on p. 2 bottom/running head)
+        if prt == 3 and cur_hour == "Ante_Post":
+            cur_hour = "Matins"
+
+        # Special 2-section page p. 33: top half of BOTH cols (a:01..22 + b:01..25) = Compline finale;
+        # bottom half of BOTH cols (a:23..40 + b:26..41) = Post singulas Horas (Ante_Post)
+        if prt == 33:
+            comp_lines = [ln for ln in cp["lines"] if (ln["c"] == "a" and ln["n"] <= 22) or (ln["c"] == "b" and ln["n"] <= 25)]
+            post_lines = [ln for ln in cp["lines"] if (ln["c"] == "a" and ln["n"] >= 23) or (ln["c"] == "b" and ln["n"] >= 26)]
+            # Re-add Benedicámus Dómino before col b:01 ℟. Deo grátias. (lost at col a bottom cut)
+            if comp_lines:
+                out["Compline"].append({**cp, "lines": comp_lines})
+            if post_lines:
+                out["Ante_Post"].append({**cp, "lines": post_lines})
+            cur_hour = "Ante_Post"
+            continue
+
+        # Special p. 35: col a:01..09 concludes Ave Regina Caelorum (Compline Marian Antiphons); rest is Sacrosanctae (Ante_Post)
+        if prt == 35:
+            marian_tail = [ln for ln in cp["lines"] if ln["c"] == "a" and ln["n"] <= 9 and not re.match(r"^[-—]{3,}$", ln["t"].strip())]
+            if marian_tail:
+                out["Compline"].append({**cp, "lines": marian_tail})
+            out["Ante_Post"].append(cp)
+            continue
+
+        # Split page lines whenever a standalone Hour heading occurs mid-page
+        buckets: list[tuple[str, list[dict]]] = []
+        cur_lines: list[dict] = []
+        for ln in cp["lines"]:
+            t = ln["t"].strip()
+            if re.match(r"^(?:ulas\s+Horas|N\d+\s*[-—]|e\s*[-—]|[-—]{3,})", t):
+                continue
+            switched = None
+            for h_name, pat in ORD_BOUNDARY_RE:
+                if pat.match(t):
+                    switched = h_name
+                    break
+            if switched and switched != cur_hour:
+                if cur_lines:
+                    buckets.append((cur_hour, cur_lines))
+                    cur_lines = []
+                cur_hour = switched
+            cur_lines.append(ln)
+        if cur_lines:
+            buckets.append((cur_hour, cur_lines))
+
+        for h_name, blines in buckets:
+            sub_cp = {**cp, "lines": blines}
+            out[h_name].append(sub_cp)
+
+        # Attach Marian Antiphons (p. 34) to Compline (BRV-1942-H08-120)
+        if prt == 34:
+            out["Compline"].append(cp)
+    return out
 
 
 def infer_season(vol: str, rh: str, body: str) -> str:
@@ -241,7 +316,7 @@ def main():
     pages, merge_stats = load_best_pages()
     print(f"Loaded {len(pages)} pages: {merge_stats}")
 
-    ordinarium = collections.defaultdict(list)
+    ordinarium_raw = []
     psalterium = collections.defaultdict(lambda: collections.defaultdict(list))
     tempora = collections.defaultdict(list)
     sancti = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -274,17 +349,13 @@ def main():
                 supplements["Immaculate_Heart"].append(cp)
             continue
 
-        # 2. Ordinarium (canonical Pars Hiemalis printed pp. 2-34, PDF 94-126)
-        if vol == "pars-hiemalis" and prt is not None and 2 <= prt <= 34:
-            cp = compact_page(rec)
-            for h_name, ranges in ORDINARIUM_BY_PRT.items():
-                if any(lo <= prt <= hi for lo, hi in ranges):
-                    ordinarium[h_name].append(cp)
-                    break
+        # 2. Ordinarium (canonical Pars Hiemalis printed pp. 2-35, PDF 94-127)
+        if vol == "pars-hiemalis" and prt is not None and 2 <= prt <= 35:
+            ordinarium_raw.append(compact_page(rec))
             continue
 
-        # 3. Weekly Psalter (canonical Pars Hiemalis printed pp. 35-320)
-        if vol == "pars-hiemalis" and prt is not None and 35 <= prt <= 320 and rec["division"] in ("Ordinary & Psalter", "Proprium de Tempore"):
+        # 3. Weekly Psalter (canonical Pars Hiemalis printed pp. 36-320)
+        if vol == "pars-hiemalis" and prt is not None and 36 <= prt <= 320 and rec["division"] in ("Ordinary & Psalter", "Proprium de Tempore"):
             for wd, pat in WEEKDAY_MAP:
                 if pat.search(rh) or pat.search(body_head[:100]):
                     cur_psalt_day = wd
@@ -330,7 +401,8 @@ def main():
             season = infer_season(vol, rh, body_head)
             tempora[season].append(compact_page(rec))
 
-    # Write Ordinarium
+    # Slice Ordinarium at exact Hour headings and write
+    ordinarium = slice_ordinarium_pages(ordinarium_raw)
     for h_name, plist in ordinarium.items():
         (CORPUS_DIR / "Ordinarium" / f"{h_name}.json").write_text(
             json.dumps({"hour": h_name, "source": "1942", "pages": plist}, ensure_ascii=False, separators=(",", ":")),

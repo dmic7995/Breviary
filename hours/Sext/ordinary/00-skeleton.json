@@ -5,20 +5,20 @@
   "latin_name": "Ad Sextam",
   "english_name": "Sext",
   "ordinarium_1942": {
-    "citation": "Pars Hiemalis, pp. 22–23",
-    "total_pages": 2,
+    "citation": "Pars Hiemalis, pp. 22–24",
+    "total_pages": 3,
     "spans": [
       {
         "volume": "pars-hiemalis",
         "source": "1942",
-        "page_count": 2,
+        "page_count": 3,
         "printed_pages": [
           22,
-          23
+          24
         ],
         "pdf_pages": [
           114,
-          115
+          116
         ]
       }
     ]

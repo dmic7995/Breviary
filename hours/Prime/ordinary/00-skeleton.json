@@ -5,20 +5,20 @@
   "latin_name": "Ad Primam",
   "english_name": "Prime",
   "ordinarium_1942": {
-    "citation": "Pars Hiemalis, pp. 14–19",
-    "total_pages": 6,
+    "citation": "Pars Hiemalis, pp. 14–20",
+    "total_pages": 7,
     "spans": [
       {
         "volume": "pars-hiemalis",
         "source": "1942",
-        "page_count": 6,
+        "page_count": 7,
         "printed_pages": [
           14,
-          19
+          20
         ],
         "pdf_pages": [
           106,
-          111
+          112
         ]
       }
     ]

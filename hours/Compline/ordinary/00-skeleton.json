@@ -5,20 +5,20 @@
   "latin_name": "Ad Completorium",
   "english_name": "Compline",
   "ordinarium_1942": {
-    "citation": "Pars Hiemalis, pp. 30–32",
-    "total_pages": 3,
+    "citation": "Pars Hiemalis, pp. 30–35",
+    "total_pages": 6,
     "spans": [
       {
         "volume": "pars-hiemalis",
         "source": "1942",
-        "page_count": 3,
+        "page_count": 6,
         "printed_pages": [
           30,
-          32
+          35
         ],
         "pdf_pages": [
           122,
-          124
+          127
         ]
       }
     ]

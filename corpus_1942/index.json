@@ -6,18 +6,18 @@
     "reocr_kept_acrobat": 62
   },
   "ordinarium_pages": {
-    "Ante_Post": 3,
+    "Ante_Post": 4,
     "Matins": 7,
-    "Lauds": 4,
-    "Prime": 6,
-    "Terce": 2,
-    "Sext": 2,
+    "Lauds": 5,
+    "Prime": 7,
+    "Terce": 3,
+    "Sext": 3,
     "None": 2,
-    "Vespers": 4,
-    "Compline": 3
+    "Vespers": 5,
+    "Compline": 6
   },
   "psalterium_pages": {
-    "Dominica": 60,
+    "Dominica": 59,
     "Feria_II": 39,
     "Feria_III": 38,
     "Feria_IV": 41,

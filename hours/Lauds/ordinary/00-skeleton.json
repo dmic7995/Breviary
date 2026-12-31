@@ -5,20 +5,20 @@
   "latin_name": "Ad Laudes",
   "english_name": "Lauds",
   "ordinarium_1942": {
-    "citation": "Pars Hiemalis, pp. 10–13",
-    "total_pages": 4,
+    "citation": "Pars Hiemalis, pp. 10–14",
+    "total_pages": 5,
     "spans": [
       {
         "volume": "pars-hiemalis",
         "source": "1942",
-        "page_count": 4,
+        "page_count": 5,
         "printed_pages": [
           10,
-          13
+          14
         ],
         "pdf_pages": [
           102,
-          105
+          106
         ]
       }
     ]

@@ -5,20 +5,20 @@
   "latin_name": "Ad Vesperas",
   "english_name": "Vespers (I & II)",
   "ordinarium_1942": {
-    "citation": "Pars Hiemalis, pp. 26–29",
-    "total_pages": 4,
+    "citation": "Pars Hiemalis, pp. 26–30",
+    "total_pages": 5,
     "spans": [
       {
         "volume": "pars-hiemalis",
         "source": "1942",
-        "page_count": 4,
+        "page_count": 5,
         "printed_pages": [
           26,
-          29
+          30
         ],
         "pdf_pages": [
           118,
-          121
+          122
         ]
       }
     ]

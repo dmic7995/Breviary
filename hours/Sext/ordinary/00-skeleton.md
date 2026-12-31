@@ -1,7 +1,7 @@
 # Sext — Canonical Serialized Skeleton (`BRV-1942-H05`)
 
 - **Latin:** Ad Sextam
-- **1942 Ordinarium Source:** Pars Hiemalis, pp. 22–23
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 22–24
 - **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 - **Baseline Slot Combination (`BRV-1942-PRF-000`):** `010 → 020 → 030 → 040 → 050 → 070 → 080`
 

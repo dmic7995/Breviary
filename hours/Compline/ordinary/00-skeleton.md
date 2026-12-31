@@ -1,7 +1,7 @@
 # Compline — Canonical Serialized Skeleton (`BRV-1942-H08`)
 
 - **Latin:** Ad Completorium
-- **1942 Ordinarium Source:** Pars Hiemalis, pp. 30–32
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 30–35
 - **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 - **Baseline Slot Combination (`BRV-1942-PRF-000`):** `010 → 020 → 030 → 040 → 050 → 060 → 070 → 080 → 090 → 100 → 110 → 120`
 

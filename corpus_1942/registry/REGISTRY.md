@@ -45,7 +45,7 @@ alter the macroscopic Hour skeleton.
 
 ## 3. Canonical Hour Skeletons (`H00`–`H08`)
 
-### `BRV-1942-H00` — Ante_Post (*Orationes ante et post Divinum Officium*) · Pars Hiemalis, pp. 2–34
+### `BRV-1942-H00` — Ante_Post (*Orationes ante et post Divinum Officium*) · Pars Hiemalis, pp. 2–35
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H01-090` | `te_deum` | Hymnus Te Deum laudámus (quando præscribitur) | `conditional_ordinary` | `te_deum_rubric` | `Psalterium/Common/Prayers:Te Deum` |
 | `BRV-1942-H01-100` | `conclusion_if_separated` | Conclusio Matutini (si separetur a Laudibus: Dóminus vobíscum · Oratio · Benedicámus) | `conditional_ordinary` | `if_separated_from_lauds` | `Ordinarium/Matutinum` |
 
-### `BRV-1942-H02` — Lauds (*Ad Laudes*) · Pars Hiemalis, pp. 10–13
+### `BRV-1942-H02` — Lauds (*Ad Laudes*) · Pars Hiemalis, pp. 10–14
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -112,7 +112,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H02-095` | `defunctorum_finale` | Pater (secreto) · Psalmus 129 (De profúndis) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace | `override_only` | `profile==BRV-1942-PRF-014` | `Commune/C9:Laudes Finale` |
 | `BRV-1942-H02-100` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ · (Antiphona B.M.V. si terminatur Chorus) | `fixed_ordinary` | `always` | `Ordinarium/Laudes` |
 
-### `BRV-1942-H03` — Prime (*Ad Primam*) · Pars Hiemalis, pp. 14–19
+### `BRV-1942-H03` — Prime (*Ad Primam*) · Pars Hiemalis, pp. 14–20
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -134,7 +134,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H03-080.03` | `↳ lectio_brevis` | Jube, domne · Benedictio (Dies et actus) · Lectio Brevis (de Tempore vel de Festo) | `seasonal_or_proper` | — | `[Lectio Prima]` |
 | `BRV-1942-H03-080.04` | `↳ prime_conclusion` | Adjutórium nostrum · Benedícite · Dóminus nos benedícat | `fixed_ordinary` | — | `Ordinarium/Prima:Conclusio` |
 
-### `BRV-1942-H04` — Terce (*Ad Tertiam*) · Pars Hiemalis, pp. 20–21
+### `BRV-1942-H04` — Terce (*Ad Tertiam*) · Pars Hiemalis, pp. 20–22
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -149,7 +149,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H04-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio]` |
 | `BRV-1942-H04-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Tertia` |
 
-### `BRV-1942-H05` — Sext (*Ad Sextam*) · Pars Hiemalis, pp. 22–23
+### `BRV-1942-H05` — Sext (*Ad Sextam*) · Pars Hiemalis, pp. 22–24
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -179,7 +179,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H06-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio]` |
 | `BRV-1942-H06-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Nona` |
 
-### `BRV-1942-H07` — Vespers (*Ad Vesperas*) · Pars Hiemalis, pp. 26–29
+### `BRV-1942-H07` — Vespers (*Ad Vesperas*) · Pars Hiemalis, pp. 26–30
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -202,7 +202,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H07-095` | `defunctorum_finale` | Pater (secreto) · Psalmus 145 (Lauda ánima mea) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace | `override_only` | `profile==BRV-1942-PRF-014` | `Commune/C9:Vespera Finale` |
 | `BRV-1942-H07-100` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Vespera` |
 
-### `BRV-1942-H08` — Compline (*Ad Completorium*) · Pars Hiemalis, pp. 30–32
+### `BRV-1942-H08` — Compline (*Ad Completorium*) · Pars Hiemalis, pp. 30–35
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|

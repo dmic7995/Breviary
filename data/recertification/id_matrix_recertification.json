@@ -1,0 +1,938 @@
+{
+  "generated_at": "2026-12-31T04:24:01Z",
+  "registry_integrity": {
+    "counts": {
+      "hours_including_ante_post": 9,
+      "hour_slots_and_subslots": 131,
+      "office_profiles": 17,
+      "macroscopic_override_profiles": 5,
+      "psalter_blocks": 56,
+      "commune_classes": 12,
+      "supplements": 3,
+      "tempora_canonical_entries": 487,
+      "sancti_entries": 296,
+      "ordotools_ids_mapped": 1285
+    },
+    "verification": {
+      "total_unique_serial_ids": 1018,
+      "duplicate_serial_ids": 0,
+      "calendar_days_total": 2191,
+      "calendar_days_resolved": 2191,
+      "calendar_coverage_pct": 100.0,
+      "calendar_profile_distribution_2025_2030": {
+        "BRV-1942-PRF-000": 627,
+        "BRV-1942-PRF-001": 326,
+        "BRV-1942-PRF-002": 174,
+        "BRV-1942-PRF-003": 131,
+        "BRV-1942-PRF-004": 127,
+        "BRV-1942-PRF-005": 66,
+        "BRV-1942-PRF-006": 76,
+        "BRV-1942-PRF-007": 184,
+        "BRV-1942-PRF-008": 51,
+        "BRV-1942-PRF-009": 57,
+        "BRV-1942-PRF-010": 42,
+        "BRV-1942-PRF-010P": 42,
+        "BRV-1942-PRF-011": 18,
+        "BRV-1942-PRF-012": 52,
+        "BRV-1942-PRF-012E": 6,
+        "BRV-1942-PRF-013": 205,
+        "BRV-1942-PRF-014": 7
+      }
+    },
+    "valid_hour_ids": 9,
+    "valid_slot_ids": 131,
+    "profile_count": 1,
+    "psalter_blocks": 0,
+    "tempora_entries": 487,
+    "sancti_entries": 296,
+    "commune_entries": 12,
+    "supplement_entries": 3,
+    "broken_profile_refs": [],
+    "mirror_mismatches": [],
+    "skeleton_issues": [],
+    "calendar_days_checked": 2191,
+    "unresolved_calendar_days": [],
+    "unresolved_calendar_days_total": 0
+  },
+  "office_1942_audit": {
+    "shards_audited": 13,
+    "total_strings_in_shards": 31019,
+    "unique_strings_audited": 6856,
+    "total_assembled_sections": 10257,
+    "missing_serial_id_sections": 0,
+    "unique_defect_totals": {
+      "stray_ocr_symbol": 1034,
+      "midword_digit_ocr": 256
+    },
+    "total_unique_defect_hits": 1290,
+    "by_namespace": {
+      "C (Commune Sanctorum)": {
+        "stray_ocr_symbol": 18,
+        "midword_digit_ocr": 6
+      },
+      "P (Weekly Psalter)": {
+        "stray_ocr_symbol": 158,
+        "midword_digit_ocr": 28
+      },
+      "S (Sancti Propers)": {
+        "stray_ocr_symbol": 611,
+        "midword_digit_ocr": 167
+      },
+      "T (Tempora Propers)": {
+        "stray_ocr_symbol": 247,
+        "midword_digit_ocr": 55
+      }
+    },
+    "top_flagged_serial_ids": [
+      {
+        "serial_id": "BRV-1942-S02-050",
+        "total_hits": 13,
+        "defects": {
+          "stray_ocr_symbol": 11,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T05-010",
+        "total_hits": 13,
+        "defects": {
+          "stray_ocr_symbol": 12,
+          "midword_digit_ocr": 1
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S05-120",
+        "total_hits": 13,
+        "defects": {
+          "stray_ocr_symbol": 9,
+          "midword_digit_ocr": 4
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S06-180",
+        "total_hits": 13,
+        "defects": {
+          "midword_digit_ocr": 6,
+          "stray_ocr_symbol": 7
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S07-030",
+        "total_hits": 13,
+        "defects": {
+          "midword_digit_ocr": 3,
+          "stray_ocr_symbol": 10
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T06-024",
+        "total_hits": 12,
+        "defects": {
+          "stray_ocr_symbol": 10,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T01-020",
+        "total_hits": 11,
+        "defects": {
+          "stray_ocr_symbol": 11
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S01-210",
+        "total_hits": 11,
+        "defects": {
+          "stray_ocr_symbol": 11
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S02-090",
+        "total_hits": 11,
+        "defects": {
+          "midword_digit_ocr": 3,
+          "stray_ocr_symbol": 8
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S04-130",
+        "total_hits": 11,
+        "defects": {
+          "midword_digit_ocr": 3,
+          "stray_ocr_symbol": 8
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S08-280",
+        "total_hits": 11,
+        "defects": {
+          "stray_ocr_symbol": 7,
+          "midword_digit_ocr": 4
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S11-220",
+        "total_hits": 11,
+        "defects": {
+          "stray_ocr_symbol": 6,
+          "midword_digit_ocr": 5
+        }
+      },
+      {
+        "serial_id": "BRV-1942-P06-H03",
+        "total_hits": 10,
+        "defects": {
+          "stray_ocr_symbol": 10
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T04-010",
+        "total_hits": 10,
+        "defects": {
+          "stray_ocr_symbol": 9,
+          "midword_digit_ocr": 1
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T05-014",
+        "total_hits": 10,
+        "defects": {
+          "stray_ocr_symbol": 8,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S06-120",
+        "total_hits": 10,
+        "defects": {
+          "midword_digit_ocr": 4,
+          "stray_ocr_symbol": 6
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S09-230",
+        "total_hits": 10,
+        "defects": {
+          "stray_ocr_symbol": 8,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S01-150",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 9
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S02-010",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 8,
+          "midword_digit_ocr": 1
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T07-015",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 6,
+          "midword_digit_ocr": 3
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T07-020",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 9
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S07-200",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 7,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S08-120",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 5,
+          "midword_digit_ocr": 4
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S11-230",
+        "total_hits": 9,
+        "defects": {
+          "stray_ocr_symbol": 5,
+          "midword_digit_ocr": 4
+        }
+      },
+      {
+        "serial_id": "BRV-1942-P02-H07",
+        "total_hits": 8,
+        "defects": {
+          "stray_ocr_symbol": 6,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S04-280",
+        "total_hits": 8,
+        "defects": {
+          "stray_ocr_symbol": 6,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S05-050",
+        "total_hits": 8,
+        "defects": {
+          "midword_digit_ocr": 3,
+          "stray_ocr_symbol": 5
+        }
+      },
+      {
+        "serial_id": "BRV-1942-T07-048",
+        "total_hits": 8,
+        "defects": {
+          "stray_ocr_symbol": 6,
+          "midword_digit_ocr": 2
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S06-190",
+        "total_hits": 8,
+        "defects": {
+          "stray_ocr_symbol": 8
+        }
+      },
+      {
+        "serial_id": "BRV-1942-S06-290",
+        "total_hits": 8,
+        "defects": {
+          "stray_ocr_symbol": 7,
+          "midword_digit_ocr": 1
+        }
+      }
+    ],
+    "examples_by_defect": {
+      "stray_ocr_symbol": [
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H01",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Matins",
+          "match": "~",
+          "snippet": "t., apprehéndat eum : * e~ in láqueum cadat in ipsum. Ánima a"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H01",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Matins",
+          "match": "~",
+          "snippet": "via sua * in hómine facil~nte injustítias. Desine ab ira, et "
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "~",
+          "snippet": " íterum dico, gaudéte Mod~sha vestra nota Sit ommbus homínibu"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "£",
+          "snippet": "ménque cum primum sonat, £t cælites et inferi Tremente curván"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "\\",
+          "snippet": "a, et abundántia pacis. 1\\). Et adorábunt eum omnes reges, om"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "~",
+          "snippet": " 1 loco. 44 2 Jerúsalem, ~and, e. * gáudio magno, qUia vemet "
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "~",
+          "snippet": "tur Laxáre gratis débitum~ : ."
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-T01-013",
+          "namespace": "T (Tempora Propers)",
+          "hour": "Matins",
+          "match": "~",
+          "snippet": "t cum secúndo fúlserit, M~tuque mundum cínxerit, Non pro reát"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H02",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Lauds",
+          "match": "~",
+          "snippet": "Psalmus 95 ~Cantáte t Domino I canticum novum :"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H02",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Lauds",
+          "match": "]",
+          "snippet": "s, quóniam suáve. Quóniam]jacob elégit sibi Dóminus, * Israël"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "[",
+          "snippet": "Intenta supplicatio [tat. Dormíre cor mundum veTu, Chris"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "\\",
+          "snippet": "MAM Pater, Ave etCredo. 1\\). Deus, in adjutorium."
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "~",
+          "snippet": ", Cum Spíritu Paráclito, ~'une et per omne sǽculum."
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "~",
+          "snippet": "us tribulatiónibus suis. ~! Quando ad Laudes dictus fúerit Ps"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "~",
+          "snippet": "1 d' t'Wb t A n t . n a, ~e s a un 1 1 montes dUlcedlllem, et"
+        }
+      ],
+      "midword_digit_ocr": [
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H02",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Lauds",
+          "match": "srecu16rum",
+          "snippet": "Ant. Exaltáte * Regem srecu16rum in opéribus vestris."
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H04",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Terce",
+          "match": "1JNnuntiavi",
+          "snippet": "Psalmus 39, ii 1JNnuntiavi justítiam I l tuam in ecclésia mag"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P03-H05",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Sext",
+          "match": "conturb3ta",
+          "snippet": "ii D meípsum ánima mea H conturb3ta est * proptérea memor ero tui de t"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-S12-020",
+          "namespace": "S (Sancti Propers)",
+          "hour": "Matins",
+          "match": "f10re",
+          "snippet": "Bibiana cum virginitátis f10re marty-rii palmam conjunxisti : men"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-S12-020",
+          "namespace": "S (Sancti Propers)",
+          "hour": "Matins",
+          "match": "Q1ladet",
+          "snippet": "Lectio v Q1ladet nihilóminus D Apronianus, ut vener"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-C06",
+          "namespace": "C (Commune Sanctorum)",
+          "hour": "Matins",
+          "match": "ll1s",
+          "snippet": "!bulatl~- nem tas!l~n ca~ll1s habébunt huiusmodi. Ego autem vobi"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P04-H02",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Lauds",
+          "match": "Sexagesiml2",
+          "snippet": "hebdomadas Septuagesimæ, Sexagesiml2 et Quinquagesimæ ac Vigílias commu"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P04-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "10qui",
+          "snippet": "* iniquitátem magis quam 10qui æquitátem."
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P04-H07",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Vespers",
+          "match": "t1dicem",
+          "snippet": "ámur últimæ Magnum diei ]t1dicem, Armis supérnæ grátiæ Defénde nos "
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-C05",
+          "namespace": "C (Commune Sanctorum)",
+          "hour": "Matins",
+          "match": "Hl1blltU111",
+          "snippet": "autem dixit illis : Amen Hl1blltU111 dico vobis quod vos, qui secúti es"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P05-H03",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Prime",
+          "match": "psaI1ite",
+          "snippet": "antáte, et exsultáte, et psaI1ite. Psállite Domino in cíthara, in cí"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P05-H05",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Sext",
+          "match": "Adjt1tor",
+          "snippet": "Ii'. Adjt1tor meus esto, ne derelínquas me. 11. "
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-P05-H05",
+          "namespace": "P (Weekly Psalter)",
+          "hour": "Sext",
+          "match": "5ion",
+          "snippet": "hereditátis tuæ : * mons 5ion, in quo habitasti in eo."
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-S12-040",
+          "namespace": "S (Sancti Propers)",
+          "hour": "Matins",
+          "match": "dist1nctum",
+          "snippet": "um diadéma áureum gemmis dist1nctum pretiosissimis ófferens, super alt"
+        },
+        {
+          "shard": "2026-12.json",
+          "serial_id": "BRV-1942-S12-040",
+          "namespace": "S (Sancti Propers)",
+          "hour": "Matins",
+          "match": "eloquentiamChrys610gi",
+          "snippet": "trus, qui ob áuream ejus eloquentiamChrys610gi cognomen adeptus est, Foro Corneli"
+        }
+      ]
+    },
+    "examples_by_namespace": {
+      "P (Weekly Psalter)": [
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H01",
+          "match": "~",
+          "snippet": "pprehéndat eum : * e~ in láqueum cadat in ipsum. Ánima a"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H01",
+          "match": "~",
+          "snippet": "ua * in hómine facil~nte injustítias. Desine ab ira, et "
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H02",
+          "match": "~",
+          "snippet": "Psalmus 95 ~Cantáte t Domino I canticum novum :"
+        },
+        {
+          "defect": "midword_digit_ocr",
+          "serial_id": "BRV-1942-P03-H02",
+          "match": "srecu16rum",
+          "snippet": "t. Exaltáte * Regem srecu16rum in opéribus vestris."
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H02",
+          "match": "]",
+          "snippet": "óniam suáve. Quóniam]jacob elégit sibi Dóminus, * Israël"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H03",
+          "match": "[",
+          "snippet": "Intenta supplicatio [tat. Dormíre cor mundum veTu, Chris"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H03",
+          "match": "\\",
+          "snippet": "ater, Ave etCredo. 1\\). Deus, in adjutorium."
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H03",
+          "match": "~",
+          "snippet": " Spíritu Paráclito, ~'une et per omne sǽculum."
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H03",
+          "match": "~",
+          "snippet": "ibulatiónibus suis. ~! Quando ad Laudes dictus fúerit Ps"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-P03-H03",
+          "match": "~",
+          "snippet": "t'Wb t A n t . n a, ~e s a un 1 1 montes dUlcedlllem, et"
+        }
+      ],
+      "T (Tempora Propers)": [
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "~",
+          "snippet": "um dico, gaudéte Mod~sha vestra nota Sit ommbus homínibu"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "£",
+          "snippet": "e cum primum sonat, £t cælites et inferi Tremente curván"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "\\",
+          "snippet": " abundántia pacis. 1\\). Et adorábunt eum omnes reges, om"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "~",
+          "snippet": "co. 44 2 Jerúsalem, ~and, e. * gáudio magno, qUia vemet "
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "~",
+          "snippet": "axáre gratis débitum~ : ."
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-013",
+          "match": "~",
+          "snippet": " secúndo fúlserit, M~tuque mundum cínxerit, Non pro reát"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-020",
+          "match": "~",
+          "snippet": "sicut a princípio di~­ rum æternitátis, et magmficabitur"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-020",
+          "match": "~",
+          "snippet": "m memóriam eórum. '2~. Qui ventúrus est, véniet et non t"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-020",
+          "match": "~",
+          "snippet": "maris ómnia peccáta ~o~tra. ---:- QU~­ viam. Gloria Patn"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-T01-020",
+          "match": "~",
+          "snippet": "licitúdine prredicam~s, décimi 1!1~I}­ sis celebrándum e"
+        }
+      ],
+      "S (Sancti Propers)": [
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-020",
+          "match": "\\",
+          "snippet": "s de Laudibus. 682 \"\\'. Annuntiavérunt ópera Dei. 11. Et"
+        },
+        {
+          "defect": "midword_digit_ocr",
+          "serial_id": "BRV-1942-S12-020",
+          "match": "f10re",
+          "snippet": "na cum virginitátis f10re marty-rii palmam conjunxisti : men"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-020",
+          "match": "\\",
+          "snippet": "iter déxtera tua. '1\\', Spécie tua et pulchritúdine tua "
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-020",
+          "match": "[",
+          "snippet": "cturno ), lectio iv [l]IIbiana virgo Roma~I na, nobili g"
+        },
+        {
+          "defect": "midword_digit_ocr",
+          "serial_id": "BRV-1942-S12-020",
+          "match": "Q1ladet",
+          "snippet": "Lectio v Q1ladet nihilóminus D Apronianus, ut vener"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-030",
+          "match": "\\",
+          "snippet": "aritátem ætérnam. \"I\\l. Justum dedúxit Dóminus per vias "
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-030",
+          "match": "\\",
+          "snippet": "ísi coronávit eum. 1\\). Induit eum Dóminus lorícam fidei"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-030",
+          "match": "\\",
+          "snippet": "AD LAUDES 1\\). Jjustum dedúxit. Ad"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-030",
+          "match": "\\",
+          "snippet": "ia. IN II VESPERIS 1\\). Jjustum dedúxit."
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-S12-040",
+          "match": "~",
+          "snippet": "o nobis Fílium Dei. ~ Amávit eum Dóminus."
+        }
+      ],
+      "C (Commune Sanctorum)": [
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C06",
+          "match": "~",
+          "snippet": "n peccásti. Et S, i ~upser!t vir~~, non peccavlt. Tr!bul"
+        },
+        {
+          "defect": "midword_digit_ocr",
+          "serial_id": "BRV-1942-C06",
+          "match": "ll1s",
+          "snippet": "tl~- nem tas!l~n ca~ll1s habébunt huiusmodi. Ego autem vobi"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C06",
+          "match": "~",
+          "snippet": "e corónam, quaJ!l tI~1 Dóminus prrep~nivlt , m ætérnum; "
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C06",
+          "match": "~",
+          "snippet": "tus est quæ sunt mun~i, qu~­ modo pláceat uxón, et dlvis"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C06",
+          "match": "~",
+          "snippet": "roptérea benedíxit t~ Deus in ætérnum. ~ Spécie tua et p"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C06",
+          "match": "~",
+          "snippet": "fíeri; quod vult fac~at : no~ peccat, si nubat. Nam qUI "
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C06",
+          "match": "~",
+          "snippet": "Psalmus 44 ~Ructavit cor meum i verbum bonum : "
+        },
+        {
+          "defect": "midword_digit_ocr",
+          "serial_id": "BRV-1942-C05",
+          "match": "Hl1blltU111",
+          "snippet": " dixit illis : Amen Hl1blltU111 dico vobis quod vos, qui secúti es"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C09",
+          "match": "^",
+          "snippet": "erásalem, Dóminum : ^* lauda Deum tuum, Sion. Quóniam co"
+        },
+        {
+          "defect": "stray_ocr_symbol",
+          "serial_id": "BRV-1942-C02",
+          "match": "\\",
+          "snippet": "dum Matthǽum Lectio \\ii Cap. !lJ. 2o-:~2 In illo témpore"
+        }
+      ]
+    },
+    "shards": {
+      "2026-12.json": {
+        "strings": 2395,
+        "days": 31,
+        "defect_hits": 278,
+        "breakdown": {
+          "stray_ocr_symbol": 237,
+          "midword_digit_ocr": 41
+        }
+      },
+      "2027-01.json": {
+        "strings": 2439,
+        "days": 31,
+        "defect_hits": 311,
+        "breakdown": {
+          "stray_ocr_symbol": 267,
+          "midword_digit_ocr": 44
+        }
+      },
+      "2027-02.json": {
+        "strings": 2339,
+        "days": 28,
+        "defect_hits": 306,
+        "breakdown": {
+          "midword_digit_ocr": 51,
+          "stray_ocr_symbol": 255
+        }
+      },
+      "2027-03.json": {
+        "strings": 2353,
+        "days": 31,
+        "defect_hits": 277,
+        "breakdown": {
+          "midword_digit_ocr": 41,
+          "stray_ocr_symbol": 236
+        }
+      },
+      "2027-04.json": {
+        "strings": 2305,
+        "days": 30,
+        "defect_hits": 287,
+        "breakdown": {
+          "stray_ocr_symbol": 237,
+          "midword_digit_ocr": 50
+        }
+      },
+      "2027-05.json": {
+        "strings": 2110,
+        "days": 31,
+        "defect_hits": 255,
+        "breakdown": {
+          "stray_ocr_symbol": 205,
+          "midword_digit_ocr": 50
+        }
+      },
+      "2027-06.json": {
+        "strings": 2479,
+        "days": 30,
+        "defect_hits": 318,
+        "breakdown": {
+          "stray_ocr_symbol": 257,
+          "midword_digit_ocr": 61
+        }
+      },
+      "2027-07.json": {
+        "strings": 2477,
+        "days": 31,
+        "defect_hits": 312,
+        "breakdown": {
+          "stray_ocr_symbol": 258,
+          "midword_digit_ocr": 54
+        }
+      },
+      "2027-08.json": {
+        "strings": 2575,
+        "days": 31,
+        "defect_hits": 332,
+        "breakdown": {
+          "stray_ocr_symbol": 271,
+          "midword_digit_ocr": 61
+        }
+      },
+      "2027-09.json": {
+        "strings": 2336,
+        "days": 30,
+        "defect_hits": 275,
+        "breakdown": {
+          "stray_ocr_symbol": 224,
+          "midword_digit_ocr": 51
+        }
+      },
+      "2027-10.json": {
+        "strings": 2379,
+        "days": 31,
+        "defect_hits": 294,
+        "breakdown": {
+          "stray_ocr_symbol": 243,
+          "midword_digit_ocr": 51
+        }
+      },
+      "2027-11.json": {
+        "strings": 2415,
+        "days": 30,
+        "defect_hits": 311,
+        "breakdown": {
+          "midword_digit_ocr": 55,
+          "stray_ocr_symbol": 256
+        }
+      },
+      "2027-12.json": {
+        "strings": 2417,
+        "days": 31,
+        "defect_hits": 281,
+        "breakdown": {
+          "stray_ocr_symbol": 240,
+          "midword_digit_ocr": 41
+        }
+      }
+    }
+  }
+}

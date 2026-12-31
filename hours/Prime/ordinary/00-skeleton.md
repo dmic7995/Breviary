@@ -1,7 +1,7 @@
 # Prime — Canonical Serialized Skeleton (`BRV-1942-H03`)
 
 - **Latin:** Ad Primam
-- **1942 Ordinarium Source:** Pars Hiemalis, pp. 14–19
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 14–20
 - **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 - **Baseline Slot Combination (`BRV-1942-PRF-000`):** `010 → 020 → 030.01 → 030.02 → 040 → 050 → 070 → 080.01 → 080.02 → 080.03 → 080.04`
 

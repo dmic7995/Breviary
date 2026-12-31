@@ -5,20 +5,20 @@
   "latin_name": "Ad Tertiam",
   "english_name": "Terce",
   "ordinarium_1942": {
-    "citation": "Pars Hiemalis, pp. 20–21",
-    "total_pages": 2,
+    "citation": "Pars Hiemalis, pp. 20–22",
+    "total_pages": 3,
     "spans": [
       {
         "volume": "pars-hiemalis",
         "source": "1942",
-        "page_count": 2,
+        "page_count": 3,
         "printed_pages": [
           20,
-          21
+          22
         ],
         "pdf_pages": [
           112,
-          113
+          114
         ]
       }
     ]

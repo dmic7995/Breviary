@@ -15,19 +15,19 @@
           "hour_serial_id": "BRV-1942-H01",
           "hour": "Matins",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 35–43",
-            "total_pages": 9,
+            "citation": "Pars Hiemalis, pp. 36–43",
+            "total_pages": 8,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 9,
+                "page_count": 8,
                 "printed_pages": [
-                  35,
+                  36,
                   43
                 ],
                 "pdf_pages": [
-                  127,
+                  128,
                   135
                 ]
               }

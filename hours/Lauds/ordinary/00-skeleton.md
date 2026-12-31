@@ -1,7 +1,7 @@
 # Lauds — Canonical Serialized Skeleton (`BRV-1942-H02`)
 
 - **Latin:** Ad Laudes
-- **1942 Ordinarium Source:** Pars Hiemalis, pp. 10–13
+- **1942 Ordinarium Source:** Pars Hiemalis, pp. 10–14
 - **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
 - **Baseline Slot Combination (`BRV-1942-PRF-000`):** `010 → 020 → 030 → 040 → 050 → 060 → 080 → 090 → 100`
 
