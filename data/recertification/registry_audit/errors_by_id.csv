@@ -334,14 +334,14 @@ BRV-1942-S08-210,check,SC-GAPS,cites PDF 1017–1020 (4 pages) but counts only 3
 BRV-1942-S08-210,check,TX-OOV,1 cited page(s): 10% unknown words,"Pars Aestiva, PDF 1018, p. 916",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-S08-210,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Aestiva, PDF 1020, p. 918",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-S08-220,error,SC-HEAD,"the cited page's running head is for another day: ""Die ?2 Augusti""","running heads for 08-22: Pars Aestiva, PDF 1021–1021 (p. 919–919)",cite the pages under this date's running head
-BRV-1942-S08-220,error,SC-MAP,"PDF 1022 is printed p. 920, not 2","Pars Aestiva, PDF 1022",cite p. 920
+BRV-1942-S08-220,error,SC-MAP,"PDF 1022 is printed p. 1, not 2","Pars Aestiva, PDF 1022",cite p. 1
 BRV-1942-S08-220,error,SC-MAP,"PDF 1027 is printed p. 6, not 920","Pars Aestiva, PDF 1027",cite p. 6
 BRV-1942-S08-220,error,SC-WRONGPAGE,cited pages are not the pages the corpus holds for this date,"corpus has Pars Aestiva, PDF 1021 (p. 919)",cite the corpus pages
-BRV-1942-S08-220,error,TX-COLUMNS,2 cited page(s): 6 line(s) where the two columns run together (a word broken mid-line),"Pars Aestiva, PDF 1022, p. 920; Pars Aestiva, PDF 1026, p. 5",re-read these pages column by column (DIGITIZATION.md §2–4)
-BRV-1942-S08-220,error,TX-DEBRIS,"1 cited page(s): 5 unrepaired OCR forms (e.g. ""::"" or ""re"" for æ, digits in words)","Pars Aestiva, PDF 1022, p. 920",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-S08-220,error,TX-COLUMNS,2 cited page(s): 6 line(s) where the two columns run together (a word broken mid-line),"Pars Aestiva, PDF 1022, p. 1; Pars Aestiva, PDF 1026, p. 5",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-S08-220,error,TX-DEBRIS,"1 cited page(s): 5 unrepaired OCR forms (e.g. ""::"" or ""re"" for æ, digits in words)","Pars Aestiva, PDF 1022, p. 1",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-S08-220,check,SC-PRINTED-LEN,printed range 2–920 (919 p.) and PDF range 1022–1027 (6 p.) differ in length,,
-BRV-1942-S08-220,check,TX-OOV,2 cited page(s): 17% unknown words,"Pars Aestiva, PDF 1022, p. 920; Pars Aestiva, PDF 1026, p. 5",re-read these pages column by column (DIGITIZATION.md §2–4)
-BRV-1942-S08-220,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Aestiva, PDF 1022, p. 920",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-S08-220,check,TX-OOV,2 cited page(s): 17% unknown words,"Pars Aestiva, PDF 1022, p. 1; Pars Aestiva, PDF 1026, p. 5",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-S08-220,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Aestiva, PDF 1022, p. 1",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-S08-230,error,TX-DEBRIS,"1 cited page(s): 3 unrepaired OCR forms (e.g. ""::"" or ""re"" for æ, digits in words)","Pars Aestiva, PDF 1033, p. 924",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-S08-240,check,SC-GAPS,cites PDF 1035–1037 (3 pages) but counts only 2: the range takes in pages that are not this Office,"Pars Aestiva, PDF 1035–1037","cite the pages used, as separate spans"
 BRV-1942-S08-240,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Aestiva, PDF 1035, p. 926",re-read these pages column by column (DIGITIZATION.md §2–4)
@@ -517,13 +517,13 @@ BRV-1942-S12-310,error,TX-DEBRIS,"1 cited page(s): 4 unrepaired OCR forms (e.g. 
 BRV-1942-S12-310,note,RF-NOORDO,"not linked to any ordotools id, so the calendar never reaches it",,
 BRV-1942-S12-310,note,RK-EMPTY,no rank,,
 BRV-1942-SUP-001,check,TX-OOV,8 cited page(s): 11% unknown words,"Pars Aestiva, PDF 976, p. 3; Pars Aestiva, PDF 977, p. 4; Pars Aestiva, PDF 980, p. 7; Pars Aestiva, PDF 981, p. 8 …",re-read these pages column by column (DIGITIZATION.md §2–4)
-BRV-1942-SUP-002,error,SC-MAP,"PDF 1022 is printed p. 920, not 2","Pars Aestiva, PDF 1022",cite p. 920
+BRV-1942-SUP-002,error,SC-MAP,"PDF 1022 is printed p. 1, not 2","Pars Aestiva, PDF 1022",cite p. 1
 BRV-1942-SUP-002,error,SC-MAP,"PDF 1028 is printed p. 7, not 920","Pars Aestiva, PDF 1028",cite p. 7
-BRV-1942-SUP-002,error,TX-COLUMNS,2 cited page(s): 6 line(s) where the two columns run together (a word broken mid-line),"Pars Aestiva, PDF 1022, p. 920; Pars Aestiva, PDF 1026, p. 5",re-read these pages column by column (DIGITIZATION.md §2–4)
-BRV-1942-SUP-002,error,TX-DEBRIS,"1 cited page(s): 5 unrepaired OCR forms (e.g. ""::"" or ""re"" for æ, digits in words)","Pars Aestiva, PDF 1022, p. 920",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-SUP-002,error,TX-COLUMNS,2 cited page(s): 6 line(s) where the two columns run together (a word broken mid-line),"Pars Aestiva, PDF 1022, p. 1; Pars Aestiva, PDF 1026, p. 5",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-SUP-002,error,TX-DEBRIS,"1 cited page(s): 5 unrepaired OCR forms (e.g. ""::"" or ""re"" for æ, digits in words)","Pars Aestiva, PDF 1022, p. 1",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-SUP-002,check,SC-PRINTED-LEN,printed range 2–920 (919 p.) and PDF range 1022–1028 (7 p.) differ in length,,
-BRV-1942-SUP-002,check,TX-OOV,3 cited page(s): 17% unknown words,"Pars Aestiva, PDF 1022, p. 920; Pars Aestiva, PDF 1026, p. 5; Pars Aestiva, PDF 1028, p. 7",re-read these pages column by column (DIGITIZATION.md §2–4)
-BRV-1942-SUP-002,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Aestiva, PDF 1022, p. 920",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-SUP-002,check,TX-OOV,3 cited page(s): 17% unknown words,"Pars Aestiva, PDF 1022, p. 1; Pars Aestiva, PDF 1026, p. 5; Pars Aestiva, PDF 1028, p. 7",re-read these pages column by column (DIGITIZATION.md §2–4)
+BRV-1942-SUP-002,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Aestiva, PDF 1022, p. 1",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-T01-010,error,TX-DEBRIS,"1 cited page(s): 3 unrepaired OCR forms (e.g. ""::"" or ""re"" for æ, digits in words)","Pars Hiemalis, PDF 424, p. 332",re-read these pages column by column (DIGITIZATION.md §2–4)
 BRV-1942-T01-010,check,SC-GAPS,cites PDF 413–431 (19 pages) but counts only 6: the range takes in pages that are not this Office,"Pars Hiemalis, PDF 413–431","cite the pages used, as separate spans"
 BRV-1942-T01-010,check,TX-STRAY,1 cited page(s): 1 stray number line(s) in the text,"Pars Hiemalis, PDF 431, p. 339",re-read these pages column by column (DIGITIZATION.md §2–4)

@@ -104,24 +104,28 @@ The unknown-word rate is very even from volume to volume: Hiemalis 12.0%, Verna 
 | Hiemalis | 1152 | [112] | 93 | 32% | Commune Virginum |
 | Autumnalis | 1086 | [171] | 99 | 32% | In Octava Dedicationis Ecclesiae |
 
-**Printed pages.** The page printed on the book page differs from the PDF page number, and the difference changes within each volume. The Commune Sanctorum has its own bracketed numbering, and the supplements have theirs. The full map is in `printed_pages.csv`. The printed number is known for 5,079 of the 5,277 pages of the 1942 printing: most read directly from the running head, the rest filled in from their neighbours.
+**Printed pages.** The page printed on the book page differs from the PDF page number, and the difference changes within each volume. The Commune Sanctorum has its own bracketed numbering, and the supplements have theirs. The full map is in `printed_pages.csv`. The printed number is known for 5,052 of the 5,277 pages that are not printouts: 4,000 read directly from the running head, the rest filled in from their neighbours.
 
 | Volume | PDF pages | Printed page |
 |---|---|---|
-| Hiemalis | 94–1086 | PDF − 92 |
-| Hiemalis | 1087–1347 | [PDF − 1040], Commune |
-| Verna | 36–1104 | PDF − 34 (the printouts sit inside this span) |
-| Verna | 1105–1161 | PDF − 88 |
-| Verna | 1172–1454 | [PDF − 1136], Commune |
-| Aestiva | 36–666 | PDF − 34 (the printouts sit inside this span) |
-| Aestiva | 667–973 | PDF − 78 |
-| Aestiva | 975–997 | supplement, pages 1–24 |
+| Hiemalis | 93–1036 | PDF − 92 |
+| Hiemalis | 1037–1347 | [PDF − 1036] to [PDF − 1040], Commune |
+| Verna | 35–1050 | PDF − 34 |
+| Verna | 1051–1104 | 2011 printouts, excluded |
+| Verna | 1105–1133 | PDF − 88 |
+| Verna | 1134–1454 | [PDF − 1132] to [PDF − 1136], Commune |
+| Aestiva | 35–622 | PDF − 34 |
+| Aestiva | 623–666 | 2011 printouts, excluded |
+| Aestiva | 667–974 | PDF − 78 |
+| Aestiva | 975–997 | supplement, pages 2–24 |
 | Aestiva | 998–1021 | PDF − 102 |
-| Aestiva | 1022–1028 | supplement |
-| Aestiva | 1029–1069 | PDF − 109 |
-| Aestiva | 1070–1366 | [PDF − 1068] to [PDF − 1072], Commune |
-| Autumnalis | 36–913 | PDF − 34 |
-| Autumnalis | 914–1208 | [PDF − 911] to [PDF − 915], Commune |
+| Aestiva | 1022–1028 | supplement, pages 1–7 |
+| Aestiva | 1029–1068 | PDF − 109 |
+| Aestiva | 1069–1366 | [PDF − 1068] to [PDF − 1072], Commune |
+| Autumnalis | 35–911 | PDF − 34 |
+| Autumnalis | 912–1208 | [PDF − 911] to [PDF − 915], Commune |
+
+The map was rebuilt on 30 December by `tools/ocr1942/printed_map.py`. The first version, from `locate.py`, started the Commune 50 pages too late in Hiemalis (at PDF 1087, not 1037) and 38 too late in Verna (1172, not 1134). It also misnumbered the first page of the Immaculate Heart supplement and four pages where pairs of running heads had been misread. 129 pages changed.
 
 ## 4. Edition register: 1939, 1954 and the 1942 printing
 
