@@ -1,0 +1,87 @@
+{
+ "ids_checked": 1018,
+ "ids_with_issues": 707,
+ "by_severity": {
+  "error": 461,
+  "check": 479,
+  "note": 403
+ },
+ "by_code": {
+  "SC-NONE": 5,
+  "SC-OVERLAP": 19,
+  "TX-COLUMNS": 50,
+  "TX-DEBRIS": 266,
+  "TX-OOV": 90,
+  "SC-SHARED": 4,
+  "TX-STRAY": 89,
+  "SC-GAPS": 215,
+  "TX-MISSING": 31,
+  "SC-WIDE": 52,
+  "SC-MAP": 5,
+  "SC-PRINTED-LEN": 3,
+  "TI-PAGENO": 12,
+  "TI-TEMPORAL": 3,
+  "RF-NOORDO": 23,
+  "RK-EMPTY": 16,
+  "PR-OCTAVE": 1,
+  "TI-JUNK": 3,
+  "SC-WRONGFEAST": 14,
+  "CM-KIND": 7,
+  "SC-HEAD": 15,
+  "TI-OCR": 2,
+  "TI-ABBREV": 7,
+  "SC-WRONGPAGE": 2,
+  "TI-GENERIC": 326,
+  "ID-COORD": 79,
+  "ID-KIND": 4
+ },
+ "ids_with_errors": 363,
+ "by_namespace": {
+  "commune": {
+   "ids": 12,
+   "with_errors": 12,
+   "with_any": 12
+  },
+  "hour": {
+   "ids": 9,
+   "with_errors": 0,
+   "with_any": 1
+  },
+  "profile": {
+   "ids": 17,
+   "with_errors": 0,
+   "with_any": 0
+  },
+  "psalter": {
+   "ids": 63,
+   "with_errors": 28,
+   "with_any": 28
+  },
+  "sancti": {
+   "ids": 296,
+   "with_errors": 141,
+   "with_any": 198
+  },
+  "slot": {
+   "ids": 131,
+   "with_errors": 0,
+   "with_any": 0
+  },
+  "supplement": {
+   "ids": 3,
+   "with_errors": 1,
+   "with_any": 2
+  },
+  "tempora": {
+   "ids": 487,
+   "with_errors": 181,
+   "with_any": 466
+  }
+ },
+ "corpus_pages": 3261,
+ "corpus_page_records": 3317,
+ "ocr_engines": {
+  "tesseract5_best": 232,
+  "acrobat_repaired": 3029
+ }
+}
