@@ -1,9 +1,10 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "edition": "Breviarium Romanum (1942, Divino Afflatu)",
   "prefix": "BRV-1942",
   "files": {
     "hours_skeleton": "hours_skeleton.json",
+    "office_profiles": "office_profiles.json",
     "psalterium": "psalterium_registry.json",
     "commune_and_supplements": "commune_registry.json",
     "tempora_propers": "tempora_propers.json",
@@ -13,19 +14,40 @@
   },
   "counts": {
     "hours_including_ante_post": 9,
-    "hour_slots_and_subslots": 114,
+    "hour_slots_and_subslots": 131,
+    "office_profiles": 17,
+    "macroscopic_override_profiles": 5,
     "psalter_blocks": 56,
     "commune_classes": 12,
     "supplements": 3,
-    "tempora_canonical_entries": 486,
+    "tempora_canonical_entries": 487,
     "sancti_entries": 296,
     "ordotools_ids_mapped": 1285
   },
   "verification": {
-    "total_unique_serial_ids": 983,
+    "total_unique_serial_ids": 1018,
     "duplicate_serial_ids": 0,
     "calendar_days_total": 2191,
     "calendar_days_resolved": 2191,
-    "calendar_coverage_pct": 100.0
+    "calendar_coverage_pct": 100.0,
+    "calendar_profile_distribution_2025_2030": {
+      "BRV-1942-PRF-000": 627,
+      "BRV-1942-PRF-001": 326,
+      "BRV-1942-PRF-002": 174,
+      "BRV-1942-PRF-003": 131,
+      "BRV-1942-PRF-004": 127,
+      "BRV-1942-PRF-005": 66,
+      "BRV-1942-PRF-006": 76,
+      "BRV-1942-PRF-007": 184,
+      "BRV-1942-PRF-008": 51,
+      "BRV-1942-PRF-009": 57,
+      "BRV-1942-PRF-010": 42,
+      "BRV-1942-PRF-010P": 42,
+      "BRV-1942-PRF-011": 18,
+      "BRV-1942-PRF-012": 52,
+      "BRV-1942-PRF-012E": 6,
+      "BRV-1942-PRF-013": 205,
+      "BRV-1942-PRF-014": 7
+    }
   }
 }

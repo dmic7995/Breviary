@@ -28,6 +28,13 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from office_profiles import (
+    SPECIAL_OVERRIDE_SLOTS,
+    build_office_profiles,
+    resolve_profile_for_calendar_day,
+    resolve_profile_for_sanctoral,
+    resolve_profile_for_temporal,
+)
 
 try:
     import yaml
@@ -709,6 +716,10 @@ def build_hours_skeleton(corpus: dict) -> dict:
     total_slots = 0
     total_subslots = 0
     for h in hours_spec:
+        # Inject first-class special override slots (Tenebrae, Easter Octave Haec dies, Defunctorum)
+        extras = SPECIAL_OVERRIDE_SLOTS.get(h["hour"], [])
+        if extras:
+            h["slots"] = sorted(h["slots"] + extras, key=lambda sl: sl["serial_id"])
         total_slots += len(h["slots"])
         for sl in h["slots"]:
             total_subslots += len(sl.get("subslots", []))
@@ -963,8 +974,8 @@ def canonicalize_temporal_id(oid: str) -> tuple[str, str | None]:
         "de_Quin_f5": ("AshWed_f5", "Feria V post Cineres"),
         "de_Quin_f6": ("AshWed_f6", "Feria VI post Cineres"),
         "de_Quin_fs": ("AshWed_fs", "Sabbatum post Cineres"),
-        "WhitSaturday": ("V_Pentecost", "Vigilia Pentecostes (alias WhitSaturday)"),
-        "WhitSunday": ("Pentecost", "Dominica Pentecostes (alias WhitSunday)"),
+        "WhitSaturday": ("8Easter_fs", "Sabbatum in Albis (ordotools ID WhitSaturday = White Saturday)"),
+        "WhitSunday": ("D_Easter_1", "Dominica in Albis (ordotools ID WhitSunday = White/Low Sunday)"),
         "8_in_8_CorpusChristi": ("8_CorpusChristi", "Octave day of Corpus Christi"),
         "8_in_8_SacredHeart": ("8_SacredHeart", "Octave day of the Sacred Heart"),
         "in_8_Ascension_7": ("8_Ascension", "Octave day of the Ascension"),
@@ -1120,7 +1131,8 @@ def classify_temporal(cid: str, title_la: str) -> tuple[str, int, str, str | Non
     m = re.match(r"^de_Palm_(f[2-6s])$", cid)
     if m:
         d = fday[m.group(1)]
-        return "T05", 60 + d, "feria", f"Tempora/Quad6-{d - 1}.txt"
+        dkind = "triduum" if m.group(1) in ("f5", "f6", "fs") else "feria"
+        return "T05", 60 + d, dkind, f"Tempora/Quad6-{d - 1}.txt"
 
     # --- T06: PASCHA & ASCENSIO ---
     pasc_fixed = {
@@ -1370,6 +1382,7 @@ def build_tempora_registry(corpus: dict, cal_days: dict, temp_yaml: list[dict]) 
                 "observed_count_2025_2030": len(ent["observed_dates_2025_2030"]),
                 "sample_dates": ent["observed_dates_2025_2030"][:3],
             }
+            record["office_profile_id"] = resolve_profile_for_temporal(record)
             if ent["variant_notes"]:
                 record["variant_notes"] = ent["variant_notes"][:4]
             entries.append(record)
@@ -1589,6 +1602,7 @@ def build_sancti_registry(corpus: dict, cal_days: dict, roman_yaml: list[dict], 
                 "supplement_1942": cite_span(sup_pages[:6]) if sup_pages and scan_pages_use != sup_pages else None,
                 "do_ref": do_ref,
             }
+            rec["office_profile_id"] = resolve_profile_for_sanctoral(rec)
             if ed_note:
                 rec["edition_note"] = ed_note
             entries.append(rec)
@@ -1613,13 +1627,15 @@ def build_sancti_registry(corpus: dict, cal_days: dict, roman_yaml: list[dict], 
 # 5. Update hours/<Hour>/ordinary/00-skeleton.{json,md} & Generate REGISTRY.md
 # ---------------------------------------------------------------------------
 
-def update_hour_skeleton_files(hours_reg: dict):
-    """Enrich existing hours/<Hour>/ordinary/00-skeleton.{json,md} with canonical serial IDs."""
+def update_hour_skeleton_files(hours_reg: dict, profiles_reg: dict):
+    """Enrich existing hours/<Hour>/ordinary/00-skeleton.{json,md} with canonical serial IDs and modular profile combinations."""
+    by_hour_combos = profiles_reg.get("by_hour_combinations", {})
     for h in hours_reg["hours"]:
         if h["hour"] == "Ante_Post":
             continue
         ord_dir = HOURS_DIR / h["hour"] / "ordinary"
         ord_dir.mkdir(parents=True, exist_ok=True)
+        hcombo = by_hour_combos.get(h["hour"], {})
         out = {
             "serial_id": h["serial_id"],
             "hour_code": h["hour_code"],
@@ -1627,6 +1643,9 @@ def update_hour_skeleton_files(hours_reg: dict):
             "latin_name": h["latin_name"],
             "english_name": h["english_name"],
             "ordinarium_1942": h["ordinarium_1942"],
+            "baseline_profile": hcombo.get("baseline_profile", "BRV-1942-PRF-000"),
+            "baseline_slot_sequence": hcombo.get("baseline_slot_sequence", []),
+            "profile_combinations": hcombo.get("combinations", []),
             "ordinary": [
                 {
                     "serial_id": sl["serial_id"],
@@ -1651,6 +1670,9 @@ def update_hour_skeleton_files(hours_reg: dict):
             f"- **Latin:** {h['latin_name']}",
             f"- **1942 Ordinarium Source:** {h['ordinarium_1942']['citation'] if h['ordinarium_1942'] else 'N/A'}",
             f"- **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)",
+            f"- **Baseline Slot Combination (`BRV-1942-PRF-000`):** `{' → '.join(x.split('-')[-1] for x in hcombo.get('baseline_slot_sequence', []))}`",
+            "",
+            "## All Serialized Slots",
             "",
             "| Serial ID | Slot | Liturgical Element | Mutability | Source Layer |",
             "|---|---|---|---|---|",
@@ -1659,10 +1681,22 @@ def update_hour_skeleton_files(hours_reg: dict):
             md.append(f"| `{sl['serial_id']}` | `{sl['slot']}` | {sl['title_la']} | `{sl['mutability']}` | `{sl['source_layer']}` |")
             for sub in sl.get("subslots", []):
                 md.append(f"| `{sub['serial_id']}` | `↳ {sub['slot']}` | {sub['title_la']} | `{sub['mutability']}` | `{sl['source_layer']}` |")
+        md.extend([
+            "",
+            "## Modular Slot-ID Combinations by Office Profile",
+            "",
+            "| Kind | Slot Sequence (`BRV-1942-" + h["hour_code"] + "-...`) | Active Profiles |",
+            "|---|---|---|",
+        ])
+        for comb in hcombo.get("combinations", []):
+            kind = "**Baseline**" if comb["is_baseline"] else ("**Macroscopic Override**" if comb["macroscopic_override"] else "Modular Variant")
+            seq = " → ".join(s.replace(f"BRV-1942-{h['hour_code']}-", "") for s in comb["slot_sequence"])
+            profs = ", ".join(f"`{p.replace('BRV-1942-', '')}`" for p in comb["used_by_profiles"])
+            md.append(f"| {kind} | `{seq}` | {profs} |")
         (ord_dir / "00-skeleton.md").write_text("\n".join(md) + "\n", encoding="utf-8")
 
 
-def write_registry_markdown(hours_reg: dict, psalt_reg: dict, comm_reg: dict, temp_reg: dict, sanc_reg: dict, master_idx: dict):
+def write_registry_markdown(hours_reg: dict, profiles_reg: dict, psalt_reg: dict, comm_reg: dict, temp_reg: dict, sanc_reg: dict, master_idx: dict):
     lines = [
         "# Breviarium Romanum (1942) — Canonical Serial ID Registry",
         "",
@@ -1674,16 +1708,33 @@ def write_registry_markdown(hours_reg: dict, psalt_reg: dict, comm_reg: dict, te
         "",
         "| Domain | Pattern | Count | Description |",
         "|---|---|---:|---|",
-        f"| Ante / Post & 8 Canonical Hours | `BRV-1942-H<00..08>-<NNN>[.<NN>]` | {hours_reg['counts']['total_serial_nodes']} slots/subslots | Fixed Ordinary & variable Proper skeleton slots per Hour |",
+        f"| Ante / Post & 8 Canonical Hours | `BRV-1942-H<00..08>-<NNN>[.<NN>]` | {hours_reg['counts']['total_serial_nodes']} slots/subslots | Fixed Ordinary, variable Proper, and special override slots per Hour |",
+        f"| Modular Office Profiles | `BRV-1942-PRF-<000..014>[E|P]` | {profiles_reg['counts']['total_profiles']} profiles | Baseline + seasonal/feast/Triduum/All Souls slot-ID combinations per Hour |",
         f"| Weekly Psalter | `BRV-1942-P<01..07>-H<01..08>` | 56 blocks | Dominica–Sabbato × 8 Hours (`corpus_1942/Psalterium/`) |",
         f"| Proprium de Tempore | `BRV-1942-T<01..07>-<NNN>` | {temp_reg['total_canonical_entries']} canonical days | All liturgical seasons, Sundays, ferias, vigils, octaves, Ember Days, resumed weeks |",
         f"| Proprium Sanctorum | `BRV-1942-S<01..12>-<DD><N>` | {sanc_reg['total_sanctoral_entries']} entries | Complete fixed-date Sanctoral cycle (`01-01`–`12-31`), self-sorting by calendar date |",
         f"| Commune Sanctorum | `BRV-1942-C<01..12>` | {len(comm_reg['commune'])} classes | Common of Apostles, Martyrs, Confessors, Virgins, Dedication, B.M.V. |",
         f"| Supplements & Bound Inserts | `BRV-1942-SUP-<001..003>` | {len(comm_reg['supplements'])} offices | Assumption 1950, Immaculate Heart, Queenship of B.M.V. 1954 |",
         "",
-        "## 2. Canonical Hour Skeletons (`H00`–`H08`)",
+        "## 2. Modular Office Profiles (`PRF-000` Baseline → Macroscopic Overrides)",
         "",
+        "Every Hour uses a **baseline slot-ID combination** (`BRV-1942-PRF-000`, e.g., a regular Double feast on a Wednesday in September).",
+        "Standard days cycle cleanly by swapping only Psalter/Proper/Preces/Nocturn bindings; only extraordinary days (`macroscopic_change: true`,",
+        "such as **Sacrum Triduum / Tenebræ**, **Easter Octave *Hæc dies***, **Pentecost Octave**, **Epiphany Matins**, and **All Souls' Day**)",
+        "alter the macroscopic Hour skeleton.",
+        "",
+        "| Profile ID | Liturgical Day / Feast Type | Macroscopic Override? | Hours Modified vs Baseline |",
+        "|---|---|---|---|",
     ]
+    for pr in profiles_reg["profiles"]:
+        mod_hrs = ", ".join(pr["delta_vs_baseline"].keys()) if pr["delta_vs_baseline"] else "— (Baseline)"
+        mflag = "**YES**" if pr["macroscopic_change"] else "No (modular cycling)"
+        lines.append(f"| `{pr['serial_id']}` | {pr['name_en']} | {mflag} | {mod_hrs} |")
+    lines.extend([
+        "",
+        "## 3. Canonical Hour Skeletons (`H00`–`H08`)",
+        "",
+    ])
     for h in hours_reg["hours"]:
         cite = h["ordinarium_1942"]["citation"] if h.get("ordinarium_1942") else "—"
         lines.append(f"### `{h['serial_id']}` — {h['hour']} (*{h['latin_name']}*) · {cite}")
@@ -1781,6 +1832,7 @@ def main():
             roman_yaml = yaml.safe_load(rp.read_text(encoding="utf-8")).get("feasts", [])
 
     hours_reg = build_hours_skeleton(corpus)
+    profiles_reg = build_office_profiles()
     psalt_reg = build_psalter_registry(corpus)
     comm_reg = build_commune_and_supplements(corpus)
     temp_reg, temp_oid_map = build_tempora_registry(corpus, cal_days, temp_yaml)
@@ -1791,12 +1843,24 @@ def main():
 
     # --- Strict Verification Checks ---
     all_serials: list[str] = []
+    valid_hour_slots: set[str] = set()
     for h in hours_reg["hours"]:
         all_serials.append(h["serial_id"])
         for sl in h["slots"]:
             all_serials.append(sl["serial_id"])
+            valid_hour_slots.add(sl["serial_id"])
             for sub in sl.get("subslots", []):
                 all_serials.append(sub["serial_id"])
+                valid_hour_slots.add(sub["serial_id"])
+
+    valid_profiles: set[str] = set()
+    for pr in profiles_reg["profiles"]:
+        all_serials.append(pr["serial_id"])
+        valid_profiles.add(pr["serial_id"])
+        for hname, hcfg in pr["hours"].items():
+            for sid in hcfg["slots"]:
+                assert sid in valid_hour_slots, f"UNKNOWN SLOT ID {sid} IN PROFILE {pr['serial_id']} ({hname})"
+
     for wd in psalt_reg["weekdays"]:
         all_serials.append(wd["serial_id"])
         for hr in wd["hours"]:
@@ -1807,26 +1871,33 @@ def main():
         all_serials.append(s["serial_id"])
     for e in temp_reg["entries"]:
         all_serials.append(e["serial_id"])
+        assert e["office_profile_id"] in valid_profiles, f"INVALID PROFILE {e['office_profile_id']} ON {e['serial_id']}"
     for e in sanc_reg["entries"]:
         all_serials.append(e["serial_id"])
+        assert e["office_profile_id"] in valid_profiles, f"INVALID PROFILE {e['office_profile_id']} ON {e['serial_id']}"
 
     dups = [k for k, v in collections.Counter(all_serials).items() if v > 1]
     assert not dups, f"DUPLICATE SERIAL IDs DETECTED: {dups}"
 
-    # Verify 100% of 2025..2030 calendar days resolve to a valid serial ID
+    # Verify 100% of 2025..2030 calendar days resolve to BOTH a valid serial ID and a valid Office Profile
     unresolved_days = []
+    profile_dist = collections.Counter()
     for iso, rec in sorted(cal_days.items()):
         pid = rec["primary"]["id"]
         if pid not in ordotools_map:
             unresolved_days.append((iso, pid, rec["primary"]["title"]))
+        prof_id = resolve_profile_for_calendar_day(rec)
+        assert prof_id in valid_profiles, f"INVALID CALENDAR PROFILE {prof_id} ON {iso}"
+        profile_dist[prof_id] += 1
     assert not unresolved_days, f"UNRESOLVED CALENDAR DAYS: {unresolved_days[:10]}"
 
     master_index = {
-        "schema_version": "1.0.0",
+        "schema_version": "1.1.0",
         "edition": "Breviarium Romanum (1942, Divino Afflatu)",
         "prefix": "BRV-1942",
         "files": {
             "hours_skeleton": "hours_skeleton.json",
+            "office_profiles": "office_profiles.json",
             "psalterium": "psalterium_registry.json",
             "commune_and_supplements": "commune_registry.json",
             "tempora_propers": "tempora_propers.json",
@@ -1837,6 +1908,8 @@ def main():
         "counts": {
             "hours_including_ante_post": hours_reg["counts"]["hours_including_ante_post"],
             "hour_slots_and_subslots": hours_reg["counts"]["total_serial_nodes"],
+            "office_profiles": profiles_reg["counts"]["total_profiles"],
+            "macroscopic_override_profiles": profiles_reg["counts"]["macroscopic_override_profiles"],
             "psalter_blocks": sum(len(w["hours"]) for w in psalt_reg["weekdays"]),
             "commune_classes": len(comm_reg["commune"]),
             "supplements": len(comm_reg["supplements"]),
@@ -1850,12 +1923,14 @@ def main():
             "calendar_days_total": len(cal_days),
             "calendar_days_resolved": len(cal_days) - len(unresolved_days),
             "calendar_coverage_pct": 100.0,
+            "calendar_profile_distribution_2025_2030": dict(sorted(profile_dist.items())),
         },
     }
 
     artifacts = {
         "index.json": master_index,
         "hours_skeleton.json": hours_reg,
+        "office_profiles.json": profiles_reg,
         "psalterium_registry.json": psalt_reg,
         "commune_registry.json": comm_reg,
         "tempora_propers.json": temp_reg,
@@ -1868,8 +1943,8 @@ def main():
         (REG_DIR / fname).write_text(pretty, encoding="utf-8")
         (DOCS_REG_DIR / fname).write_text(pretty if fname == "index.json" else compact, encoding="utf-8")
 
-    update_hour_skeleton_files(hours_reg)
-    write_registry_markdown(hours_reg, psalt_reg, comm_reg, temp_reg, sanc_reg, master_index)
+    update_hour_skeleton_files(hours_reg, profiles_reg)
+    write_registry_markdown(hours_reg, profiles_reg, psalt_reg, comm_reg, temp_reg, sanc_reg, master_index)
 
     print("Built canonical BRV-1942 Serial ID Registries -> corpus_1942/registry/ & docs/data/registry/")
     print(json.dumps(master_index["counts"], indent=2))

@@ -24,6 +24,7 @@ import json
 import re
 import unicodedata
 from pathlib import Path
+from office_profiles import resolve_profile_for_calendar_day
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS_DIR = ROOT / "corpus_1942"
@@ -476,9 +477,11 @@ def main():
     DOCS_REC.mkdir(parents=True, exist_ok=True)
 
     corpus = load_corpus()
-    # Load canonical BRV-1942 serial ID maps if built
+    # Load canonical BRV-1942 serial ID & Office Profile maps if built
     reg_dir = CORPUS_DIR / "registry"
     oid_serial_map = json.loads((reg_dir / "ordotools_id_map.json").read_text(encoding="utf-8")) if (reg_dir / "ordotools_id_map.json").exists() else {}
+    profiles_data = json.loads((reg_dir / "office_profiles.json").read_text(encoding="utf-8")) if (reg_dir / "office_profiles.json").exists() else {"profiles": []}
+    profiles_by_id = {p["serial_id"]: p for p in profiles_data.get("profiles", [])}
     hour_serial_map = {
         "Matins": "BRV-1942-H01", "Lauds": "BRV-1942-H02", "Prime": "BRV-1942-H03",
         "Terce": "BRV-1942-H04", "Sext": "BRV-1942-H05", "None": "BRV-1942-H06",
@@ -549,16 +552,26 @@ def main():
 
             prim_serial = oid_serial_map.get(prim.get("id", ""))
             comm_serial = comm_serial_map.get(val["commune_class"]) if val["commune_class"] else None
+            prof_id = resolve_profile_for_calendar_day(day)
+            prof_obj = profiles_by_id.get(prof_id) or {}
+            hour_slot_seqs = {
+                h: (prof_obj.get("hours", {}).get(h, {}).get("slots") or [])
+                for h in HOURS
+            }
             day_out = {
                 "head": f"{prim.get('title', '')} · {prim.get('rank', '')}".strip(" ·"),
                 "serial_id": prim_serial,
+                "office_profile_id": prof_id,
+                "macroscopic_override": bool(prof_obj.get("macroscopic_change", False)),
                 "commune_serial_id": comm_serial,
+                "hour_slot_sequences": hour_slot_seqs,
                 "validation": {
                     "status": val["status"],
                     "note": val["note"],
                     "citation": cite_span(val["proper_pages"]),
                     "commune": val["commune_class"],
                     "serial_id": prim_serial,
+                    "office_profile_id": prof_id,
                 },
             }
 
@@ -577,11 +590,16 @@ def main():
                 # 2. Ordinarium (1942 scanned non-changing skeleton for this Hour, sliced cleanly at Hour start)
                 ord_pages = corpus["Ordinarium"].get(hour, {}).get("pages", [])
                 h_sid = hour_serial_map.get(hour, "")
+                active_slots = hour_slot_seqs.get(hour) or []
+                prof_short = prof_id.replace("BRV-1942-", "")
                 if ord_pages:
-                    blocks.append(["h", f"Ordinarium · {hour}", f"{h_sid} · 1942 Scanned Skeleton", {
+                    mode_tag = "Macroscopic Override" if prof_obj.get("macroscopic_change") else "Modular Baseline/Cycle"
+                    blocks.append(["h", f"Ordinarium · {hour}", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
                         "status": "verified",
                         "source": "1942",
                         "serial_id": h_sid,
+                        "office_profile_id": prof_id,
+                        "slot_sequence": active_slots,
                         "cite": cite_span(ord_pages),
                     }])
                     blocks.extend(format_lines_to_blocks(ord_pages, str_idx, str_list, max_paras=16, start_pat=HOUR_START_PAT.get(hour)))

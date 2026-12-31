@@ -43,7 +43,7 @@
       "latin": "Tempus Paschale",
       "english": "Paschaltide",
       "corpus_key": "Pascha",
-      "count": 71
+      "count": 72
     },
     "T07": {
       "season": "Pentecoste_Post_Pentecosten",
@@ -53,7 +53,7 @@
       "count": 266
     }
   },
-  "total_canonical_entries": 486,
+  "total_canonical_entries": 487,
   "total_ordotools_ids_mapped": 746,
   "entries": [
     {
@@ -132,7 +132,8 @@
         "2025-11-30",
         "2026-11-29",
         "2027-11-28"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T01-012",
@@ -163,7 +164,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-11-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-013",
@@ -213,7 +215,8 @@
       "sample_dates": [
         "2026-12-01",
         "2028-12-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-014",
@@ -245,7 +248,8 @@
       "sample_dates": [
         "2027-12-01",
         "2029-12-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-015",
@@ -276,7 +280,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-12-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-016",
@@ -307,7 +312,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2025-12-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-017",
@@ -338,7 +344,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-12-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-020",
@@ -416,7 +423,8 @@
         "2025-12-07",
         "2026-12-06",
         "2027-12-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T01-022",
@@ -445,7 +453,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv2-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-023",
@@ -474,7 +483,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv2-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-024",
@@ -503,7 +513,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv2-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-025",
@@ -532,7 +543,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv2-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-026",
@@ -561,7 +573,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv2-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-027",
@@ -590,7 +603,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv2-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-030",
@@ -668,7 +682,8 @@
         "2025-12-14",
         "2026-12-13",
         "2027-12-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T01-032",
@@ -700,7 +715,8 @@
       "sample_dates": [
         "2028-12-18",
         "2029-12-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-033",
@@ -751,7 +767,8 @@
         "2028-12-19",
         "2029-12-18",
         "2030-12-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-034",
@@ -802,7 +819,8 @@
         "2025-12-17",
         "2028-12-20",
         "2029-12-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-035",
@@ -831,7 +849,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv3-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-036",
@@ -864,7 +883,8 @@
         "2025-12-18",
         "2026-12-17",
         "2029-12-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-037",
@@ -915,7 +935,8 @@
         "2025-12-19",
         "2026-12-18",
         "2027-12-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-038",
@@ -944,7 +965,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv3-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-039",
@@ -995,7 +1017,8 @@
         "2025-12-20",
         "2026-12-19",
         "2027-12-18"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-040",
@@ -1024,7 +1047,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv3-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-041",
@@ -1102,7 +1126,8 @@
         "2025-12-21",
         "2026-12-20",
         "2027-12-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T01-042",
@@ -1134,7 +1159,8 @@
       "sample_dates": [
         "2027-12-20",
         "2030-12-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-043",
@@ -1184,7 +1210,8 @@
       "sample_dates": [
         "2025-12-23",
         "2026-12-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-044",
@@ -1216,7 +1243,8 @@
       "sample_dates": [
         "2026-12-23",
         "2027-12-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-045",
@@ -1247,7 +1275,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-12-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-046",
@@ -1276,7 +1305,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv4-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-047",
@@ -1305,7 +1335,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Adv4-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T01-048",
@@ -1385,6 +1416,7 @@
         "2026-12-24",
         "2027-12-24"
       ],
+      "office_profile_id": "BRV-1942-PRF-008",
       "variant_notes": [
         "Vigil of the Nativity occurring on Sunday"
       ]
@@ -1465,7 +1497,8 @@
         "2025-12-25",
         "2026-12-25",
         "2027-12-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T02-011",
@@ -1556,7 +1589,8 @@
         "2025-12-26",
         "2026-12-26",
         "2027-12-26"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-T02-012",
@@ -1634,7 +1668,8 @@
         "2025-12-27",
         "2026-12-27",
         "2027-12-27"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-T02-013",
@@ -1712,7 +1747,8 @@
         "2025-12-28",
         "2026-12-28",
         "2027-12-28"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-T02-014",
@@ -1774,6 +1810,7 @@
         "2026-12-29",
         "2027-12-29"
       ],
+      "office_profile_id": "BRV-1942-PRF-000",
       "variant_notes": [
         "S. Thomæ Cantuariensis occurring on Sunday"
       ]
@@ -1854,7 +1891,8 @@
         "2028-12-31",
         "2029-12-30",
         "2030-12-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T02-021",
@@ -1932,7 +1970,8 @@
         "2025-12-30",
         "2026-12-30",
         "2027-12-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T02-026",
@@ -2010,6 +2049,7 @@
         "2028-12-30",
         "2030-12-30"
       ],
+      "office_profile_id": "BRV-1942-PRF-013",
       "variant_notes": [
         "Spelling alias in ordotools temporal_cycle.yaml"
       ]
@@ -2074,6 +2114,7 @@
         "2026-12-31",
         "2027-12-31"
       ],
+      "office_profile_id": "BRV-1942-PRF-000",
       "variant_notes": [
         "S. Silvestri I occurring on Sunday"
       ]
@@ -2154,7 +2195,8 @@
         "2026-01-01",
         "2027-01-01",
         "2028-01-01"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T02-032",
@@ -2205,7 +2247,8 @@
         "2026-01-02",
         "2027-01-02",
         "2031-01-02"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-T02-033",
@@ -2256,7 +2299,8 @@
         "2026-01-03",
         "2028-01-03",
         "2029-01-03"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-T02-034",
@@ -2308,7 +2352,8 @@
         "2027-01-04",
         "2028-01-04",
         "2029-01-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-T02-040",
@@ -2388,6 +2433,7 @@
         "2027-01-03",
         "2028-01-02"
       ],
+      "office_profile_id": "BRV-1942-PRF-012",
       "variant_notes": [
         "Holy Name of Jesus occurring on Jan 2 (Octave of St. Stephen)"
       ]
@@ -2468,7 +2514,8 @@
         "2026-01-05",
         "2027-01-05",
         "2028-01-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-T03-001",
@@ -2546,7 +2593,8 @@
         "2026-01-06",
         "2027-01-06",
         "2028-01-06"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012E"
     },
     {
       "serial_id": "BRV-1942-T03-002",
@@ -2597,7 +2645,8 @@
         "2026-01-07",
         "2027-01-07",
         "2028-01-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-003",
@@ -2661,7 +2710,8 @@
         "2026-01-08",
         "2027-01-08",
         "2028-01-08"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-004",
@@ -2712,7 +2762,8 @@
         "2026-01-09",
         "2027-01-09",
         "2029-01-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-005",
@@ -2763,7 +2814,8 @@
         "2026-01-10",
         "2028-01-10",
         "2029-01-10"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-006",
@@ -2814,7 +2866,8 @@
         "2027-01-11",
         "2028-01-11",
         "2029-01-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-007",
@@ -2865,7 +2918,8 @@
         "2026-01-12",
         "2027-01-12",
         "2028-01-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-008",
@@ -2912,7 +2966,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-009",
@@ -2990,7 +3045,8 @@
         "2026-01-13",
         "2027-01-13",
         "2028-01-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T03-010",
@@ -3077,7 +3133,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Epi1-0.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-011",
@@ -3151,7 +3208,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Epi1-0.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-012",
@@ -3231,6 +3289,7 @@
         "2027-01-10",
         "2028-01-09"
       ],
+      "office_profile_id": "BRV-1942-PRF-012",
       "variant_notes": [
         "Feast of the Holy Family (Sunday within Epiphany Octave)"
       ]
@@ -3262,7 +3321,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi1-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-014",
@@ -3291,7 +3351,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi1-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-015",
@@ -3320,7 +3381,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi1-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-016",
@@ -3349,7 +3411,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi1-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-017",
@@ -3378,7 +3441,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi1-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-018",
@@ -3407,7 +3471,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi1-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-020",
@@ -3498,7 +3563,8 @@
         "2026-01-18",
         "2027-01-17",
         "2028-01-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-022",
@@ -3527,7 +3593,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi2-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-023",
@@ -3556,7 +3623,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi2-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-024",
@@ -3585,7 +3653,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi2-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-025",
@@ -3614,7 +3683,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi2-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-026",
@@ -3643,7 +3713,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi2-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-027",
@@ -3672,7 +3743,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi2-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-030",
@@ -3763,7 +3835,8 @@
         "2026-01-25",
         "2027-01-23",
         "2028-01-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-032",
@@ -3792,7 +3865,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi3-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-033",
@@ -3821,7 +3895,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi3-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-034",
@@ -3850,7 +3925,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi3-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-035",
@@ -3879,7 +3955,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi3-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-036",
@@ -3908,7 +3985,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi3-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-037",
@@ -3937,7 +4015,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi3-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-040",
@@ -4015,7 +4094,8 @@
         "2026-01-31",
         "2028-01-30",
         "2029-01-27"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-042",
@@ -4044,7 +4124,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi4-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-043",
@@ -4073,7 +4154,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi4-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-044",
@@ -4102,7 +4184,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi4-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-045",
@@ -4131,7 +4214,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi4-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-046",
@@ -4160,7 +4244,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi4-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-047",
@@ -4189,7 +4274,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi4-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-050",
@@ -4267,7 +4353,8 @@
         "2028-02-06",
         "2030-02-10",
         "2031-02-08"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-052",
@@ -4296,7 +4383,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi5-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-053",
@@ -4325,7 +4413,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi5-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-054",
@@ -4356,7 +4445,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-02-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-055",
@@ -4385,7 +4475,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi5-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-056",
@@ -4414,7 +4505,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi5-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-057",
@@ -4443,7 +4535,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi5-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-060",
@@ -4520,7 +4613,8 @@
       "sample_dates": [
         "2028-02-12",
         "2030-02-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T03-062",
@@ -4549,7 +4643,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi6-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-063",
@@ -4578,7 +4673,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi6-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-064",
@@ -4607,7 +4703,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi6-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-065",
@@ -4636,7 +4733,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi6-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-066",
@@ -4665,7 +4763,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi6-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T03-067",
@@ -4694,7 +4793,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Epi6-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T04-010",
@@ -4772,7 +4872,8 @@
         "2026-02-01",
         "2027-01-24",
         "2028-02-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T04-012",
@@ -4801,7 +4902,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Quadp1-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-013",
@@ -4863,7 +4965,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-02-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-014",
@@ -4895,7 +4998,8 @@
       "sample_dates": [
         "2028-02-16",
         "2030-02-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-015",
@@ -4928,7 +5032,8 @@
         "2028-02-17",
         "2030-02-21",
         "2031-02-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-016",
@@ -4957,7 +5062,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Quadp1-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-017",
@@ -4986,7 +5092,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Quadp1-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-020",
@@ -5064,7 +5171,8 @@
         "2026-02-08",
         "2027-01-31",
         "2028-02-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T04-022",
@@ -5096,7 +5204,8 @@
       "sample_dates": [
         "2028-02-21",
         "2031-02-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-023",
@@ -5158,7 +5267,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-02-26"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-024",
@@ -5189,7 +5299,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2031-02-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-025",
@@ -5222,7 +5333,8 @@
         "2028-02-24",
         "2030-02-28",
         "2031-02-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-026",
@@ -5255,7 +5367,8 @@
         "2026-02-13",
         "2030-03-01",
         "2031-02-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-027",
@@ -5284,7 +5397,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Quadp2-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-030",
@@ -5362,7 +5476,8 @@
         "2026-02-15",
         "2027-02-07",
         "2028-02-27"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T04-032",
@@ -5393,7 +5508,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-02-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-033",
@@ -5457,7 +5573,8 @@
         "2026-02-17",
         "2028-02-29",
         "2029-02-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T04-034",
@@ -5510,6 +5627,7 @@
         "2027-02-10",
         "2028-03-01"
       ],
+      "office_profile_id": "BRV-1942-PRF-007",
       "variant_notes": [
         "Feria IV post Quinquagesimam (Ash Wednesday)"
       ]
@@ -5565,6 +5683,7 @@
         "2028-03-02",
         "2029-02-15"
       ],
+      "office_profile_id": "BRV-1942-PRF-007",
       "variant_notes": [
         "Feria V post Cineres"
       ]
@@ -5620,6 +5739,7 @@
         "2028-03-03",
         "2029-02-16"
       ],
+      "office_profile_id": "BRV-1942-PRF-007",
       "variant_notes": [
         "Feria VI post Cineres"
       ]
@@ -5675,6 +5795,7 @@
         "2027-02-13",
         "2029-02-17"
       ],
+      "office_profile_id": "BRV-1942-PRF-007",
       "variant_notes": [
         "Sabbatum post Cineres"
       ]
@@ -5710,7 +5831,8 @@
         "2026-03-02",
         "2026-03-16",
         "2027-02-15"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-003",
@@ -5774,7 +5896,8 @@
         "2026-03-03",
         "2027-02-16",
         "2027-03-02"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-004",
@@ -5807,7 +5930,8 @@
         "2026-03-11",
         "2027-03-03",
         "2028-03-15"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-005",
@@ -5840,7 +5964,8 @@
         "2026-02-26",
         "2026-03-05",
         "2027-02-18"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-006",
@@ -5873,7 +5998,8 @@
         "2026-03-13",
         "2026-03-20",
         "2027-02-26"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-007",
@@ -5906,7 +6032,8 @@
         "2026-03-14",
         "2027-03-13",
         "2028-04-01"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-010",
@@ -5984,7 +6111,8 @@
         "2026-02-22",
         "2027-02-14",
         "2028-03-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T05-014",
@@ -6035,7 +6163,8 @@
         "2026-02-25",
         "2027-02-17",
         "2029-02-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-016",
@@ -6085,7 +6214,8 @@
       "sample_dates": [
         "2027-02-19",
         "2030-03-15"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-017",
@@ -6136,7 +6266,8 @@
         "2026-02-28",
         "2027-02-20",
         "2028-03-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-020",
@@ -6214,7 +6345,8 @@
         "2026-03-01",
         "2027-02-21",
         "2028-03-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T05-030",
@@ -6292,7 +6424,8 @@
         "2026-03-08",
         "2027-02-28",
         "2028-03-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T05-040",
@@ -6370,7 +6503,8 @@
         "2026-03-15",
         "2027-03-07",
         "2028-03-26"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T05-050",
@@ -6448,7 +6582,8 @@
         "2026-03-22",
         "2027-03-14",
         "2028-04-02"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T05-052",
@@ -6481,7 +6616,8 @@
         "2026-03-23",
         "2027-03-15",
         "2028-04-03"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-053",
@@ -6545,7 +6681,8 @@
         "2027-03-16",
         "2029-03-20",
         "2030-04-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-054",
@@ -6576,7 +6713,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-04-10"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-055",
@@ -6609,7 +6747,8 @@
         "2026-03-26",
         "2028-04-06",
         "2029-03-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-056",
@@ -6687,7 +6826,8 @@
         "2026-03-27",
         "2028-04-07",
         "2029-03-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-T05-057",
@@ -6716,7 +6856,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Quad5-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-058",
@@ -6748,7 +6889,8 @@
       "sample_dates": [
         "2027-03-20",
         "2028-04-08"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-060",
@@ -6826,7 +6968,8 @@
         "2026-03-29",
         "2027-03-21",
         "2028-04-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-006"
     },
     {
       "serial_id": "BRV-1942-T05-062",
@@ -6877,7 +7020,8 @@
         "2026-03-30",
         "2027-03-22",
         "2028-04-10"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-063",
@@ -6928,7 +7072,8 @@
         "2026-03-31",
         "2027-03-23",
         "2028-04-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-064",
@@ -6979,7 +7124,8 @@
         "2026-04-01",
         "2027-03-24",
         "2028-04-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T05-065",
@@ -6989,18 +7135,45 @@
       "ordotools_ids": [
         "de_Palm_f5"
       ],
-      "day_kind": "feria",
+      "day_kind": "triduum",
       "title_la": "Feria V in Cœna Domini",
       "title_en": "Maundy Thursday",
       "rank": "Duplex I classis",
       "rank_code": "d I cl",
       "color": "white",
       "proper_hour_slots": [
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
         "BRV-1942-H01-060.05",
         "BRV-1942-H01-060.06",
         "BRV-1942-H01-060.07",
+        "BRV-1942-H01-070.05",
+        "BRV-1942-H01-070.06",
+        "BRV-1942-H01-070.07",
+        "BRV-1942-H01-080.05",
+        "BRV-1942-H01-080.06",
+        "BRV-1942-H01-080.07",
+        "BRV-1942-H02-020",
+        "BRV-1942-H02-030",
+        "BRV-1942-H02-040",
+        "BRV-1942-H02-050",
         "BRV-1942-H02-060",
         "BRV-1942-H02-080",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H04-030",
+        "BRV-1942-H04-040",
+        "BRV-1942-H04-070",
+        "BRV-1942-H05-030",
+        "BRV-1942-H05-040",
+        "BRV-1942-H05-070",
+        "BRV-1942-H06-030",
+        "BRV-1942-H06-040",
+        "BRV-1942-H06-070",
+        "BRV-1942-H07-020",
+        "BRV-1942-H07-030",
+        "BRV-1942-H07-040",
+        "BRV-1942-H07-050",
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
@@ -7030,7 +7203,8 @@
         "2026-04-02",
         "2027-03-25",
         "2028-04-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-011"
     },
     {
       "serial_id": "BRV-1942-T05-066",
@@ -7040,18 +7214,45 @@
       "ordotools_ids": [
         "de_Palm_f6"
       ],
-      "day_kind": "feria",
+      "day_kind": "triduum",
       "title_la": "Feria VI in Parasceve",
       "title_en": "Good Friday",
       "rank": "Duplex I classis",
       "rank_code": "d I cl",
       "color": "black",
       "proper_hour_slots": [
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
         "BRV-1942-H01-060.05",
         "BRV-1942-H01-060.06",
         "BRV-1942-H01-060.07",
+        "BRV-1942-H01-070.05",
+        "BRV-1942-H01-070.06",
+        "BRV-1942-H01-070.07",
+        "BRV-1942-H01-080.05",
+        "BRV-1942-H01-080.06",
+        "BRV-1942-H01-080.07",
+        "BRV-1942-H02-020",
+        "BRV-1942-H02-030",
+        "BRV-1942-H02-040",
+        "BRV-1942-H02-050",
         "BRV-1942-H02-060",
         "BRV-1942-H02-080",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H04-030",
+        "BRV-1942-H04-040",
+        "BRV-1942-H04-070",
+        "BRV-1942-H05-030",
+        "BRV-1942-H05-040",
+        "BRV-1942-H05-070",
+        "BRV-1942-H06-030",
+        "BRV-1942-H06-040",
+        "BRV-1942-H06-070",
+        "BRV-1942-H07-020",
+        "BRV-1942-H07-030",
+        "BRV-1942-H07-040",
+        "BRV-1942-H07-050",
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
@@ -7081,7 +7282,8 @@
         "2026-04-03",
         "2027-03-26",
         "2028-04-14"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-011"
     },
     {
       "serial_id": "BRV-1942-T05-067",
@@ -7091,30 +7293,58 @@
       "ordotools_ids": [
         "de_Palm_fs"
       ],
-      "day_kind": "feria",
+      "day_kind": "triduum",
       "title_la": "Sabbatum Sanctum",
       "title_en": "Holy Saturday",
       "rank": "Duplex I classis",
       "rank_code": "d I cl",
       "color": "purple",
       "proper_hour_slots": [
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
         "BRV-1942-H01-060.05",
         "BRV-1942-H01-060.06",
         "BRV-1942-H01-060.07",
+        "BRV-1942-H01-070.05",
+        "BRV-1942-H01-070.06",
+        "BRV-1942-H01-070.07",
+        "BRV-1942-H01-080.05",
+        "BRV-1942-H01-080.06",
+        "BRV-1942-H01-080.07",
+        "BRV-1942-H02-020",
+        "BRV-1942-H02-030",
+        "BRV-1942-H02-040",
+        "BRV-1942-H02-050",
         "BRV-1942-H02-060",
         "BRV-1942-H02-080",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H04-030",
+        "BRV-1942-H04-040",
+        "BRV-1942-H04-070",
+        "BRV-1942-H05-030",
+        "BRV-1942-H05-040",
+        "BRV-1942-H05-070",
+        "BRV-1942-H06-030",
+        "BRV-1942-H06-040",
+        "BRV-1942-H06-070",
+        "BRV-1942-H07-020",
+        "BRV-1942-H07-030",
+        "BRV-1942-H07-040",
+        "BRV-1942-H07-050",
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
       "scan_1942": null,
-      "scan_status": "feria_psalter",
+      "scan_status": "season_index_ref",
       "do_ref": "Tempora/Quad6-6.txt",
       "observed_count_2025_2030": 6,
       "sample_dates": [
         "2026-04-04",
         "2027-03-27",
         "2028-04-15"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-011"
     },
     {
       "serial_id": "BRV-1942-T06-001",
@@ -7192,7 +7422,8 @@
         "2026-04-05",
         "2027-03-28",
         "2028-04-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010"
     },
     {
       "serial_id": "BRV-1942-T06-002",
@@ -7270,7 +7501,8 @@
         "2026-04-06",
         "2027-03-29",
         "2028-04-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010"
     },
     {
       "serial_id": "BRV-1942-T06-003",
@@ -7348,7 +7580,8 @@
         "2026-04-07",
         "2027-03-30",
         "2028-04-18"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010"
     },
     {
       "serial_id": "BRV-1942-T06-004",
@@ -7426,7 +7659,8 @@
         "2026-04-08",
         "2027-03-31",
         "2028-04-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010"
     },
     {
       "serial_id": "BRV-1942-T06-005",
@@ -7504,7 +7738,8 @@
         "2026-04-09",
         "2027-04-01",
         "2028-04-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010"
     },
     {
       "serial_id": "BRV-1942-T06-006",
@@ -7582,20 +7817,21 @@
         "2026-04-10",
         "2027-04-02",
         "2028-04-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010"
     },
     {
-      "serial_id": "BRV-1942-T06-010",
+      "serial_id": "BRV-1942-T06-007",
       "season_code": "T06",
       "season": "Pascha",
-      "canonical_key": "D_Easter_1",
+      "canonical_key": "8Easter_fs",
       "ordotools_ids": [
-        "D_Easter_1"
+        "WhitSaturday"
       ],
-      "day_kind": "sunday",
-      "title_la": "Dominica I post Resurrectionis",
+      "day_kind": "octave_day",
+      "title_la": "Sabbatum in Albis",
       "title_en": "",
-      "rank": "sd",
+      "rank": "Semiduplex",
       "rank_code": "sd",
       "color": "white",
       "proper_hour_slots": [
@@ -7635,7 +7871,7 @@
         "BRV-1942-H07-080"
       ],
       "scan_1942": {
-        "citation": "Pars Verna, pp. 501–506",
+        "citation": "Pars Verna, pp. 519–524",
         "total_pages": 6,
         "spans": [
           {
@@ -7643,20 +7879,111 @@
             "source": "1942",
             "page_count": 6,
             "printed_pages": [
-              501,
-              506
+              519,
+              524
             ],
             "pdf_pages": [
-              535,
-              540
+              553,
+              558
+            ]
+          }
+        ]
+      },
+      "scan_status": "confirmed_1942",
+      "do_ref": "Tempora/Pasc0-6.txt",
+      "observed_count_2025_2030": 6,
+      "sample_dates": [
+        "2026-04-11",
+        "2027-04-03",
+        "2028-04-22"
+      ],
+      "office_profile_id": "BRV-1942-PRF-010",
+      "variant_notes": [
+        "Sabbatum in Albis (ordotools ID WhitSaturday = White Saturday)"
+      ]
+    },
+    {
+      "serial_id": "BRV-1942-T06-010",
+      "season_code": "T06",
+      "season": "Pascha",
+      "canonical_key": "D_Easter_1",
+      "ordotools_ids": [
+        "D_Easter_1",
+        "WhitSunday"
+      ],
+      "day_kind": "sunday",
+      "title_la": "Dominica in Albis",
+      "title_en": "",
+      "rank": "Duplex majus I classis",
+      "rank_code": "dm I cl",
+      "color": "white",
+      "proper_hour_slots": [
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
+        "BRV-1942-H01-060.05",
+        "BRV-1942-H01-060.06",
+        "BRV-1942-H01-060.07",
+        "BRV-1942-H01-070.05",
+        "BRV-1942-H01-070.06",
+        "BRV-1942-H01-070.07",
+        "BRV-1942-H01-080.05",
+        "BRV-1942-H01-080.06",
+        "BRV-1942-H01-080.07",
+        "BRV-1942-H02-020",
+        "BRV-1942-H02-030",
+        "BRV-1942-H02-040",
+        "BRV-1942-H02-050",
+        "BRV-1942-H02-060",
+        "BRV-1942-H02-080",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H04-030",
+        "BRV-1942-H04-040",
+        "BRV-1942-H04-070",
+        "BRV-1942-H05-030",
+        "BRV-1942-H05-040",
+        "BRV-1942-H05-070",
+        "BRV-1942-H06-030",
+        "BRV-1942-H06-040",
+        "BRV-1942-H06-070",
+        "BRV-1942-H07-020",
+        "BRV-1942-H07-030",
+        "BRV-1942-H07-040",
+        "BRV-1942-H07-050",
+        "BRV-1942-H07-060",
+        "BRV-1942-H07-080"
+      ],
+      "scan_1942": {
+        "citation": "Pars Verna, pp. 519–524",
+        "total_pages": 6,
+        "spans": [
+          {
+            "volume": "pars-verna",
+            "source": "1942",
+            "page_count": 6,
+            "printed_pages": [
+              519,
+              524
+            ],
+            "pdf_pages": [
+              553,
+              558
             ]
           }
         ]
       },
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc1-0.txt",
-      "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "observed_count_2025_2030": 6,
+      "sample_dates": [
+        "2026-04-12",
+        "2027-04-04",
+        "2028-04-23"
+      ],
+      "office_profile_id": "BRV-1942-PRF-009",
+      "variant_notes": [
+        "Dominica in Albis (ordotools ID WhitSunday = White/Low Sunday)"
+      ]
     },
     {
       "serial_id": "BRV-1942-T06-012",
@@ -7685,7 +8012,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc1-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-013",
@@ -7748,7 +8076,8 @@
       "sample_dates": [
         "2027-04-06",
         "2029-04-10"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-014",
@@ -7780,7 +8109,8 @@
       "sample_dates": [
         "2026-04-15",
         "2027-04-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-015",
@@ -7813,7 +8143,8 @@
         "2026-04-16",
         "2027-04-08",
         "2029-04-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-016",
@@ -7844,7 +8175,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-04-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-017",
@@ -7873,7 +8205,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc1-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-020",
@@ -7951,7 +8284,8 @@
         "2026-04-19",
         "2027-04-11",
         "2028-04-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-022",
@@ -7984,7 +8318,8 @@
         "2026-04-20",
         "2027-04-12",
         "2029-04-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-023",
@@ -8013,7 +8348,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc2-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-024",
@@ -8091,7 +8427,8 @@
         "2026-04-22",
         "2027-04-14",
         "2028-05-03"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-T06-025",
@@ -8120,7 +8457,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc2-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-026",
@@ -8170,7 +8508,8 @@
       "sample_dates": [
         "2027-04-15",
         "2029-04-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-027",
@@ -8199,7 +8538,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc2-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-028",
@@ -8262,7 +8602,8 @@
       "sample_dates": [
         "2027-04-16",
         "2029-04-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-029",
@@ -8291,7 +8632,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc2-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-030",
@@ -8341,7 +8683,8 @@
       "sample_dates": [
         "2027-04-17",
         "2030-05-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-031",
@@ -8370,7 +8713,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc2-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-032",
@@ -8448,7 +8792,8 @@
         "2026-04-26",
         "2027-04-18",
         "2028-05-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-033",
@@ -8495,7 +8840,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc3-0.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-034",
@@ -8544,7 +8890,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-04-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-035",
@@ -8573,7 +8920,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc3-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-036",
@@ -8623,7 +8971,8 @@
       "sample_dates": [
         "2027-04-20",
         "2030-05-14"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-037",
@@ -8652,7 +9001,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc3-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-038",
@@ -8730,7 +9080,8 @@
         "2026-04-29",
         "2027-04-21",
         "2028-05-10"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-039",
@@ -8759,7 +9110,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc3-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-040",
@@ -8790,7 +9142,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-05-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-041",
@@ -8819,7 +9172,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc3-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-042",
@@ -8848,7 +9202,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc3-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-043",
@@ -8926,7 +9281,8 @@
         "2028-05-14",
         "2029-04-29",
         "2030-05-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-044",
@@ -8955,7 +9311,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc4-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-045",
@@ -9017,7 +9374,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-05-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-046",
@@ -9048,7 +9406,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-05-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-047",
@@ -9079,7 +9438,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-05-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-048",
@@ -9110,7 +9470,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-05-24"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-049",
@@ -9139,7 +9500,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc4-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-050",
@@ -9217,7 +9579,8 @@
         "2026-05-10",
         "2027-05-02",
         "2028-05-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-052",
@@ -9267,7 +9630,8 @@
       "sample_dates": [
         "2026-05-11",
         "2028-05-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-053",
@@ -9296,7 +9660,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc5-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-054",
@@ -9345,7 +9710,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-05-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-055",
@@ -9374,7 +9740,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc5-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-056",
@@ -9451,7 +9818,8 @@
       "sample_dates": [
         "2028-05-24",
         "2031-05-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-T06-057",
@@ -9480,7 +9848,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc5-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-058",
@@ -9558,7 +9927,8 @@
         "2026-05-14",
         "2027-05-06",
         "2028-05-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T06-059",
@@ -9587,7 +9957,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc5-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-060",
@@ -9616,7 +9987,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc5-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-061",
@@ -9690,7 +10062,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc5-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-062",
@@ -9719,7 +10092,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc5-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-063",
@@ -9796,7 +10170,8 @@
       "sample_dates": [
         "2029-05-11",
         "2031-05-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-064",
@@ -9874,7 +10249,8 @@
         "2026-05-17",
         "2027-05-09",
         "2028-05-28"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-065",
@@ -9948,7 +10324,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc6-0.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-066",
@@ -10024,7 +10401,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2031-05-24"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-067",
@@ -10053,7 +10431,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc6-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-068",
@@ -10127,7 +10506,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc6-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-069",
@@ -10156,7 +10536,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc6-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-070",
@@ -10230,7 +10611,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc6-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-071",
@@ -10259,7 +10641,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc6-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-072",
@@ -10336,7 +10719,8 @@
       "sample_dates": [
         "2029-05-14",
         "2030-06-03"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-073",
@@ -10413,7 +10797,8 @@
       "sample_dates": [
         "2027-05-11",
         "2028-05-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T06-074",
@@ -10493,6 +10878,7 @@
         "2027-05-13",
         "2028-06-01"
       ],
+      "office_profile_id": "BRV-1942-PRF-013",
       "variant_notes": [
         "Octave day of the Ascension"
       ]
@@ -10524,7 +10910,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc6-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-076",
@@ -10557,7 +10944,8 @@
         "2026-05-22",
         "2027-05-14",
         "2028-06-02"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-077",
@@ -10604,7 +10992,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc6-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T06-078",
@@ -10612,15 +11001,14 @@
       "season": "Pascha",
       "canonical_key": "V_Pentecost",
       "ordotools_ids": [
-        "V_Pentecost",
-        "WhitSaturday"
+        "V_Pentecost"
       ],
       "day_kind": "vigil",
       "title_la": "Sabbatum Vigilia Pentecostes",
       "title_en": "",
       "rank": "Duplex I classis Vigilia privilegiata I classis",
-      "rank_code": "sd",
-      "color": "white",
+      "rank_code": "d I cl Vig privil I cl",
+      "color": "red",
       "proper_hour_slots": [
         "BRV-1942-H01-040",
         "BRV-1942-H01-050",
@@ -10660,15 +11048,13 @@
       "scan_1942": null,
       "scan_status": "season_index_ref",
       "do_ref": "Tempora/Pasc6-6.txt",
-      "observed_count_2025_2030": 12,
+      "observed_count_2025_2030": 6,
       "sample_dates": [
-        "2026-04-11",
         "2026-05-23",
-        "2027-04-03"
+        "2027-05-15",
+        "2028-06-03"
       ],
-      "variant_notes": [
-        "Vigilia Pentecostes (alias WhitSaturday)"
-      ]
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-T06-079",
@@ -10697,7 +11083,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pasc6-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-009"
     },
     {
       "serial_id": "BRV-1942-T07-001",
@@ -10705,15 +11092,14 @@
       "season": "Pentecoste_Post_Pentecosten",
       "canonical_key": "Pentecost",
       "ordotools_ids": [
-        "Pentecost",
-        "WhitSunday"
+        "Pentecost"
       ],
       "day_kind": "major_feast",
       "title_la": "Dominica Pentecostes",
       "title_en": "",
       "rank": "Duplex I classis cum Octava privilegiata I ordinis",
-      "rank_code": "dm I cl",
-      "color": "white",
+      "rank_code": "d I cl cum Oct privil I ord",
+      "color": "red",
       "proper_hour_slots": [
         "BRV-1942-H01-040",
         "BRV-1942-H01-050",
@@ -10771,15 +11157,13 @@
       },
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pasc7-0.txt",
-      "observed_count_2025_2030": 12,
+      "observed_count_2025_2030": 6,
       "sample_dates": [
-        "2026-04-12",
         "2026-05-24",
-        "2027-04-04"
+        "2027-05-16",
+        "2028-06-04"
       ],
-      "variant_notes": [
-        "Dominica Pentecostes (alias WhitSunday)"
-      ]
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-002",
@@ -10857,7 +11241,8 @@
         "2026-05-25",
         "2027-05-17",
         "2028-06-05"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-003",
@@ -10935,7 +11320,8 @@
         "2026-05-26",
         "2027-05-18",
         "2028-06-06"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-004",
@@ -10999,7 +11385,8 @@
         "2026-05-27",
         "2027-05-19",
         "2028-06-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-005",
@@ -11077,7 +11464,8 @@
         "2026-05-28",
         "2027-05-20",
         "2028-06-08"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-006",
@@ -11141,7 +11529,8 @@
         "2026-05-29",
         "2027-05-21",
         "2028-06-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-007",
@@ -11205,7 +11594,8 @@
         "2026-05-30",
         "2027-05-22",
         "2028-06-10"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-010P"
     },
     {
       "serial_id": "BRV-1942-T07-010",
@@ -11265,7 +11655,8 @@
         "2026-05-31",
         "2027-05-23",
         "2028-06-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T07-012",
@@ -11297,7 +11688,8 @@
       "sample_dates": [
         "2027-05-24",
         "2030-06-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-013",
@@ -11326,7 +11718,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent01-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-014",
@@ -11357,7 +11750,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-06-03"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-015",
@@ -11435,7 +11829,8 @@
         "2026-06-04",
         "2027-05-27",
         "2028-06-15"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T07-016",
@@ -11464,7 +11859,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent01-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-017",
@@ -11493,7 +11889,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent01-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-018",
@@ -11571,7 +11968,8 @@
         "2026-06-05",
         "2027-05-28",
         "2028-06-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-019",
@@ -11600,7 +11998,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent01-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-020",
@@ -11678,7 +12077,8 @@
         "2026-06-06",
         "2027-05-29",
         "2028-06-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-021",
@@ -11752,7 +12152,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pent01-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-022",
@@ -11830,7 +12231,8 @@
         "2026-06-08",
         "2027-05-31",
         "2028-06-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-023",
@@ -11908,7 +12310,8 @@
         "2026-06-07",
         "2027-05-30",
         "2028-06-18"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-024",
@@ -11986,7 +12389,8 @@
         "2026-06-09",
         "2027-06-01",
         "2028-06-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-025",
@@ -12064,7 +12468,8 @@
         "2026-06-10",
         "2027-06-02",
         "2028-06-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-026",
@@ -12093,7 +12498,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent02-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-027",
@@ -12122,7 +12528,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent02-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-028",
@@ -12151,7 +12558,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent02-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-029",
@@ -12231,6 +12639,7 @@
         "2027-06-03",
         "2028-06-22"
       ],
+      "office_profile_id": "BRV-1942-PRF-013",
       "variant_notes": [
         "Octave day of Corpus Christi"
       ]
@@ -12262,7 +12671,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent02-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-031",
@@ -12340,7 +12750,8 @@
         "2026-06-12",
         "2027-06-04",
         "2028-06-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T07-032",
@@ -12369,7 +12780,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent02-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-033",
@@ -12398,7 +12810,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent02-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-034",
@@ -12472,7 +12885,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pent02-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-035",
@@ -12546,7 +12960,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pent02-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-036",
@@ -12624,7 +13039,8 @@
         "2026-06-15",
         "2027-06-07",
         "2031-06-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-037",
@@ -12702,7 +13118,8 @@
         "2026-06-14",
         "2027-06-06",
         "2028-06-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-038",
@@ -12780,7 +13197,8 @@
         "2026-06-16",
         "2027-06-08",
         "2028-06-27"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-039",
@@ -12857,7 +13275,8 @@
       "sample_dates": [
         "2026-06-17",
         "2027-06-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-040",
@@ -12886,7 +13305,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent03-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-041",
@@ -12962,7 +13382,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-07-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-T07-042",
@@ -12991,7 +13412,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent03-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-043",
@@ -13020,7 +13442,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent03-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-044",
@@ -13049,7 +13472,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent03-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-045",
@@ -13129,6 +13553,7 @@
         "2027-06-11",
         "2028-06-30"
       ],
+      "office_profile_id": "BRV-1942-PRF-013",
       "variant_notes": [
         "Octave day of the Sacred Heart"
       ]
@@ -13160,7 +13585,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent03-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-047",
@@ -13189,7 +13615,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent03-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-048",
@@ -13267,7 +13694,8 @@
         "2026-06-21",
         "2027-06-13",
         "2029-06-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-049",
@@ -13296,7 +13724,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent04-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-050",
@@ -13358,7 +13787,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-07-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-051",
@@ -13389,7 +13819,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-06-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-052",
@@ -13420,7 +13851,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-06-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-053",
@@ -13449,7 +13881,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent04-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-054",
@@ -13478,7 +13911,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent04-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-055",
@@ -13556,7 +13990,8 @@
         "2026-06-28",
         "2027-06-20",
         "2028-07-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-056",
@@ -13585,7 +14020,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent05-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-057",
@@ -13614,7 +14050,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent05-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-058",
@@ -13645,7 +14082,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2031-07-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-059",
@@ -13674,7 +14112,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent05-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-060",
@@ -13703,7 +14142,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent05-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-061",
@@ -13732,7 +14172,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent05-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-062",
@@ -13810,7 +14251,8 @@
         "2026-07-05",
         "2027-06-27",
         "2028-07-16"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-063",
@@ -13839,7 +14281,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent06-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-064",
@@ -13868,7 +14311,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent06-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-065",
@@ -13897,7 +14341,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent06-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-066",
@@ -13928,7 +14373,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-07-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-067",
@@ -13957,7 +14403,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent06-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-068",
@@ -13986,7 +14433,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent06-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-070",
@@ -14077,7 +14525,8 @@
         "2026-07-12",
         "2027-07-04",
         "2028-07-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-072",
@@ -14108,7 +14557,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-07-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-073",
@@ -14137,7 +14587,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent07-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-074",
@@ -14166,7 +14617,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent07-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-075",
@@ -14195,7 +14647,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent07-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-076",
@@ -14226,7 +14679,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-07-09"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-077",
@@ -14255,7 +14709,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent07-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-080",
@@ -14346,7 +14801,8 @@
         "2026-07-19",
         "2027-07-11",
         "2028-07-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-082",
@@ -14375,7 +14831,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent08-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-083",
@@ -14404,7 +14861,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent08-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-084",
@@ -14433,7 +14891,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent08-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-085",
@@ -14462,7 +14921,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent08-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-086",
@@ -14491,7 +14951,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent08-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-087",
@@ -14520,7 +14981,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent08-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-090",
@@ -14598,7 +15060,8 @@
         "2027-07-18",
         "2029-07-22",
         "2030-08-11"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-092",
@@ -14627,7 +15090,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent09-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-093",
@@ -14656,7 +15120,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent09-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-094",
@@ -14685,7 +15150,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent09-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-095",
@@ -14714,7 +15180,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent09-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-096",
@@ -14743,7 +15210,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent09-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-097",
@@ -14772,7 +15240,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent09-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-100",
@@ -14863,7 +15332,8 @@
         "2026-08-02",
         "2028-08-13",
         "2029-07-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-102",
@@ -14892,7 +15362,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent10-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-103",
@@ -14921,7 +15392,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent10-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-104",
@@ -14950,7 +15422,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent10-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-105",
@@ -14979,7 +15452,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent10-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-106",
@@ -15008,7 +15482,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent10-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-107",
@@ -15037,7 +15512,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent10-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-110",
@@ -15128,7 +15604,8 @@
         "2026-08-09",
         "2027-08-01",
         "2028-08-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-112",
@@ -15157,7 +15634,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent11-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-113",
@@ -15186,7 +15664,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent11-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-114",
@@ -15215,7 +15694,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent11-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-115",
@@ -15244,7 +15724,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent11-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-116",
@@ -15273,7 +15754,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent11-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-117",
@@ -15302,7 +15784,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent11-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-120",
@@ -15393,7 +15876,8 @@
         "2027-08-08",
         "2028-08-27",
         "2029-08-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-122",
@@ -15422,7 +15906,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent12-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-123",
@@ -15451,7 +15936,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent12-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-124",
@@ -15482,7 +15968,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-09-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-125",
@@ -15511,7 +15998,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent12-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-126",
@@ -15542,7 +16030,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-09-06"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-127",
@@ -15571,7 +16060,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent12-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-130",
@@ -15662,7 +16152,8 @@
         "2026-08-23",
         "2028-09-03",
         "2029-08-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-132",
@@ -15693,7 +16184,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-09-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-133",
@@ -15722,7 +16214,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent13-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-134",
@@ -15753,7 +16246,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-09-06"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-135",
@@ -15785,7 +16279,8 @@
       "sample_dates": [
         "2028-09-07",
         "2031-09-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-136",
@@ -15816,7 +16311,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-09-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-137",
@@ -15845,7 +16341,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent13-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-140",
@@ -15936,7 +16433,8 @@
         "2026-08-30",
         "2028-09-10",
         "2029-08-26"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-142",
@@ -15965,7 +16463,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent14-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-143",
@@ -15994,7 +16493,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent14-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-144",
@@ -16025,7 +16525,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-09-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-145",
@@ -16054,7 +16555,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent14-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-146",
@@ -16085,7 +16587,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-09-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-147",
@@ -16114,7 +16617,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent14-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-150",
@@ -16192,7 +16696,8 @@
         "2026-09-06",
         "2027-08-29",
         "2028-09-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-152",
@@ -16223,7 +16728,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-09-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-153",
@@ -16285,7 +16791,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-09-04"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-154",
@@ -16316,7 +16823,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-09-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-155",
@@ -16347,7 +16855,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-09-06"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-156",
@@ -16378,7 +16887,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-09-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-157",
@@ -16407,7 +16917,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent15-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-160",
@@ -16498,7 +17009,8 @@
         "2026-09-13",
         "2027-09-05",
         "2028-09-24"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-162",
@@ -16530,7 +17042,8 @@
       "sample_dates": [
         "2027-09-06",
         "2028-09-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-163",
@@ -16592,7 +17105,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-09-07"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-164",
@@ -16621,7 +17135,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent16-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-165",
@@ -16653,7 +17168,8 @@
       "sample_dates": [
         "2029-09-13",
         "2031-09-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-166",
@@ -16682,7 +17198,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent16-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-167",
@@ -16711,7 +17228,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent16-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-170",
@@ -16802,7 +17320,8 @@
         "2026-09-20",
         "2027-09-12",
         "2028-10-01"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-172",
@@ -16833,7 +17352,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-09-13"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-173",
@@ -16862,7 +17382,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent17-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-174",
@@ -16891,7 +17412,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent17-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-175",
@@ -16920,7 +17442,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent17-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-176",
@@ -16951,7 +17474,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-09-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-177",
@@ -16980,7 +17504,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent17-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-180",
@@ -17058,7 +17583,8 @@
         "2026-09-27",
         "2027-09-19",
         "2028-10-08"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-182",
@@ -17087,7 +17613,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent18-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-183",
@@ -17149,7 +17676,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-09-25"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-184",
@@ -17178,7 +17706,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent18-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-185",
@@ -17209,7 +17738,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-10-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-186",
@@ -17238,7 +17768,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent18-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-187",
@@ -17267,7 +17798,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent18-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-190",
@@ -17358,7 +17890,8 @@
         "2026-10-04",
         "2027-09-26",
         "2028-10-15"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-192",
@@ -17387,7 +17920,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent19-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-193",
@@ -17449,7 +17983,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-10-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-194",
@@ -17480,7 +18015,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-10-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-195",
@@ -17509,7 +18045,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent19-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-196",
@@ -17538,7 +18075,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent19-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-197",
@@ -17567,7 +18105,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent19-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-200",
@@ -17658,7 +18197,8 @@
         "2027-10-03",
         "2028-10-22",
         "2031-10-19"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-202",
@@ -17690,7 +18230,8 @@
       "sample_dates": [
         "2026-10-12",
         "2028-10-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-203",
@@ -17752,7 +18293,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2030-10-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-204",
@@ -17784,7 +18326,8 @@
       "sample_dates": [
         "2030-10-30",
         "2031-10-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-205",
@@ -17815,7 +18358,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2031-10-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-206",
@@ -17846,7 +18390,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-10-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-207",
@@ -17875,7 +18420,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent20-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-210",
@@ -17966,7 +18512,8 @@
         "2027-10-10",
         "2029-10-14",
         "2030-11-03"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-212",
@@ -17997,7 +18544,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2028-10-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-213",
@@ -18059,7 +18607,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-10-12"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-214",
@@ -18090,7 +18639,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2031-10-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-215",
@@ -18122,7 +18672,8 @@
       "sample_dates": [
         "2026-10-22",
         "2031-10-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-216",
@@ -18153,7 +18704,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-10-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-217",
@@ -18182,7 +18734,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent21-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-220",
@@ -18273,7 +18826,8 @@
         "2027-10-17",
         "2028-11-05",
         "2029-10-21"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-222",
@@ -18304,7 +18858,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-10-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-223",
@@ -18366,7 +18921,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-10-23"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-224",
@@ -18395,7 +18951,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent22-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-225",
@@ -18426,7 +18983,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2026-10-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-226",
@@ -18458,7 +19016,8 @@
       "sample_dates": [
         "2026-10-30",
         "2027-10-22"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-227",
@@ -18487,7 +19046,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent22-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-230",
@@ -18565,7 +19125,8 @@
         "2027-10-24",
         "2028-11-12",
         "2030-11-17"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-232",
@@ -18594,7 +19155,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent23-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-233",
@@ -18656,7 +19218,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2029-10-30"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-234",
@@ -18685,7 +19248,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent23-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-235",
@@ -18714,7 +19278,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent23-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-236",
@@ -18745,7 +19310,8 @@
       "observed_count_2025_2030": 1,
       "sample_dates": [
         "2027-10-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-237",
@@ -18774,7 +19340,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent23-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-240",
@@ -18861,7 +19428,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/Pent24-0.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-242",
@@ -18890,7 +19458,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent24-1.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-243",
@@ -18919,7 +19488,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent24-2.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-244",
@@ -18948,7 +19518,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent24-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-245",
@@ -18977,7 +19548,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent24-4.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-246",
@@ -19006,7 +19578,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent24-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-247",
@@ -19035,7 +19608,8 @@
       "scan_status": "feria_psalter",
       "do_ref": "Tempora/Pent24-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-250",
@@ -19109,7 +19683,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-252",
@@ -19138,7 +19713,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-253",
@@ -19167,7 +19743,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-254",
@@ -19196,7 +19773,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-255",
@@ -19225,7 +19803,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-256",
@@ -19254,7 +19833,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-257",
@@ -19283,7 +19863,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-260",
@@ -19357,7 +19938,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-262",
@@ -19386,7 +19968,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-263",
@@ -19415,7 +19998,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-264",
@@ -19444,7 +20028,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-265",
@@ -19473,7 +20058,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-266",
@@ -19502,7 +20088,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-267",
@@ -19531,7 +20118,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-270",
@@ -19605,7 +20193,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-272",
@@ -19634,7 +20223,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-273",
@@ -19663,7 +20253,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-274",
@@ -19692,7 +20283,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-275",
@@ -19721,7 +20313,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-276",
@@ -19750,7 +20343,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-277",
@@ -19779,7 +20373,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-280",
@@ -19853,7 +20448,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004"
     },
     {
       "serial_id": "BRV-1942-T07-282",
@@ -19882,7 +20478,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-283",
@@ -19911,7 +20508,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-284",
@@ -19940,7 +20538,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-285",
@@ -19969,7 +20568,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-286",
@@ -19998,7 +20598,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-287",
@@ -20027,7 +20628,8 @@
       "scan_status": "feria_psalter",
       "do_ref": null,
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005"
     },
     {
       "serial_id": "BRV-1942-T07-290",
@@ -20124,6 +20726,7 @@
         "2027-11-21",
         "2028-11-26"
       ],
+      "office_profile_id": "BRV-1942-PRF-004",
       "variant_notes": [
         "Last Sunday after Pentecost (23th week)",
         "Last Sunday after Pentecost (24th week)",
@@ -20166,6 +20769,7 @@
       "sample_dates": [
         "2028-11-27"
       ],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Last Week after Pentecost (23th week)",
         "Feria of Last Week after Pentecost (24th week)",
@@ -20240,6 +20844,7 @@
         "2028-11-28",
         "2029-11-27"
       ],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Last Week after Pentecost (23th week)",
         "Feria of Last Week after Pentecost (24th week)",
@@ -20283,6 +20888,7 @@
         "2029-11-28",
         "2030-11-27"
       ],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Last Week after Pentecost (23th week)",
         "Feria of Last Week after Pentecost (24th week)",
@@ -20326,6 +20932,7 @@
         "2030-11-28",
         "2031-11-27"
       ],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Last Week after Pentecost (23th week)",
         "Feria of Last Week after Pentecost (24th week)",
@@ -20370,6 +20977,7 @@
         "2028-12-01",
         "2031-11-28"
       ],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Last Week after Pentecost (23th week)",
         "Feria of Last Week after Pentecost (24th week)",
@@ -20410,6 +21018,7 @@
       "do_ref": "Tempora/Pent24-6.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Last Week after Pentecost (23th week)",
         "Feria of Last Week after Pentecost (24th week)",
@@ -20509,6 +21118,7 @@
       "do_ref": "Tempora/Epi2-0.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004",
       "variant_notes": [
         "Resumed Epiphany Sunday 2 in 22-week Post-Pentecost year",
         "Resumed Epiphany Sunday 2 in 23-week Post-Pentecost year",
@@ -20550,6 +21160,7 @@
       "do_ref": "Tempora/Epi2-1.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 2 in 22-week year",
         "Feria of Resumed Epiphany Week 2 in 23-week year",
@@ -20591,6 +21202,7 @@
       "do_ref": "Tempora/Epi2-2.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 2 in 22-week year",
         "Feria of Resumed Epiphany Week 2 in 23-week year",
@@ -20632,6 +21244,7 @@
       "do_ref": "Tempora/Epi2-3.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 2 in 22-week year",
         "Feria of Resumed Epiphany Week 2 in 23-week year",
@@ -20673,6 +21286,7 @@
       "do_ref": "Tempora/Epi2-4.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 2 in 22-week year",
         "Feria of Resumed Epiphany Week 2 in 23-week year",
@@ -20714,6 +21328,7 @@
       "do_ref": "Tempora/Epi2-5.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 2 in 22-week year",
         "Feria of Resumed Epiphany Week 2 in 23-week year",
@@ -20755,6 +21370,7 @@
       "do_ref": "Tempora/Epi2-6.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 2 in 22-week year",
         "Feria of Resumed Epiphany Week 2 in 23-week year",
@@ -20854,6 +21470,7 @@
       "do_ref": "Tempora/Epi3-0.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-004",
       "variant_notes": [
         "Resumed Epiphany Sunday 3 in 22-week Post-Pentecost year",
         "Resumed Epiphany Sunday 3 in 23-week Post-Pentecost year",
@@ -20895,6 +21512,7 @@
       "do_ref": "Tempora/Epi3-1.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 3 in 22-week year",
         "Feria of Resumed Epiphany Week 3 in 23-week year",
@@ -20936,6 +21554,7 @@
       "do_ref": "Tempora/Epi3-2.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 3 in 22-week year",
         "Feria of Resumed Epiphany Week 3 in 23-week year",
@@ -20977,6 +21596,7 @@
       "do_ref": "Tempora/Epi3-3.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 3 in 22-week year",
         "Feria of Resumed Epiphany Week 3 in 23-week year",
@@ -21018,6 +21638,7 @@
       "do_ref": "Tempora/Epi3-4.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 3 in 22-week year",
         "Feria of Resumed Epiphany Week 3 in 23-week year",
@@ -21059,6 +21680,7 @@
       "do_ref": "Tempora/Epi3-5.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 3 in 22-week year",
         "Feria of Resumed Epiphany Week 3 in 23-week year",
@@ -21100,6 +21722,7 @@
       "do_ref": "Tempora/Epi3-6.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 3 in 22-week year",
         "Feria of Resumed Epiphany Week 3 in 23-week year",
@@ -21201,6 +21824,7 @@
       "sample_dates": [
         "2029-11-04"
       ],
+      "office_profile_id": "BRV-1942-PRF-004",
       "variant_notes": [
         "Resumed Epiphany Sunday 4 in 22-week Post-Pentecost year",
         "Resumed Epiphany Sunday 4 in 23-week Post-Pentecost year",
@@ -21242,6 +21866,7 @@
       "do_ref": "Tempora/Epi4-1.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 4 in 22-week year",
         "Feria of Resumed Epiphany Week 4 in 23-week year",
@@ -21283,6 +21908,7 @@
       "do_ref": "Tempora/Epi4-2.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 4 in 22-week year",
         "Feria of Resumed Epiphany Week 4 in 23-week year",
@@ -21324,6 +21950,7 @@
       "do_ref": "Tempora/Epi4-3.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 4 in 22-week year",
         "Feria of Resumed Epiphany Week 4 in 23-week year",
@@ -21365,6 +21992,7 @@
       "do_ref": "Tempora/Epi4-4.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 4 in 22-week year",
         "Feria of Resumed Epiphany Week 4 in 23-week year",
@@ -21406,6 +22034,7 @@
       "do_ref": "Tempora/Epi4-5.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 4 in 22-week year",
         "Feria of Resumed Epiphany Week 4 in 23-week year",
@@ -21447,6 +22076,7 @@
       "do_ref": "Tempora/Epi4-6.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 4 in 22-week year",
         "Feria of Resumed Epiphany Week 4 in 23-week year",
@@ -21550,6 +22180,7 @@
         "2027-11-07",
         "2029-11-11"
       ],
+      "office_profile_id": "BRV-1942-PRF-004",
       "variant_notes": [
         "Resumed Epiphany Sunday 5 in 22-week Post-Pentecost year",
         "Resumed Epiphany Sunday 5 in 23-week Post-Pentecost year",
@@ -21591,6 +22222,7 @@
       "do_ref": "Tempora/Epi5-1.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 5 in 22-week year",
         "Feria of Resumed Epiphany Week 5 in 23-week year",
@@ -21632,6 +22264,7 @@
       "do_ref": "Tempora/Epi5-2.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 5 in 22-week year",
         "Feria of Resumed Epiphany Week 5 in 23-week year",
@@ -21673,6 +22306,7 @@
       "do_ref": "Tempora/Epi5-3.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 5 in 22-week year",
         "Feria of Resumed Epiphany Week 5 in 23-week year",
@@ -21714,6 +22348,7 @@
       "do_ref": "Tempora/Epi5-4.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 5 in 22-week year",
         "Feria of Resumed Epiphany Week 5 in 23-week year",
@@ -21755,6 +22390,7 @@
       "do_ref": "Tempora/Epi5-5.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 5 in 22-week year",
         "Feria of Resumed Epiphany Week 5 in 23-week year",
@@ -21796,6 +22432,7 @@
       "do_ref": "Tempora/Epi5-6.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 5 in 22-week year",
         "Feria of Resumed Epiphany Week 5 in 23-week year",
@@ -21899,6 +22536,7 @@
         "2027-11-14",
         "2028-11-19"
       ],
+      "office_profile_id": "BRV-1942-PRF-004",
       "variant_notes": [
         "Resumed Epiphany Sunday 6 in 22-week Post-Pentecost year",
         "Resumed Epiphany Sunday 6 in 23-week Post-Pentecost year",
@@ -21940,6 +22578,7 @@
       "do_ref": "Tempora/Epi6-1.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 6 in 22-week year",
         "Feria of Resumed Epiphany Week 6 in 23-week year",
@@ -21981,6 +22620,7 @@
       "do_ref": "Tempora/Epi6-2.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 6 in 22-week year",
         "Feria of Resumed Epiphany Week 6 in 23-week year",
@@ -22022,6 +22662,7 @@
       "do_ref": "Tempora/Epi6-3.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 6 in 22-week year",
         "Feria of Resumed Epiphany Week 6 in 23-week year",
@@ -22063,6 +22704,7 @@
       "do_ref": "Tempora/Epi6-4.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 6 in 22-week year",
         "Feria of Resumed Epiphany Week 6 in 23-week year",
@@ -22104,6 +22746,7 @@
       "do_ref": "Tempora/Epi6-5.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 6 in 22-week year",
         "Feria of Resumed Epiphany Week 6 in 23-week year",
@@ -22145,6 +22788,7 @@
       "do_ref": "Tempora/Epi6-6.txt",
       "observed_count_2025_2030": 0,
       "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-005",
       "variant_notes": [
         "Feria of Resumed Epiphany Week 6 in 22-week year",
         "Feria of Resumed Epiphany Week 6 in 23-week year",
@@ -22197,7 +22841,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/093-3.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T07-902",
@@ -22244,7 +22889,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/093-5.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T07-903",
@@ -22291,7 +22937,8 @@
       "scan_status": "confirmed_1942",
       "do_ref": "Tempora/093-6.txt",
       "observed_count_2025_2030": 0,
-      "sample_dates": []
+      "sample_dates": [],
+      "office_profile_id": "BRV-1942-PRF-007"
     },
     {
       "serial_id": "BRV-1942-T07-910",
@@ -22369,7 +23016,8 @@
         "2026-10-25",
         "2027-10-31",
         "2028-10-29"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-012"
     },
     {
       "serial_id": "BRV-1942-T07-920",
@@ -22420,7 +23068,8 @@
         "2026-02-14",
         "2026-04-18",
         "2026-06-20"
-      ]
+      ],
+      "office_profile_id": "BRV-1942-PRF-003"
     }
   ]
 }

@@ -8,14 +8,42 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 
 | Domain | Pattern | Count | Description |
 |---|---|---:|---|
-| Ante / Post & 8 Canonical Hours | `BRV-1942-H<00..08>-<NNN>[.<NN>]` | 114 slots/subslots | Fixed Ordinary & variable Proper skeleton slots per Hour |
+| Ante / Post & 8 Canonical Hours | `BRV-1942-H<00..08>-<NNN>[.<NN>]` | 131 slots/subslots | Fixed Ordinary, variable Proper, and special override slots per Hour |
+| Modular Office Profiles | `BRV-1942-PRF-<000..014>[E|P]` | 17 profiles | Baseline + seasonal/feast/Triduum/All Souls slot-ID combinations per Hour |
 | Weekly Psalter | `BRV-1942-P<01..07>-H<01..08>` | 56 blocks | Dominica–Sabbato × 8 Hours (`corpus_1942/Psalterium/`) |
-| Proprium de Tempore | `BRV-1942-T<01..07>-<NNN>` | 486 canonical days | All liturgical seasons, Sundays, ferias, vigils, octaves, Ember Days, resumed weeks |
+| Proprium de Tempore | `BRV-1942-T<01..07>-<NNN>` | 487 canonical days | All liturgical seasons, Sundays, ferias, vigils, octaves, Ember Days, resumed weeks |
 | Proprium Sanctorum | `BRV-1942-S<01..12>-<DD><N>` | 296 entries | Complete fixed-date Sanctoral cycle (`01-01`–`12-31`), self-sorting by calendar date |
 | Commune Sanctorum | `BRV-1942-C<01..12>` | 12 classes | Common of Apostles, Martyrs, Confessors, Virgins, Dedication, B.M.V. |
 | Supplements & Bound Inserts | `BRV-1942-SUP-<001..003>` | 3 offices | Assumption 1950, Immaculate Heart, Queenship of B.M.V. 1954 |
 
-## 2. Canonical Hour Skeletons (`H00`–`H08`)
+## 2. Modular Office Profiles (`PRF-000` Baseline → Macroscopic Overrides)
+
+Every Hour uses a **baseline slot-ID combination** (`BRV-1942-PRF-000`, e.g., a regular Double feast on a Wednesday in September).
+Standard days cycle cleanly by swapping only Psalter/Proper/Preces/Nocturn bindings; only extraordinary days (`macroscopic_change: true`,
+such as **Sacrum Triduum / Tenebræ**, **Easter Octave *Hæc dies***, **Pentecost Octave**, **Epiphany Matins**, and **All Souls' Day**)
+alter the macroscopic Hour skeleton.
+
+| Profile ID | Liturgical Day / Feast Type | Macroscopic Override? | Hours Modified vs Baseline |
+|---|---|---|---|
+| `BRV-1942-PRF-000` | Baseline — Regular Double Feast per Annum (Weekday Scheme B) | No (modular cycling) | — (Baseline) |
+| `BRV-1942-PRF-001` | Solemn Feast — Double of I/II Class (Festive Scheme A Psalter) | No (modular cycling) | Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-002` | Semidouble Feast per Annum (adds Dominical Preces & Suffrage) | No (modular cycling) | Lauds, Prime, Vespers, Compline |
+| `BRV-1942-PRF-003` | Simple Feast & Saturday of B.M.V. (1 Nocturn, 3 Lessons, I Vespers only) | No (modular cycling) | Matins, Lauds, Prime, Vespers, Compline |
+| `BRV-1942-PRF-004` | Ordinary Sunday per Annum (Scheme A, Quicumque at Prime, Preces & Suffrage) | No (modular cycling) | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-005` | Ordinary Feria per Annum (1 Nocturn, no Te Deum, Ferial Chapter at Prime) | No (modular cycling) | Matins, Lauds, Prime, Vespers, Compline |
+| `BRV-1942-PRF-006` | Penitential Sunday (Lauds II Miserere, no Te Deum, no Quicumque, Laus tibi from Sept.) | No (modular cycling) | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-007` | Penitential Feria & Ember Day (1 Nocturn, no Te Deum, Lauds II, Ferial Preces at all Hours) | No (modular cycling) | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-008` | Vigil Office (1 Nocturn Gospel Homily, no Te Deum, I Vespers of following Feast) | No (modular cycling) | Matins, Lauds, Prime, Vespers, Compline |
+| `BRV-1942-PRF-009` | Paschaltide Sunday / Feria / Feast (Paschal Doxology, Comm. de Cruce, Regina Caeli) | No (modular cycling) | Matins, Lauds, Prime, Vespers, Compline |
+| `BRV-1942-PRF-010` | MACROSCOPIC OVERRIDE — Easter Sunday & Easter Octave (1 Nocturn, Haec dies replaces Chapters/Hymns) | **YES** | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-010P` | MACROSCOPIC OVERRIDE — Pentecost Sunday & Octave (1 Nocturn 3 Lessons, Veni Creator at Terce) | **YES** | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-011` | MAJOR MACROSCOPIC OVERRIDE — Holy Week Triduum / Tenebrae (stripped openings/hymns/Gloria; Christus factus est + Miserere + Respice) | **YES** | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-012` | Primary Feast of Our Lord (Scheme A, Proper Psalms/Antiphons, Seasonal Doxology & Prime mtv) | No (modular cycling) | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-012E` | MACROSCOPIC OVERRIDE — Epiphany of the Lord (Matins omits Domine labia, Deus in adj., Invitatory & Hymn) | **YES** | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+| `BRV-1942-PRF-013` | Day Within / Octave Day (suppresses Preces & Suffragium even on Semidouble rank) | No (modular cycling) | — (Baseline) |
+| `BRV-1942-PRF-014` | MAJOR MACROSCOPIC OVERRIDE — All Souls' Day / Office of the Dead (Requiem aeternam replaces Gloria; no Hymns/Chapters/Te Deum) | **YES** | Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline |
+
+## 3. Canonical Hour Skeletons (`H00`–`H08`)
 
 ### `BRV-1942-H00` — Ante_Post (*Orationes ante et post Divinum Officium*) · Pars Hiemalis, pp. 2–34
 
@@ -57,6 +85,7 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H01-080.05` | `↳ lectio_7` | Lectio VII (Evangélium & Homilía) & Responsorium VII | `proper_daily` | — | `[Lectio7], [Responsory7]` |
 | `BRV-1942-H01-080.06` | `↳ lectio_8` | Lectio VIII & Responsorium VIII | `proper_daily` | — | `[Lectio8], [Responsory8]` |
 | `BRV-1942-H01-080.07` | `↳ lectio_9` | Lectio IX (vel Lectio IX commemorata / contracta) & Responsorium IX (si non dicitur Te Deum) | `proper_daily` | — | `[Lectio9], [Lectio93], [Lectio94], [Responsory9]` |
+| `BRV-1942-H01-085` | `libera_me_defunctorum` | Responsorium IX Defunctorum (Líbera me, Dómine — in Officio Defunctorum / Omnium Fidelium) | `override_only` | `profile==BRV-1942-PRF-014` | `Commune/C9:Responsory9` |
 | `BRV-1942-H01-090` | `te_deum` | Hymnus Te Deum laudámus (quando præscribitur) | `conditional_ordinary` | `te_deum_rubric` | `Psalterium/Common/Prayers:Te Deum` |
 | `BRV-1942-H01-100` | `conclusion_if_separated` | Conclusio Matutini (si separetur a Laudibus: Dóminus vobíscum · Oratio · Benedicámus) | `conditional_ordinary` | `if_separated_from_lauds` | `Ordinarium/Matutinum` |
 
@@ -72,12 +101,15 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H02-020.04` | `↳ lauds_cant` | Antiphona IV & Canticum Veteris Testamenti | `proper_or_psalter` | — | `[Ant Laudes]:4` |
 | `BRV-1942-H02-020.05` | `↳ lauds_ps5` | Antiphona V & Psalmus Laudate | `proper_or_psalter` | — | `[Ant Laudes]:5` |
 | `BRV-1942-H02-030` | `capitulum` | Capítulum ad Laudes | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Capitulum Laudes]` |
+| `BRV-1942-H02-035` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli, Hymni et Versus in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H02-040` | `hymn` | Hymnus ad Laudes | `proper_or_psalter` | `office.doxology.day` | `[Hymnus Laudes]` |
 | `BRV-1942-H02-050` | `versus` | Versus ad Laudes (℣. et ℟.) | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Versum 2]` |
 | `BRV-1942-H02-060` | `benedictus` | Antiphona ad Benedíctus & Canticum Zachariæ (Luc. 1:68–79) | `proper_daily` | `proper_daily` | `[Ant 2]` |
 | `BRV-1942-H02-070` | `preces` | Preces Feriales (quando præscribuntur) | `conditional_ordinary` | `office.prime.preces=='feriales'` | `Psalterium/Common/Prayers:Preces feriales` |
 | `BRV-1942-H02-080` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio], [Oratio 2]` |
+| `BRV-1942-H02-085` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum / Tenebræ) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H02-090` | `commemorations_suffrage` | Commemorationes & Suffragium de omnibus Sanctis / Commemoratio de Cruce | `proper_daily` | `office.lauds_coms + office.suffrage` | `commemorations + Suffragium` |
+| `BRV-1942-H02-095` | `defunctorum_finale` | Pater (secreto) · Psalmus 129 (De profúndis) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace | `override_only` | `profile==BRV-1942-PRF-014` | `Commune/C9:Laudes Finale` |
 | `BRV-1942-H02-100` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ · (Antiphona B.M.V. si terminatur Chorus) | `fixed_ordinary` | `always` | `Ordinarium/Laudes` |
 
 ### `BRV-1942-H03` — Prime (*Ad Primam*) · Pars Hiemalis, pp. 14–19
@@ -91,9 +123,11 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H03-030.02` | `↳ prime_psalms` | Psalmi ad Primam (3 Psalmi/Divisiones juxta Schema A vel B) | `weekly_psalter` | — | `Psalterium/Psalmi` |
 | `BRV-1942-H03-030.03` | `↳ athanasian_creed` | Symbolum S. Athanasii: Quicúmque vult (Dominicis post Epiph./Pent. et Trinitatis) | `conditional_ordinary` | — | `Psalterium/Common/Prayers:Quicumque` |
 | `BRV-1942-H03-040` | `capitulum` | Capítulum: Regi sæculórum (Dominica/Festa) vel Pacem et veritátem (Feria) | `scheme_ordinary` | `feast_or_sunday->Regi_saeculorum;feria->Pacem_et_veritatem` | `Ordinarium/Prima:Capitulum` |
+| `BRV-1942-H03-045` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H03-050` | `responsorium_breve` | Responsorium breve: Christe, Fili Dei vivi (cum Versu mutabili mtv) & ℣. Exsúrge, Christe | `seasonal_ordinary` | `office.mtv` | `Ordinarium/Prima:Responsory` |
 | `BRV-1942-H03-060` | `preces` | Preces Dominicales vel Feriales (Kyrie, Pater, Credo, Confíteor, Misereátur, Indulgéntiam) | `conditional_ordinary` | `office.prime.preces` | `Ordinarium/Prima:Preces` |
 | `BRV-1942-H03-070` | `oratio` | Dóminus vobíscum · Oratio: Dómine Deus omnípotens · Benedicámus Dómino | `fixed_ordinary` | `always` | `Ordinarium/Prima:Oratio` |
+| `BRV-1942-H03-075` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H03-080` | `officium_capituli` | Officium Capituli (Martyrologium, Pretiósa, Sancta María, Dirígere, Lectio brevis, Conclusio) | `seasonal_or_proper` | `office.scheme + season` | `[Lectio Prima] + Martyrologium` |
 | `BRV-1942-H03-080.01` | `↳ martyrologium` | Martyrologium (ex libro separato Martyrologii Romani) | `external_martyrology` | — | `Martyrologium/MM-DD` |
 | `BRV-1942-H03-080.02` | `↳ pretiosa_dirigere` | Pretiósa · Sancta María · Deus in adjutórium (ter) · Réspice · Dirígere et sanctificáre | `fixed_ordinary` | — | `Ordinarium/Prima:Pretiosa` |
@@ -108,8 +142,10 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H04-020` | `hymn` | Hymnus: Nunc Sancte nobis Spíritus (vel Veni Creator in Pentecoste; cum Doxologia) | `fixed_with_doxology` | `office.doxology.day (Pentecost->Veni_Creator)` | `Psalterium/Common/Prayers:Hymnus Tertia` |
 | `BRV-1942-H04-030` | `psalmody` | Antiphona (2a Laudum in Festis) & 3 Divisiones Psalmorum | `proper_or_psalter` | `office.psalter.Terce` | `[Ant Laudes]:2 + Psalterium/Psalmi` |
 | `BRV-1942-H04-040` | `capitulum` | Capítulum ad Tertiam (ut ad Laudes) | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Capitulum Laudes], [Capitulum Tertia]` |
+| `BRV-1942-H04-045` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H04-050` | `responsorium_breve` | Responsorium breve & Versus ad Tertiam | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Responsory Breve Tertia]` |
 | `BRV-1942-H04-060` | `preces` | Preces Feriales (quando præscribuntur) | `conditional_ordinary` | `office.prime.preces=='feriales'` | `Psalterium/Common/Prayers:Preces feriales` |
+| `BRV-1942-H04-065` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H04-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio]` |
 | `BRV-1942-H04-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Tertia` |
 
@@ -121,8 +157,10 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H05-020` | `hymn` | Hymnus: Rector potens, verax Deus (cum Doxologia) | `fixed_with_doxology` | `office.doxology.day` | `Psalterium/Common/Prayers:Hymnus Sexta` |
 | `BRV-1942-H05-030` | `psalmody` | Antiphona (3a Laudum in Festis) & 3 Divisiones Psalmorum | `proper_or_psalter` | `office.psalter.Sext` | `[Ant Laudes]:3 + Psalterium/Psalmi` |
 | `BRV-1942-H05-040` | `capitulum` | Capítulum ad Sextam | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Capitulum Sexta]` |
+| `BRV-1942-H05-045` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H05-050` | `responsorium_breve` | Responsorium breve & Versus ad Sextam | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Responsory Breve Sexta]` |
 | `BRV-1942-H05-060` | `preces` | Preces Feriales (quando præscribuntur) | `conditional_ordinary` | `office.prime.preces=='feriales'` | `Psalterium/Common/Prayers:Preces feriales` |
+| `BRV-1942-H05-065` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H05-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio]` |
 | `BRV-1942-H05-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Sexta` |
 
@@ -134,8 +172,10 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H06-020` | `hymn` | Hymnus: Rerum Deus tenax vigor (cum Doxologia) | `fixed_with_doxology` | `office.doxology.day` | `Psalterium/Common/Prayers:Hymnus Nona` |
 | `BRV-1942-H06-030` | `psalmody` | Antiphona (5a Laudum in Festis) & 3 Divisiones Psalmorum | `proper_or_psalter` | `office.psalter.None` | `[Ant Laudes]:5 + Psalterium/Psalmi` |
 | `BRV-1942-H06-040` | `capitulum` | Capítulum ad Nonam | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Capitulum Nona]` |
+| `BRV-1942-H06-045` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H06-050` | `responsorium_breve` | Responsorium breve & Versus ad Nonam | `proper_or_psalter` | `proper_else_commune_else_psalter` | `[Responsory Breve Nona]` |
 | `BRV-1942-H06-060` | `preces` | Preces Feriales (quando præscribuntur) | `conditional_ordinary` | `office.prime.preces=='feriales'` | `Psalterium/Common/Prayers:Preces feriales` |
+| `BRV-1942-H06-065` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H06-070` | `oratio` | Dóminus vobíscum · Oratio (Collecta diei) | `proper_daily` | `primary.id` | `[Oratio]` |
 | `BRV-1942-H06-080` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Nona` |
 
@@ -151,12 +191,15 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H07-020.04` | `↳ vesp_ps4` | Antiphona IV & Psalmus IV | `proper_or_psalter` | — | `[Ant Vespera]:4` |
 | `BRV-1942-H07-020.05` | `↳ vesp_ps5` | Antiphona V & Psalmus V (e.g. Ps. 116 / 138 / 147 in Festis) | `proper_or_psalter` | — | `[Ant Vespera]:5` |
 | `BRV-1942-H07-030` | `capitulum` | Capítulum ad Vesperas (vel a Capítulo de sequenti in concurrentia) | `proper_or_psalter` | `office.vespers.of` | `[Capitulum Vespera], [Capitulum Laudes]` |
+| `BRV-1942-H07-035` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli, Hymni et Versus in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H07-040` | `hymn` | Hymnus ad Vesperas (cum Doxologia vespertina) | `proper_or_psalter` | `office.vespers.of + office.doxology.evening` | `[Hymnus Vespera]` |
 | `BRV-1942-H07-050` | `versus` | Versus ad Vesperas (I Vesp: [Versum 1] / II Vesp: [Versum 3]) | `proper_or_psalter` | `office.vespers.n` | `[Versum 1], [Versum 3]` |
 | `BRV-1942-H07-060` | `magnificat` | Antiphona ad Magníficat & Canticum B. Mariæ Virg. (Luc. 1:46–55) | `proper_daily` | `office.vespers.n (I Vesp=[Ant 1], II Vesp=[Ant 3])` | `[Ant 1], [Ant 3]` |
 | `BRV-1942-H07-070` | `preces` | Preces Feriales (quando præscribuntur) | `conditional_ordinary` | `office.prime.preces=='feriales'` | `Psalterium/Common/Prayers:Preces feriales` |
 | `BRV-1942-H07-080` | `oratio` | Dóminus vobíscum · Oratio (Collecta) | `proper_daily` | `office.vespers.of` | `[Oratio], [Oratio 3]` |
+| `BRV-1942-H07-085` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H07-090` | `commemorations_suffrage` | Commemorationes (concurrentia) & Suffragium | `proper_daily` | `office.vespers.coms + office.suffrage` | `commemorations + Suffragium` |
+| `BRV-1942-H07-095` | `defunctorum_finale` | Pater (secreto) · Psalmus 145 (Lauda ánima mea) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace | `override_only` | `profile==BRV-1942-PRF-014` | `Commune/C9:Vespera Finale` |
 | `BRV-1942-H07-100` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Vespera` |
 
 ### `BRV-1942-H08` — Compline (*Ad Completorium*) · Pars Hiemalis, pp. 30–32
@@ -170,9 +213,11 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `BRV-1942-H08-050` | `psalmody` | Antiphona (Miserére / Allelúja T.P.) & 3 Psalmi ad Completorium (Completorium A vel B) | `weekly_psalter` | `office.compline (A=Dominica, B=weekday)` | `Psalterium/Psalmi Completorium` |
 | `BRV-1942-H08-060` | `hymn` | Hymnus: Te lucis ante términum (cum Doxologia vespertina) | `fixed_with_doxology` | `office.doxology.evening` | `Psalterium/Common/Prayers:Hymnus Completorium` |
 | `BRV-1942-H08-070` | `capitulum` | Capítulum: Tu autem in nobis es, Dómine (Jerem. 14:9) | `fixed_ordinary` | `always` | `Ordinarium/Completorium:Capitulum` |
+| `BRV-1942-H08-075` | `haec_dies` | Antiphona: Hæc dies, quam fecit Dóminus (loco Hymni, Capituli et Resp. brevis in Octava Paschæ) | `override_only` | `profile==BRV-1942-PRF-010` | `Tempora/Pasc0-0:Haec dies` |
 | `BRV-1942-H08-080` | `responsorium_breve` | Responsorium breve: In manus tuas, Dómine · ℣. Custódi nos, Dómine | `seasonal_ordinary` | `season_paschaltide_alleluia` | `Ordinarium/Completorium:Responsory` |
 | `BRV-1942-H08-090` | `nunc_dimittis` | Antiphona Salva nos & Canticum Simeónis (Nunc dimíttis, Luc. 2:29–32) | `fixed_ordinary` | `always` | `Ordinarium/Completorium:Nunc dimittis` |
 | `BRV-1942-H08-100` | `preces_and_oratio` | Preces Dominicales (quando præscribuntur) · Dóminus vobíscum · Oratio: Vísita, quǽsumus, Dómine | `conditional_ordinary` | `office.prime.preces` | `Ordinarium/Completorium:Oratio` |
+| `BRV-1942-H08-105` | `triduum_finale` | Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum) | `override_only` | `profile==BRV-1942-PRF-011` | `Tempora/Quad6-4:Triduum Finale` |
 | `BRV-1942-H08-110` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Benedícat et custódiat nos omnípotens et miséricors Dóminus | `fixed_ordinary` | `always` | `Ordinarium/Completorium:Conclusio` |
 | `BRV-1942-H08-120` | `marian_antiphon` | Antiphona Finalis B.M.V. pro Tempore (Alma Redemptóris / Ave Regína / Regína cæli / Salve Regína) & Divínum auxílium | `seasonal_proper` | `season_marian_antiphon (Adv..Feb2=Alma; Feb2..WedHW=Ave; Easter..Trin=Regina; Trin..Adv=Salve)` | `Psalterium/Mariaant` |
 
@@ -185,7 +230,7 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | `T03` | Tempus post Epiphaniam | 53 | BRV-1942-T03-001 Epiphania D. N. J. C. · BRV-1942-T03-002 De II die infra Octavam Epiphaniæ |
 | `T04` | Tempus Septuagesimæ | 21 | BRV-1942-T04-010 Dominica in Septuagesima · BRV-1942-T04-012 De ea |
 | `T05` | Tempus Quadragesimæ et Passionis | 28 | BRV-1942-T05-002 Feria II · BRV-1942-T05-003 Feria III |
-| `T06` | Tempus Paschale | 71 | BRV-1942-T06-001 Dominica Resurrectionis · BRV-1942-T06-002 Feria II infra Octavam Paschæ |
+| `T06` | Tempus Paschale | 72 | BRV-1942-T06-001 Dominica Resurrectionis · BRV-1942-T06-002 Feria II infra Octavam Paschæ |
 | `T07` | Tempus Pentecostes et post Pentecosten | 266 | BRV-1942-T07-001 Dominica Pentecostes · BRV-1942-T07-002 Feria II infra Octavam Pentecostes |
 
 ## 4. Sanctoral Daily Propers Summary (`S01`–`S12`)
@@ -227,6 +272,6 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 
 ## 6. Verification Integrity
 
-- **Unique Serial IDs validated:** `983` (0 collisions)
+- **Unique Serial IDs validated:** `1018` (0 collisions)
 - **Calendar 2025–2030 coverage:** `2191 / 2191` days (`100.0%`)
 - **Machine-readable registries:** `corpus_1942/registry/` & `docs/data/registry/`

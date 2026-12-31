@@ -5,9 +5,9 @@
   "counts": {
     "hours_including_ante_post": 9,
     "canonical_hours": 8,
-    "top_level_slots": 76,
+    "top_level_slots": 93,
     "subslots": 38,
-    "total_serial_nodes": 114
+    "total_serial_nodes": 131
   },
   "hours": [
     {
@@ -330,6 +330,17 @@
           ]
         },
         {
+          "serial_id": "BRV-1942-H01-085",
+          "slot": "libera_me_defunctorum",
+          "title_la": "Responsorium IX Defunctorum (Líbera me, Dómine — in Officio Defunctorum / Omnium Fidelium)",
+          "title_en": "Ninth Responsory of the Dead (Libera me, Domine)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium|Commune/Defunctorum",
+          "ordotools_rule": "profile==BRV-1942-PRF-014",
+          "do_section_ref": "Commune/C9:Responsory9"
+        },
+        {
           "serial_id": "BRV-1942-H01-090",
           "slot": "te_deum",
           "title_la": "Hymnus Te Deum laudámus (quando præscribitur)",
@@ -451,6 +462,17 @@
           "do_section_ref": "[Capitulum Laudes]"
         },
         {
+          "serial_id": "BRV-1942-H02-035",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli, Hymni et Versus in Octava Paschæ)",
+          "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H02-040",
           "slot": "hymn",
           "title_la": "Hymnus ad Laudes",
@@ -506,6 +528,17 @@
           "do_section_ref": "[Oratio], [Oratio 2]"
         },
         {
+          "serial_id": "BRV-1942-H02-085",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum / Tenebræ)",
+          "title_en": "Triduum Tenebrae Conclusion (Christus factus est, Miserere, Respice)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
+        },
+        {
           "serial_id": "BRV-1942-H02-090",
           "slot": "commemorations_suffrage",
           "title_la": "Commemorationes & Suffragium de omnibus Sanctis / Commemoratio de Cruce",
@@ -515,6 +548,17 @@
           "source_layer": "Proprium|Ordinarium/Lauds",
           "ordotools_rule": "office.lauds_coms + office.suffrage",
           "do_section_ref": "commemorations + Suffragium"
+        },
+        {
+          "serial_id": "BRV-1942-H02-095",
+          "slot": "defunctorum_finale",
+          "title_la": "Pater (secreto) · Psalmus 129 (De profúndis) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace",
+          "title_en": "Office of the Dead Lauds Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Commune/Defunctorum",
+          "ordotools_rule": "profile==BRV-1942-PRF-014",
+          "do_section_ref": "Commune/C9:Laudes Finale"
         },
         {
           "serial_id": "BRV-1942-H02-100",
@@ -624,6 +668,17 @@
           "do_section_ref": "Ordinarium/Prima:Capitulum"
         },
         {
+          "serial_id": "BRV-1942-H03-045",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ)",
+          "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H03-050",
           "slot": "responsorium_breve",
           "title_la": "Responsorium breve: Christe, Fili Dei vivi (cum Versu mutabili mtv) & ℣. Exsúrge, Christe",
@@ -655,6 +710,17 @@
           "source_layer": "Ordinarium/Prime",
           "ordotools_rule": "always",
           "do_section_ref": "Ordinarium/Prima:Oratio"
+        },
+        {
+          "serial_id": "BRV-1942-H03-075",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+          "title_en": "Triduum Prime Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
         },
         {
           "serial_id": "BRV-1942-H03-080",
@@ -771,6 +837,17 @@
           "do_section_ref": "[Capitulum Laudes], [Capitulum Tertia]"
         },
         {
+          "serial_id": "BRV-1942-H04-045",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ)",
+          "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H04-050",
           "slot": "responsorium_breve",
           "title_la": "Responsorium breve & Versus ad Tertiam",
@@ -791,6 +868,17 @@
           "source_layer": "Ordinarium/Terce",
           "ordotools_rule": "office.prime.preces=='feriales'",
           "do_section_ref": "Psalterium/Common/Prayers:Preces feriales"
+        },
+        {
+          "serial_id": "BRV-1942-H04-065",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+          "title_en": "Triduum Terce Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
         },
         {
           "serial_id": "BRV-1942-H04-070",
@@ -888,6 +976,17 @@
           "do_section_ref": "[Capitulum Sexta]"
         },
         {
+          "serial_id": "BRV-1942-H05-045",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ)",
+          "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H05-050",
           "slot": "responsorium_breve",
           "title_la": "Responsorium breve & Versus ad Sextam",
@@ -908,6 +1007,17 @@
           "source_layer": "Ordinarium/Sext",
           "ordotools_rule": "office.prime.preces=='feriales'",
           "do_section_ref": "Psalterium/Common/Prayers:Preces feriales"
+        },
+        {
+          "serial_id": "BRV-1942-H05-065",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+          "title_en": "Triduum Sext Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
         },
         {
           "serial_id": "BRV-1942-H05-070",
@@ -1005,6 +1115,17 @@
           "do_section_ref": "[Capitulum Nona]"
         },
         {
+          "serial_id": "BRV-1942-H06-045",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ)",
+          "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H06-050",
           "slot": "responsorium_breve",
           "title_la": "Responsorium breve & Versus ad Nonam",
@@ -1025,6 +1146,17 @@
           "source_layer": "Ordinarium/None",
           "ordotools_rule": "office.prime.preces=='feriales'",
           "do_section_ref": "Psalterium/Common/Prayers:Preces feriales"
+        },
+        {
+          "serial_id": "BRV-1942-H06-065",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+          "title_en": "Triduum None Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
         },
         {
           "serial_id": "BRV-1942-H06-070",
@@ -1148,6 +1280,17 @@
           "do_section_ref": "[Capitulum Vespera], [Capitulum Laudes]"
         },
         {
+          "serial_id": "BRV-1942-H07-035",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli, Hymni et Versus in Octava Paschæ)",
+          "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H07-040",
           "slot": "hymn",
           "title_la": "Hymnus ad Vesperas (cum Doxologia vespertina)",
@@ -1203,6 +1346,17 @@
           "do_section_ref": "[Oratio], [Oratio 3]"
         },
         {
+          "serial_id": "BRV-1942-H07-085",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+          "title_en": "Triduum Vespers Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
+        },
+        {
           "serial_id": "BRV-1942-H07-090",
           "slot": "commemorations_suffrage",
           "title_la": "Commemorationes (concurrentia) & Suffragium",
@@ -1212,6 +1366,17 @@
           "source_layer": "Proprium|Ordinarium/Vespers",
           "ordotools_rule": "office.vespers.coms + office.suffrage",
           "do_section_ref": "commemorations + Suffragium"
+        },
+        {
+          "serial_id": "BRV-1942-H07-095",
+          "slot": "defunctorum_finale",
+          "title_la": "Pater (secreto) · Psalmus 145 (Lauda ánima mea) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace",
+          "title_en": "Office of the Dead Vespers Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Commune/Defunctorum",
+          "ordotools_rule": "profile==BRV-1942-PRF-014",
+          "do_section_ref": "Commune/C9:Vespera Finale"
         },
         {
           "serial_id": "BRV-1942-H07-100",
@@ -1331,6 +1496,17 @@
           "do_section_ref": "Ordinarium/Completorium:Capitulum"
         },
         {
+          "serial_id": "BRV-1942-H08-075",
+          "slot": "haec_dies",
+          "title_la": "Antiphona: Hæc dies, quam fecit Dóminus (loco Hymni, Capituli et Resp. brevis in Octava Paschæ)",
+          "title_en": "Easter Octave Compline Replacement Antiphon (Haec dies)",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Pascha",
+          "ordotools_rule": "profile==BRV-1942-PRF-010",
+          "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+        },
+        {
           "serial_id": "BRV-1942-H08-080",
           "slot": "responsorium_breve",
           "title_la": "Responsorium breve: In manus tuas, Dómine · ℣. Custódi nos, Dómine",
@@ -1362,6 +1538,17 @@
           "source_layer": "Ordinarium/Compline",
           "ordotools_rule": "office.prime.preces",
           "do_section_ref": "Ordinarium/Completorium:Oratio"
+        },
+        {
+          "serial_id": "BRV-1942-H08-105",
+          "slot": "triduum_finale",
+          "title_la": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+          "title_en": "Triduum Compline Conclusion",
+          "mutability": "override_only",
+          "fixed": true,
+          "source_layer": "Proprium/Quadragesima",
+          "ordotools_rule": "profile==BRV-1942-PRF-011",
+          "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
         },
         {
           "serial_id": "BRV-1942-H08-110",

@@ -108,7 +108,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-02.txt"
+      "do_ref": "Sancti/01-02.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-040",
@@ -155,7 +156,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-04.txt"
+      "do_ref": "Sancti/01-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-050",
@@ -186,7 +188,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/01-05.txt"
+      "do_ref": "Sancti/01-05.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S01-060",
@@ -233,7 +236,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-06.txt"
+      "do_ref": "Sancti/01-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-110",
@@ -280,7 +284,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-11.txt"
+      "do_ref": "Sancti/01-11.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-120",
@@ -327,7 +332,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-12.txt"
+      "do_ref": "Sancti/01-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-130",
@@ -374,7 +380,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-13.txt"
+      "do_ref": "Sancti/01-13.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-140",
@@ -452,7 +459,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-14.txt"
+      "do_ref": "Sancti/01-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-150",
@@ -530,7 +538,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-15.txt"
+      "do_ref": "Sancti/01-15.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-160",
@@ -590,7 +599,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/01-16.txt"
+      "do_ref": "Sancti/01-16.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S01-170",
@@ -668,7 +678,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-17.txt"
+      "do_ref": "Sancti/01-17.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-180",
@@ -746,7 +757,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-18.txt"
+      "do_ref": "Sancti/01-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-190",
@@ -797,7 +809,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-19.txt"
+      "do_ref": "Sancti/01-19.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S01-200",
@@ -875,7 +888,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-20.txt"
+      "do_ref": "Sancti/01-20.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-210",
@@ -953,7 +967,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-21.txt"
+      "do_ref": "Sancti/01-21.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-220",
@@ -1031,7 +1046,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-22.txt"
+      "do_ref": "Sancti/01-22.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S01-230",
@@ -1109,7 +1125,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-23.txt"
+      "do_ref": "Sancti/01-23.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S01-240",
@@ -1187,7 +1204,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-24.txt"
+      "do_ref": "Sancti/01-24.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-250",
@@ -1265,7 +1283,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-25.txt"
+      "do_ref": "Sancti/01-25.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-260",
@@ -1343,7 +1362,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-26.txt"
+      "do_ref": "Sancti/01-26.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-270",
@@ -1421,7 +1441,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-27.txt"
+      "do_ref": "Sancti/01-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-280",
@@ -1499,7 +1520,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-28.txt"
+      "do_ref": "Sancti/01-28.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-290",
@@ -1577,7 +1599,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-29.txt"
+      "do_ref": "Sancti/01-29.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S01-300",
@@ -1655,7 +1678,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-30.txt"
+      "do_ref": "Sancti/01-30.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S01-310",
@@ -1733,7 +1757,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/01-31.txt"
+      "do_ref": "Sancti/01-31.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-010",
@@ -1811,7 +1836,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-01.txt"
+      "do_ref": "Sancti/02-01.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-020",
@@ -1889,7 +1915,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-02.txt"
+      "do_ref": "Sancti/02-02.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S02-030",
@@ -1922,7 +1949,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/02-03.txt"
+      "do_ref": "Sancti/02-03.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S02-040",
@@ -2000,7 +2028,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-04.txt"
+      "do_ref": "Sancti/02-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-050",
@@ -2078,7 +2107,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-05.txt"
+      "do_ref": "Sancti/02-05.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-060",
@@ -2156,7 +2186,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-06.txt"
+      "do_ref": "Sancti/02-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-070",
@@ -2234,7 +2265,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-07.txt"
+      "do_ref": "Sancti/02-07.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-080",
@@ -2325,7 +2357,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-08.txt"
+      "do_ref": "Sancti/02-08.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-090",
@@ -2416,7 +2449,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-09.txt"
+      "do_ref": "Sancti/02-09.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-100",
@@ -2507,7 +2541,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-10.txt"
+      "do_ref": "Sancti/02-10.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-110",
@@ -2567,7 +2602,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/02-11.txt"
+      "do_ref": "Sancti/02-11.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-120",
@@ -2645,7 +2681,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-12.txt"
+      "do_ref": "Sancti/02-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-140",
@@ -2696,7 +2733,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-14.txt"
+      "do_ref": "Sancti/02-14.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S02-150",
@@ -2760,7 +2798,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-15.txt"
+      "do_ref": "Sancti/02-15.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S02-180",
@@ -2811,7 +2850,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-18.txt"
+      "do_ref": "Sancti/02-18.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S02-220",
@@ -2902,7 +2942,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-22.txt"
+      "do_ref": "Sancti/02-22.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-230",
@@ -2993,7 +3034,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-240",
@@ -3084,7 +3126,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-24.txt"
+      "do_ref": "Sancti/02-24.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S02-250",
@@ -3131,7 +3174,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-270",
@@ -3209,7 +3253,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/02-27.txt"
+      "do_ref": "Sancti/02-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S02-280",
@@ -3269,7 +3314,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-010",
@@ -3316,7 +3362,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-040",
@@ -3407,7 +3454,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-04.txt"
+      "do_ref": "Sancti/03-04.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S03-060",
@@ -3498,7 +3546,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-06.txt"
+      "do_ref": "Sancti/03-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-070",
@@ -3576,7 +3625,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-07.txt"
+      "do_ref": "Sancti/03-07.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-080",
@@ -3654,7 +3704,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-08.txt"
+      "do_ref": "Sancti/03-08.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-090",
@@ -3745,7 +3796,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-09.txt"
+      "do_ref": "Sancti/03-09.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-100",
@@ -3805,7 +3857,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/03-10.txt"
+      "do_ref": "Sancti/03-10.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S03-120",
@@ -3896,7 +3949,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-12.txt"
+      "do_ref": "Sancti/03-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-170",
@@ -3974,7 +4028,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-17.txt"
+      "do_ref": "Sancti/03-17.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-180",
@@ -4052,7 +4107,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-18.txt"
+      "do_ref": "Sancti/03-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-190",
@@ -4112,7 +4168,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/03-19.txt"
+      "do_ref": "Sancti/03-19.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S03-210",
@@ -4172,7 +4229,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/03-21.txt"
+      "do_ref": "Sancti/03-21.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-240",
@@ -4250,7 +4308,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-24.txt"
+      "do_ref": "Sancti/03-24.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-250",
@@ -4328,7 +4387,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-25.txt"
+      "do_ref": "Sancti/03-25.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S03-270",
@@ -4406,7 +4466,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-27.txt"
+      "do_ref": "Sancti/03-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S03-280",
@@ -4484,7 +4545,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/03-28.txt"
+      "do_ref": "Sancti/03-28.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S04-020",
@@ -4562,7 +4624,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-02.txt"
+      "do_ref": "Sancti/04-02.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-040",
@@ -4640,7 +4703,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-04.txt"
+      "do_ref": "Sancti/04-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-050",
@@ -4718,7 +4782,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-05.txt"
+      "do_ref": "Sancti/04-05.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-110",
@@ -4796,7 +4861,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-11.txt"
+      "do_ref": "Sancti/04-11.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-130",
@@ -4874,7 +4940,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-13.txt"
+      "do_ref": "Sancti/04-13.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S04-140",
@@ -4952,7 +5019,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-14.txt"
+      "do_ref": "Sancti/04-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-170",
@@ -5003,7 +5071,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-17.txt"
+      "do_ref": "Sancti/04-17.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S04-210",
@@ -5081,7 +5150,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-21.txt"
+      "do_ref": "Sancti/04-21.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-220",
@@ -5159,7 +5229,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-22.txt"
+      "do_ref": "Sancti/04-22.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S04-230",
@@ -5219,7 +5290,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/04-23.txt"
+      "do_ref": "Sancti/04-23.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S04-240",
@@ -5297,7 +5369,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-24.txt"
+      "do_ref": "Sancti/04-24.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-250",
@@ -5375,7 +5448,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-25.txt"
+      "do_ref": "Sancti/04-25.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S04-260",
@@ -5453,7 +5527,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-26.txt"
+      "do_ref": "Sancti/04-26.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S04-270",
@@ -5531,7 +5606,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-27.txt"
+      "do_ref": "Sancti/04-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-280",
@@ -5609,7 +5685,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-28.txt"
+      "do_ref": "Sancti/04-28.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-290",
@@ -5687,7 +5764,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-29.txt"
+      "do_ref": "Sancti/04-29.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S04-300",
@@ -5765,7 +5843,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/04-30.txt"
+      "do_ref": "Sancti/04-30.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-010",
@@ -5843,7 +5922,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-01.txt"
+      "do_ref": "Sancti/05-01.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S05-020",
@@ -5921,7 +6001,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-02.txt"
+      "do_ref": "Sancti/05-02.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-030",
@@ -5999,7 +6080,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-03.txt"
+      "do_ref": "Sancti/05-03.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S05-040",
@@ -6077,7 +6159,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-04.txt"
+      "do_ref": "Sancti/05-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-050",
@@ -6155,7 +6238,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-05.txt"
+      "do_ref": "Sancti/05-05.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-060",
@@ -6233,7 +6317,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-06.txt"
+      "do_ref": "Sancti/05-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-070",
@@ -6311,7 +6396,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-07.txt"
+      "do_ref": "Sancti/05-07.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-080",
@@ -6389,7 +6475,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-08.txt"
+      "do_ref": "Sancti/05-08.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-090",
@@ -6467,7 +6554,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-09.txt"
+      "do_ref": "Sancti/05-09.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-100",
@@ -6545,7 +6633,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-10.txt"
+      "do_ref": "Sancti/05-10.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-120",
@@ -6623,7 +6712,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-12.txt"
+      "do_ref": "Sancti/05-12.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S05-130",
@@ -6701,7 +6791,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-13.txt"
+      "do_ref": "Sancti/05-13.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-140",
@@ -6752,7 +6843,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-14.txt"
+      "do_ref": "Sancti/05-14.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S05-150",
@@ -6830,7 +6922,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-15.txt"
+      "do_ref": "Sancti/05-15.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-160",
@@ -6908,7 +7001,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-16.txt"
+      "do_ref": "Sancti/05-16.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S05-170",
@@ -6986,7 +7080,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-17.txt"
+      "do_ref": "Sancti/05-17.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-180",
@@ -7077,7 +7172,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-18.txt"
+      "do_ref": "Sancti/05-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-190",
@@ -7168,7 +7264,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-19.txt"
+      "do_ref": "Sancti/05-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-200",
@@ -7259,7 +7356,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-20.txt"
+      "do_ref": "Sancti/05-20.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S05-250",
@@ -7350,7 +7448,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-25.txt"
+      "do_ref": "Sancti/05-25.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-260",
@@ -7441,7 +7540,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-26.txt"
+      "do_ref": "Sancti/05-26.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-270",
@@ -7519,7 +7619,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-27.txt"
+      "do_ref": "Sancti/05-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-280",
@@ -7610,7 +7711,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-28.txt"
+      "do_ref": "Sancti/05-28.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S05-290",
@@ -7701,7 +7803,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-29.txt"
+      "do_ref": "Sancti/05-29.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S05-300",
@@ -7765,7 +7868,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-30.txt"
+      "do_ref": "Sancti/05-30.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S05-310",
@@ -7840,7 +7944,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/05-31.txt"
+      "do_ref": "Sancti/05-31.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S06-010",
@@ -7900,7 +8005,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/06-01.txt"
+      "do_ref": "Sancti/06-01.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-020",
@@ -7951,7 +8057,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-02.txt"
+      "do_ref": "Sancti/06-02.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S06-040",
@@ -8042,7 +8149,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-04.txt"
+      "do_ref": "Sancti/06-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-050",
@@ -8133,7 +8241,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-05.txt"
+      "do_ref": "Sancti/06-05.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-060",
@@ -8222,7 +8331,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-06.txt"
+      "do_ref": "Sancti/06-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-090",
@@ -8284,7 +8394,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-09.txt"
+      "do_ref": "Sancti/06-09.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S06-100",
@@ -8375,7 +8486,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-10.txt"
+      "do_ref": "Sancti/06-10.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S06-110",
@@ -8466,7 +8578,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-11.txt"
+      "do_ref": "Sancti/06-11.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-120",
@@ -8557,7 +8670,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-12.txt"
+      "do_ref": "Sancti/06-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-130",
@@ -8635,7 +8749,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-13.txt"
+      "do_ref": "Sancti/06-13.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-140",
@@ -8726,7 +8841,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-14.txt"
+      "do_ref": "Sancti/06-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-150",
@@ -8777,7 +8893,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-15.txt"
+      "do_ref": "Sancti/06-15.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S06-180",
@@ -8868,7 +8985,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-18.txt"
+      "do_ref": "Sancti/06-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-190",
@@ -8959,7 +9077,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-19.txt"
+      "do_ref": "Sancti/06-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-200",
@@ -9010,7 +9129,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-20.txt"
+      "do_ref": "Sancti/06-20.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S06-210",
@@ -9088,7 +9208,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-21.txt"
+      "do_ref": "Sancti/06-21.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-220",
@@ -9166,7 +9287,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-22.txt"
+      "do_ref": "Sancti/06-22.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-230",
@@ -9217,7 +9339,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-23.txt"
+      "do_ref": "Sancti/06-23.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S06-240",
@@ -9295,7 +9418,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-24.txt"
+      "do_ref": "Sancti/06-24.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S06-250",
@@ -9373,7 +9497,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-25.txt"
+      "do_ref": "Sancti/06-25.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-260",
@@ -9451,7 +9576,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-26.txt"
+      "do_ref": "Sancti/06-26.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-270",
@@ -9509,7 +9635,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S06-280",
@@ -9587,7 +9714,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-28.txt"
+      "do_ref": "Sancti/06-28.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S06-290",
@@ -9665,7 +9793,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-29.txt"
+      "do_ref": "Sancti/06-29.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S06-300",
@@ -9743,7 +9872,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/06-30.txt"
+      "do_ref": "Sancti/06-30.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-010",
@@ -9821,7 +9951,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-01.txt"
+      "do_ref": "Sancti/07-01.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S07-020",
@@ -9899,7 +10030,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-02.txt"
+      "do_ref": "Sancti/07-02.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S07-030",
@@ -9977,7 +10109,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-03.txt"
+      "do_ref": "Sancti/07-03.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-040",
@@ -10053,7 +10186,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S07-050",
@@ -10131,7 +10265,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-05.txt"
+      "do_ref": "Sancti/07-05.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-060",
@@ -10207,7 +10342,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-06.txt"
+      "do_ref": "Sancti/07-06.txt",
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S07-070",
@@ -10285,7 +10421,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-07.txt"
+      "do_ref": "Sancti/07-07.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-080",
@@ -10363,7 +10500,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-08.txt"
+      "do_ref": "Sancti/07-08.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-100",
@@ -10441,7 +10579,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-10.txt"
+      "do_ref": "Sancti/07-10.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-110",
@@ -10474,7 +10613,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/07-11.txt"
+      "do_ref": "Sancti/07-11.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S07-120",
@@ -10552,7 +10692,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-12.txt"
+      "do_ref": "Sancti/07-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-130",
@@ -10612,7 +10753,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/07-13.txt"
+      "do_ref": "Sancti/07-13.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-140",
@@ -10690,7 +10832,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-14.txt"
+      "do_ref": "Sancti/07-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-150",
@@ -10768,7 +10911,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-15.txt"
+      "do_ref": "Sancti/07-15.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-160",
@@ -10846,7 +10990,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-16.txt"
+      "do_ref": "Sancti/07-16.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-170",
@@ -10924,7 +11069,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-17.txt"
+      "do_ref": "Sancti/07-17.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-180",
@@ -11002,7 +11148,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-18.txt"
+      "do_ref": "Sancti/07-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-190",
@@ -11080,7 +11227,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-19.txt"
+      "do_ref": "Sancti/07-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-200",
@@ -11158,7 +11306,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-20.txt"
+      "do_ref": "Sancti/07-20.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-210",
@@ -11209,7 +11358,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-21.txt"
+      "do_ref": "Sancti/07-21.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S07-220",
@@ -11287,7 +11437,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-22.txt"
+      "do_ref": "Sancti/07-22.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-230",
@@ -11365,7 +11516,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-23.txt"
+      "do_ref": "Sancti/07-23.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S07-240",
@@ -11416,7 +11568,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-24.txt"
+      "do_ref": "Sancti/07-24.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S07-250",
@@ -11494,7 +11647,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-25.txt"
+      "do_ref": "Sancti/07-25.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S07-260",
@@ -11572,7 +11726,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-26.txt"
+      "do_ref": "Sancti/07-26.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S07-270",
@@ -11623,7 +11778,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-27.txt"
+      "do_ref": "Sancti/07-27.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S07-280",
@@ -11701,7 +11857,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-28.txt"
+      "do_ref": "Sancti/07-28.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-290",
@@ -11779,7 +11936,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-29.txt"
+      "do_ref": "Sancti/07-29.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S07-300",
@@ -11830,7 +11988,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-30.txt"
+      "do_ref": "Sancti/07-30.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S07-310",
@@ -11908,7 +12067,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/07-31.txt"
+      "do_ref": "Sancti/07-31.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-010",
@@ -11986,7 +12146,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-01.txt"
+      "do_ref": "Sancti/08-01.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-020",
@@ -12064,7 +12225,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-02.txt"
+      "do_ref": "Sancti/08-02.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-030",
@@ -12142,7 +12304,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-03.txt"
+      "do_ref": "Sancti/08-03.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S08-040",
@@ -12220,7 +12383,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-04.txt"
+      "do_ref": "Sancti/08-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-050",
@@ -12280,7 +12444,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/08-05.txt"
+      "do_ref": "Sancti/08-05.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-060",
@@ -12340,7 +12505,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/08-06.txt"
+      "do_ref": "Sancti/08-06.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S08-070",
@@ -12418,7 +12584,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-07.txt"
+      "do_ref": "Sancti/08-07.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-080",
@@ -12496,7 +12663,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-08.txt"
+      "do_ref": "Sancti/08-08.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S08-090",
@@ -12574,7 +12742,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-09.txt"
+      "do_ref": "Sancti/08-09.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-100",
@@ -12652,7 +12821,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-10.txt"
+      "do_ref": "Sancti/08-10.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S08-110",
@@ -12703,7 +12873,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-11.txt"
+      "do_ref": "Sancti/08-11.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S08-120",
@@ -12781,7 +12952,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-12.txt"
+      "do_ref": "Sancti/08-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-130",
@@ -12832,7 +13004,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-13.txt"
+      "do_ref": "Sancti/08-13.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S08-140",
@@ -12883,7 +13056,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-14.txt"
+      "do_ref": "Sancti/08-14.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S08-150",
@@ -12979,7 +13153,8 @@
           }
         ]
       },
-      "do_ref": "Sancti/08-15.txt"
+      "do_ref": "Sancti/08-15.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S08-160",
@@ -13057,7 +13232,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-16.txt"
+      "do_ref": "Sancti/08-16.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S08-170",
@@ -13135,7 +13311,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-17.txt"
+      "do_ref": "Sancti/08-17.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-180",
@@ -13184,7 +13361,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S08-181",
@@ -13260,7 +13438,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S08-190",
@@ -13338,7 +13517,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-19.txt"
+      "do_ref": "Sancti/08-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-200",
@@ -13416,7 +13596,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-20.txt"
+      "do_ref": "Sancti/08-20.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-210",
@@ -13494,7 +13675,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-21.txt"
+      "do_ref": "Sancti/08-21.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-220",
@@ -13572,7 +13754,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-22.txt"
+      "do_ref": "Sancti/08-22.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S08-230",
@@ -13650,7 +13833,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-23.txt"
+      "do_ref": "Sancti/08-23.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-240",
@@ -13728,7 +13912,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-24.txt"
+      "do_ref": "Sancti/08-24.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S08-250",
@@ -13806,7 +13991,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-25.txt"
+      "do_ref": "Sancti/08-25.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S08-260",
@@ -13839,7 +14025,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/08-26.txt"
+      "do_ref": "Sancti/08-26.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S08-270",
@@ -13917,7 +14104,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-27.txt"
+      "do_ref": "Sancti/08-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-280",
@@ -13995,7 +14183,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-28.txt"
+      "do_ref": "Sancti/08-28.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-290",
@@ -14086,7 +14275,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-29.txt"
+      "do_ref": "Sancti/08-29.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-300",
@@ -14177,7 +14367,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-30.txt"
+      "do_ref": "Sancti/08-30.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S08-310",
@@ -14268,7 +14459,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/08-31.txt"
+      "do_ref": "Sancti/08-31.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-010",
@@ -14319,7 +14511,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-01.txt"
+      "do_ref": "Sancti/09-01.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S09-020",
@@ -14410,7 +14603,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-02.txt"
+      "do_ref": "Sancti/09-02.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S09-030",
@@ -14471,6 +14665,7 @@
       "scan_1942": null,
       "supplement_1942": null,
       "do_ref": "Sancti/09-03.txt",
+      "office_profile_id": "BRV-1942-PRF-000",
       "edition_note": "S. Pius X canonized in 1954 (absent from 1942 main printing; 1942 Breviary keeps the Feria on 3 September)."
     },
     {
@@ -14549,7 +14744,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-05.txt"
+      "do_ref": "Sancti/09-05.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S09-080",
@@ -14627,7 +14823,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-08.txt"
+      "do_ref": "Sancti/09-08.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S09-090",
@@ -14660,7 +14857,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/09-09.txt"
+      "do_ref": "Sancti/09-09.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S09-100",
@@ -14738,7 +14936,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-10.txt"
+      "do_ref": "Sancti/09-10.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-110",
@@ -14771,7 +14970,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/09-11.txt"
+      "do_ref": "Sancti/09-11.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S09-120",
@@ -14849,7 +15049,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-12.txt"
+      "do_ref": "Sancti/09-12.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-140",
@@ -14927,7 +15128,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-14.txt"
+      "do_ref": "Sancti/09-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-150",
@@ -15005,7 +15207,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-15.txt"
+      "do_ref": "Sancti/09-15.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S09-160",
@@ -15083,7 +15286,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-16.txt"
+      "do_ref": "Sancti/09-16.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S09-170",
@@ -15143,7 +15347,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/09-17.txt"
+      "do_ref": "Sancti/09-17.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-180",
@@ -15221,7 +15426,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-18.txt"
+      "do_ref": "Sancti/09-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-190",
@@ -15299,7 +15505,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-19.txt"
+      "do_ref": "Sancti/09-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-200",
@@ -15377,7 +15584,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-20.txt"
+      "do_ref": "Sancti/09-20.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-210",
@@ -15455,7 +15663,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-21.txt"
+      "do_ref": "Sancti/09-21.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S09-220",
@@ -15533,7 +15742,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-22.txt"
+      "do_ref": "Sancti/09-22.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-230",
@@ -15611,7 +15821,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-23.txt"
+      "do_ref": "Sancti/09-23.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S09-240",
@@ -15689,7 +15900,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-24.txt"
+      "do_ref": "Sancti/09-24.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S09-260",
@@ -15740,7 +15952,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-26.txt"
+      "do_ref": "Sancti/09-26.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S09-270",
@@ -15818,7 +16031,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-27.txt"
+      "do_ref": "Sancti/09-27.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S09-280",
@@ -15896,7 +16110,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-28.txt"
+      "do_ref": "Sancti/09-28.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S09-290",
@@ -15974,7 +16189,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-29.txt"
+      "do_ref": "Sancti/09-29.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S09-300",
@@ -16052,7 +16268,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/09-30.txt"
+      "do_ref": "Sancti/09-30.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-010",
@@ -16085,7 +16302,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/10-01.txt"
+      "do_ref": "Sancti/10-01.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S10-020",
@@ -16163,7 +16381,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-02.txt"
+      "do_ref": "Sancti/10-02.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-030",
@@ -16241,7 +16460,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-03.txt"
+      "do_ref": "Sancti/10-03.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-040",
@@ -16319,7 +16539,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-04.txt"
+      "do_ref": "Sancti/10-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-050",
@@ -16370,7 +16591,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-05.txt"
+      "do_ref": "Sancti/10-05.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S10-060",
@@ -16448,7 +16670,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-06.txt"
+      "do_ref": "Sancti/10-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-070",
@@ -16526,7 +16749,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-07.txt"
+      "do_ref": "Sancti/10-07.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S10-080",
@@ -16604,7 +16828,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-08.txt"
+      "do_ref": "Sancti/10-08.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-090",
@@ -16682,7 +16907,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-09.txt"
+      "do_ref": "Sancti/10-09.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-100",
@@ -16760,7 +16986,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-10.txt"
+      "do_ref": "Sancti/10-10.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S10-110",
@@ -16838,7 +17065,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-11.txt"
+      "do_ref": "Sancti/10-11.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S10-130",
@@ -16916,7 +17144,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-13.txt"
+      "do_ref": "Sancti/10-13.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S10-140",
@@ -16994,7 +17223,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-14.txt"
+      "do_ref": "Sancti/10-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-150",
@@ -17072,7 +17302,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-15.txt"
+      "do_ref": "Sancti/10-15.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-160",
@@ -17150,7 +17381,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-16.txt"
+      "do_ref": "Sancti/10-16.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S10-170",
@@ -17228,7 +17460,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-17.txt"
+      "do_ref": "Sancti/10-17.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-180",
@@ -17306,7 +17539,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-18.txt"
+      "do_ref": "Sancti/10-18.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S10-190",
@@ -17384,7 +17618,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-19.txt"
+      "do_ref": "Sancti/10-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-200",
@@ -17462,7 +17697,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-20.txt"
+      "do_ref": "Sancti/10-20.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-210",
@@ -17513,7 +17749,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-21.txt"
+      "do_ref": "Sancti/10-21.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S10-240",
@@ -17591,7 +17828,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-24.txt"
+      "do_ref": "Sancti/10-24.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S10-250",
@@ -17642,7 +17880,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-25.txt"
+      "do_ref": "Sancti/10-25.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S10-260",
@@ -17693,7 +17932,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-26.txt"
+      "do_ref": "Sancti/10-26.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S10-270",
@@ -17744,7 +17984,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-27.txt"
+      "do_ref": "Sancti/10-27.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S10-280",
@@ -17822,7 +18063,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-28.txt"
+      "do_ref": "Sancti/10-28.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S10-310",
@@ -17873,7 +18115,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/10-31.txt"
+      "do_ref": "Sancti/10-31.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S11-010",
@@ -17951,7 +18194,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-01.txt"
+      "do_ref": "Sancti/11-01.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S11-020",
@@ -18029,7 +18273,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-02.txt"
+      "do_ref": "Sancti/11-02.txt",
+      "office_profile_id": "BRV-1942-PRF-014"
     },
     {
       "serial_id": "BRV-1942-S11-030",
@@ -18105,7 +18350,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S11-040",
@@ -18183,7 +18429,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-04.txt"
+      "do_ref": "Sancti/11-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-050",
@@ -18259,7 +18506,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S11-060",
@@ -18335,7 +18583,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S11-070",
@@ -18411,7 +18660,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S11-080",
@@ -18487,7 +18737,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-08.txt"
+      "do_ref": "Sancti/11-08.txt",
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S11-090",
@@ -18565,7 +18816,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-09.txt"
+      "do_ref": "Sancti/11-09.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S11-100",
@@ -18656,7 +18908,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-10.txt"
+      "do_ref": "Sancti/11-10.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-110",
@@ -18734,7 +18987,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-11.txt"
+      "do_ref": "Sancti/11-11.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-120",
@@ -18812,7 +19066,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-12.txt"
+      "do_ref": "Sancti/11-12.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S11-130",
@@ -18890,7 +19145,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-13.txt"
+      "do_ref": "Sancti/11-13.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S11-140",
@@ -18968,7 +19224,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-14.txt"
+      "do_ref": "Sancti/11-14.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-150",
@@ -19046,7 +19303,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-15.txt"
+      "do_ref": "Sancti/11-15.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-160",
@@ -19124,7 +19382,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-16.txt"
+      "do_ref": "Sancti/11-16.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-170",
@@ -19202,7 +19461,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-17.txt"
+      "do_ref": "Sancti/11-17.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S11-180",
@@ -19262,7 +19522,8 @@
       ],
       "scan_1942": null,
       "supplement_1942": null,
-      "do_ref": "Sancti/11-18.txt"
+      "do_ref": "Sancti/11-18.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-190",
@@ -19340,7 +19601,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-19.txt"
+      "do_ref": "Sancti/11-19.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-200",
@@ -19418,7 +19680,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-20.txt"
+      "do_ref": "Sancti/11-20.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-210",
@@ -19496,7 +19759,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-21.txt"
+      "do_ref": "Sancti/11-21.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-220",
@@ -19574,7 +19838,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-22.txt"
+      "do_ref": "Sancti/11-22.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-230",
@@ -19652,7 +19917,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-23.txt"
+      "do_ref": "Sancti/11-23.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-240",
@@ -19730,7 +19996,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-24.txt"
+      "do_ref": "Sancti/11-24.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-250",
@@ -19808,7 +20075,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-25.txt"
+      "do_ref": "Sancti/11-25.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-260",
@@ -19886,7 +20154,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-26.txt"
+      "do_ref": "Sancti/11-26.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S11-290",
@@ -19950,7 +20219,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-29.txt"
+      "do_ref": "Sancti/11-29.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S11-300",
@@ -20028,7 +20298,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/11-30.txt"
+      "do_ref": "Sancti/11-30.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S12-020",
@@ -20119,7 +20390,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-02.txt"
+      "do_ref": "Sancti/12-02.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S12-030",
@@ -20197,7 +20469,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-03.txt"
+      "do_ref": "Sancti/12-03.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-040",
@@ -20275,7 +20548,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-04.txt"
+      "do_ref": "Sancti/12-04.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-050",
@@ -20324,7 +20598,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-05.txt"
+      "do_ref": "Sancti/12-05.txt",
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S12-060",
@@ -20402,7 +20677,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-06.txt"
+      "do_ref": "Sancti/12-06.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-070",
@@ -20480,7 +20756,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-07.txt"
+      "do_ref": "Sancti/12-07.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-080",
@@ -20558,7 +20835,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-08.txt"
+      "do_ref": "Sancti/12-08.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S12-090",
@@ -20634,7 +20912,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S12-100",
@@ -20683,7 +20962,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-003"
     },
     {
       "serial_id": "BRV-1942-S12-101",
@@ -20759,7 +21039,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S12-110",
@@ -20837,7 +21118,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-11.txt"
+      "do_ref": "Sancti/12-11.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S12-120",
@@ -20913,7 +21195,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S12-130",
@@ -20991,7 +21274,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-13.txt"
+      "do_ref": "Sancti/12-13.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-140",
@@ -21067,7 +21351,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S12-150",
@@ -21143,7 +21428,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-15.txt"
+      "do_ref": "Sancti/12-15.txt",
+      "office_profile_id": "BRV-1942-PRF-013"
     },
     {
       "serial_id": "BRV-1942-S12-160",
@@ -21221,7 +21507,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-16.txt"
+      "do_ref": "Sancti/12-16.txt",
+      "office_profile_id": "BRV-1942-PRF-002"
     },
     {
       "serial_id": "BRV-1942-S12-200",
@@ -21270,7 +21557,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S12-210",
@@ -21348,7 +21636,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-21.txt"
+      "do_ref": "Sancti/12-21.txt",
+      "office_profile_id": "BRV-1942-PRF-001"
     },
     {
       "serial_id": "BRV-1942-S12-230",
@@ -21395,7 +21684,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": null
+      "do_ref": null,
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-240",
@@ -21442,7 +21732,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-24.txt"
+      "do_ref": "Sancti/12-24.txt",
+      "office_profile_id": "BRV-1942-PRF-008"
     },
     {
       "serial_id": "BRV-1942-S12-260",
@@ -21489,7 +21780,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-26.txt"
+      "do_ref": "Sancti/12-26.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-270",
@@ -21536,7 +21828,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-27.txt"
+      "do_ref": "Sancti/12-27.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-280",
@@ -21583,7 +21876,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-28.txt"
+      "do_ref": "Sancti/12-28.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-290",
@@ -21630,7 +21924,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-29.txt"
+      "do_ref": "Sancti/12-29.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     },
     {
       "serial_id": "BRV-1942-S12-310",
@@ -21677,7 +21972,8 @@
         ]
       },
       "supplement_1942": null,
-      "do_ref": "Sancti/12-31.txt"
+      "do_ref": "Sancti/12-31.txt",
+      "office_profile_id": "BRV-1942-PRF-000"
     }
   ]
 }

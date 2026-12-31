@@ -23,6 +23,143 @@
       }
     ]
   },
+  "baseline_profile": "BRV-1942-PRF-000",
+  "baseline_slot_sequence": [
+    "BRV-1942-H03-010",
+    "BRV-1942-H03-020",
+    "BRV-1942-H03-030.01",
+    "BRV-1942-H03-030.02",
+    "BRV-1942-H03-040",
+    "BRV-1942-H03-050",
+    "BRV-1942-H03-070",
+    "BRV-1942-H03-080.01",
+    "BRV-1942-H03-080.02",
+    "BRV-1942-H03-080.03",
+    "BRV-1942-H03-080.04"
+  ],
+  "profile_combinations": [
+    {
+      "slot_sequence": [
+        "BRV-1942-H03-010",
+        "BRV-1942-H03-020",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-040",
+        "BRV-1942-H03-050",
+        "BRV-1942-H03-070",
+        "BRV-1942-H03-080.01",
+        "BRV-1942-H03-080.02",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H03-080.04"
+      ],
+      "slot_count": 11,
+      "is_baseline": true,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-000",
+        "BRV-1942-PRF-001",
+        "BRV-1942-PRF-009",
+        "BRV-1942-PRF-010P",
+        "BRV-1942-PRF-012",
+        "BRV-1942-PRF-012E",
+        "BRV-1942-PRF-013"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H03-010",
+        "BRV-1942-H03-020",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-040",
+        "BRV-1942-H03-050",
+        "BRV-1942-H03-060",
+        "BRV-1942-H03-070",
+        "BRV-1942-H03-080.01",
+        "BRV-1942-H03-080.02",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H03-080.04"
+      ],
+      "slot_count": 12,
+      "is_baseline": false,
+      "macroscopic_override": false,
+      "used_by_profiles": [
+        "BRV-1942-PRF-002",
+        "BRV-1942-PRF-003",
+        "BRV-1942-PRF-005",
+        "BRV-1942-PRF-006",
+        "BRV-1942-PRF-007",
+        "BRV-1942-PRF-008"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H03-010",
+        "BRV-1942-H03-020",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-030.03",
+        "BRV-1942-H03-040",
+        "BRV-1942-H03-050",
+        "BRV-1942-H03-060",
+        "BRV-1942-H03-070",
+        "BRV-1942-H03-080.01",
+        "BRV-1942-H03-080.02",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H03-080.04"
+      ],
+      "slot_count": 13,
+      "is_baseline": false,
+      "macroscopic_override": false,
+      "used_by_profiles": [
+        "BRV-1942-PRF-004"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H03-010",
+        "BRV-1942-H03-020",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-045",
+        "BRV-1942-H03-070",
+        "BRV-1942-H03-080.01",
+        "BRV-1942-H03-080.02",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H03-080.04"
+      ],
+      "slot_count": 10,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-010"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-075"
+      ],
+      "slot_count": 2,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-011"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-070"
+      ],
+      "slot_count": 2,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-014"
+      ]
+    }
+  ],
   "ordinary": [
     {
       "serial_id": "BRV-1942-H03-010",
@@ -92,6 +229,17 @@
       "do_section_ref": "Ordinarium/Prima:Capitulum"
     },
     {
+      "serial_id": "BRV-1942-H03-045",
+      "slot": "haec_dies",
+      "title": "Antiphona: Hæc dies, quam fecit Dóminus (loco Capituli et Resp. brevis in Octava Paschæ)",
+      "title_en": "Easter Octave Replacement Antiphon (Haec dies)",
+      "fixed": true,
+      "mutability": "override_only",
+      "source_layer": "Proprium/Pascha",
+      "ordotools_rule": "profile==BRV-1942-PRF-010",
+      "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+    },
+    {
       "serial_id": "BRV-1942-H03-050",
       "slot": "responsorium_breve",
       "title": "Responsorium breve: Christe, Fili Dei vivi (cum Versu mutabili mtv) & ℣. Exsúrge, Christe",
@@ -123,6 +271,17 @@
       "source_layer": "Ordinarium/Prime",
       "ordotools_rule": "always",
       "do_section_ref": "Ordinarium/Prima:Oratio"
+    },
+    {
+      "serial_id": "BRV-1942-H03-075",
+      "slot": "triduum_finale",
+      "title": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+      "title_en": "Triduum Prime Conclusion",
+      "fixed": true,
+      "mutability": "override_only",
+      "source_layer": "Proprium/Quadragesima",
+      "ordotools_rule": "profile==BRV-1942-PRF-011",
+      "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
     },
     {
       "serial_id": "BRV-1942-H03-080",

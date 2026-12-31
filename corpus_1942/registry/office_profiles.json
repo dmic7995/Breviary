@@ -1,0 +1,4983 @@
+{
+  "schema_version": "1.0.0",
+  "edition": "Breviarium Romanum (1942, Divino Afflatu)",
+  "id_grammar": "BRV-1942-PRF-<000..014>[E|P]",
+  "baseline_profile_id": "BRV-1942-PRF-000",
+  "counts": {
+    "total_profiles": 17,
+    "standard_modular_profiles": 12,
+    "macroscopic_override_profiles": 5
+  },
+  "by_hour_combinations": {
+    "Matins": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-020",
+        "BRV-1942-H01-030",
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-070",
+        "BRV-1942-H01-080",
+        "BRV-1942-H01-090"
+      ],
+      "distinct_slot_combinations_count": 8,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "slot_count": 9,
+          "is_baseline": true,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-090"
+          ],
+          "slot_count": 7,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-007",
+            "BRV-1942-PRF-008"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "slot_count": 8,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-006"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-090"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "slot_count": 4,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "slot_count": 5,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-012E"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-085"
+          ],
+          "slot_count": 5,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "Lauds": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H02-010",
+        "BRV-1942-H02-020",
+        "BRV-1942-H02-030",
+        "BRV-1942-H02-040",
+        "BRV-1942-H02-050",
+        "BRV-1942-H02-060",
+        "BRV-1942-H02-080",
+        "BRV-1942-H02-090",
+        "BRV-1942-H02-100"
+      ],
+      "distinct_slot_combinations_count": 5,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "slot_count": 9,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-008",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-070",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "slot_count": 10,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-007"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-035",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-100"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-085"
+          ],
+          "slot_count": 3,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-095"
+          ],
+          "slot_count": 3,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "Prime": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H03-010",
+        "BRV-1942-H03-020",
+        "BRV-1942-H03-030.01",
+        "BRV-1942-H03-030.02",
+        "BRV-1942-H03-040",
+        "BRV-1942-H03-050",
+        "BRV-1942-H03-070",
+        "BRV-1942-H03-080.01",
+        "BRV-1942-H03-080.02",
+        "BRV-1942-H03-080.03",
+        "BRV-1942-H03-080.04"
+      ],
+      "distinct_slot_combinations_count": 6,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "slot_count": 11,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "slot_count": 12,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-007",
+            "BRV-1942-PRF-008"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-030.03",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "slot_count": 13,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-004"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-045",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "slot_count": 10,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-075"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-070"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "Terce": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H04-010",
+        "BRV-1942-H04-020",
+        "BRV-1942-H04-030",
+        "BRV-1942-H04-040",
+        "BRV-1942-H04-050",
+        "BRV-1942-H04-070",
+        "BRV-1942-H04-080"
+      ],
+      "distinct_slot_combinations_count": 5,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "slot_count": 7,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-008",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-060",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "slot_count": 8,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-007"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-045",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-065"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-070"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "Sext": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H05-010",
+        "BRV-1942-H05-020",
+        "BRV-1942-H05-030",
+        "BRV-1942-H05-040",
+        "BRV-1942-H05-050",
+        "BRV-1942-H05-070",
+        "BRV-1942-H05-080"
+      ],
+      "distinct_slot_combinations_count": 5,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "slot_count": 7,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-008",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-060",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "slot_count": 8,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-007"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-045",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-065"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-070"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "None": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H06-010",
+        "BRV-1942-H06-020",
+        "BRV-1942-H06-030",
+        "BRV-1942-H06-040",
+        "BRV-1942-H06-050",
+        "BRV-1942-H06-070",
+        "BRV-1942-H06-080"
+      ],
+      "distinct_slot_combinations_count": 5,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "slot_count": 7,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-008",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-060",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "slot_count": 8,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-007"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-045",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-065"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-070"
+          ],
+          "slot_count": 2,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "Vespers": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H07-010",
+        "BRV-1942-H07-020",
+        "BRV-1942-H07-030",
+        "BRV-1942-H07-040",
+        "BRV-1942-H07-050",
+        "BRV-1942-H07-060",
+        "BRV-1942-H07-080",
+        "BRV-1942-H07-090",
+        "BRV-1942-H07-100"
+      ],
+      "distinct_slot_combinations_count": 5,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "slot_count": 9,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-008",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-070",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "slot_count": 10,
+          "is_baseline": false,
+          "macroscopic_override": false,
+          "used_by_profiles": [
+            "BRV-1942-PRF-007"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-035",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-100"
+          ],
+          "slot_count": 6,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-085"
+          ],
+          "slot_count": 3,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-095"
+          ],
+          "slot_count": 3,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    },
+    "Compline": {
+      "baseline_profile": "BRV-1942-PRF-000",
+      "baseline_slot_sequence": [
+        "BRV-1942-H08-010",
+        "BRV-1942-H08-020",
+        "BRV-1942-H08-030",
+        "BRV-1942-H08-040",
+        "BRV-1942-H08-050",
+        "BRV-1942-H08-060",
+        "BRV-1942-H08-070",
+        "BRV-1942-H08-080",
+        "BRV-1942-H08-090",
+        "BRV-1942-H08-100",
+        "BRV-1942-H08-110",
+        "BRV-1942-H08-120"
+      ],
+      "distinct_slot_combinations_count": 4,
+      "combinations": [
+        {
+          "slot_sequence": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "slot_count": 12,
+          "is_baseline": true,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-000",
+            "BRV-1942-PRF-001",
+            "BRV-1942-PRF-002",
+            "BRV-1942-PRF-003",
+            "BRV-1942-PRF-004",
+            "BRV-1942-PRF-005",
+            "BRV-1942-PRF-006",
+            "BRV-1942-PRF-007",
+            "BRV-1942-PRF-008",
+            "BRV-1942-PRF-009",
+            "BRV-1942-PRF-010P",
+            "BRV-1942-PRF-012",
+            "BRV-1942-PRF-012E",
+            "BRV-1942-PRF-013"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-075",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "slot_count": 10,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-010"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-105"
+          ],
+          "slot_count": 4,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-011"
+          ]
+        },
+        {
+          "slot_sequence": [
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100"
+          ],
+          "slot_count": 3,
+          "is_baseline": false,
+          "macroscopic_override": true,
+          "used_by_profiles": [
+            "BRV-1942-PRF-014"
+          ]
+        }
+      ]
+    }
+  },
+  "profiles": [
+    {
+      "serial_id": "BRV-1942-PRF-000",
+      "profile_code": "PRF-000",
+      "name_la": "Officium Festivum Ordinarium (Duplex per Annum, Schema B)",
+      "name_en": "Baseline — Regular Double Feast per Annum (Weekday Scheme B)",
+      "macroscopic_change": false,
+      "example_day": "Double feast on a Wednesday in September (e.g. S. Matthæi / S. Januarii)",
+      "ordotools_trigger": "scheme=='B' and rank in ('d','dm') and not penitential and not paschaltide",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "commune_or_proper_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {}
+    },
+    {
+      "serial_id": "BRV-1942-PRF-001",
+      "profile_code": "PRF-001",
+      "name_la": "Officium Festivum Solemne (Duplex I/II classis, Schema A)",
+      "name_en": "Solemn Feast — Double of I/II Class (Festive Scheme A Psalter)",
+      "macroscopic_change": false,
+      "example_day": "S. Andreæ Apostoli (30 Nov), Conceptio Immaculata (8 Dec), SS. Petri et Pauli (29 Jun)",
+      "ordotools_trigger": "scheme=='A' and rank in ('d I cl','d II cl','dm') and not triduum/octava_paschae",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "commune_or_proper_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_festo"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "festum_proper_psalms",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_lauds_1",
+          "modifier_changes": {}
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "lectio_brevis": {
+              "baseline": "de_tempore",
+              "profile": "de_festo"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "festum_proper_psalms",
+          "modifier_changes": {}
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {}
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-002",
+      "profile_code": "PRF-002",
+      "name_la": "Officium Semiduplex per Annum (Schema B cum Precibus & Suffragio)",
+      "name_en": "Semidouble Feast per Annum (adds Dominical Preces & Suffrage)",
+      "macroscopic_change": false,
+      "example_day": "S. Damasi I Papæ (11 Dec), S. Marcelli PM (16 Jan)",
+      "ordotools_trigger": "scheme=='B' and rank=='sd' and not infra_octavam",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "commune_or_proper_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": "dominicales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": "dominicales",
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-003",
+      "profile_code": "PRF-003",
+      "name_la": "Officium Simplex & Sanctæ Mariæ in Sabbato (1 Nocturnus, 3 Lectiones)",
+      "name_en": "Simple Feast & Saturday of B.M.V. (1 Nocturn, 3 Lessons, I Vespers only)",
+      "macroscopic_change": false,
+      "example_day": "S. Mariæ in Sabbato, Octava S. Joannis (3 Jan), S. Blasii (3 Feb)",
+      "ordotools_trigger": "rank=='s' or id=='lady_saturday'",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "weekday_9ps_1noct",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": "dominicales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null,
+            "suffrage": "omnes",
+            "vespers_kind": "I_Vespers_only"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": "dominicales",
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "weekday_9ps_1noct",
+          "modifier_changes": {}
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            },
+            "vespers_kind": {
+              "baseline": null,
+              "profile": "I_Vespers_only"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-004",
+      "profile_code": "PRF-004",
+      "name_la": "Officium Dominicale per Annum (post Epiphaniam / post Pentecosten)",
+      "name_en": "Ordinary Sunday per Annum (Scheme A, Quicumque at Prime, Preces & Suffrage)",
+      "macroscopic_change": false,
+      "example_day": "Dominica IV post Epiphaniam, Dominica X post Pentecosten",
+      "ordotools_trigger": "sunday and season in ('Epiphania','Pentecoste_Post_Pentecosten')",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "dominica_3noct_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-030.03",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": true,
+            "preces": "dominicales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": "dominicales",
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_3noct_9ps",
+          "modifier_changes": {}
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_lauds_1",
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-030.03",
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "athanasian": {
+              "baseline": false,
+              "profile": true
+            },
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-005",
+      "profile_code": "PRF-005",
+      "name_la": "Officium Feriale per Annum (1 Nocturnus, sine Te Deum, Pacem et veritátem)",
+      "name_en": "Ordinary Feria per Annum (1 Nocturn, no Te Deum, Ferial Chapter at Prime)",
+      "macroscopic_change": false,
+      "example_day": "Feria IV post Dominicam XII post Pentecosten",
+      "ordotools_trigger": "feria and season in ('Epiphania','Pentecoste_Post_Pentecosten') and not ember",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060"
+          ],
+          "psalter_mode": "weekday_9ps_1noct",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": false
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Pacem et veritatem",
+            "athanasian": false,
+            "preces": "dominicales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null,
+            "suffrage": "omnes"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": "dominicales",
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "added_slots": [],
+          "psalter_mode": "weekday_9ps_1noct",
+          "modifier_changes": {
+            "te_deum": {
+              "baseline": true,
+              "profile": false
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "capitulum": {
+              "baseline": "Regi saeculorum",
+              "profile": "Pacem et veritatem"
+            },
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "omnes"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-006",
+      "profile_code": "PRF-006",
+      "name_la": "Dominica Pœnitentialis (Adventus, Septuagesima, Quadragesima, Passionis)",
+      "name_en": "Penitential Sunday (Lauds II Miserere, no Te Deum, no Quicumque, Laus tibi from Sept.)",
+      "macroscopic_change": false,
+      "example_day": "Dominica I Adventus, Dominica Septuagesimæ, Dominica I Quadragesimæ, Dominica in Palmis",
+      "ordotools_trigger": "sunday and season in ('Adventus','Septuagesima','Quadragesima')",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "psalter_mode": "dominica_3noct_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Laus_tibi_from_Septuagesima",
+            "gloria_patri": true,
+            "te_deum": false
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_2_miserere",
+          "modifiers": {
+            "lauds_schema": "Lauds II (Ps. 50 Miserere)",
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": "dominicales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": "dominicales",
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-090"
+          ],
+          "added_slots": [],
+          "psalter_mode": "dominica_3noct_9ps",
+          "modifier_changes": {
+            "acclamation": {
+              "baseline": "Alleluia",
+              "profile": "Laus_tibi_from_Septuagesima"
+            },
+            "te_deum": {
+              "baseline": true,
+              "profile": false
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_lauds_2_miserere",
+          "modifier_changes": {
+            "lauds_schema": {
+              "baseline": "Lauds I",
+              "profile": "Lauds II (Ps. 50 Miserere)"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-007",
+      "profile_code": "PRF-007",
+      "name_la": "Feria Major & Quatuor Tempora (Laudes II, Preces Feriales ad omnes Horas)",
+      "name_en": "Penitential Feria & Ember Day (1 Nocturn, no Te Deum, Lauds II, Ferial Preces at all Hours)",
+      "macroscopic_change": false,
+      "example_day": "Feria IV Cinerum, Feria VI in Quadragesima, Feria IV Quatuor Temporum Adventus/Septembris",
+      "ordotools_trigger": "(feria and season in ('Adventus','Septuagesima','Quadragesima')) or ember_day",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060"
+          ],
+          "psalter_mode": "weekday_9ps_1noct",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Laus_tibi_from_Septuagesima",
+            "gloria_patri": true,
+            "te_deum": false
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-070",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_2_miserere",
+          "modifiers": {
+            "lauds_schema": "Lauds II (Ps. 50 Miserere)",
+            "preces": "feriales",
+            "suffrage": false
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Pacem et veritatem",
+            "athanasian": false,
+            "preces": "feriales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-060",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": "feriales"
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-060",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": "feriales"
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-060",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": "feriales"
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-070",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": "feriales",
+            "suffrage": false
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": "dominicales",
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "added_slots": [],
+          "psalter_mode": "weekday_9ps_1noct",
+          "modifier_changes": {
+            "acclamation": {
+              "baseline": "Alleluia",
+              "profile": "Laus_tibi_from_Septuagesima"
+            },
+            "te_deum": {
+              "baseline": true,
+              "profile": false
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H02-070"
+          ],
+          "psalter_mode": "weekday_lauds_2_miserere",
+          "modifier_changes": {
+            "lauds_schema": {
+              "baseline": "Lauds I",
+              "profile": "Lauds II (Ps. 50 Miserere)"
+            },
+            "preces": {
+              "baseline": null,
+              "profile": "feriales"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "capitulum": {
+              "baseline": "Regi saeculorum",
+              "profile": "Pacem et veritatem"
+            },
+            "preces": {
+              "baseline": null,
+              "profile": "feriales"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H04-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "feriales"
+            }
+          }
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H05-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "feriales"
+            }
+          }
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H06-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "feriales"
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H07-070"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "feriales"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-008",
+      "profile_code": "PRF-008",
+      "name_la": "Vigilia Communis vel Privilegiata (Nativitatis, Epiphaniæ, Ascensionis, Pentecostes)",
+      "name_en": "Vigil Office (1 Nocturn Gospel Homily, no Te Deum, I Vespers of following Feast)",
+      "macroscopic_change": false,
+      "example_day": "Vigilia Nativitatis (24 Dec), Vigilia Epiphaniæ (5 Jan), Vigilia Pentecostes",
+      "ordotools_trigger": "day_kind=='vigil'",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060"
+          ],
+          "psalter_mode": "weekday_or_proper",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": false
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_2_or_proper",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-060",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": "dominicales_or_feriales",
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "festum_I_vespers_sequenti",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "added_slots": [],
+          "psalter_mode": "weekday_or_proper",
+          "modifier_changes": {
+            "te_deum": {
+              "baseline": true,
+              "profile": false
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "weekday_lauds_2_or_proper",
+          "modifier_changes": {}
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [
+            "BRV-1942-H03-060"
+          ],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "preces": {
+              "baseline": null,
+              "profile": "dominicales_or_feriales"
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "festum_I_vespers_sequenti",
+          "modifier_changes": {}
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {}
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-009",
+      "profile_code": "PRF-009",
+      "name_la": "Officium Temporis Paschalis (Dominica in Albis usque ad Octavam Ascensionis)",
+      "name_en": "Paschaltide Sunday / Feria / Feast (Paschal Doxology, Comm. de Cruce, Regina Caeli)",
+      "macroscopic_change": false,
+      "example_day": "Dominica II post Pascha, Feria IV post Dominicam III post Pascha",
+      "ordotools_trigger": "season=='Pascha' and not octava_paschae and not ascension_vigil",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "paschal_1noct_or_3noct_on_doubles",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true,
+            "doxology": "pasch_or_asc"
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": "cruce",
+            "doxology": "pasch_or_asc"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_tempore",
+            "mtv": "Pasch_or_Asc",
+            "double_alleluia": true
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null,
+            "suffrage": "cruce",
+            "doxology": "pasch_or_asc"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "Regina_caeli",
+            "antiphon": "Alleluia_ter"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "paschal_1noct_or_3noct_on_doubles",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "pasch_or_asc"
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "cruce"
+            },
+            "doxology": {
+              "baseline": null,
+              "profile": "pasch_or_asc"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "mtv": {
+              "baseline": null,
+              "profile": "Pasch_or_Asc"
+            },
+            "double_alleluia": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "suffrage": {
+              "baseline": false,
+              "profile": "cruce"
+            },
+            "doxology": {
+              "baseline": null,
+              "profile": "pasch_or_asc"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": null,
+          "modifier_changes": {
+            "marian_antiphon": {
+              "baseline": "seasonal",
+              "profile": "Regina_caeli"
+            },
+            "antiphon": {
+              "baseline": null,
+              "profile": "Alleluia_ter"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-010",
+      "profile_code": "PRF-010",
+      "name_la": "Octava Privilegiata Paschæ (Dominica Resurrectionis – Sabbatum in Albis)",
+      "name_en": "MACROSCOPIC OVERRIDE — Easter Sunday & Easter Octave (1 Nocturn, Haec dies replaces Chapters/Hymns)",
+      "macroscopic_change": true,
+      "example_day": "Dominica Resurrectionis, Feria II–Sabbatum in Albis",
+      "ordotools_trigger": "id in ('Easter','8Easter_f2..f6','EasterMonday..EasterSaturday')",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "proper_easter_3ps",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true,
+            "hymn_omitted": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-035",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false,
+            "haec_dies_replaces_cap_hymn_v": true
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-045",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_tempore",
+            "haec_dies_replaces_cap_resp": true,
+            "mtv": "Pasch"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-045",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null,
+            "haec_dies_replaces_cap_resp": true
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-045",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null,
+            "haec_dies_replaces_cap_resp": true
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-045",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null,
+            "haec_dies_replaces_cap_resp": true
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-035",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false,
+            "haec_dies_replaces_cap_hymn_v": true
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-075",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "Regina_caeli",
+            "haec_dies_replaces_hymn_cap_resp": true
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "proper_easter_3ps",
+          "modifier_changes": {
+            "hymn_omitted": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-090"
+          ],
+          "added_slots": [
+            "BRV-1942-H02-035"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifier_changes": {
+            "haec_dies_replaces_cap_hymn_v": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050"
+          ],
+          "added_slots": [
+            "BRV-1942-H03-045"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "haec_dies_replaces_cap_resp": {
+              "baseline": null,
+              "profile": true
+            },
+            "mtv": {
+              "baseline": null,
+              "profile": "Pasch"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050"
+          ],
+          "added_slots": [
+            "BRV-1942-H04-045"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "haec_dies_replaces_cap_resp": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Sext": {
+          "omitted_slots": [
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050"
+          ],
+          "added_slots": [
+            "BRV-1942-H05-045"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "haec_dies_replaces_cap_resp": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "None": {
+          "omitted_slots": [
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050"
+          ],
+          "added_slots": [
+            "BRV-1942-H06-045"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "haec_dies_replaces_cap_resp": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-090"
+          ],
+          "added_slots": [
+            "BRV-1942-H07-035"
+          ],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "haec_dies_replaces_cap_hymn_v": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080"
+          ],
+          "added_slots": [
+            "BRV-1942-H08-075"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {
+            "marian_antiphon": {
+              "baseline": "seasonal",
+              "profile": "Regina_caeli"
+            },
+            "haec_dies_replaces_hymn_cap_resp": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-010P",
+      "profile_code": "PRF-010P",
+      "name_la": "Octava Privilegiata Pentecostes (1 Nocturnus, Veni Creator ad Tertiam)",
+      "name_en": "MACROSCOPIC OVERRIDE — Pentecost Sunday & Octave (1 Nocturn 3 Lessons, Veni Creator at Terce)",
+      "macroscopic_change": true,
+      "example_day": "Dominica Pentecostes, Feria II–Sabbatum infra Octavam Pentecostes",
+      "ordotools_trigger": "id in ('Pentecost','8Pent_f2..f5','Ember_Pent_4..s')",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "proper_pentecost_3ps",
+          "nocturns": 1,
+          "lessons": 3,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true,
+            "doxology": "pent"
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false,
+            "doxology": "pent"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_festo",
+            "mtv": "Pent"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Veni Creator Spiritus",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false,
+            "doxology": "pent"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "Regina_caeli"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "proper_pentecost_3ps",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "pent"
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_lauds_1",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "pent"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "lectio_brevis": {
+              "baseline": "de_tempore",
+              "profile": "de_festo"
+            },
+            "mtv": {
+              "baseline": null,
+              "profile": "Pent"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "hymn": {
+              "baseline": "Nunc Sancte",
+              "profile": "Veni Creator Spiritus"
+            }
+          }
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "pent"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {
+            "marian_antiphon": {
+              "baseline": "seasonal",
+              "profile": "Regina_caeli"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-011",
+      "profile_code": "PRF-011",
+      "name_la": "Sacrum Triduum (Tenebræ: Feria V in Cœna Domini, Feria VI in Parasceve, Sabbatum Sanctum)",
+      "name_en": "MAJOR MACROSCOPIC OVERRIDE — Holy Week Triduum / Tenebrae (stripped openings/hymns/Gloria; Christus factus est + Miserere + Respice)",
+      "macroscopic_change": true,
+      "example_day": "Feria V in Cœna Domini, Feria VI in Parasceve, Sabbatum Sanctum",
+      "ordotools_trigger": "day_kind=='triduum'",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080"
+          ],
+          "psalter_mode": "proper_triduum_9ps_sine_gloria",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": null,
+            "gloria_patri": false,
+            "te_deum": false,
+            "absolutions_blessings": false,
+            "tu_autem": false,
+            "lamentations_noct1": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-085"
+          ],
+          "psalter_mode": "proper_triduum_lauds_sine_gloria",
+          "modifiers": {
+            "lauds_schema": "Triduum Tenebrae",
+            "preces": null,
+            "suffrage": false,
+            "gloria_patri": false,
+            "strepitus_at_end": true
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-075"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifiers": {
+            "capitulum": null,
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_tempore",
+            "gloria_patri": false,
+            "martyrologium": false
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-065"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifiers": {
+            "hymn": null,
+            "preces": null,
+            "gloria_patri": false
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-065"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifiers": {
+            "preces": null,
+            "gloria_patri": false
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-065"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifiers": {
+            "preces": null,
+            "gloria_patri": false
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-085"
+          ],
+          "psalter_mode": "proper_triduum_vespers_sine_gloria",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false,
+            "gloria_patri": false,
+            "holy_saturday_1ps_in_mass": true
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-105"
+          ],
+          "psalter_mode": "compline_A_sine_ant_sine_gloria",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": null,
+            "gloria_patri": false
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-090"
+          ],
+          "added_slots": [],
+          "psalter_mode": "proper_triduum_9ps_sine_gloria",
+          "modifier_changes": {
+            "acclamation": {
+              "baseline": "Alleluia",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": true,
+              "profile": false
+            },
+            "te_deum": {
+              "baseline": true,
+              "profile": false
+            },
+            "absolutions_blessings": {
+              "baseline": null,
+              "profile": false
+            },
+            "tu_autem": {
+              "baseline": null,
+              "profile": false
+            },
+            "lamentations_noct1": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "added_slots": [
+            "BRV-1942-H02-085"
+          ],
+          "psalter_mode": "proper_triduum_lauds_sine_gloria",
+          "modifier_changes": {
+            "lauds_schema": {
+              "baseline": "Lauds I",
+              "profile": "Triduum Tenebrae"
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            },
+            "strepitus_at_end": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "added_slots": [
+            "BRV-1942-H03-075"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifier_changes": {
+            "capitulum": {
+              "baseline": "Regi saeculorum",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            },
+            "martyrologium": {
+              "baseline": null,
+              "profile": false
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "added_slots": [
+            "BRV-1942-H04-065"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifier_changes": {
+            "hymn": {
+              "baseline": "Nunc Sancte",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            }
+          }
+        },
+        "Sext": {
+          "omitted_slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "added_slots": [
+            "BRV-1942-H05-065"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            }
+          }
+        },
+        "None": {
+          "omitted_slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "added_slots": [
+            "BRV-1942-H06-065"
+          ],
+          "psalter_mode": "dominica_sine_ant_sine_gloria",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "added_slots": [
+            "BRV-1942-H07-085"
+          ],
+          "psalter_mode": "proper_triduum_vespers_sine_gloria",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            },
+            "holy_saturday_1ps_in_mass": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "added_slots": [
+            "BRV-1942-H08-105"
+          ],
+          "psalter_mode": "compline_A_sine_ant_sine_gloria",
+          "modifier_changes": {
+            "marian_antiphon": {
+              "baseline": "seasonal",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": false
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-012",
+      "profile_code": "PRF-012",
+      "name_la": "Festum Primarium Domini (Nativitas, Circumcisio, Ascensio, Corpus Christi, Cor Jesu)",
+      "name_en": "Primary Feast of Our Lord (Scheme A, Proper Psalms/Antiphons, Seasonal Doxology & Prime mtv)",
+      "macroscopic_change": false,
+      "example_day": "Nativitas D.N.J.C. (25 Dec), In Ascensione Domini, Festum Corporis Christi",
+      "ordotools_trigger": "id in ('Christmas','Circumcision','SNameJesus','HolyFamily','Ascension','Trinity','CorpusChristi','SacredHeart','ChristKing')",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "proper_feast_of_lord_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true,
+            "doxology": "seasonal_lord"
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false,
+            "doxology": "seasonal_lord"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_festo",
+            "mtv": "seasonal_lord"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "festum_proper_psalms",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false,
+            "doxology": "seasonal_lord"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "seasonal",
+            "doxology": "seasonal_lord"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "proper_feast_of_lord_9ps",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "seasonal_lord"
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_lauds_1",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "seasonal_lord"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "lectio_brevis": {
+              "baseline": "de_tempore",
+              "profile": "de_festo"
+            },
+            "mtv": {
+              "baseline": null,
+              "profile": "seasonal_lord"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "festum_proper_psalms",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "seasonal_lord"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "seasonal_lord"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-012E",
+      "profile_code": "PRF-012E",
+      "name_la": "In Epiphania Domini (Matutinum sine Domine labia, Invitatorio et Hymno)",
+      "name_en": "MACROSCOPIC OVERRIDE — Epiphany of the Lord (Matins omits Domine labia, Deus in adj., Invitatory & Hymn)",
+      "macroscopic_change": true,
+      "example_day": "In Epiphania D.N.J.C. (6 Jan)",
+      "ordotools_trigger": "id=='Epiphany'",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "proper_epiphany_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true,
+            "doxology": "epi",
+            "starts_directly_at_ant1_afferte": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "dominica_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false,
+            "doxology": "epi"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_festo",
+            "mtv": "Epi"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "dominica",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "festum_proper_psalms",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false,
+            "doxology": "epi"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_A_dominica",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "seasonal",
+            "doxology": "epi"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050"
+          ],
+          "added_slots": [],
+          "psalter_mode": "proper_epiphany_9ps",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "epi"
+            },
+            "starts_directly_at_ant1_afferte": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica_lauds_1",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "epi"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {
+            "lectio_brevis": {
+              "baseline": "de_tempore",
+              "profile": "de_festo"
+            },
+            "mtv": {
+              "baseline": null,
+              "profile": "Epi"
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Sext": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "None": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "dominica",
+          "modifier_changes": {}
+        },
+        "Vespers": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "festum_proper_psalms",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "epi"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [],
+          "added_slots": [],
+          "psalter_mode": "compline_A_dominica",
+          "modifier_changes": {
+            "doxology": {
+              "baseline": null,
+              "profile": "epi"
+            }
+          }
+        }
+      }
+    },
+    {
+      "serial_id": "BRV-1942-PRF-013",
+      "profile_code": "PRF-013",
+      "name_la": "Dies infra Octavam & Dies Octava (sine Precibus & sine Suffragio, DA.8.3)",
+      "name_en": "Day Within / Octave Day (suppresses Preces & Suffragium even on Semidouble rank)",
+      "macroscopic_change": false,
+      "example_day": "De II–VII die infra Octavam Conceptionis Immaculatæ / Assumptionis / Epiphaniæ",
+      "ordotools_trigger": "day_kind in ('infra_octavam','octave_day') and not pasch_pent_octave",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-090"
+          ],
+          "psalter_mode": "commune_or_proper_9ps",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": true,
+            "te_deum": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "psalter_mode": "weekday_lauds_1",
+          "modifiers": {
+            "lauds_schema": "Lauds I",
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-070",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "capitulum": "Regi saeculorum",
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_tempore"
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-070",
+            "BRV-1942-H04-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "hymn": "Nunc Sancte",
+            "preces": null
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-070",
+            "BRV-1942-H05-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-070",
+            "BRV-1942-H06-080"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "psalter_mode": "weekday",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "psalter_mode": "compline_B_weekday",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": "seasonal"
+          }
+        }
+      },
+      "delta_vs_baseline": {}
+    },
+    {
+      "serial_id": "BRV-1942-PRF-014",
+      "profile_code": "PRF-014",
+      "name_la": "Commemoratio Omnium Fidelium Defunctorum (Officium Defunctorum, 2 Nov.)",
+      "name_en": "MAJOR MACROSCOPIC OVERRIDE — All Souls' Day / Office of the Dead (Requiem aeternam replaces Gloria; no Hymns/Chapters/Te Deum)",
+      "macroscopic_change": true,
+      "example_day": "In Commemoratione Omnium Fidelium Defunctorum (2 Nov)",
+      "ordotools_trigger": "mm_dd=='11-02' or 'defunctorum' in id",
+      "hours": {
+        "Matins": {
+          "slots": [
+            "BRV-1942-H01-040",
+            "BRV-1942-H01-060",
+            "BRV-1942-H01-070",
+            "BRV-1942-H01-080",
+            "BRV-1942-H01-085"
+          ],
+          "psalter_mode": "proper_defunctorum_9ps_requiem",
+          "nocturns": 3,
+          "lessons": 9,
+          "modifiers": {
+            "acclamation": "Alleluia",
+            "gloria_patri": "Requiem_aeternam",
+            "te_deum": false,
+            "absolutions_blessings": false,
+            "lessons_book_of_job": true
+          }
+        },
+        "Lauds": {
+          "slots": [
+            "BRV-1942-H02-020",
+            "BRV-1942-H02-060",
+            "BRV-1942-H02-095"
+          ],
+          "psalter_mode": "proper_defunctorum_lauds",
+          "modifiers": {
+            "lauds_schema": "Officium Defunctorum",
+            "preces": null,
+            "suffrage": false,
+            "gloria_patri": "Requiem_aeternam"
+          }
+        },
+        "Prime": {
+          "slots": [
+            "BRV-1942-H03-030.02",
+            "BRV-1942-H03-070"
+          ],
+          "psalter_mode": "defunctorum_simplified",
+          "modifiers": {
+            "capitulum": null,
+            "athanasian": false,
+            "preces": null,
+            "lectio_brevis": "de_tempore",
+            "gloria_patri": "Requiem_aeternam",
+            "martyrologium": false
+          }
+        },
+        "Terce": {
+          "slots": [
+            "BRV-1942-H04-030",
+            "BRV-1942-H04-070"
+          ],
+          "psalter_mode": "defunctorum_simplified",
+          "modifiers": {
+            "hymn": null,
+            "preces": null,
+            "gloria_patri": "Requiem_aeternam"
+          }
+        },
+        "Sext": {
+          "slots": [
+            "BRV-1942-H05-030",
+            "BRV-1942-H05-070"
+          ],
+          "psalter_mode": "defunctorum_simplified",
+          "modifiers": {
+            "preces": null,
+            "gloria_patri": "Requiem_aeternam"
+          }
+        },
+        "None": {
+          "slots": [
+            "BRV-1942-H06-030",
+            "BRV-1942-H06-070"
+          ],
+          "psalter_mode": "defunctorum_simplified",
+          "modifiers": {
+            "preces": null,
+            "gloria_patri": "Requiem_aeternam"
+          }
+        },
+        "Vespers": {
+          "slots": [
+            "BRV-1942-H07-020",
+            "BRV-1942-H07-060",
+            "BRV-1942-H07-095"
+          ],
+          "psalter_mode": "proper_defunctorum_vespers",
+          "modifiers": {
+            "preces": null,
+            "suffrage": false,
+            "gloria_patri": "Requiem_aeternam"
+          }
+        },
+        "Compline": {
+          "slots": [
+            "BRV-1942-H08-050",
+            "BRV-1942-H08-090",
+            "BRV-1942-H08-100"
+          ],
+          "psalter_mode": "defunctorum_compline",
+          "modifiers": {
+            "preces": null,
+            "marian_antiphon": null,
+            "gloria_patri": "Requiem_aeternam"
+          }
+        }
+      },
+      "delta_vs_baseline": {
+        "Matins": {
+          "omitted_slots": [
+            "BRV-1942-H01-010",
+            "BRV-1942-H01-020",
+            "BRV-1942-H01-030",
+            "BRV-1942-H01-050",
+            "BRV-1942-H01-090"
+          ],
+          "added_slots": [
+            "BRV-1942-H01-085"
+          ],
+          "psalter_mode": "proper_defunctorum_9ps_requiem",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": true,
+              "profile": "Requiem_aeternam"
+            },
+            "te_deum": {
+              "baseline": true,
+              "profile": false
+            },
+            "absolutions_blessings": {
+              "baseline": null,
+              "profile": false
+            },
+            "lessons_book_of_job": {
+              "baseline": null,
+              "profile": true
+            }
+          }
+        },
+        "Lauds": {
+          "omitted_slots": [
+            "BRV-1942-H02-010",
+            "BRV-1942-H02-030",
+            "BRV-1942-H02-040",
+            "BRV-1942-H02-050",
+            "BRV-1942-H02-080",
+            "BRV-1942-H02-090",
+            "BRV-1942-H02-100"
+          ],
+          "added_slots": [
+            "BRV-1942-H02-095"
+          ],
+          "psalter_mode": "proper_defunctorum_lauds",
+          "modifier_changes": {
+            "lauds_schema": {
+              "baseline": "Lauds I",
+              "profile": "Officium Defunctorum"
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            }
+          }
+        },
+        "Prime": {
+          "omitted_slots": [
+            "BRV-1942-H03-010",
+            "BRV-1942-H03-020",
+            "BRV-1942-H03-030.01",
+            "BRV-1942-H03-040",
+            "BRV-1942-H03-050",
+            "BRV-1942-H03-080.01",
+            "BRV-1942-H03-080.02",
+            "BRV-1942-H03-080.03",
+            "BRV-1942-H03-080.04"
+          ],
+          "added_slots": [],
+          "psalter_mode": "defunctorum_simplified",
+          "modifier_changes": {
+            "capitulum": {
+              "baseline": "Regi saeculorum",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            },
+            "martyrologium": {
+              "baseline": null,
+              "profile": false
+            }
+          }
+        },
+        "Terce": {
+          "omitted_slots": [
+            "BRV-1942-H04-010",
+            "BRV-1942-H04-020",
+            "BRV-1942-H04-040",
+            "BRV-1942-H04-050",
+            "BRV-1942-H04-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "defunctorum_simplified",
+          "modifier_changes": {
+            "hymn": {
+              "baseline": "Nunc Sancte",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            }
+          }
+        },
+        "Sext": {
+          "omitted_slots": [
+            "BRV-1942-H05-010",
+            "BRV-1942-H05-020",
+            "BRV-1942-H05-040",
+            "BRV-1942-H05-050",
+            "BRV-1942-H05-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "defunctorum_simplified",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            }
+          }
+        },
+        "None": {
+          "omitted_slots": [
+            "BRV-1942-H06-010",
+            "BRV-1942-H06-020",
+            "BRV-1942-H06-040",
+            "BRV-1942-H06-050",
+            "BRV-1942-H06-080"
+          ],
+          "added_slots": [],
+          "psalter_mode": "defunctorum_simplified",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            }
+          }
+        },
+        "Vespers": {
+          "omitted_slots": [
+            "BRV-1942-H07-010",
+            "BRV-1942-H07-030",
+            "BRV-1942-H07-040",
+            "BRV-1942-H07-050",
+            "BRV-1942-H07-080",
+            "BRV-1942-H07-090",
+            "BRV-1942-H07-100"
+          ],
+          "added_slots": [
+            "BRV-1942-H07-095"
+          ],
+          "psalter_mode": "proper_defunctorum_vespers",
+          "modifier_changes": {
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            }
+          }
+        },
+        "Compline": {
+          "omitted_slots": [
+            "BRV-1942-H08-010",
+            "BRV-1942-H08-020",
+            "BRV-1942-H08-030",
+            "BRV-1942-H08-040",
+            "BRV-1942-H08-060",
+            "BRV-1942-H08-070",
+            "BRV-1942-H08-080",
+            "BRV-1942-H08-110",
+            "BRV-1942-H08-120"
+          ],
+          "added_slots": [],
+          "psalter_mode": "defunctorum_compline",
+          "modifier_changes": {
+            "marian_antiphon": {
+              "baseline": "seasonal",
+              "profile": null
+            },
+            "gloria_patri": {
+              "baseline": null,
+              "profile": "Requiem_aeternam"
+            }
+          }
+        }
+      }
+    }
+  ]
+}

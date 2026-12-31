@@ -3,6 +3,9 @@
 - **Latin:** Ad Matutinum
 - **1942 Ordinarium Source:** Pars Hiemalis, pp. 3–9
 - **Rubrics:** Pre-1955 *Divino Afflatu* (`ordotools`)
+- **Baseline Slot Combination (`BRV-1942-PRF-000`):** `010 → 020 → 030 → 040 → 050 → 060 → 070 → 080 → 090`
+
+## All Serialized Slots
 
 | Serial ID | Slot | Liturgical Element | Mutability | Source Layer |
 |---|---|---|---|---|
@@ -35,5 +38,19 @@
 | `BRV-1942-H01-080.05` | `↳ lectio_7` | Lectio VII (Evangélium & Homilía) & Responsorium VII | `proper_daily` | `Proprium|Commune|Psalterium` |
 | `BRV-1942-H01-080.06` | `↳ lectio_8` | Lectio VIII & Responsorium VIII | `proper_daily` | `Proprium|Commune|Psalterium` |
 | `BRV-1942-H01-080.07` | `↳ lectio_9` | Lectio IX (vel Lectio IX commemorata / contracta) & Responsorium IX (si non dicitur Te Deum) | `proper_daily` | `Proprium|Commune|Psalterium` |
+| `BRV-1942-H01-085` | `libera_me_defunctorum` | Responsorium IX Defunctorum (Líbera me, Dómine — in Officio Defunctorum / Omnium Fidelium) | `override_only` | `Proprium|Commune/Defunctorum` |
 | `BRV-1942-H01-090` | `te_deum` | Hymnus Te Deum laudámus (quando præscribitur) | `conditional_ordinary` | `Ordinarium/Matins` |
 | `BRV-1942-H01-100` | `conclusion_if_separated` | Conclusio Matutini (si separetur a Laudibus: Dóminus vobíscum · Oratio · Benedicámus) | `conditional_ordinary` | `Ordinarium/Matins` |
+
+## Modular Slot-ID Combinations by Office Profile
+
+| Kind | Slot Sequence (`BRV-1942-H01-...`) | Active Profiles |
+|---|---|---|
+| **Baseline** | `010 → 020 → 030 → 040 → 050 → 060 → 070 → 080 → 090` | `PRF-000`, `PRF-001`, `PRF-002`, `PRF-004`, `PRF-012`, `PRF-013` |
+| **Macroscopic Override** | `010 → 020 → 030 → 040 → 050 → 060 → 090` | `PRF-003`, `PRF-009`, `PRF-010P` |
+| Modular Variant | `010 → 020 → 030 → 040 → 050 → 060` | `PRF-005`, `PRF-007`, `PRF-008` |
+| Modular Variant | `010 → 020 → 030 → 040 → 050 → 060 → 070 → 080` | `PRF-006` |
+| **Macroscopic Override** | `010 → 020 → 030 → 040 → 060 → 090` | `PRF-010` |
+| **Macroscopic Override** | `010 → 060 → 070 → 080` | `PRF-011` |
+| **Macroscopic Override** | `010 → 060 → 070 → 080 → 090` | `PRF-012E` |
+| **Macroscopic Override** | `040 → 060 → 070 → 080 → 085` | `PRF-014` |

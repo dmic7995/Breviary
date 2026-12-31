@@ -23,6 +23,105 @@
       }
     ]
   },
+  "baseline_profile": "BRV-1942-PRF-000",
+  "baseline_slot_sequence": [
+    "BRV-1942-H08-010",
+    "BRV-1942-H08-020",
+    "BRV-1942-H08-030",
+    "BRV-1942-H08-040",
+    "BRV-1942-H08-050",
+    "BRV-1942-H08-060",
+    "BRV-1942-H08-070",
+    "BRV-1942-H08-080",
+    "BRV-1942-H08-090",
+    "BRV-1942-H08-100",
+    "BRV-1942-H08-110",
+    "BRV-1942-H08-120"
+  ],
+  "profile_combinations": [
+    {
+      "slot_sequence": [
+        "BRV-1942-H08-010",
+        "BRV-1942-H08-020",
+        "BRV-1942-H08-030",
+        "BRV-1942-H08-040",
+        "BRV-1942-H08-050",
+        "BRV-1942-H08-060",
+        "BRV-1942-H08-070",
+        "BRV-1942-H08-080",
+        "BRV-1942-H08-090",
+        "BRV-1942-H08-100",
+        "BRV-1942-H08-110",
+        "BRV-1942-H08-120"
+      ],
+      "slot_count": 12,
+      "is_baseline": true,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-000",
+        "BRV-1942-PRF-001",
+        "BRV-1942-PRF-002",
+        "BRV-1942-PRF-003",
+        "BRV-1942-PRF-004",
+        "BRV-1942-PRF-005",
+        "BRV-1942-PRF-006",
+        "BRV-1942-PRF-007",
+        "BRV-1942-PRF-008",
+        "BRV-1942-PRF-009",
+        "BRV-1942-PRF-010P",
+        "BRV-1942-PRF-012",
+        "BRV-1942-PRF-012E",
+        "BRV-1942-PRF-013"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H08-010",
+        "BRV-1942-H08-020",
+        "BRV-1942-H08-030",
+        "BRV-1942-H08-040",
+        "BRV-1942-H08-050",
+        "BRV-1942-H08-075",
+        "BRV-1942-H08-090",
+        "BRV-1942-H08-100",
+        "BRV-1942-H08-110",
+        "BRV-1942-H08-120"
+      ],
+      "slot_count": 10,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-010"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H08-030",
+        "BRV-1942-H08-050",
+        "BRV-1942-H08-090",
+        "BRV-1942-H08-105"
+      ],
+      "slot_count": 4,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-011"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H08-050",
+        "BRV-1942-H08-090",
+        "BRV-1942-H08-100"
+      ],
+      "slot_count": 3,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-014"
+      ]
+    }
+  ],
   "ordinary": [
     {
       "serial_id": "BRV-1942-H08-010",
@@ -102,6 +201,17 @@
       "do_section_ref": "Ordinarium/Completorium:Capitulum"
     },
     {
+      "serial_id": "BRV-1942-H08-075",
+      "slot": "haec_dies",
+      "title": "Antiphona: Hæc dies, quam fecit Dóminus (loco Hymni, Capituli et Resp. brevis in Octava Paschæ)",
+      "title_en": "Easter Octave Compline Replacement Antiphon (Haec dies)",
+      "fixed": true,
+      "mutability": "override_only",
+      "source_layer": "Proprium/Pascha",
+      "ordotools_rule": "profile==BRV-1942-PRF-010",
+      "do_section_ref": "Tempora/Pasc0-0:Haec dies"
+    },
+    {
       "serial_id": "BRV-1942-H08-080",
       "slot": "responsorium_breve",
       "title": "Responsorium breve: In manus tuas, Dómine · ℣. Custódi nos, Dómine",
@@ -133,6 +243,17 @@
       "source_layer": "Ordinarium/Compline",
       "ordotools_rule": "office.prime.preces",
       "do_section_ref": "Ordinarium/Completorium:Oratio"
+    },
+    {
+      "serial_id": "BRV-1942-H08-105",
+      "slot": "triduum_finale",
+      "title": "Christus factus est · Pater (secreto) · Psalmus 50 (Miserére) · Oratio Réspice, quǽsumus (Sacrum Triduum)",
+      "title_en": "Triduum Compline Conclusion",
+      "fixed": true,
+      "mutability": "override_only",
+      "source_layer": "Proprium/Quadragesima",
+      "ordotools_rule": "profile==BRV-1942-PRF-011",
+      "do_section_ref": "Tempora/Quad6-4:Triduum Finale"
     },
     {
       "serial_id": "BRV-1942-H08-110",

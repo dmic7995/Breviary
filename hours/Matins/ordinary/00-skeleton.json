@@ -23,6 +23,159 @@
       }
     ]
   },
+  "baseline_profile": "BRV-1942-PRF-000",
+  "baseline_slot_sequence": [
+    "BRV-1942-H01-010",
+    "BRV-1942-H01-020",
+    "BRV-1942-H01-030",
+    "BRV-1942-H01-040",
+    "BRV-1942-H01-050",
+    "BRV-1942-H01-060",
+    "BRV-1942-H01-070",
+    "BRV-1942-H01-080",
+    "BRV-1942-H01-090"
+  ],
+  "profile_combinations": [
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-020",
+        "BRV-1942-H01-030",
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-070",
+        "BRV-1942-H01-080",
+        "BRV-1942-H01-090"
+      ],
+      "slot_count": 9,
+      "is_baseline": true,
+      "macroscopic_override": false,
+      "used_by_profiles": [
+        "BRV-1942-PRF-000",
+        "BRV-1942-PRF-001",
+        "BRV-1942-PRF-002",
+        "BRV-1942-PRF-004",
+        "BRV-1942-PRF-012",
+        "BRV-1942-PRF-013"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-020",
+        "BRV-1942-H01-030",
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-090"
+      ],
+      "slot_count": 7,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-003",
+        "BRV-1942-PRF-009",
+        "BRV-1942-PRF-010P"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-020",
+        "BRV-1942-H01-030",
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
+        "BRV-1942-H01-060"
+      ],
+      "slot_count": 6,
+      "is_baseline": false,
+      "macroscopic_override": false,
+      "used_by_profiles": [
+        "BRV-1942-PRF-005",
+        "BRV-1942-PRF-007",
+        "BRV-1942-PRF-008"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-020",
+        "BRV-1942-H01-030",
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-050",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-070",
+        "BRV-1942-H01-080"
+      ],
+      "slot_count": 8,
+      "is_baseline": false,
+      "macroscopic_override": false,
+      "used_by_profiles": [
+        "BRV-1942-PRF-006"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-020",
+        "BRV-1942-H01-030",
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-090"
+      ],
+      "slot_count": 6,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-010"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-070",
+        "BRV-1942-H01-080"
+      ],
+      "slot_count": 4,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-011"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-010",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-070",
+        "BRV-1942-H01-080",
+        "BRV-1942-H01-090"
+      ],
+      "slot_count": 5,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-012E"
+      ]
+    },
+    {
+      "slot_sequence": [
+        "BRV-1942-H01-040",
+        "BRV-1942-H01-060",
+        "BRV-1942-H01-070",
+        "BRV-1942-H01-080",
+        "BRV-1942-H01-085"
+      ],
+      "slot_count": 5,
+      "is_baseline": false,
+      "macroscopic_override": true,
+      "used_by_profiles": [
+        "BRV-1942-PRF-014"
+      ]
+    }
+  ],
   "ordinary": [
     {
       "serial_id": "BRV-1942-H01-010",
@@ -264,6 +417,17 @@
           "do_section_ref": "[Lectio9], [Lectio93], [Lectio94], [Responsory9]"
         }
       ]
+    },
+    {
+      "serial_id": "BRV-1942-H01-085",
+      "slot": "libera_me_defunctorum",
+      "title": "Responsorium IX Defunctorum (Líbera me, Dómine — in Officio Defunctorum / Omnium Fidelium)",
+      "title_en": "Ninth Responsory of the Dead (Libera me, Domine)",
+      "fixed": true,
+      "mutability": "override_only",
+      "source_layer": "Proprium|Commune/Defunctorum",
+      "ordotools_rule": "profile==BRV-1942-PRF-014",
+      "do_section_ref": "Commune/C9:Responsory9"
     },
     {
       "serial_id": "BRV-1942-H01-090",
