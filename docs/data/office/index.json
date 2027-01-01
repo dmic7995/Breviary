@@ -64,8 +64,18 @@
    "file": "2027-12.json",
    "days": 31,
    "bytes": 1334781
+  },
+  "2028-01": {
+   "file": "2028-01.json",
+   "days": 31,
+   "bytes": 1311496
+  },
+  "2028-02": {
+   "file": "2028-02.json",
+   "days": 29,
+   "bytes": 1240984
   }
  },
  "source": "Divinum Officium (MIT), officium.pl, version 'Divino Afflatu - 1954'",
- "generated": "2026-12-29"
+ "generated": "2027-01-01"
 }
