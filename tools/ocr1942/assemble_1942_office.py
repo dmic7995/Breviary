@@ -652,7 +652,7 @@ def main():
                         "cite": cite_span(ord_pages[1:]),
                     }])
                     blocks.extend(format_lines_to_blocks(
-                        ord_pages, str_idx, str_list, max_paras=120,
+                        ord_pages, str_idx, str_list, max_paras=200,
                         start_pat=COMPLINE_HYMN_SPLIT_PAT,
                     ))
                 else:

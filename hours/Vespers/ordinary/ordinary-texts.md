@@ -1,101 +1,356 @@
-# Vespers — Extracted Ordinary & Psalter Texts (Ad Vesperas)
+# Vespers — 1942 Breviarium Romanum Ordinarium (Cleaned Scan Extraction)
 
-## Page 118
-26 Deiude dicitur tantum Pater noster secreto, nisi sequatur alia Hora. Ad Vesperas Pater noster et Ave. l\? Deus, in adjutorium. Deinde, sub congruentibus Antiphonis, dicuntur quinque Psalmi, prouti Officium occurrens requirit. Repetita vero post ultimum Psalmum Antiphona, dicuntur Capitulum, Hymnus et Ordinarium divini Officii ad Vesperas In Officio feriali, usque ad ultimam Feriam ante VigiHam Nativitatis Domini inclusive, dicitur quotidie sequens Capitulum Gen. 49, 10 nON auferetur sceptrum de ]uda, et dux de femore ejus, donec veniat qui mittendus est: et ipse erit exspectatio gentium. In Officio tamen dorninicali et feriali dicitur sequens Hymnus et Versus: Versus, prouti Officium occurrens exigit. Hymnus Per Annum CReator alme siderum, lEterna lux credenIn Officio dorninicali : In Dominicis Septuagesimre,Setium" ,. xagesimre et Quinquagesimre, ]esu, Redemptor ommum, Capitulum ut in Proprio de Intende votis supplicum. Tempore; Hymnus et Versus Qui dcemonis ne fniudibus ad I Vesperas e Sabbato, ad II Vesperas e Dominica, ut Periret orbis, impetu in Psalterio. Amoris actus, languidi In Dominicis per Annum Mundi mectela factus es. minoribus, extra Octavam Commune qui mundi nefas Nativitatis, Capitulum, Hym- Ut expiares, ad Crucem nus et Versus ad I Vesperas e Sabbato, ad II Vesperas e E Virginis sacnirio Dominica, ut in Psalterio. Intacta prodis victima. In Officio feriali : In omni- cujus potestas gloriæ, bus per Annum Feriis, et a Nomenque cum primum Feria IV Cinerum usque ad Feriam VI sequentem inclu- sonat, sive, Capitulum, Hymnus et Et Ccelites et inferi Versus de Feria currenti, ut Tremente curvantur genu. in Psalterio. Te deprecamur ultimæ Tempore Adventus Magnum diei ]Udicem, In Officio dominicali, etiam Armis supernæ gratiæ in I Vesperis Dominicre IV Defende nos ab hOstibus. occurrentis in Vigilia Nativitatis Domini, Capitulum ut Virtus, honor, laus, gloria in Proprio de Tempore. Deo Patri cum Filio,
+## Pars Hiemalis, p. 26 (PDF p. 118)
 
-## Page 119
-Ordinarium divini Officii ad Vesperas Sancto simul Paniclito, In sæculorum scecula. Amen. /\'. Rorate, cæli, ctesuper, et nubes pluant justum. ℟. Aperiatur terra, et germinet Salvatorem. Recitato Versu, dicitur cum Antiphona convenienti sequens Canticum beatæ Mariæ Virginis Luc. I, 46-55 ffiAgnificat * t anima mea Dominum : Et exsultavit spiritus meus * in Deo, salutari meo. Quia respexit humilitatem ancillæ suæ : * ecce enim, ex hoc beatam me dicent omnes generationes. Quia fecit mihi magna qui potens est: * et sanctum nomen ejus. Et misericordia ejus a progenie in progenies * timentibus eum. Fecit potentiam in brachiD suo : * dispersit superbos mente cordis sui. Deposuit potentes de sede, * et exaltavit humiles. Esurientes implevit bonis : * et divites dimisit inanes. Suscepit Israel, puerum suum, * recordatus misericordiæ suæ. Sicut loclitus est ad patres nostros, * Abraham, et semini ejus in scecula. Gloria Patri. Expleto Cantico ac repetita Antiphona, si Preces non fuerint recitanda:, statim dicitur Versus Dominus vobiscum cum Oratione et reliquis omnibus usque ad finem Horre, ut infra. In Feriis vero Adventus, in Feria III post Dominicam Quinquagesimre, si factum fuerit Officium de aliqua Vigilia, et in Feriis Quadragesima: a die Cinerum, si fiat Officium de Feria currenti, et quamvis in eo peragenda sit Commemoratio Duplicis aut Semiduplicis ad instar Simplicis redacti, post repetitam ad Magnificat Antiphonam dicuntur flexis genibus sequentes Preees, quæ alias omittuntur : K Yrie, eleison. Christe, eleison. Kyrie, eIeison. Pater noster, quod dicitur a solo Hebdomadario totum clara voce, usque ad 11'. Et ne nos inducas in tentationem. ℟. Sed 11bera nos a malo. 11'. Ego dixi : Domine, miserere mel. ℟. Sana animam meam, quia peccavi tibi. 'l(). Convertere, Domine, usquequo? 2&. Et deprecabilis esto super servos tuos. 11'. Fiat misericordia tua, Domine, super nos. ℟. Quemadmodum speravimus in teo 11'. Sacerd6tes tui induantur justitiam.
+Ad Vesperas
+Pater noster et Ave.
+℣. Deus, in adjutórium.
+*Deinde, sub congruénti bus*
+*Antiphonis, dicuntur quinque*
+*Psalmi, prouti Officium*
+*occurrens requirit.*
+*Repetita vero post últimum*
+*Psalmum Antiphona, dicuntur*
+*Capitulum, Hymnus et*
+*Versus, prouti Officium occurrens*
+*exigit.*
+Per Annum
+*In Officio dominicali : In*
+*Domínicis Septuagesimæ, Sexagesimæ*
+*et Quinquagesimæ,*
+*Capitulum ut in Proprio de*
+*Témpore; Hymnus et Versus*
+*ad I Vesperas e Sabbato, ad*
+*II Vesperas e Dominica, ut*
+*in Psalterio.*
+*In Domínicis per Annum*
+*minóribus, extra Octavam*
+*Nativitatis, Capitulum, Hymnus*
+*et Versus ad I Vesperas*
+*e Sabbato, ad II Vesperas e*
+*Dominica, ut in Psalterio.*
+*In Officio feriali : In ómnibus*
+*per Annum Feriis, et a*
+*Feria IV Cinerum usque ad*
+*Fériam VI sequéntem inclusive,*
+*Capitulum, Hymnus et*
+*Versus de Feria currenti, ut*
+*in Psalterio.*
+Témpore Adventus
+*In Officio dominicali, étiam*
+*in I Vesperis Domínicæ IV*
+*occurrentis in Vigilia Nativitatis*
+*Dómini, Capitulum ut*
+*in Proprio de Témpore.*
+In Officio feriali, usque ad
+ultimam Fériam ante VigiHam
+Nativitatis Dómini inclusive,
+dicitur quotidie sequens
+*loquens*
+*Capitulum Gen. 49, 10*
+Non auferétur sceptrum
+de Juda, et dux de fémore
+ejus, donec véniat
+qui mitténdus est : et ipse
+erit exspectátio géntium.
+*In Officio tamen dominicali*
+*et feriali dicitur sequens*
+*Hymnus et Versus :*
+*Hymnus*
+Creátor alme síderum,
+Ætérna lux credéntium,
+Jesu, Redémptor ómnium,
+Inténde votis súpplicum.
+Qui dǽmonis ne fráudibus
+Períret orbis, ímpetu
+Amóris actus, lánguidi
+Mundi medéla factus es.
+Commúne qui mundi nefas
+Ut expiáres, ad Crucem
+E Vírginis sacrário
+Intácta prodis víctima.
+Cujus potéstas glóriæ,
+Noménque cum primum
+sonat,
+Et Cǽlites et ínferi
+Treménte curvántur genu.
+'e deprecámur últimæ
+Magnum diéi Júdicem,
+Armis supérnæ grátiæ
+Defénde nos ab hóstibus.
+Virtus, honor, laus, glória
+Deo Patri cum Fílio,
 
-## Page 121
-Ordinarium divini Officii ad Vesperas Officium aut Commemoratio cujusvis Octavre, fit sequens Suffragium de omnibus Sanctis Ant. Beata Dei Genitrix Virgo Maria, Sanctique omnes intercedant pro nobis ad Dominum. i\J. Mirificavit Dominus Sanctos suos. Et exaudivit eos clamantes ad se. Oremus. Oratio H Cunctis nos, qu.esumus, Domine, mentis et corporis defende periculis : et, intercedente beata et gloriosa semper Virgine Dei Genitrice Maria, cum beMo Joseph, beMis Apostolis tuis Petro et Paulo, atque beMo N. et 6mnibus Sanctis, sahHem nobis tribue benignus et pacem; ut, destnictis adversitMibus et err6ribus universis, Ecclesia tua secura tibi sCrviat libertMe. Per eumdem Amen. In hac Oratione, ad litteram N., exprimitur nomen Titularis proprire Ecclesiæ, dummodo Titulus non su Persona divina vel Mysterium Domini, aut de ipso ratione Festi factum non fuerit Officium vel Commemoratio, aut illius nomen non sit in eadem Suffragii Oratione expressum; ac nomina sanctorum Angelorum et sancti Joannis Baptistre, si Titulares fuerint, præponuntur nomini sancti Joseph. In hisce autem omnibus casibus omittuntur verba atque beato N. Si vero Officium vel Commemoratio fuerit de beata Maria Virgine, tunc dicitur ut infra; atque insuper, sicubi Titularis juxta superiorem Rubricam ante omnes fuerit nominandus, ad Orationem particula cum omittitur ante nomen sanctorum Petri et Pauli ac præponitur nomini sancti Joseph. Ant. Sancti omnes intercedant pro nobis ad Dominum. "/(). Mirificavit Dominus Sanctos suos. Et exaudivit eos clamantes ad se. Oremus. Oratio R Cunctis nos, qu.esumus, Domine, mentis et corporis defende periculis : et, ihtercectente beMo Joseph, cum beMis Apostolis tuis Petro et Paulo, atque beMo N. et omnibus Sanctis, sallitem nobis tribue benignus et pacem; ut, destn1ctis adversitatibus et erroribus universis, Ecclesia tua secti.ra tibi serviat libertate. Per Dominum. Post ultimam Orationem additur: "/(). Dominus vobiscum. Et cum spiritu tuo. "/(). BenedicamusDomino. Deo gratias. "/(). Fidelium animre per misericordiam Dei requiCscant in pace. Amen.
+## Pars Hiemalis, p. 27 (PDF p. 119)
 
-## Page 162
-70 Dominica ad Vesperas Lretabor ego super eloquia tua : *sicut qui invenit spolia Illulta. Iniquitatem odio habui, et abominatus sum: * legem autem tuam dilexi. Septies in die laudem dixi tibi, * super judicia justftire ture. Pax multa diligentibus legem tuam : * et non est illis scandalum. Exspectabam salutare tuum, Domine: * et mandata tua dilexi. Custodivit anima mea testimonia tua : * et dilexit ea vehementer. Servavi mandata tua, et testimonia tua : * quia omnes vire mere in conspectu tuo. Appropinquet deprecatio mea in conspectu tuo, Domine: *juxta eloquium tuum da mihi intellectum. Intret postulatio mea in conspectu tuo : * secundum eloquium tuum eripe me. Eructabunt labia mea hymnum, * cum docueris me justificationes tuas. Pronuntiabit lingua mea eloquium tuum : * quia 6mnia mandata tua requitas. Fiat manus tua ut salvet me : * quoniam mandata tua elegi. Concupivi salutare tuum, Lffi<a'": * et lex tua meVivet anima mea, et laudabit te : * et judicia tua adjuvabunt me. Erravi, sicut ovis, quæ periit : * quære servum tuum, quia mandata tua non sum oblitus. Per Annum Ant. Alleluja, faciem tuam, Domine, illumina super servum tuum, alleluja, alleluja. Capitulum I Cor. 6, 20 DMpti enim estis prHio U magno. Glorificate et portate Deum in corpore vestro. ℟. br. Clamavi in toto corde meo : * Exaudi me, Domine. Clamavi. 'W. Justificationes tuas requiram. Exaudi. Gloria Patri. Clamavi. 'W. Ab occultis meis munda me, Domine. ℟. Et ab alienis parce servo tuo. Oratio conveniens. Reliqua ut in Ordinario. 23 AD VESPERAS Pater noster et Ave. It'. Deus, in adjutorium. In Adventu : Antiphonre de Laudibus Dominicre currentis, ut in Proprio de Tempore. Per Annum: Ant. Dixit Dominus. t Anre cum Psalmis per Annum assignatre adhibentur semper, quando fit Officium de Dominica, tam in Dorninicis minoribus, extra Oct. Nativit., quam in Dominicis rnajoribus extra Adventurn. Psalmus 109 Ixit Dominus '1- Domino mea : * Sede a dextris meis : Donec ponam inimicos tuos, * scabellum pedum tuorum. Virgam virtu tis tureemittet Dominus ex Sion : * domimire in medio inimicorum tuorum. Tecum principium in die virtutis ture in splendoribus sanctorum : * ex utero ante luciferum genui teo Junivit Dominus, et non pœnitebit eum : * Tu es sacerdos in reternum secundum ordinem Melchisedech. Dominus a dextris tuis, * confregit in die irre sure reges. Judicabit in nationibus, implebit ruinas : * conquassabit capita in terra multorum. De torrente in via bibet: * propterea exaltabit caput. Ant. Dixit Dominus Domino mea : Sede a dextris meis. Ant. Magna opera Domini. Psalmus 110 Onfitebor tibi, Domine, in toto corde mea : * in consilio justorum, et congregatione. Magna opera Domini: * exquisita in omnes voluntates ejus. Confessio et magnificentia opus ejus : * et justitia ejus manet in s.eculum s.eculi. Memoriam fecit mirabilium suorum, misericors et miserator Dominus : * escam dedit timentibus se. Memor erit in s.eculum testamenti sui : * virtutern operum suorum annuntiabit populo suo: Ut det illis hereditatem gentium : * opera manuum ejus veritas, et judicium. Fidelia omnia mandata ejus : confirmata in s.eculum s.eculi, * facta in veritate et requitate. Redemptionem misit populo suo : * mandavit in reternum testamentum suum. Sanctum, et terribile nomen ejus : * initium sapientire timor Domini. Intellectus bonus omnibus facientibus eum : * laudatio ejus manet in s.eculum s.eculi. Ant. Magna opera Domini : exquisita in omnes volunt::ites ejus.
+Sancto simul Paráclito,
+Amen.
+℣. Roráte, cæli, désuper,
+et nubes pluant justum.
+℟. Aperiátur terra, et gérminet
+Salvatórem.
+*Recitato Versu, dicitur cum*
+*Antiphona convenienti sequens*
+*Canticum*
+*beátæ Maríæ Virginis*
+*Luc. 1, 46-55*
+Magníficat * ánima
+mea Dóminum :
+Et exsultávit spíritus
+meus * in Deo, salutári
+meo.
+Quia respéxit humilitátem
+ancíllæ suæ : * ecce
+enim, ex hoc beátam me
+dicent omnes generatiónes.
+Quia fecit mihi magna
+qui potens est : * et sanctum
+nomen ejus.
+Et misericórdia ejus a
+progénie in progénies * timéntibus
+eum.
+Fecit poténtiam in brácchio
+suo : * dispérsit supérbos
+mente cordis sui.
+Depósuit poténtes de sede,
+* et exaltávit húmiles.
+Esuriéntes implévit bonis
+: * et dívites dimísit
+inánes.
+Suscépit Israél, púerum
+suum, * recordátus misericórdiæ
+suæ.
+Sicut locútus est ad patres
+nostros, * Abraham,
+et sémini ejus in sǽcula.
+Glória Patri.
+*Expléto Cántico ac repetita*
+*Antiphona, si Preces non fúerint*
+*recitándæ, statim dicitur*
+Versus Dóminus vobíscum
+*cum Oratióne et réliquis ómnibus*
+*usque ad finem Horæ,*
+*ut infra.*
+*In Feriis vero Adventus, in*
+*Feria III post Dominicam*
+*Quinquagesimæ, si factum*
+*fúerit Officium de áliqua Vigilia,*
+*et in Feriis Quadragesimæ*
+*a die Cinerum, si fiat*
+*Officium de Feria currenti, et*
+*quamvis in eo peragenda sit*
+*Commemoratio Dúplicis aut*
+*Semiduplicis ad instar Simplicis*
+*redacti, post repetitam*
+*ad Magnificat Antiphonam*
+*dicuntur flexis genibus sequéntes*
+*Preces, quæ alias*
+*omittuntur :*
+Kýrie, eléison. Christe,
+eléison. Kýrie, eléison.
+*Pater noster, quod dicitur*
+*a solo Hebdomadario*
+*totum clara voce, usque*
+ad ℣. Et ne nos indúcas
+in tentatiónem. ℟. Sed líbera
+nos a malo. ℣. Ego
+dixi : Dómine, miserére
+mei. ℟. Sana ánimam
+meam, quia peccávi tibi.
+℣. Convértere, Dómine,
+úsquequo? ℟. Et deprecábilis
+esto super servos
+tuos. ℣. Fiat misericórdia
+tua, Dómine, super nos.
+℟. Quemádmodum sperávimus
+in te. ℣. Sacerdótes
+tui induántur justítiam.
 
-## Page 163
-## Page 164
-72 Dominica ad Vesperas Ant. Qui timet Dominum. Psalmus 111 B Eatus vir, qui timet Dominum : * in mandatis ejus volet nimis. Potens in terra erit semen ejus : * generatio rectorum benedicHur. Gloria, et divitire in domo ejus : * et justitia ejus manet in sæculum sæculi. Exortum est in tenebris lumen rectis : *misericors, et miserator, et justus. Jucundus homo qui rHur et commodat, dIsponet sermones suos in judicio : * quia in reternum non commovebitur. In memoria reterna erit justus: *ab auditione mala non timebit. Paratum cor ejus sperare in Domino, confirmatum est cor ejus : * non commovehitur donee despiciat inimicos suos. Dispersit, dedit pauperibus : justitia ejus manet in sæculum sæculi, * cornu ejus exaltabitur in gloria. Peccator videbit, et irascHur dentibus suis fremet et' tabescet : * desiderium peccatorum peribit. Ant. Qui timet Dominum, in mandatis ejus cupit nimis. Ant. Sit nomen Domini. Psalmus 112 Audate, pueri, Dominum : *laudate nomen Domini. Sit nomen Domini benedictum, * ex hoc nunc, et usque in sæculum. A solis ortu usque ad occasum, * laudabile nomen Domini. Exeelsus super omnes gentes Dominus, * et super cælos gloria ejus. Quis icutD.omint,ts,D,eu.s noster qui III altIs habitat *'et humilia respicit in et in terra? Suscitans a terra inopem, * et de stercore erigens pauperem : Vt collocet eum cum principibus, * cum principibus populi sUi.. , . Qui habitare faclt stenlem in domo, * matrem filiorum lætantem. Ant. Sit nomen Domini benedictum in sæcula. Ant. Deus autem noster. Psalmus 113 N exitu Israel de .tEgypto, * domus Jacob de populo barbaro : Facta est Judrea sanctificatio ejus, * Israel potestas ejus. Mare vidit, et fugit : * ]ordanis conversus est retrorsum. Montes exsultaverunt ut arietes, * et colles skut agni ovium.
+## Pars Hiemalis, p. 28 (PDF p. 120)
 
-## Page 165
-Quid est tibi, mare, quod fugisti : * et tu, Jordanis, quia conversus es retrorsum? Montes, exsultastis sicut arietes, * et colles, sicut agni ovium? A facie Domini mota est terra, * a facie Dei Jacob. Qui convertit petram in stagna aquarum, * et rupem in fontes aquarum. Non nobis, Domine, non nobis : * sed nomini tuo da gloriam. Super misericordia tua, et veritate tua : * nequando dicant gentes : Ubi est Deus eorum? Deus autem noster in : * omnia que voluit, fecit. Simulacra gentium ar* gentum, et aurum, opera manuum hominum. Os habent, et non 10quentur : * oculos habent, et non victebunt. Ames habent, et non audient : * nares habent, et non odorabunt. Manus habent, et non palpabunt : pedes habent, et non ambulabunt : * non clamabunt in glitture suo. Similes illis fiant qui faciunt ea : * et omnes qui confidunt in eis. Domus Israel speravit in Domino: * adjlitor eorum et protector eorum est. Domus Aaron speravit in Domino : * adjlitor eorum et protector eorum est. Qui timent Dominum, speraverunt in Domino: * adjlitor eorum et protector eorum est. Dominus memor fuit nostri : * et benedixit nobis: Benedixit domui Israel: * benedixit domui Aaron. Benedixit omnibus, qui timent Dominum, * pusHlis cum majoribus. Adjiciat Dominus super vos : * super vos, et super filios vestros. Benedicti vos a Domino, * qui fecit et terram. Domino : * terram autem dedit filiis h6minum. Non mortui laudabunt te, Domine: * neque omnes, qui descendunt in infernum. Sed nos qui vivimus, benedicimus Domino, * ex hoc nunc et usque in seeculum. Per Annum: Ant. Deus autem noster in : omnia voluit, fecit. In Adventu Capitulum, Hymnus et Versus ut in Proprio dæ Tempore. Per Annum In Dominicis Septuagesimre, Sexagesimre et Quinqua
+℟. Et sancti tui exsúltent.
+℣. Orémus pro beatíssimo
+Papa nostro N. ℟. Dóminus
+consérvet eum, et
+vivíficet eum, et beátum
+fáciat eum in terra, et non
+tradat eum in ánimam inimicórum
+ejus. ℣. Orémus
+et pro Antístite nostro N.
+℟. Stet et pascat in fortitúdine
+tua, Dómine, in
+sublimitáte nóminis tui.
+**" Romæ praecedens Versus*
+*cum suo Responsorio omittitur;*
+*alibi vero, ad litteram N.,*
+*ab ómnibus nomen diœcesani*
+*Epíscopi exprimatur. Vacante*
+*Apostolica vel Episcopali*
+*Sede, alteruter vel uterque*
+*respectivus Versus cum*
+*suo Responsorio præterítur.*
+℣. Dómine, salvum fac
+regem. ℟. Et exáudi nos
+in die, qua invocavérimus
+te. ℣. Salvum fac pópulum
+tuum, Dómine, et
+bénedic hereditáti tuæ.
+℟. Et rege eos, et extólle
+illos usque in ætérnum.
+℣. Meménto Congregatiónis
+tuæ. ℟. Quam possedísti
+ab inítio. ℣. Fiat pax
+in virtúte tua. ℟. Et
+abundántia in túrribus
+tuis. ℣. Orémus pro benefactóribus
+nostris. ℟. Retribúere
+dignáre, Dómine,
+ómnibus, nobis bona faciéntibus
+propter nomen
+tuum, vitam ætérnam.
+Amen. ℣. Orémus pro
+fidélibus defúnctis. ℟. Réquiem
+ætérnam dona eis,
+Dómine, et lux perpétua
+lúceat eis. "IiJ. Requieseant
+in pace. ℟. Amen. ℣. Pro
+frátribus nostris abséntibus.
+℟. Salvos fac servos
+tuos, Deus meus, sperántes
+in te. ℣. Pro afflíctis
+et captívis. ℟. Líbera
+eos, Deus Israél, ex ómnibus
+tribulatiónibus suis.
+℣. Mitte eis, Dómine, auxílium
+de sancto. X. Et
+de Sion tuére eos. ℣. Dómine,
+Deus virtútum, convérte
+nos. ℟. Et osténde
+fáciem tuam, et salvi érimus.
+℣. Exsúrge, Christe,
+ádjuva nos. ℟. Et líbera
+nos propter nomen tuum.
+℣. Dómine, exáudi oratiónem
+meam. ℟. Et clamor
+meus ad te véniat.
+*Absolutis Précibus, vel, si*
+*Preces locum non habeant,*
+*repetita Antiphona post Magnificat,*
+*statim dicitur :*
+℣. Dóminus vobíscum.
+℟. Et cum spíritu tuo.
+Orémus.
+*Et dicitur Oratio conveniens.*
+*Póstea fiunt Commemorationes,*
+*si occurrant.*
+*Deinde, in Officio semiduplici*
+*aut simplici tam de*
+*témpore quam de Sanctis,*
+*præter quam a Sabbato ante*
+*Dominicam I Adventus usque*
+*ad diem Octavam Epiphaniæ,*
+*ac præter omnes dies,*
+*in quibus hábita sit Commemoratio*
+*Dúplicis, étiam concurrentia,*
+*vel factum fúerit*
 
-## Page 166
-74 Dominica ad Vespcras 'lV. Dirigatur, Domine, oratio mea. li. Sicut incensum in conspectu tuo. Ad Magnificat Antipholla ut in Proprio de Tempore. Canticum .13. Maria: Virgo Luc. I, 46-55 ffi Agnificat * anima mea Dominum : Et exsultavit spiritus meus * in Deo, salutari meo. Quia respexit humilitatern ancillce suce : * ecce enim ex hoc beatam me dicent omnes generati6nes. Quia fecit mihi magna qui potens est: * et sanctum nomen ejus. Et misericordia ejus a progenie in progenies * timentibus eum. Fecit potentiam in brachio suo : * dispersit superbos mente cordis sui. Deposuit potentes de sede * et exaltavit hUmiles. Esurientes implevit bonis : * et divites dimisit inanes. Suscepit Israel, puerum suum, * recordatus miseric6rdice suce. Sicut locUtus est ad patres nostros, * Abraham, et semini ejus in sæcula. Oratio conveniens. Reliqua ut in Ordinario. 27 gesimre Capitulum ut in Proprio de Tempore; in Dominicis autem post Epiphaniam a die 14 Januarii ac deinceps ante Septuagesimam occurrentibus dicitur Capitulum 2 Cor. 1, 3-4 B Enedictus Deus, et Pater Domini nostri Jesu Christi, Pater misericordiarum, et Deus totius consolationis, qui consolatur nos in omni tribulatione nostra. In omnibus vero Dominicis superius indicatis, dicitur sequens Hymnus et Versus; Hymnus UciS Creator optime, Lucem dierum prMerens, Primordiis lucis noYce, Mundi parans originem : Qui mane junctum vesperi Diem vocari præcipis : Illabitur tetrum chaos, Audi preces cum fletibus. Ne mens gravata crimine, Vitce sit exsul munere, Dum nil perenne cogitat, Seseque culpis illigat. Cceleste pulset ostium : Vitale tollat præmium : Vitemus omne noxium : Purgemus omne pessimum. * Prcesta, Pater pifssime, Patrique compar Unice, Cum Spfritu Paraclito Regnans per omne sæculum. Amen.
+## Pars Hiemalis, p. 29 (PDF p. 121)
 
-## Page 204
-11 2 Feria secunda ad Vesperas Jerusalem, quæ ædificaAmoris actus, hinguidi tur ut civitas : * cujus Mundi medela factus es. participatio ejus in idipCommune qui mundi nesum. fas Illuc enim ascenderunt tribus, tribus Domini : * Vt exphires, ad Crucem E Virginis sawirio testimonium Israel ad Intacta prodis victima. confitendum nomini Domini. Cujus potestas glorire, Quia Hlic sederunt sedes Nomenque cum primum in judicio, * sedes super sonat, domum David. Et Crelites et inferi Rogate quæ ad pacem Tremente curvantur genu. suntjerusalem: *et abunTe deprecamur ultimre dantia diligentibus te : Magnum diei jtidicem, Fiat pax in virtu te tua : * Armis supernre gratire et abundantia in turribus Defende nos ab hostibus. tuis. Virtus, honor, laus, gloria Propter fratres meos, et proximos meos, * loqueDeo Patri cum Filio, Sancto simul Paraclito, bar pacem de te : In sæculorum sæcula. Propter domum Domini, Dei nostri, * quæsivi bona Amen. tibi. -:\'. Rorate, cæll, desuper, et nubes pluant justum. Ani. Lretatus sum in his, Aperiatur terra, et quæ dicta sunt mihi. germinet Salvatorem. In Officio fet'iali Adventus Antiphona ad Magnificat ut Capitulum Gen 49 10 in Proprio de Tempore. , ., Expleto Cantico ac repetita n ON auferetur sceptrum Antiphona, dicuntur sequende juda, et dux de fetes more ejus, donec veniat Preeos fel'iales qui mittendus est: et ipse erit exspectatio gentium. K Yrie, eteison. Christe, eleison. Kyrie, eteison. Hymnus Pater noster, quod didC Reator alme siderum, tur a solo Hebdomadario lEterna lux credent01um clara voce, usque tium, ad Et ne nos inducas jesu, Redemptor omnium, in tentationem. Sed Intende votis supplicum. libera nos a malo. Ego Qui dremonis ne fraudibus dixi : Domine, miserere Periret orbis, impetu mel. Sana animam meam, quia peccavi tibi. Domine, et lux perpetua ill. Convertere, Domine, luceat eis. 1(1. Requiescant usquequo? 1'R.. Et depre- in pace. ℟. Amen. 1\). Pro cabilis esto super servos fratribus nostris absentituos. Fiat misericordia bus. ℟. Salvos fac servos tua, Domine, super nos. tuos, Deus meus, speran℟. Quemadmodum spera- tes in teo Pro affiictis vimus in teo Sacerdo- et captivis. '!t. Libera eos, tes tui induantur justi- Deus Israel, ex omnitiam. Et sancti tui ex- bus tribulationibus suis. sultent. Oremus Mitte eis, Domine, beatfssimo Papa nostro N. auxilium de sancto. ℟. Et li. Dominus conservet de Sion tuere eos. Doeum, et vivificet eum, et mine, Deus virtutum, conbeatum faciat eum in ter- verte nos. Et ostende ra, et non tradat eum in faciem tuam, et salvi erianimam inimicorum ejus. mus. 111. Exsurge, Christe, Oremus et pro Anti- adjuva nos. '.lX. Et libera stite nostro N. Stet et nos propter nomen tuum. pascat in fortitudine tua, ;-\1. Domine, exaudi oratioD6mine, in sublimitate nem meam. !'&. Et clamor n6minis tui. Dómine, meus ad te veniat. salvum fac regem. li. Et Per Annum exaudi nos in die, qua in• Capitulum, Hymnus, Vervocaverimus teo Sal- sus, et Ant. ad Magnificat vum fac p6pulum tuum, dicuntur quotidie de Feria Dómine, et benedic here- currenti, ut in Psalterio hie ditati Et rege eos, et alibi apponuntur. et extolle illos usque in Capitulum 2 Cor. l, 3-4 BEnedictus Deus, et Pagregati6nis ℟. Quam ter Domini nostri Jesu possedisti ab initio.1\'. Fiat Christi, Pater misericorpax in virtute tua. Th.. Et diarum, et Deus totius abundantia in turribus consolationis, qui consolatuis. '1'.1, Oremus pro bene- tur nos in omni tribulafact6ribus nostris. 'R. Re- tione nostra. tribuere dignare, Domine, omnibus, nobis bona fa- Hymnus cientibus propter nomen IMmense cceli Conditor, tuum, vitam Qui mixta ne confunAmen.;(1. Oremus pro fide- derent, libus defUnctis. :!t. Re- Aquce fiuenta dividens, quiem ceternam dona eis, Ccelum dedfsti limitem.
+*Officium aut Commemoratio*
+*cujúsvis Octavæ, fit sequens*
+Suffragium
+de ómnibus Sanctis
+Ant. Beáta Dei Génitrix
+Virgo María, Sanctíque
+omnes intercédant pro nobis
+ad Dóminum.
+℣. Mirificávit Dóminus
+Sanctos suos. ℟. Et exaudívit
+eos clamántes ad se.
+*Orémus. Oratio*
+A cunctis nos, quǽsumus,
+Dómine, mentis
+et córporis defénde perículis
+: et, intercedénte beáta
+et gloriósa semper Vírgine
+Dei Genitríce María, cum
+beáto Joseph, beátis Apóstolis
+tuis Petro et Paulo,
+atque beáto N. et ómnibus
+Sanctis, salútem nobis tríbue
+benígnus et pacem;
+ut, destrúctis adversitátibus
+et erróribus univérsis,
+Ecclésia tua secúra tibi
+sérviat libertáte. Per eúmdem
+Dóminum. ℟. Amen.
+**l In hac Oratióne, ad litteram*
+*N., exprimitur nomen*
+*Titularis própriæ Ecclesiæ,;*
+*dummodo Titulus non sit*
+*Persona divina vel Mystérium*
+*Dómini, aut de ipso*
+*ratióne Festi factum non fúerit*
+*Officium vel Commemoratio,*
+*aut illíus nomen non*
+*sit in eadem Suffragii Oratióne*
+*expressum; ac nómina*
+*sanctórum Angelórum et sancti*
+*Joannis Baptistæ, si Titulares*
+*fúerint, præponúntur*
+*nómini sancti Joseph. In*
+*hisce autem ómnibus casibus*
+*omittuntur verba atque*
+beáto N.
+*Si vero Officium vel Commemoratio*
+*fúerit de beáta*
+*Maria Vírgine, tunc dicitur*
+*ut infra ; atque insuper, sicubi*
+*Titularis juxta superiórem*
+*Rubrica ante omnes fúerit*
+*nominandus, ad Oratiónem*
+*particula cum omittitur ante*
+*nomen sanctórum Petri et*
+*Pauli ac proponitur nómini*
+*sancti Joseph.*
+Ant. Sancti omnes intercédant
+pro nobis ad Dóminum.
+℣. Mirificávit Dóminus
+Sanctos suos. ℟. Et exaudívit
+eos clamántes ad se.
+*Orémus. Oratio*
+A cunctis nos, quǽsumus,
+Dómine, mentis
+et córporis defénde perículis
+: et, intercedénte beáto
+Joseph, cum beátis Apóstolis
+tuis Petro et Paulo,
+atque beáto N. et ómnibus
+Sanctis, salútem nobis tríbue
+benígnus et pacem;
+ut, destrúctis adversitátibus
+et erróribus univérsis,
+Ecclésia tua secúra tibi
+sérviat libertáte. Per Dóminum.
+*Post ultimam Oratiónem additur*
+*: i*
+℣. Dóminus vobíscum.
+℟. Et cum spíritu tuo.
+℣. Benedicámus Dómino.
+℟. Deo grátias.
+℣. Fidélium ánimæ per
+misericórdiam Dei requiéscant
+in pace. ℟. Amen.
 
-## Page 206
-114 Feria secunda ad Completorium Firmans locum cælestibus, Simulque terrre rivuIis; Ut unda f1ammas temperet, Terrre solum ne dissipent. InfUnde nunc, piissime, Donum perennis gnitire : Fraudis novre ne casibus Nos error atterat vetus. Lucem fides adaugeat : Sic luminis jUbar ferat : Hrec vana cuncta proterat: Hanc falsa nulla comprimant. Prresta, Pater piissime, Patrfque compar Unice, Cum Spfritu Paraclito Regnans per omne sa:culum. Amen. 1iJ. Dirigatur, Domine, oratio mea. '2&.. Sicut incensum in conspectu tuo. A Feria II post Dominicam Septuagesimre usque ad Feriam VI post Cineres inclusive, in singulis Ferus Ant. ad Magnificat, ut in Proprio de Tempore; in a1us vero Feriis per Annum, Ant. ad Magnificat dicitur quotidie de Feria currenti, ut in Psalterio hic et alibi apponitur. Ad Magnif. Ant. Maglificat * t anima mea Dominum, quia respexit Deus humilitatem meam. Reliqua ut in Ordinario. 27 AD COMPLETORIUM 1iJ. lube, domne. Bened. Noctem quiCtam, et finem perfectum concedat nobis Dominus omnipotens. ℟. . Amen. Lectio br. I Petri 5, 8-9 URatres : Sobrii estote, r et vigilate : quia adversarius vester diabolus tamquam leo rugiens circuit, quærens quem devoret: cui resfstite fortes in fide. Tu autem, Domine, miserere nobis. ℟. . Deo gratias. 1iJ. Adjutorium nostrum in nomine Domini. ℟. . Qui fecit cælum et terram. Pater noster, quod dicitur totum secreto. Confiteor. Misereatur. Indulgentiam. 1iJ. Converte nos, Deus, salutaris noster.℟. . Et averte iram tuam a nobis. 1iJ. Deus, in adjutorium. Ant. Salvum me fac. Antiphonre, in hac et a1iis Ferus appositre, dicuntur semper ad Completorium tum de Tempore tum de Sanctis, quando juxta Rubricas sumendi sim Psalmi de Feria. Psalmus 6 Omine, ne in furore tuo arguas me, * neque in ira tua corripias me. Miserere mei, Domine, quoniam inffrmus sum: * sana me, Domine, quo- Nequando rapiat ut leo niam conturbata sunt ossa animam meam, * dum non mea. est qui redimat, neque qui Et anima mea turbata est salvum faciat. valde : * sed tu, Domine, Domine, Deus meus, si usquequo? feci istud, * si est infquiConvertere, Domine, et tas in manibus meis : eripe animam meam : * Si rectdidi retribuentibus salvum me fac propter mihi mala, * decidam memisericordiam tuam. rito ab inimicis rrieis inaQuoniam non est in mor- nis. te qui memor sit tui : * in Persequaturinimicusaniinferno autem quis conti- mam meam, et compretebitur tibi? hendat, et conculcet in Laboravi in gemitu meo, terra vitam meam, * et lavabo per sfngulas noctes gloriam meam in pulvelectum meum : * lacrimis rem deducat. meis stratum meum ri- Exsurge, Domine, in ira gabo. tua : * et exaltare in finiTurbatus est a furore bus inimicorum meorum. oculus meus : *inveteravi Et exsurge, Domine, interomnesinimicosmeos. Deus meus, in præcepto Discedite a me, omnes, quod mandasti : *et synaqui operamini iniquita- goga populorum circumtern: *quoniam exaudivit dabit teo Dominus vocem fletus Et propter hanc in altum mel. regrectere : * Dominus juExaudivit Dominus de- dicat populos. precationem meam, * Do- ]udica me, Domine, seminus orationem meam cundumjustitiam meam, * suscepit. et secundum innocentiam Erubescant, et contur- meam super me. bentur vehementer omnes Consumeturnequftiapecinimfci mei : * convertan- catorum, et dfriges jutur et erubescant valde sturn, * scrutans corda et velociter. renes, Deus. Psalmus 7, i Psalmus 7, ii DOmine, Deus meus, in 'TUstum adjutorium mete speravi : * salvum a urn a Domino, * qui me fac ex omnibus perse- salvos facit rectos corde. quentibus me, et Iibera Deus judex justus, forme. tis, et patiens : * num
+## Pars Hiemalis, p. 30 (PDF p. 122)
 
-## Page 207
-## Page 406
-314 Sabbato ad Vesperas Suavis Dominus univer- ctus in omnibus operibus sis : * et miserationes suis. ejus super omnia opera Prope est Dominus ejus. omnibus invocantibus Confiteantur tibi, Domi- eum: * omnibus invocanne, omnia opera tua : * tibus eum in veritate. et sancti tui benedicant Voluntatem timentium tibi. se faciet : * et deprecatioGloriam regni tui dinem eorum exaudiet : et * cent: et potentiam tuam salvos faciet eos. loquentur : Custodit Dominus omnes Vt notam faciant filiis diligentes se : * et omnes hominum potentiam tupeccatores disperdet. am : * et gloriam magniLaudationem Domini 10ficentire regni tui. quetur os meum : * et Regnum tuum regnum benedicat omnis caro noomnium sæculorum : * et mini sancto ejus in seedominatio tua in omni culum, et in seeculum generatione et generatioseeculi. nem. Ant. Fidelis Dominus in Ant. Suavis Dominus omnibus verbis suis : et universis : et miserationes sanctus in omnibus operiejus super omnia opera bus suis. ejus. Ant. Fidelis Dominus. t Psalmus 144, iii P IcteliS Dominus t in omnibus verbis suis : * et sanctus in omnibus operibus suis. Allevat Dominus omnes qui corruunt : * et erigit omnes elisos. Oculi omnium in te sperant, Domine: * et tu das escam illorum in tempore opportuno. Aperis tu manurn tuam : * et imples omne animal benedictione. Justus Dominus in omnibus viis suis : * et sanIn Adventu Capitulum, Hymnus Creator alme et Versus Rorate, ut in Proprio de Tempore. Per Annum In Sabbatis ante Dominicas Septuagesimre, Sexagesimre et Quinquagesimre, Capitulum ut in Proprio de Tempore; in reliquis autem Sabbatis, extra Octavas Nativitatis et Epiphanire, dicitur Capitulum Rom. 11, 33 OAltitudo divitiarum sapientire et scientire Dei: quam incomprehensibilia sunt judicia ejus, et investigabiles vire ejus!
+*Si post Vesperas immediate*
+*sequatur Completorium, dicto*
+*Versu Fidélium ánimæ,*
+*statim incipitur Versus Tube,*
+*domne, benedícere, ut infra*
+*ad Completorium; secus autem,*
+*si tunc terminetur Officium,*
+*dicitur tantum Pater*
+*noster secreto.*
 
-## Page 407
-Sabbato ad Completorium 315 In omnibus vero Sabbatis superius inclicatis dicitur sequens Hymnus et Versus Hymnus ,.AM sol recedit igneus : a Tu, lux perennis, Unitas, ostris, beata Trinitas, Infunde lumen cordibus. Te mane laudum carmine, Te deprecamur vespere; Digneris ut te supplices Laudemus inter Crelites. * Patri, simulque Filio, Tibique, Sancte Spiritus, Sicut fuit, sit jtlgiter Sreclum per omne gloria. Amen. 11'. Vespertina oratio ascendat ad te, Domine. 1&-. Et descendat super nos misericordia tua. Ad Magnificat Antiphona ut in Proprio de Tempore, pra::terquam in Sabbatis ante Dominicam II et reliquas Dominicas post Epiphaniam occurrentibus, in quibus clicitur Ant. Suscepit Deus * Israel, puerum suum : sicut loclitus est ad Abraham, et semen ejus usque in sæculum. Expleto Cantico ac repetita Antiphona, clicitur Oratio Dominica:: sequentis propria, qua:: per totam hebdomadam suam in feriali Officio adhibetur, nisi specialis Oratio habeatur. Reliqua ut in Ordinario. 27 AD COMPLETORIUM 11'. lube, domne. Bened. Noctem quiftam, et finem perfectum concedat nobis Dominus omnipotens. 1&-. Amen. Lectio br. I Petri 5, 8-9 F Ratres : Sobrii estOte, et vigilate : quia adversarius vester diabolus tamquam leo rugiens circuit, quærens quem devoret: cui resistite fortes in fide. Tu autem. 1&-. Deo greHias. 11'. Adjut6rium nostrum in nomine Domini.1&-. Qui fecit cælum et terram. Pater noster, quod didtur totum secreto. COllfiteor. Misereatur. Indulgentiam. 11'. Converte nos, Deus, salutaris noster.℟. . Et averte iram tuam a nobis. 11'. Deus, in adjutorium. Ant. Intret oratio mea. Psalmus 87 Omine, Deus salutis mere : * in die clamavi, et nocte coram teo Intret in conspectu tuo oratio mea : * incHna aurem tuam ad precem meam: Quia replHa est malis anima mea: * et vita mea inferno appropinquavit. lEstimatus sum cum descelldentibus in lacum : *
-
-## Page 665
-Infra Hebdomadam II post Epiphaniam 573 autem in adventu ejus, sed etiam in consolatione, qua consolatus est in vobis, rHerens nobis vestrum desiderium, vestrum fieturn, vestram æmulationem pro me, ita ut magis gauderem. :a. Panitum cor meum, Deus, paratum cor meum: * Cantabo, et psalmum dicam Domino. "℣. Exsurge, gloria mea, exsurge, psalterium et cithara, exsurgam diluculo. - Cantabo. In Octavis et Festis rhus simplicis : Gloria Patri. Cantaboo Lectio iii Quoniam etsi contristavi vos in epfstola, non me pœnitet : et si pœniteret, videns quod epfstola illa (etsi ad horam) vos contristavit; nunc gaudeo : non quia contristati estis, sed quia contristati estis ad pœnitentiam. Contristati enim estis secundum Deum, ut in nullo detrimentum patiamini ex nobis. QUæ enim secundum Deum tristftia est, pœnitentiam in salutem stabilem operatur : sæculi autem tristftia mortem operatur. ':a. Adjtitor meus, tibi psallam, quia, Deus, susceptor meus es : * Deus meus, misericordia mea. (/,). Lætabor, et exsultabo in te, psallam nomini tuo, Altfssime. - Deus. Gloria Patri. Deus. FERIA QUINTA De Epistola secunda ad Corinthios Lectioi Cap. 10, 1-12 Pse autem ego Paulus obsecro vos per mansuetudinem et mOdestiam Christi, qui in facie quidem humilis sum inter vos, absens autem confido in vobis. Rogo autem vos, ne præsens audeam per eamconfidentiam. quaexistimor audere in quosdam, qui arbitnintur nos tamquam secundum carnem ambulemus. In carne enim ambulantes, non secundum carnem militamus. ':a. Deus, in te speravi, Domine, non confundar in æternum : in justitia tua lfbera me, * Et eripe me. 'iii. Inclina ad me aurem tuam, et salva me. - Et. Lectio ii AM arma militiæ nostræ non carnalia sunt, sed potentia Deo ad destructionem munitionum, consilia destruentes, et omnem altitudinem extollentem se adversus scientiam Dei, et in captivitatem redigentes omnem intellectum in obsequium rere, aut comparare nos quibUsdam, qui seipsos commendant : sed ipsi in nobis nosmetipsos metientes, et comparantes nosmetipsos nobis. ℟. Gaudebunt labia mea cum cantavero tibi : * Et anima mea, quam redemisti, Domine. IV. Sed etlingua mea meditabitur justitiam tuam, tota die laudem tuam. - Et. Gloria Patri. Et. Christi, et in promptu habentes ulclsci omnem inobedientiam, cum impleta fuerit vestra obedientia. Qme secundum faciem sunt, victete. Si quis confidit sibi Christi se esse, hoc cogitet iterum apud se : quia sicut ipse Christi est, ita et nos. ℟. Repleatur os meum laude tua, ut hymnum dicam glorice tuce, tota die magnitudinem tuam : noli me projicere in tempore senectutis : *Dum defecerit in me virtus mea, ne me. IV. Gaudebu!lt lab!a. mea, cum FERIA SEXTA De Epistola secunda ad Corinthios cantavero tlbl. - Dum. . In Octavis et Festis ritus LectlO j Cap. 12, I-II simplicis :Gl6ria Patri. Dum. err gloriari oportet (non D expedit quidem) veLectio iii niam autem ad visi6nes, AM, et si amplius aliDquid gloriatus fUero et revelati6nes Domini. Scio hOminem in Christo de potestate nostra, quam ante annos quatuordecim dedit nobis Dominus in (sive in corpore nescio, cedificationem, et non in sive extra corpus, nescio, destructionem vestram : Deus scit :) rap tum hujusnon erubescam. Ut autem modi usque ad tertium non existimer tamquam ccelum. Et scio hujusmodi terrere vos per epistolas: hominem, (sive in corpore, quoniam quidem epistolce, sive extra corpus, nescio, inquiunt, graves sunt et Deus scit :) quoniam rafortes : prcesentia autem ptus est in paradisum : et corporis infirma, et sermo audivit arcana verba, quce contemptibilis : hoc cogi- non licet homini loqui. tet qui ejusmodi est, quia ℟. Confitebor tibi, Domiquales sumus verbo per ne Deus, in toto corde epistolas absentes, tales meo, et honorificabo noet prcesentes in facto. men tuum in ceternum : Non enim audemus inse* Quia misericordia tua,
-
-## Page 666
-## Page 667
-Infra Hebdomadam II post Epiphaniam 575 Domine, magna est super meliis, in necessitatibus me. 11:1. Deus meus es tu, in persecutionibus, in an: et confitebor tibi : Deus gustiis pro Christo: Cum meus es tu, et exaltabo teo enim infirmor, tunc poQuia. tens sum. Factus sum inLectio ii sipiens, vos me coegistis. P RO hujusmodi gloria- Ego enim a vobis ctebui bor: pro me autem ni- commendari : nihil enim hil gloriabor nisi in infir- minus fui ab iis, qui sunt mitatibus meis. Nam, et si supra modum Apostoli : voluero gloriari, non em tametsi nihil sum. insipiens : veritatem enim ℟. Factus est mihi Dodicam : parco autem, ne minus in refugium : * Et quis me existimet supra Deus meus in auxilium id, quod videt in me, aut spei mere. Eripuit me aliquid audit ex me. Et de inimicis meis fortissine magnitudo revelatiomis, et factus est Dominum extollat me, datus nus protector meus. - Et. est mihi stimulus carnis Gloria Patri. Et. mere angelus satanre, qui me· colaphizet. Propter quod tel' Dominum rogavi, ut discecteret a me : et dixit mihi : Sufficit tibi gratia mea: nam virtus in infirmitate perficitur. ℟. Misericordia tua, Domine, magna est super me : * Et liberasti animam meam ex inferno inferiori. 1\'. In die tribulati6nis mere clamavi ad te, quia exaudisti me. - Et. In Octavis et Festis ritus simplicis : Gloria Patd. Et. Lectio iii 1bentel' igitur gloriabor in infirmitatibus meis, ut inhabitet in me virtus Christi. Propter quod placeo mihi in inftrmitatibus meis, in contuSABBATO De Epistola secunda ad Corinthios Lectio i Cap. 13, 1-13 € Cce tertio hoc venio ad vos : In ore duorum vel trium testium stabit omne verbum. Prredixi, et prædico, ut præsens, et nunc absens iis, qui ante peccaverunt, et ceteris omnibus, qu6niam si venero iterum, non parcam. An experimentum qmeritis ejus, qui in me loquitur Christus, qui in vQbis non infirmatur, sed potens est in vobis? Nam etsi crucifixus est ex infirmitate : sed vivit ex virtUte Dei. Nam et nos infirmi sumus
-
-## Page 668
-57G Infra IIcbdomadam II post Epiphaniam in illo : sed vivemus cum In Octavis simplicibus et in eo ex virtute Dei in vobis. Officio sanctre Mariæ in Sab'5:._ Misericordiam et ju- bato: Gl6ria Patri. Quia. dicium cantabo tibi DoLectin jii mine: * Psallam et gam in via immaculata IDeo hæc absens scribo, quando venies ad me: ut non præsens durius ';\'. Perambulabam in inagam secundum potestanocentia cordis mei, in metem, quam Dominus dedit dio domus mere. _ Psalmihi in ædificationem, et lam. non in destructionem. De cetero, fratres, gaudete Lectio ii perfecti estote, osmetiPsos tentate si ni, idem sapite, pacem haVestis in fide : ipsi vos bete, et Deus pacis et dileprobate. An non cognoscictionis erit vobiscum. Satis vosmetipsos, quia Chrilutate invicem in osculo stus Jesus in vobis est? nisancto. Salutant vos omsi forte reprobi es is. Spero nes sarrcti. Gratia Domini autem quod cognoscetis nostri Jesu Christi, et caquia nos non sumus ritas Dei, et communic<itio bi. Onimus autem Deum Sancti Spiritus sit cum ut nihil mali faciatis, non omnibus vobis. Amen. ut nos proMti appareaVelociter exaudi me, mus, sed ut vos quod boDeus, * Quia defecerunt num est faciatis : nos ausicut fumus dies mei: *Tu tern ut reprobi simus. Non autem idem ipse es, et anni enim possumus atiquid tui non deficient. '(\1. Dies adversus veritatem, sed mei sicut umbra decUnapro veritate. Gaudemus verunt, et ego sicut freenim, quoniam nos infirmi num arui. - Quia. Gloria Patri. Tu. sumus, vos autem potentes estis. Hoc et oramus v stram consummatioAD VESPERAS nem. -'. Vespertina oratio 1);. Domine, exaudi oraascendat ad te, Domine. tionem meam, et clamor Et descendat super nos meus ad te perveniat : misericordia tua. * Quia non spernis, Deus, Ad Mag-nif. Ant. Suscepreces pauperum. ';\'. Fiant pit Deus * Israel, puerum aures ture intendentes in suum: sicut locutus est ad orationem servi tui. Abraham, et semen ejus Quia. usque in sa:culum.
-
-## Page 669
-DOMINICA III POST EPIPHANIAM Semiduplex In I Nocturno Incipit Epistola beati Pauli Apostoli ad Galatas Lectio i Cap. I, 1-14 Aulus Apostolus non ab hominibus, neque per hOminem, sed per Jesum Christum, et Deum Patrem, qui suscitavit eum a mortuis : et qui mecum sunt omnes fratres, ecclesiis Galatire. Gratia vobis, et - pax a Deo Patre, et Domino nostro Jesu Christo, qui dedit semetipsum pro peccatis nostris, ut eriperet nos de præsenti seeculo nequam, secundum voluntatem Dei et Patris nostri, cui est gloria in seecula sæculorum. Amen. Domine, ne in ira tua arguas me, neque in furore tuo corripias me : * Miserere mei, Domine, quoniam infirmus sum.1\). TiN° 28B. - H. 19 Dominica III post Epiphaniam Oratio MniPotens sempiterne ODeus, infirmitatem nostram propitius respice : atque ad protegendum nos dexteram ture majestatis extende. Per Dominum. mor et tremor venerunt super me, et contexerunt me tenebrre. - Miserere. Lectio ii ffilror quod sic tam cito transferimini ab eo, qui vos vocavit in gratiam Christi in :mud Evangelium : quod non est .'iliud, nisi sunt aliqui, qui vos conturbant, et volunt convertere Evangelium Christi. Sed licet nos, aut Angelus de cælo evangelizet vobis præterquam quod evangelizavimus vobis, anathema sit. Sicut prædiximus, et nunc iterum dico : Si quis vobis evangelizaverit præter id quod accepistis, anathema sit. Modo enim hominibus suadeo, an Deo? An quæro hominibus placere? Si adhuc hominibus placerem, Christi servus non essem. Deus, qui sedes super thronum, et judicas requitatem, esto refugium pauperum in tribulatione : * Quia tu solus lab6rem et dolorem consideras. Tibi enim derelictus est pauper, pupillo tu eris adjUtor. - Quia. Lectio iii Otum enim vobis facio, nfratres, Evangelium, quod evangelizatum est a me, quia non est secundum hominem: neque enim ego ab hOmine accepi illud, ne
-
-## Page 670
-578 Dominica III post Epiphaniam que didici, sed per revelati6nem Jesu Christi. Audistis enim conversati6nem meam aliquando in Judaismo : qu6niam supra modum persequebar Ecclesiam Dei, et expugnabam illam, et proficiebam in Judaismo supra multos coretaneos meos in genere meo, abundantius remulator exsistens paternarum mearum traditionum. -:a. A dextris est mihi Dominus, ne commovear : * Propter hoc dilatatum est cor meum, et exsultavit lingua mea. Dominus pars hereditatis mere, et calicis mei. - Propter. Gloria Patri. Propter. In II Nocturno De Expositione sancti Augustfni Episcopi in Epistolam ad Galatas Prrefatio, tom. 4 Lectio iv Ausa, propter quam scribit Apostolus ad Galatas, hæc est: ut inte1ligant gratiam Dei id secum agere, ut sub lege jam non sint. Cum enim prædicata eis esset Evangelii gratia, non defuerunt quidam ex circumcisione, quamvis Christiani nomine, nondum tamen tenentes ipsum gratire beneficium, et adhuc volentes esse sub oneribus legis, quæ Dominus Deus imposlierat non justftire servientibus, sed peccato, justam scilicet legem injUstis hominibus dando ad demonstranda peccata eorum, non aUferenda. Non enim aufert peccata, nisi gratia fidei, quæ per dilectionem operatur. -:a. Notas mihi fecisti, Domine, vias vitre : * Adimplebis me lætftia cum vultu tuo : delectationes in ctextera tua usque in finem. Tu es qui restitues hereditatem meam mihi. - Adimplebis. Lectio v S UB hac ergo gratia jam Galatas constitutos illi voleban t constituere sub oneribus legis, assevenintes nihil eis prodesse Evangelium, nisi circumciderentur, et ceteras carnales Judaici ritus observationes subirent. Et ideo Paulum Apostolum suspectum habere creperant, a quo iills Evangelium prædicatum erat, tamquam non tenentem disciplinam ceterorum Apostolorum, qui gentes cogebant judaizare. Diligam te, Domine, virtus mea: Dominus firmamentum meum, * Et refugium meum. Liberator meus, Deus meus, adjMor meps. - Et.
-
-## Page 671
-Dominica III post Epiphaniam Lectio vi T Alis quidem quæstio est et in Epistola ad Romanos : verumtamen videtur aliquid interesse, quod ibi contentionem ipsam dirimit, litemque componit, quæ inter eos qui ex Judreis, et eos, qui ex gentibus crediderant, orta erat : cum illi tamquam ex meritis operum legis, sibi rectditum Evangelii præmium arbitrarentur, quod præmium incircumcisis tamquam immeritis nolebant dari : illi contra Judreis se præferre gestirent, tamquam interfectoribus Domini. In hac vero epistola ad eos scribit, qui jam commoti erant auctoritate illorum qui ex Judreis erant, et ad observationes legis cogebant. :It. Domini est terra et plenitudo ejus : * terrarum, et universi qui habitant in eo. 1t? Ipse super maria fundavit earn et super fiumina vit illam. - Orbis. Gloria Patri. Orbis. prosus veniens, adorabat eum. Et reliqua. Homilia sancti Hier6nymi Presbyteri Liber 1 Comment. in cap. 8 Mattha:i E monte Domino descendente, occurrunt turbre, quia ad altiora ascendere non valuerunt. Et primus ei occurrit leprosus : necdum enim poterat cum lepra tam multiplicem in monte Salvatoris audire sermonotandum, quod hIC pnmus specialiter curMus sit : secundo, puer cen turionis : tertio, socrus Petri febriens in Caphcirnaup: : quarto loco, qui oblatI sunt ei a drem6nio vexati : quorum spiritus verba ejiciebat, quando et omnes male habentes cunlvit. :It. Ad te, Domine, levavi animam meam : * Deus meus, in te confido non erubCscam. 1t? CJst6di animam meam, et eripe me. -Deus. Lectio viii In III Nocturno Lectio sancti Evangelii secundum Matthreum Lectio vii Cap. 8, 1-13 illo tempore : Cum descendisset Jesus de monte, secutre sunt eum turbre multre : et ecce leDT ecce leprosus veniens u adorabat eum, dicens. Recte post prædicationem atque doctrinam, signi offertur occasio, ut per virtiltem miraculi, præteritus apud audientes sermo firmetur. Dómine, si vis, po
-
-## Page 679
-Dominica IV post Epiphaniam Induite vos armaturam Dei, ut possitis stare adversus insidias diaboli. Quoniam non est nobis colluctatio adversus carnem et sanguinem : sed adversus principes, et potestates, adversus mundi rectores tenebrarum harum, contra spiritualia nequftire, in cælestibus. Propterea accipite armaturam Dei, ut possitis resistere in die malo, et in omnibus perfecti stare. Velociter exaudi me, Deus, * Quia defecerunt sicut fumus dies mei : *Tu autem idem ipse es, et anni tui non deficient. Dies mei sicut umbra declinaverunt, et ego sicut frenum arui. - Quia. Gloria Patri. Tu. AD VESPERAS Vespertina oratio ascendat ad te, Domine. Et descendat super nos misericordia tua. Ad Magnif. Ant. Suscepit Deus * Israel, puerum suum : sicut locUtus est ad Abraham, et semen ejus usque in sceculum. Oratio D Eus, qui nos in tantis periculis constitUtos, pro humana scis fragilitate non posse subsistere : da nobis salUtem mentis et corporis; ut ea, quæ pro peccatis nostris patimur, te adjuvante vincamus. Per Dominum. DOMINICA IV POST EPIPHANIAM Semiduples In I Nocturno Incipit Epistola beati Pauli Apostoli ad Philippenses Lectio i Cap. I, }-18 Aulus, et Timotheus servi ]esu Christi, omnibus sanctis in Christo ]esu, qui sunt Philippis, cum episcopis et diaconibus. Gratia vobis, et pax a Deo Patre nostro, et Domino ]esu Christo. Gratias ago Deo meo in omni memoria vestri, semper in cunctis orationibus meis pro omnibus vobis cum gaudio deprecationem faciens, super communicatione vestra in EvangeIio Christi a prima die usque nunc. Confidens hoc ipsum, quia qui crepit in vobis opus bonum, perficiet usque in diem Christi ]esu. Sicut est mihi justurn hoc sentire pro omnibus vobis : eo quod habeam vos in corde, et in vinculis meis, et in defensione, et confirmatione Evangelii, socios gaudii mei omnes vos esse.
-
-## Page 680
-588 Dominica IV post Epiphaniam Domine, ne in ira tua arguas me, neque in furore iuo corrfpias me : * Miserere mei, Domine, quoniam infirmus sum. Timor et tremor venerunt super me, et contexerunt me tenebrre. - Miserere. Lectio ii TEstis enim mihi est Deus, quomodo cupiam omnes vos in visceribus Jesu Christi. Et hoc oro ut caritas vestra magis ac magis abundet in scientia, et in omni sensu: ut probetis potiMa, ut sitis sinceri, et sine offensa in diem Christi, repleti fructt! justftire per Jesum Christurn, in gloriam et laudem Dei. Scire autem vos Yolo, fratres, quia quæ circa me sunt, magis ad profeetum venerunt Evangelii : ita ut vincula mea manifesta fierent in Christo in omni prætorio, et in ceteris omnibus, et plures e fratribus in Domino confidentes vinculis meis, abundantius auderent sine timMe verbum Dei loqui. Deus, qui sedes super thronum, et jUdicas requitatem, esto refugium pauperum in tribulatione : * Quia tu solus labOrem et dolorem consideras. Tibi enim derelictus est pauper, pupfllo tu eris adjutor. - Quia. Lectio iii Q Uidam quidem et propter invidiam et contentionem : quidam autem et propter bonam voluntatern Christum pnedicant : quidam ex caritate, scientes quoniam in defensionem Evangelii positus sum. Quidam autem ex contentione Christum annuntiant non sincere, existimantes pressuram se suscitare vinculis meis. Quid enim? Dum omni modo, sive per occasionem, sive per veritatem, Christus annuntietur : et in hoc gaudeo, sed et gaudebo. A dextris est mihi Dominus, ne commovear : * Propter hoc dilatatum est cor meum, et exsultavit lingua mea. Dominus pars hereditatis mere, et caIicis mei. - Propter. Gloria Patri. Propter. In II Noeturno Ex libro Moralium saneti Gregorii Papæ Lectio iv Lib. 4, cap. 30 Eplemus refectionibus corpus, ne extenuatum deffciat; extenuamus abstinentia , , ne nos repletum premat : vegetamus hoc motibus, ne situ immobilitatis intereat; sed dtius hoc co!
-
-## Page 681
-Dominica IV post Epiphaniam locando sistimus, ne ipsa Dei gl6riam incorrupta resua vegetatione succum- surgendo sublevatur. bat: adjumentis hoc ve- ℟. . Diligam te, Dómine, stium tegimus, ne frigus virtus mea: Dominus firinterimat; et quæsita adju- mamentum meum, * Et menta projicimus, ne calor reftigium meum. 1t'. Libeexurat. Tot igitur diversi- rator meus, Deus meus, tatibus occurrentes, quid adjutor meus. - Et. agimus, nisi corruptibilitati servimus, ut saltern Lectio vi multiplicitas impensi ob- 'hIC itaque electi molesequii corpus sustineat, .lf stia vincti sunt, quia quod anxietas infirmre adhuc corruptionis sure mutabilitatis gravat? pœna deprimuntur : sed ℟. . Notas mihi fecisti, Do- cum corruptibili carne mine, vias vitre : * Adim- exuimur, quasi ab his, plebis me lætitia cum vultu quibus nunc astringimur, tuo : delectationes in ctex- molestire vinculis relaxatera tua usque in finem. mur. Prresentari namque Tu es quirestitues here- jam Deo cupimus, sed ditatem meam mihi. adhuc mortalis corporis Adimplebis. obligatione præpedimur. Lectio v Jure ergo vincti dicimur, quia adhuc incessum no') TNde bene per Paulum stri desiderii ad Deum libeU dicitur : Vanitati enim rum non habemus. Dnde subjecta est creatura non bene Paulus, reterna desivolens, sed propter eum derans, sed tamen adhuc qui subjecit earn in spe : corruptionis sure sarcinam quia et ipsa creatura libe- portans, vinctus c1amat : rabitur a servitUte corru- Cupio dissolvi, et esse ptionis, in libertatem glo- cum Christo. Dissolvi rire filiorum Dei. Vanitati enim non quæreret, nisi quippe creatura non vo- se proculdubio vinctum lens subditur : quia homo, videret. qui ingenitre constantire ℟. . Domini est terra, et statum volens deseruit, plenitudo ejus : * Orbis pressus justre mortalitatis terrarum, et universi qui pondere, nolens mutabili- habitant in eo. 1t'. Ipse tatis sure corruptioni ser- super maria fundavit earn, vito Sed creatura hæc tunc et super flumina præparaa servitUte corruptionis vit illam. - Orbis. Gloria eripitur, cum ad filiorum Patri. Orbis.
-
-## Page 682
-590 Dominica IV post Epiphaniam In III Nocturno Hujus signi typum in Jona quando ceteris Lectio sancti Evangelii periclitantibus, ipse secusecundum Matth<i:'um rus est, et dormit, et susLectio vii Cap. 8, 23-27 citatur; et imperio ac saI N ilio tempore: Ascencramento passionis sure dente Jesu in naviculiberat suscitfmtes. Tunc lam, secuti sunt eum disurgens imperavit ventis scipuli ejus : et ecce motus et mari. Ex hoc loco intelmagnus factus est in mari ligimus quod omnes creaita ut navicula operirHu; turre sentiant Creatorem. fluctibus : ipse vero dorQuas enim increpavit, et miebat. Et reliqua. quibusimperavit,sentiunt imperantem : non errore Homilia sancti Hieronymi hrereticorum qui omnia Presby-teri putant animantia, sed maLiber 1 Comment. jestate Conditoris, quæ in cap. R Matthrei apud nos insensibilia, illi "'Uintum signum fesensibilia sunt. cit, quando ascenlk.. Duo Seraphim clamadens navem de Cabant alter ad aIterum : pharnaum, ventis impera- * Sanctus, sanctus, sanvit et mari. Sextum, quan- ctus Dominus, Deus Sado in regione Gerasenorum baoth: * Plena est omnis dedit potestatem dremoni- terra gloria ejus. it'. Tres bus in porcos. Septimum sunt qui testimonium dant quando ingr6diens in cælo : Pater, Verbum, tern suam, paralyticum se- et Spiritus Sanctus : et hi cundum curavit in lectulo. tres unum sunt. - SanPrimus enim paralyticus ctus. Gloria Patri. Plena. est puer centurionis. L r . lk.. Ad te, Domine, levavi ec 10 IX animam meam : * Deus porro hOmines mirati meus, in te confido non sunt, dicentes : Qualis erubescam. 1il. est hic, quia venti et mare animam meam, et eripe obediunt ei? Non discipuli, me. - Deus. sed nautre, et cHeri, qui in L r'" navi erant, mirabantur. ec 10 Sin autem quis contentiose Pse dornuebat : et voluerit, eos, qui mirabant ad eum, et tur, fuisse discipulos : resuscltaverunt eum, dicen- spondemus recte homines tes : Domine, salva nos. appellatos,' qui necdum
-
-## Page 701
-Dominica YI post Epiphaniam om) Lectio iii mu autem ilIum, ut mea 1 viscera, suscipe : quem ego volueram mecum detinere, ut pro te mihi ministraret in vinculis Evangelii: sine consilio autem tuo nihil volui facere, uti ne velut ex necessitate bonum tuum esset, sed voluntarium. Forsitan enim ideo discessit ad horam ate, ut ceternum ilIum reciperes : jam non ut servum, sed pro servo carissimum fratrem, maxime mihi : quanto autem magis tibi et in carne et in Domino? Si ergo habes me socium, suscipe illum sicut me : si autem aliquid nocuit tibi, aut debet : hoc mihi imputa. Ego Paulus scripsi mea manu. Ro. Velociter exaudi me, Deus * Quia defecerunt sicut {umus dies mei : *Tu autem idem ipse es, et anm tui non deficient. 7\'. Dies mei sicut umbra declinaverunt, et ego sicut arui. - Quia. Gloria Patri. Tu. AD VESPERAS ":\). Vespertina oratio ascendat ad te, Domine. n.. Et descendat super nos misericordia tua. Ad Mag-nir. Ant. Suscepit Deus * Israel, puerum SUllm : Sicllt 10cMus est ad N° 288. - I-I. 20 Abraham, et semen ejus usque in s:ecllium. Oratio P Rcesta, qmesumus, omnipotens Deus : ut semper rationabilia meditantes, quce tibi sunt placita, et dictis exsequamur, et factis. Per Dominum. DOMINICA VI POST EPIPHANIAM Semiduplex In I Nocturno Incipit Epistola beati Pauli Apostoli ad Hebr:eos Lectio i Cap. 1, 1-14 Ultifariam, multisque modis olim Deus loquens patribus in prophetis : novissime, diebus istis locutus est nobis in Filio, quem constituit heredem universorum, per quem fecit et s:ecula : qui cum sit splendor glorice, et figura sUbstantice ejus, portansque omnia verbo virtutis suce, purgationem peccatorum faciens, sedet ad dexteram majestatis in excelsis : tanto melior Angelis effectus, quanto differentius prce illis nomen hereditavit. Domine, ne in ira tua arguas me, neque in furore filO Dominica VI post Epiphaniam tuo corrfpias me : * Miserere mei, Domine, quoniam infirmus sum. '\'. Timor et tremor venerunt super me, et contexerunt me tenebrre. - Miserere. Lectio ii UI enim dixit aliqmindo Angelorum : Filius meus es tu, ego hodie genui te? Et rursum : Ego ero illi in patrem, et ipse erit mihi in filium? Et cum iterum introducit primogenitum in orbem terrre, dicit : Et adorent eum omnes Angeli Dei. Et ad Angelos quidem dicit: Qui facit Angelos suos spiritus, et ministros suos flammam ignis. Ad Filium autem : Thronus tuus, Deus, in sceculum sceculi : virga requitatis, virga regni tui. Dilexfsti justltiam, et odfsti iniquitatem : propterea unxit te Deus, Deus tuus, oleo exsultationis præ participibus tuis. ii. Deus, qui sedes super thronum, et judicas requitatem, esto refugium pauperum in tribulatione : * Quia tu solus lab6rem et dolorem consideras. 1\1. Tibi enim derelictus est pauper, pupillo tu eris adjlitor. - Quia. Lectio iii DT : Tu in principio, DoU mine, terram fundasti : et opera manuum tuarum sunt cæli. Ipsi peribunt, tu autem permanebis, et omnes ut vestimentum veterascent : et velut amictum mutabis eos, et mutabuntur : tu autem idem ipse es, et anni tui non deficient. Ad quem autem Angelorum dixit aliquando : Sede a dextris meis, quoadlisque ponam inimicos tuos scabellum pedum tuorum? Nonne omnes sunt administratorii spiritus, in ministerium missi propter eos, qui hereditatem capient sallitis? li. A dextris est mihi Dominus, ne commovear : * Propter hoc dilatatum est cor meum, et exsultavit lingua mea. 1\), Dominus pars hereditatis mere, et calicis mei. - Propter. Gloria Patri. Propter. In II Noeturno Sermo sancti Athanasii Episcopi Oratio 2 contra Arianos, post medium Lectio iv I personam, rem, tempus apostolici , dicti cogn6scerent hreretici, numquam hurnana in Deitatem transferentes, tam impie et stulte adversus Christurn sese habuis,ent. Id i tueri licebit, si inilium lectionis de
-
-## Page 702
-## Page 703
-Dominica V[ post Epiphaniam (jll nuo repetitum prope excirioribus retatibus tacuisse, pias. Dicit enim Apostosed 10cl1tum esse per ProIus: Multifariam, multisphetas : et postquam Proque modis olim Deus locuphetre suo officio perfuntus est patribus nostris cti sunt, et lex per Angeper Prophetas : ultimis aulos pronuntiata est, et tern die bus 10cMus est noFilius etiam ad nos descenbis in Filio. Atque ita paudit, et ad ministrandum lo post dicit: Perfecta ab accessit; tunc demum neeo nostrorum peccatorum cessario subintulit : Tanto purificatione, ipsum sectemelior Angelis factus : re ad dexteram majestatis ostendere volens, quanto in excelsis, tanto melioFilius pne servo excellit, rem Angelis factum, quantanto functione officioque to præstantius nomen præ servorum,Filii administraillis sortitus est. De eo igitionem meliorem fuisse. tur tempore, quo nobis per Diligam te, Domine, Filium 10cMus est, cum virtus mea: Dominus firpeccatorum purgatio fiemamentum meum, * Et ret, apostolicum dictum refugium meum. 11', Libementionem facit. Quando rator meus, Deus meus, autem nobis 10cMus est in adjutor meus. - Et. Filio, aut quando purgatio peccatorum facta, aut Lectio vi quando natus est homo, UUnctionem igitur disnisi post Prophetas, idque r cernens Apostolus, in tiltimis diebus? tum veterem, tum novam, Notas mihi fecisti, Domagna dicendi libertate mine, vias vitre : * Adimutitur, ad Judckos scribens plebis me lætitia cum vulet loquens. Propter hoc tu tuo : delectationes in igitur non in universum ex ctextera tua usque in finem. propria comparationis ra11'. Tu es qui restitues tione dixit, quod major hereditatem meam mihi. aut honoratior esset : ne - Adimplebis. quis quasi de ejusdem generis, et cum eo communiLectio v bus rebus hæc verba intelD Einde cum narratio inligeret : sed ideo meliorem stituta esset de humaillum dixit, ut discrimen na Verbi dispensatione, naturre Filii ad res creatas deque ultimis temporibus : indicaret. consequenter commemoDomini est terra, et ravit, Deum neque supeplenitudo ejus : * Orbis
-
-## Page 727
-Infra Hebdomadam Septuagesimre 635 tulerat Dominus de Adam, in mulierem, et adduxit earn ad Adam, ut videret quid vocaret earn : * Et vocavit nomen ejus Vinigo, quia de viro sumpta est. Cumque obdormisset, tulit unam de costis ejus, et replevit carnem pro ea. - Et ædificavito Gloria Patri. Et vocavit. Si Vesperre sint de Feria, ad Magnificat dicitur ultima Antiphona ex præcedentibus Feriis prætermissa; alioquin, si ornnes recitatre fuerinr, sumitur de Psalterio. SABBATO De libro Genesis Lectio i Cap. 5, 15-31 Ixit autem Malaleel Vsexaginta quinque annis, et g6mit Jared. Et vixit Malaleel postquam genuitjared, octingentis triginta annis: et genuit filios et filias. Et facti sunt omnes dies Malaleeloctingenti nonaginta quinque anni, et mortuus est. Vixitque Jared centum sexaginta duobus annis, et genuit Henoch. Et vixit Jared, postquam genuit Henoch, octingentis annis : et genuit filios et filias. Et facti sunt omnes dies Jared nongenti sexaginta duo anni, et mortuus est. Porro Henoch vixit sexaginta quinque annis, et genuit Mathusalam. li. Plantaverat autem Dominus Deus paradisum volupt<His a principio : * In quo posuit hominem, quem formaverat. 11'. Produxltque Dominus Deus de humo omne lignum pulchrum visu, et ad vescendum suave; lignum etiam vitre in medio paradisi. - In. Lectio ii aT ambulavit Henoch U cum Deo : et vixit, postquam genuit MathUsalam, trecentis annis : et genuit fflios et filias. Et facti sunt omnes dies Henoch trecenti sexaginta quinque anni. Ambulat'itque cum Deo, et non apparuit : quia tulit eum Deus. Vixit quoque MathUsala centum octoginta septem annis, et genuit Lamech. Et vixit MathUsala, postquam genuit Lamech, septingentis octoginta duobus annis : et genuit fWos et filias. Et facti sunt omnes dies Mathusala, nongenti sexaginta novem anni, et mortuus est. ℟. Ecce Adam quasi unus ex nobis factus est, sciens bonum et malum: ... Videte, ne forte sumat de ligno vitre, et vivat in reternum. 1\). Fecit quoque Dominus Deus Adre tunicam pell!
-
-## Page 728
-(j36 Sabbato ante Sexagesimam ceam, et induit eum, et dixit. - Videte, ne forte sumat de ligno vitre, et vivat in reternum. In Octavis simplicibus et in Officio sanctre Mariæ in Sabbato : Gloria Patti. Videte. Lectio iii Ixit autem Lamech centum octoginta duobus annis, etgenuitfilium: vocavftque nomen ejus Noe, dicens : Iste consolabitur nos ab operibus et laboribus manuum nostrarum in terra, cui maledixit Dominus. Vixftque Lamech, postquam genuit Noe, quingentis nonaginta quinque annis : et genuit filios et filias. Et facti sunt omnes dies Lamech, septingenti septuaginta septem anni, et mortuus est. R. Ubi est Abel frater tUllS? dixit Dominus ad Cain. Nescio, Domine, numquid custos fratris mei sum ego? Et dixit ad eum : Quid fecisti? * Ecce vox sanguinis fratris tui Abel clamat ad me de terra. Maledictus eris super terram, quæ aperuit os suum, et suscepit sanguinem fratris tui de manu tua. - Ecce. Gloria Patri. Ecce. SABBATO ANTE SEXAGESIMAM AD VESPER AS Antiphonre et Psatmi de Sabbato. 312 Capit. 2 Cor. 11, 1\)-20 F Ratres : Libenter suffertis insipientes, cum sitis ipsi sapientes : sustinetis enim si quis vos in servitutem redigit, si quis devorat, si quis accipit, si quis extollitur, si quis in faciem vos credit. Hymnu'i 'T AM sol recedit igneus : a Tu, lux perennis, Unitas, Nostris, beata Trinitas Infunde lumen cordibus. Te mane laudum carmine, Te deprecamur vespere; Digneris ut te supplices Lauctemus inter cre1ites. * Patri, simulque Filio, Tibique, Sancte Spiritus, Sicut fuit, sit jugiter Sreclum per omne gloria. Amen. Vespertina oratio ascendat ad te, Domine. :R.. Et descendat super nos misericordia tua. Ad Magnif. Ant. Dixit Dominus * ad oe: Finis universre carnis venit coram me : fac tibi arcam de lignis lrevigatis, ut salvetur universum semen in ea.
-
-## Page 739
-Infra Hebdomadam Sexagesimre L r'" C p 9 1-6 corde bono et optimo fruBec 10 a .,.. ctum afferunt in Enedlxltque Deus Noe S' d' t Ant' hon ad fil" . Et d"t 1 præ 1e re 1p re et liS IXI Magnificat non potuerint dici a.d :. C:resclte, mul- in præeedentibus Feriis, et in tlplicamml, et replete ter- sequentibus Feriis V et VI ram. Et terror vester ac Vesperre sint de Feria, dieitur tremor sit super cuncta ex .iis animalia terrre, et super ahoqum, S1. omnes omnes volucres cæll, cum fuennt, sum1tur de Psalteno. universis quæ moventur super terram : omnes pisces maris manui vestrre traditi sunt. Etomne, quod movetur et vivit, erit vobis in cibum : quasi olera virentia tradidi vobis omnia. Excepto, quod carnem cum sanguine non comedetis. Sanguinem enim animarum vestrarum requiram de manu cunctarum bestiarum; et de manu hominis, de manu viri, et fratris ejus requiram animam h6minis. Quicumque effuderit humanum sanguinem, fundetur sanguis illius : ad imaginem quippe Dei factus est homo. ℟. In articulo diei illius ingressus est Noe in arcam, et filii ejus, * Uxor FERIA QUINTA De libro Genesis Lectio i Cap. 9, 12-15 Ixitque Deus : Hoc signum frederis quod do inter me et vos, et ad omnem animam viventem, quæ est vobiscum in generationes sempiternas : Arcum meum ponam in nubibus, et erit signum frederis inter me et inter terram. Cumque obduxero nubibus cælum, apparebit arcus meus in nubibus: et recordabor frederis mei vobiscum, et cum omni anima vivente, quæ carnem vegetat : et non erunt ultra aquæ diluvii ad delendum univhsam carnem. illius et uxores filiorum Dixit Dominus ad ejus. 1\>. Deleta sunt uniNoe : Finis universre carversa de terra, remansit nis venit coram me : repleautem solus oe, et qui ta est terra iniquitate eocum eo erant in arca. ­ Uxor. Gloria Patri. Uxor. rum, * Et ego disperdam eos cum terra. 'It'. Fac tibi Ad Ant. Quod arcam de lignis lrevigatis, autem cecidit * in terram mansiunculas in ea facies. bonam, hi sunt, qui in -Et.
-
-## Page 743
-Dominica in Quinquagesima sterilis, nee habebat li1\1. Vespertina oratio beros. ascendat ad te, Domine. 1&,. In articulo diei illius }t. Et descendat super nos ingressus est Noe in armisericordia tua. cam et filii ejus, * Uxor Ad Magnif. Ant. Pater illius et uxores filiorum fidei nostree * Abraham ejus. 1\1. Deleta sunt unisummus, obtulit holocauversa de terra, remansit sturn super altare pro filio. autem solus Noe, et qui Oratio cum eo erant in arca. ­ Uxor. Gloria Patri. Uxor. P Reces nostras, quæsumus, Domine, clementer exaudi : atque a peccatorum vinculis absolUtos, ab omni nos adversitate custodio Per Dominum. SABBATO ANTE QUINQUAGESIMAM AD VESPERAS Antiphonre et Psalmi de Sabbato. 312 Capitulum 1 Cor. 13, 1 F Ratres : Si linguis Mminum loquar et Angelorum, caritatem autem non habeam, factus sum velut ees sonans, aut cymbalum tinniens. Hymnus ,.AM sol recedit igneus : <:J. Tu, lux perennis, Unitas, Nostris, beata Trinitas, Infunde lumen cordibus. Te mane laudurn carmine, Te deprecamur vespere; Digneris ut te sup))lices Laudemus inter cælites. * Patri, simulque Filio, Tibique, Sancte Spiritus, Sicut fuit, sit jugiter Seec1um per omne gloria. Amen. DOMINICA IN QUINQUAGESIMA II c1assis Semiduplex In I Nocturno De libro Genesis Lectio i Cap. 12, 1-19 Ixit autem Dominus ad Abram : Egrectere de terra tua, et de cognatione tua, et de domo patris tui, et veni in terram, quam monstrabo tibi. Faciamque te in gentem magnam, et benedicam tibi, et magnificabo nomen tuum, erfsque benedfctus. Benedicam benedicentibus tibi, et maledicam maledicentibus tibi, atque in te benedicentur universee cognationes terree. Egressus est Haque Abram sicut preeceperat ei
-
-## Page 744
-652 Dominica in Quinquagesima Dominus, et ivit cum eo Lot. Septuaginta quinque annorum erat Abram, cum egrederetur de Haran. Tulftque Sarai uxorem suam, et Lot filium fratris sui, universamque substantiam quam possederant, et animas quas fecerant in Haran: et egressi sunt ut irent in terram Chanaan. Cumque venissent in earn, pertransivit Abram terram usque ad locum Sichern, usque ad convallem ilhlstrem : Chanameus autern tunc erat in terra. Locutus est Dominus ad Abram, dieens : Egredere de terra tua, et de cognatione tua, et veni in terram quam monstravero tibi : *Et faciam te in gentern magnam. Benedicens benedicam tibi, et magnificabo nomen tuum, erisque benedfctus. - Et. Lectio if 1JPparuit autem Domin nus Abram, et dixit ei : Semini tuo dabo terram hanc. Qui ibi altare Domino, qUi appanlerat ei. Et inde transgrectiens ad montem, qui erat contra Orientem Bethel, tetendit ibi tabernaculum suum, ab Occidente habens Bethel, et ab Oriente Hai : quoque ibi altare Domino, et invocavit nomen ejus. Perrexftque Abram vadens, et ultra progrectiens ad meridiem. Facta est autem fames in terra: descendftque Abram in 1Egyptum, ut peregrinaretur ibi : luerat enim fames in terra. Cumque prope esset ut ingrederetur 1Egyptum, dixit Sarai uxori : Novi quod pulchra sis mUlier, et quod cum viderint te 1Egyptii, dicturi sunt : Uxor ipsius est : et interffcient me, et te reservabunt. Die ergo, obsecro te, quod soror mea sis : ut bene sit mihi propter te, et vivat anima mea ob gratiam tui. Dum staret Abraham ad flicem Mambre, vidit tres viros ascendentes per viam : * Tres vidit, et unum adoravit. Ecce Sara uxor tua pariet tibi fflium, et vocabis nomen ejus Isaac. - Tres. Lectio iii UM ftaque ingressus esCset Abram 1Egyptum, viderunt 1Egyptii mulierem quod esset pulchra nimis. Et nuntiaverunt principes Pharaoni, et laudaverunt earn apud illum : et sublata est mulier in domum Pharaonis. Abram vero bene lIsi sunt propter illam : fueruntque ei oves et boyes et asini, et servi et et et ca
-
-## Page 745
-Dominica in Quinquagesima meli. Flag-ellavit autem veritcitis fides. Haque, cuD6minus Pharaonem pla- jUsmodi f(terit in eo viro gis maximis, et domum devotio, consideremus. Ea ejus propter Sarai uxorem enim virtus ordine prima Abram. Vocavltque PM- est, quæ est fundamenrao Abram, et dixitei: tum ceterarum : meritoQuidnam est hoc quod fe- que hanc ab eo primam cisti mihi? quare non indi- exegit Deus, dicens : Exi casti quod uxor tua esset? de terra tua, et de cognaQuam ob causam dixisti tione tua, et de domo paesse sororem tuam, ut tris tuL Satis fuerat dixistollerem earn mihi in uxose, De terra tua. Ibi enim rem? Nunc igitur ecce conerat exire de cognatione, jux tua, accipe earn, et exire de paterna domo. vade. Angelus Domini voTentavit Dominus cavit Abraham, dicens : Abraham, et dixit ad eum: * Ne extendas manum *Tolle filium tuum, quem tuam super puerum, eo diligis, Isaac, et offer illum quod timeas Dominum. ibi in holocaustum super It'. Cumque extendisset unum montium, quem di- manum ut immolaret xero tibi. 1\'. Voccitus quo- fflium, ecce Angelus Doque a Domino, respondit, mini de cælo clamavit, Adsum : et ait ei Domidicens. - Ne. nus. - Tolle. Gloria Patri. Tolle. In II Nocturno Ex !ibro saneti Ambrosii Episcopi de Abraham Patriarcha Lectio iv Liber I, cap. 2 Agnus plane vir Abraham, etmultarum virtutum clarus insignibus, quem votis suis philosophia non .potuft reqmire. Denique minus est quod illa finxit, quam quod iste gessit : majorque ambitioso eloquentire mendacio simplex Lectio v QED ideo addidit sinD gula, ut ejus affectum probaret : ne forte aut impructenter crepisse videretur, aut fraus aliqua mandcitis cælestibus pararHur. Sed sicut coacervanda fuerunt præcepta, ne quid lateret; ita etiam proponenda præmia, ne forte desperaret. Tentatur ut fortis, incitcitur ut fictelis, provoccitur utjustus : meritoque exivit, quemadmodum 10cMus est illi Dominus. Et exivit cum eo Lot. Hoc autem, quod pro magno inter
-
-## Page 746
-654 Dominica in Quinquagesima septem sapientum dicta In III Nocturno celebnitur, SequereDeum; perfecit Abraham, facto- Lectio sancti Evangelii que sapientum dicta præ- secundum Lucam venit, et secutus Deum Lectio vii Cap. 18,31-43 exivit de terra sua. TN ilIo tempore: Assum'2t. Vocavit Angelus Do- .1 psit Jesus duodecim, et mini Abraham de cæl0, se- ait illis : Ecce ascendimus cundo, dicens : Benedicam Jerosolymam, et consumtibi, * Et multiplicabo te mabUntur omnia, quæ scrisicut stellas cæll. 11'. Pospta sunt per Prophetas de sidCbit semen tuum porFilio hOminis. Et reliqua. tas inimicorum tuorum, et benedicentur in semine Homilia sancti Gregorii tuo omnes tribus terrre. _ Et. Papæ Homilia 2 in Evangelia Edemptor noster, pnevidens ex passione sua discipulorum animos perturbandos, eis longe ante et ejUsdem passionis pœnam, et resurrectionis sure gloriam prædixit : ut cum eum morientem, sicut prædfctum est, cernerent; etiam resurrectilrum non dubitarent. Sed quia carnales adhuc discipuli nullo modo valebant capere verba mysterii, venUur ad miraculum. Ante eorum oculos crecus lumen recepit : ut qui cælestis mvsterii verba non caperenf, eos ad fidem cælestia facta solidarent. '2t. Veni hodie ad fontem aquæ, et oravi Dominum, dicens : * Domine, Deus Abraham, tu prosperum fedsti desiderium meum. 11'. Igitur puella, cui dixero, Da mihi aquam de hr Lectio vi D quia ante terra ei fuerat alia, hoc est, regio Chaldreorum, de qua exivit Thare pater Abrahre, et in Charran demigravit : et quia secum eduxit nepotem suum, cui dictum fUerat, Exi de cognatione tua : consideremus, ne forte hoc sit exire de terra sua, de hujus terrre, hoc est, de corporis nostri quadam commoratione egredi, de qua exivit Paulus, qui dixit : Nostra autem conversatio in cælis est. '2t.Deus domini mei Abraham, dirige viam meam : * Ut cum salUte revertar in domum domini mel. 11'. Obsecro, Domine, fac misericordiam cum servo tuo. - Ut. Gloria Patri. Ut.
-
-## Page 755
-*Oratio PRresta, Domine, fidelibus tuis : ut jejuniorum veneranda solemnia, et congrua pietate suscipiant, et secura devotione percurrant. Per Dominum. Ad Vesperas "1i'. Dirigatur, Domine, oratio mea.℟. . Sicut incensum in conspectu tuo. Ad Magnif. Ant. Thesaurizate vobis * thesauros in L.:do, ubi nee rerugo, nec tinea demolitur. Oratio Nclinantes se, Domine, majestati ture, propitiatus intende : ut, qui divino munere sunt refecti, cælestibus sempernutriantur auxiliis. Per Dominum. Feria V post Cineres Homilia sancti Augustini Episcopi Liber 2 de Consensu Evang. cap. 20 tom. 4 V Ideamus, utrum sibi de hoc servo centurionis Matthceus Lucasque consentiant. Matthceus enim dicit : Accessit ad eum centurio, rogans eum, et dieens : Puer meus jacet in domo paralytieus. Cui videtur repugnare quod ait Lucas: Et cum audisset de Jesu, misit ad eum senioresJudreorum, rogans eum ut veniret, et sanaret servum ejus. At illi cum venissentadJesum,rogabant eum sollicite, dieentes ei : Quia dignus est ut hoc illi præstes : diligit enim gentern nostram, et synagogam ipse ædificavit nobis. Jesus autem ibat cum illis : et cum jam non longe esset adorno, misit ad eum centurio amicos, dieens : DoFERIA QUINTA mine, noli vexari : non Lectio sancti Evangelii enim dignus sum ut sub secundum Matthceum tectum meum intres. .. C 8 5 3 kt. Domine, puer meus LectlO 1 ap., -1 jacet paralytieus in domo, IN ilIo tempore: Cum in- et male torquetur : *Amen troisset Jesus Caphar- dico tibi, ego veniam, et naum, accessit ad eum curabo eum. "1i'. Domine, centurio, rogans eum, et non sum dignus ut intres dicens : Domine, puer sub tectum meum : sed meus jacet in domo paratantum die verbo, et salyticus, et male torquetur. nabitur puer meus. Et reliqua. Amen dieo.*
-
-## Page 756
-664 Feria V post Cineres Lectio ii QI enim hoc ita gestum D est, quomodo erit verum, quod Mattha:us narrat, Accessit ad eum quidamcenttirio, cum ipse non accesserit, sed amicos miserit: nisi diligenter advertentes intelligamus Mattha:um non omnimodo deseruisse usitatum morem loquendi? Non solum enim dicere solemus, accessisse aliquem etiam antequam perveniat illuc, quo dicitur accessisse : unde etiam dicimus, Parum accessit, vel multum accessit eo, quo appetit pervenire : verum etiam ipsam perventionem, cujus adipiscendi causa accCditur, dicimus plertimque factam, etsi eum, ad quem pervenit, non videat ille qui pervenit, cum per amicum pervenit ad aliquem, cujus ei favor est necessarius. Quod ita tenuit consuettido, ut jam etiam vulgo perventores appellentur, qui potentium quortimIibet tamquam inaccessibiles animos, per convenientium personarum interpositionem, ambitionis arte pertingunt. ℟. Dum staret Abraham ad ilicem Mambre, vidit tres viros ascendentes per viam : * Tres vidit, et unum adoravit. 1\). Ecce Sara uxor tua pariet tibi filium, et vocabis nomen ejus Isaac. - Tres. Lectio iii ON ergo abstirde Matntha:us, etiam quod vulgo possit intelligi, per alios facto accessu centurionis ad Dominum, compendio dicere voluit : Accessit ad eum centtirio. Vertimtamen non negligenter intuenda est etiam sancti Evangelistre altittido mysticre locutionis, sectindum quam est in Psalmo : AccCdite ad eum, et, illuminamini. Proinde quia fidem centurionis, qua vere acceditur ad ]esum, ipse ita laudavit, ut diceret : Non inveni tantam fidem in Israel : ipsum potius accessisse ad Christum dicere voluit prudens Evangelista, quam illos, per quos verba sua miserat. ℟. Tentavit Dominus Abraham, et dixit ad eum : * Tolle filium tuum, quem diligis, Isaac, et offer illum ibi in holocaustum super unum montium, quem dixero tibi. 1\). Vocatus quoque a Domino, respondit, Adsum : et ait ei Dominus.Tolle. Gloria. Tolle. 1\). Repleti sumus mane misericordia tua. ℟. Exsultavimus, et delectati sumus.

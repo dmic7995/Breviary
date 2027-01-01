@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "edition": "Breviarium Romanum (1954 Divino Afflatu — Divinum Officium)",
   "prefix": "BRV-1954",
-  "generated_at": "2026-12-31T15:18:46Z",
+  "generated_at": "2027-01-01T04:21:35Z",
   "files": {
     "hours_skeleton": "hours_skeleton_1954.json",
     "common_prayers": "prayers_1954.json",
@@ -19,7 +19,7 @@
     "tempora_propers": 537,
     "tempora_matched_1942": 351,
     "sancti_propers": 390,
-    "sancti_matched_1942": 374,
+    "sancti_matched_1942": 373,
     "commune_propers": 60,
     "total_unique_serial_ids": 1164,
     "duplicate_serial_ids": 0

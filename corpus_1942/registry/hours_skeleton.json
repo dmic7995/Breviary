@@ -1399,8 +1399,8 @@
       "latin_name": "Ad Completorium",
       "english_name": "Compline",
       "ordinarium_1942": {
-        "citation": "Pars Hiemalis, pp. 30–35",
-        "total_pages": 6,
+        "citation": "Pars Hiemalis, pp. 30–35 · Pars Verna, p. 39 · Pars Aestiva, p. 28",
+        "total_pages": 8,
         "spans": [
           {
             "volume": "pars-hiemalis",
@@ -1413,6 +1413,32 @@
             "pdf_pages": [
               122,
               127
+            ]
+          },
+          {
+            "volume": "pars-verna",
+            "source": "1942",
+            "page_count": 1,
+            "printed_pages": [
+              39,
+              39
+            ],
+            "pdf_pages": [
+              73,
+              73
+            ]
+          },
+          {
+            "volume": "pars-aestiva",
+            "source": "1942",
+            "page_count": 1,
+            "printed_pages": [
+              28,
+              28
+            ],
+            "pdf_pages": [
+              62,
+              62
             ]
           }
         ]

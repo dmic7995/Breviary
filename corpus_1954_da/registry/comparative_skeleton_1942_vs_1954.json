@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-31T15:18:46Z",
+  "generated_at": "2027-01-01T04:21:35Z",
   "summary": {
     "hours_compared": 9,
     "tempora_1954_files": 537,
     "tempora_1954_matched_to_1942": 351,
     "sancti_1954_files": 390,
-    "sancti_1954_matched_to_1942": 374,
+    "sancti_1954_matched_to_1942": 373,
     "commune_1954_files": 60,
     "structural_finding_compline_assembly": "CRITICAL STRUCTURAL FINDING: In BRV-1954-H08 (Completorium.txt) and BRV-1942-H08 (hours_skeleton.json), Psalms (BRV-1942-H08-050 / #Psalmi) occur IMMEDIATELY AFTER Deus in adjutorium (H08-040) and BEFORE Te lucis (H08-060). In assemble_1942_office.py, Compline's Ordinarium pages (pp. 30-34) were emitted as one block followed by Psalterium at the end; interleaving Psalterium at H08-050 aligns 1942 Compline 1-to-1 with both 1942 print rubrics and BRV-1954-H08."
   },

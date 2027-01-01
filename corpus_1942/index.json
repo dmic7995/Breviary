@@ -1,10 +1,10 @@
 {
   "edition": "Breviarium Romanum (1942)",
   "merge_stats": {
-    "reocr_accepted": 381,
+    "reocr_accepted": 829,
     "total_pages": 5375,
     "reocr_kept_acrobat": 62,
-    "swallowed_headers_recovered": 113
+    "swallowed_headers_recovered": 315
   },
   "ordinarium_pages": {
     "Ante_Post": 4,
@@ -15,10 +15,10 @@
     "Sext": 3,
     "None": 3,
     "Vespers": 5,
-    "Compline": 6
+    "Compline": 8
   },
   "psalterium_pages": {
-    "Dominica": 59,
+    "Dominica": 42,
     "Feria_II": 39,
     "Feria_III": 38,
     "Feria_IV": 41,
@@ -27,11 +27,11 @@
     "Sabbato": 42
   },
   "tempora_pages": {
-    "Adventus": 306,
-    "Nativitas": 58,
+    "Adventus": 307,
+    "Nativitas": 59,
     "Pascha": 166,
     "Epiphania": 97,
-    "Pentecoste_Post_Pentecosten": 737,
+    "Pentecoste_Post_Pentecosten": 736,
     "Septuagesima_Quadragesima": 407
   },
   "sancti_dates_count": 252,
@@ -46,8 +46,8 @@
     "08": 27,
     "09": 21,
     "10": 23,
-    "11": 22,
-    "12": 17
+    "11": 23,
+    "12": 16
   },
   "commune_pages": {
     "Unius_Martyris": 3,

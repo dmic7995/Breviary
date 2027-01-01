@@ -1,14 +1,159 @@
-# Terce — Extracted Ordinary & Psalter Texts (Ad Tertiam)
+# Terce — 1942 Breviarium Romanum Ordinarium (Cleaned Scan Extraction)
 
-## Page 155
-## Page 156
-64 Dominica ad Tertiam Et veniat super me misericordia tua, Domine : * salutare tuum secundum eloquium tuum. Et respondebo exprobrantibus mihi verbum: * quia speravi in sermonibus tuis. Et ne auferas de ore meo verbum veritatis usquequaque : * quia in judiciis tuis supersperavi. Et custodiam legem tuam semper : * in sGCculum et in sGCculum sGCculi. Et ambulabam in latitudine: * quia mandata tua exquisivi. Et loquebar in testimoniis tuis in conspectu regum : * et non confundebar. Et meditabar in mandatis tuis, * quæ dilexi. Et levavi manus meas ad mandata tua, quæ dilexi : * et exercebar in justificationibus tuis. Psalmus 118, iv ffi Emor esto verbi tui servo tuo, * in quo mihi spem dedisti. Hrec me consolata est in humilitate mea : * quia eloquium tuum vivificabit me. Superbi inique agebant usquequaque : * a lege autern tua non dec1inavi. Memor fui judiciorum tuorum a sGCculo, Domine : * et consolatus sum. Defectio tenuit me, * pro peccatoribus derelinquentibus legem tuam. Cantabiles mihi erant justificationes ture, * in loco peregrinationis mere. Memor fui nocte nominis tui, Domine : * et custodivi legem tuam. Hrec facta est mihi : * quia justificationes tuas exquisivi. Portio mea, Domine, * dixi custodire legem tuam. Deprecatus sum faciem tuam in toto corde meo : * miserere mei secundum eloquium tuum. Cogitavi vias meas : * et converti pedes meos in testimonia tua. Paratus sum, et non sum turbatus : * ut custodiam mandata tua. Funes peccatorum circumplexi sunt me : * et legem tuam non sum oblitus. Media nocte surgebam ad confitendum tibi, * super judicia justificationis ture. Particeps ego sum omnium timentium te : * et custodientium mandata tua. Misericordia tua, Domine, plena est terra : * justificationes tuas doce me. Psalmus 118, v B Onitatem fecisti cum servo tuo, Domine, * secundum verbum tuum.
+## Pars Hiemalis, p. 20 (PDF p. 112)
 
-## Page 396
-Sabbato ad Tertiam Pro nee Virgo nee Mart. AD TERTIAM Ultre filire congregaPater noster et Ave. verunt divitias : tu Deus, in adjutorium. supergressa es universas. Fallax gratia, et vana est pulchritudo : mUlier timens Dominum, ipsa laudabitur. Hymnus nunc, Sancte, nobis, Spiritus, Unum Patri cum Filio, Pro Dedicatione Ecclesiæ Dignare in&"eri ostro refusus pecton. DT abst,er&"et Deus ?m- Os lingua mens sensus y n,em ab ocu- , , lls . et mors ultra Confessionem personent, non ent, neque luctus, ne- Flammescat igne caritas clamor, .nequ. e dolor Accendat ardor ent ultra, qUia pnma ab.. . ierunt. Et dixit qui sede* Prresta, Pater pusslme, bat in throno : Ecce nova Patrique com par Unice, facio omnia. ' Cum Spiritu Paraclito Regnans per omne s.ecuIn Officiis B. Mariæ V. plateis sicut cinnamomum et balsamurn aromatizans odorem dedi : quasi myrrha electa dedi suavitatem odoris. lum. Amen. Per Annum : Ant. Clamor meus. Adjutorium nostrum in nomine Domini. R. Qui fecit cælum et terram. "l(). Benedicite. Deus. Benedictio Dominus nos benedicat, et ab omni malo defendat, et ad vitam perducat reternam. Et fictelium animre per misericordiam Dei requiescant in pace. Lt. Amen. Deinde dicitur tanturn Pater noster secreto, nisi sequatur alia Hora. In Officio fepiali Adventus Sabbato post Dorninicam 1 : Ant. Jucundare. Sabb. ante Vig. Nat. Dom. Ant. Multiplicabitur. Psalmus 10 I, i Omine, e audi orationem meam : * et clamor meus ad te veniat. Non avertas faciem tuam a me : * in quacumque die tribulor, inclina ad me aurem tuam. In quacumque die invocavero te, * velociter exaudi me.
+Ad Tertiam
+Pater noster et Ave.
+℣. Deus, in adjutórium.
+*Hymnus*
+Nunc, Sancte, nobis,
+*Spíritus,*
+Unum Patri cum Fílio,
+Dignáre promptus íngeri
+Nostro refúsus péctori.
+Os, lingua, mens, sensus,
+vigor,
+Confessiónem pérsonent,
+Flamméscat igne cáritas,
+Accéndat ardor próximos.
+Præsta, Pater piíssime,
+Patríque compar Unice,
+Cum Spíritu Paráclito
+Regnans per omne sǽculum.
+Amen.
+*Expléto Hymno, conveniens*
+*dicitur Antiphona usque ad*
+*Asteriscum *, et tres Psalmi,*
+*prouti Officium occurrens requirit;*
+*atque Psalmis absolutis,*
+*integra repetitur Antiphona.*
+Per Annum
+*In Officio dominicali : In*
+*Domínicis Septuagesimæ, Sexagesimæ*
+*et Quinquagesimæ,*
+*Antiphona et Capitulum ut*
+*in Proprio de Témpore.*
+*In Domínicis per Annum*
+*minóribus, extra Octavam*
+*Nativitatis, Antiphona ut in*
+*Psalterio, et dicitur sequens*
 
-## Page 397
-Sabbato ad Tertiam Quia defecerunt sicut fu* mus dies mei : et ossa mea sicut cremium aruerunt. Percussus sum utfrenum, et aruit cor meum: * quia oblitus sum comedere panem meum. A voce gemitus mei *adhcesit os meum carni mere. Similis factus sum pellicano solitudinis : * factus sum sicut nycticorax in domicilio. Vigilavi, * et factus sum sicut passer soli tarius in tecto. Tota die exprobrabant mihi inimici mei : * et qui laudabant me, adversum me junlbant. Quia cinerem tamquam panem manducabam, * et potum meum cum fietu miscebam. A facie irre et indignationis ture : * quia elevans allisisti me. Dies mei sicut umbra declinaverunt: * et ego sicut frenum arui. Tu autem, Domine, in reternum permanes : * et memoriale tuum in generationem et generati6nem. Psalmus 10I, ii mu exsurgens miserebe1 ris Sion : * quia tempus miserendi ejus, quia venit tempus. Quoniam placuerunt ser* vis tuis lapides ejus : et terrre ejus miserebuntur. Et timebunt gentes nomen tuum, Domine, * et omnes reges terrre gloriam tuam. Quia ædificavit Dominus Sion * et videbitur in gloria sua. Respexit in orationem humilium : * et non sprevit precern eorum. Scribantur hæc in gene* ratione aItera : et populus, qui creabitur, laudabit Dominum : Quia prospexit de excelso sancto suo: *Dominus de cælo in terram aspexit : Vt alldiret gemitlls compeditorum : * ut solveret filios interemptorum : Vt annuntient in Sion nomen Domini: * et laudem ejus in Jerusalem. In conveniendo populos * in unum, et reges ut serviant Domino. Psalmus 101, iii ESPondit ei in via virRtUtis sure: * Paucitatern dierum meorum nuntia mihi. Ne revoces me in dimidio dierum meorum : * in generationem et generationem anni tui. Initio tu, Domine, terram fundasti : * et opera manuum tuarum sunt cæli. Ipsi peribunt, tu autem permanes : * et omnes sicut vestimentum veterascent.
+## Pars Hiemalis, p. 21 (PDF p. 113)
 
-## Page 398
-306 Sabbato ad Tertiam Et sicut opert6rlum mutabis eos, et mutabuntur : * tu autem idem ipse es, et anni tui non deficient. Filii servorum tuorum habitabunt : * et semen eorum in sceculum dirigetur. Per Annum : Ant. Clamor meus, Domine, ad te perveniat : * non avertas faciem tuam a me In Officio feriali Adventus Sabbato post Dommicam I : Ant. Jucundare, filia Sion, et exsulta satis, filia Jerusalem, alleluja. Sabb. ante Vig. Nat. Dom. : Ant. Multiplicabitur ejus imperium, et pacis non erit finis. Capitulum Jer. 23, 5 veniunt, diCit Dommus, et suscitabo David germen justurn: et regnabit rex, et erit : * et faciet judicium et justitiam in terra. br. Veni ad Iiberandum nos, * Domine Deus virtutum. Veni. ℣. Ostende faciem tuam, et salvi erimus. Dómine. Gloria Patri. Venl. "X'. Timebunt gentes nomen tuum, Domine. Et omnes reges terne gloriam tuam. Preces feriales KYrie, eIeison. Christe, eleison. Kyrie, eleison. Pater noster secreto usque ad 1\? Et ne nos inducas in tentationem. 2&.Sed libera nos a malo. ℣. Domine, Deus virtlitum, converte nos. 2&. Et ostende fadem tuam, et salvi erimus. 1\? Exsurge, Christe, adjuva nos. 2&. Et libera nos propter nomen tuum. 1\? Domine, exaudi orationem meam. 2&. Et clamor meus ad te veniat. Reliqua ut in Ordinario. :II Per Annum (et in Officio Dominica: post Oct. Epiph. anticipata:) Capitulum Jer. 17, 14 SAna me, Domine, et sanabor : salvum me fac, et salvus ero : quoniam laus mea tu es. 2&. br. Sana animam meam, * Quia peccavi tibi. Sana.1\? Ego dixi : Domine, miserere mel. Quia. Gloria Patri. Sana. 1\? Adjutor meus esto, ne derelinquas eque despfcias me, Deus, sa1utaris meus. Sabbato post Cineres et in Vigiliis communibus Preces feriaIes, ut supra. Reliqua ut in Ordinario. 22
+*Capitulum 1 Joann. 4, 16*
+Deus cáritas est : et qui
+manet in caritáte, in
+Deo manet, et Deus in eo.
+*In ómnibus vero Domínicis*
+*superius indicátis, dicitur sequens*
+℟. br. Inclína cor meum,
+Deus, * In testimónia tua.
+Inclína. ℣. Avérte óculos
+meos, ne vídeant vanitátem
+: in via tua vivífica
+me. In testimónia tua.Glória
+Patri. Inclína. ℣. Ego
+dixi : Dómine, miserére
+mei. ℟. Sana ánimam
+meam, quia peccávi tibi.
+*In Officio feriali : In ómnibus*
+*per Annum Feriis, et a*
+*Feria IV Cinerum usque ad*
+*Sábbatum sequens inclusive,*
+*Antiphona de Feria currenti,*
+*ut in Psalterio; et dicitur*
+*quotidie sequens*
+*Capitulum Jer. 17,14*
+Sm me, Dómine, et
+sanábor : salvum me
+fac, et salvus ero : quóniam
+laus mea tu es.
+*℟. br. Sana ánimam*
+meam, * Quia peccávi
+tibi. Sana. ℣. Ego dixi :
+Dómine, miserére mei.
+Quia. Glória Patri. Sana.
+℣. Adjútor meus esto, ne
+derelínquas me. ℟. Neque
+despícias me, Deus, salutáris
+meus.
+Témpore Adventus
+*In Officio dominicali, Antiphona*
+*secunda de Laudibus*
+*Dominicæ currentis, et Capitulum*
+*ut in Proprio de Témpore.*
+*In Officio feriali, Antiphona*
+*secunda de Laudibus Ant Ec edent is*
+*Domínicæ, et in sex*
+*Feriis ante Vigiliam Nativitatis*
+*Dómini ex Laudibus*
+*Feria currentis, ut in Proprio*
+*de Témpore; et dicitur*
+*quotidie sequens*
+*Capitulum Jer. 23, 5*
+Ecce dies véniunt, dicit
+Dóminus, et suscitábo
+David germen justum : et
+regnábit rex, et sápiens
+erit : et fáciet judícium et
+justítiam in terra.
+*In Officio tamen dominicali*
+*et feriali dicitur sequens*
+℟. br. Veni ad liberándum
+nos, * Dómine, Deus
+virtútum. Veni. ℣. Osténde
+fáciem tuam, et salvi
+érimus. Dómine. Glória
+Patri. Veni. ℣. Timébunt
+gentes nomen tuum, Dómine.
+℟. Et omnes reges
+terre glóriam tuam.
+*Expléto Responsorio brevi,*
+*si Preces non fúerint recitándæ,*
+*statim dicitur Versus*
+*Dóminus vobíscum cum Oratióne*
+*et réliquis ómnibus*
+*usque ad finem Horæ, ut*
+*infra.*
+*Quando vero ad Laudes*
+*recitatæ sunt Preces, post*
+*Responsorium breve dicuntur*
+*sequéntes flexis genibus :*
+Kýrie, eléison. Christe,
+eléison. Kýrie, eléison.
+*Pater noster secreto usque*
+ad ℣. Et ne nos juda-
+
+## Pars Hiemalis, p. 22 (PDF p. 114)
+
+eas in tentatiónem. ℟. Sed
+líbera nos a malo. ℣. Dómine,
+Deus virtútum, convérte
+vérte nos. ℟. Et osténde
+fáciem tuam, et salvi érimus.
+℣. Exsúrge, Christe,
+ádjuva nos. ℟. Et líbera
+nos propter nomen tuum.
+℣. Dómine, exáudi oratiónem
+meam. ℟. Et clamor
+meus ad te véniat.
+*Absolutis Précibus, vel, si*
+*Preces locum non habeant,*
+*post Responsorium breve*
+*statim dicitur :*
+℣. Dóminus vobiscum.
+℟. Et cum spíritu tuo.
+Orémus.
+*Et dicitur Oratio conveniens.*
+*Post Oratiónem additur :*
+℣. Dóminus vobíscum.
+℟. Et cum spíritu tuo.
+℣. Benedicámus Dómino.
+℟. Deo grátias.
+℣. Fidélium ánimæ per
+misericórdiam Dei requiéscant
+in pace. ℟. Amen.
+*Deinde dicitur tantum Pater*
+*noster secreto, nisi sequatur*
+*alia Hora.*
+

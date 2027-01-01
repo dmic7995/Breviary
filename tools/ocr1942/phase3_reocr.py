@@ -36,7 +36,10 @@ import numpy as np
 import numpy.typing as _npt
 if not hasattr(_npt, "NDArray"):
     from typing import Any as _Any
-    _npt.NDArray = _Any
+    class _NDArrayShim:
+        def __class_getitem__(cls, item):
+            return _Any
+    _npt.NDArray = _NDArrayShim
 from PIL import Image, ImageOps
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -370,14 +373,21 @@ def process_one(task: tuple[str, int, bool]) -> dict:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["pilot", "priority", "genuine", "zero_out", "fix_pipes"], default="genuine")
+    ap.add_argument("--mode", choices=["pilot", "priority", "genuine", "zero_out", "fix_pipes", "custom"], default="genuine")
+    ap.add_argument("--targets-file", type=str, default="", help="JSON list of [volume, pdf_page] pairs for --mode custom")
+    ap.add_argument("--out-name", type=str, default="", help="Optional output filename under data/ocr1942/reocr/")
     ap.add_argument("--limit", type=int, default=0, help="Optional cap on number of pages")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
 
     REOCR_DIR.mkdir(parents=True, exist_ok=True)
     targets = []
-    if args.mode == "pilot":
+    if args.mode == "custom":
+        raw_t = json.loads(Path(args.targets_file).read_text(encoding="utf-8"))
+        if args.limit > 0:
+            raw_t = raw_t[: args.limit]
+        targets = [(v, int(p), False) for (v, p) in raw_t]
+    elif args.mode == "pilot":
         targets = [("pars-hiemalis", p, True) for p in range(264, 284)]
     elif args.mode == "fix_pipes":
         seen = set()
@@ -479,7 +489,7 @@ def main():
 
     print(f"Phase 3 Re-OCR: {len(targets)} pages on {args.workers} workers (mode={args.mode})")
     t0 = time.time()
-    out_path = REOCR_DIR / f"reocr_{args.mode}.jsonl"
+    out_path = REOCR_DIR / (args.out_name if args.out_name else f"reocr_{args.mode}.jsonl")
     grades = collections.Counter()
     with cf.ProcessPoolExecutor(max_workers=args.workers, initializer=_init_worker, initargs=(ref_pkl,)) as ex, open(out_path, "w", encoding="utf-8") as outf:
         for i, res in enumerate(ex.map(process_one, targets, chunksize=2), 1):

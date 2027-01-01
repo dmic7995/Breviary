@@ -2,7 +2,7 @@
   "schema_version": "1.0.0",
   "source": "Divinum Officium Latin/Sancti/*.txt (1954 Divino Afflatu)",
   "count": 390,
-  "matched_1942_count": 374,
+  "matched_1942_count": 373,
   "entries": [
     {
       "serial_id": "BRV-1954-S01-000",
@@ -10071,8 +10071,8 @@
         "Lectio6",
         "Lectio94"
       ],
-      "brv_1942_serial_id": "BRV-1942-S12-310",
-      "edition_1942_status": null
+      "brv_1942_serial_id": null,
+      "edition_1942_status": "1954_only_or_unmapped"
     }
   ]
 }

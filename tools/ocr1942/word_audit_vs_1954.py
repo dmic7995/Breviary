@@ -76,6 +76,16 @@ VALID_1942_ORTHO_PAIRS = {
     ("genitrix", "genetrix"),
     ("genetricis", "genitricis"),
     ("genitricis", "genetricis"),
+    ("genetricem", "genitricem"),
+    ("genitricem", "genetricem"),
+    ("proicias", "projicias"),
+    ("projicias", "proicias"),
+    ("proiciet", "projiciet"),
+    ("projiciet", "proiciet"),
+    ("bracchium", "brachium"),
+    ("brachium", "bracchium"),
+    ("bracchio", "brachio"),
+    ("brachio", "bracchio"),
 }
 
 # Capitalized initial-vowel acute differences: 1942 Pustet omits acute on uppercase A/E/I/O/U (Ideo, Angeli, Abraham, Unice, etc.)
@@ -238,13 +248,15 @@ def build_1954_reference_prayers() -> list[dict]:
             te_deum_lines.append(s)
     te_deum_full = " ".join(te_deum_lines)
 
-    # Extract clean Alma Redemptoris post-Nativitatem (Versicle + Oratio Deus qui salutis)
+    # Extract clean Alma Redemptoris, Ave Regina, Regina caeli, Salve Regina from Mariaant.txt
     nat_raw = clean_mariaant("Nativiti")
     nat_idx = nat_raw.find("Post partum")
     alma_nat = nat_raw[nat_idx:] if nat_idx >= 0 else nat_raw
     alma_nat = re.sub(r"\bOrémus\.\s*", "", alma_nat)
     alma_adv = re.sub(r"\bOrémus\.\s*", "", clean_mariaant("Advent"))
     ave_reg = re.sub(r"\bOrémus\.\s*", "", clean_mariaant("Quadragesimae"))
+    regina_caeli = re.sub(r"\bOrémus\.\s*", "", clean_mariaant("Paschalis"))
+    salve_regina = re.sub(r"\bOrémus\.\s*", "", clean_mariaant("Postpentecost"))
 
     # Compline In manus tuas in Roman Breviary 1942 uses 'Redemísti nos' and full Gloria Patri
     in_manus_ref = (
@@ -327,17 +339,62 @@ def build_1954_reference_prayers() -> list[dict]:
         {"id": "BRV-1954-H08-120.c", "hour": "Compline", "name": "Ave Regina caelorum & Oratio Concede",
          "text": ave_reg,
          "anchor_start": "regina", "anchor_end": "nostrum", "window_pad": 2},
+        {"id": "BRV-1954-H08-120.d", "hour": "Compline", "name": "Regina caeli & Oratio Deus qui per resurrectionem (Pars Verna p. 39)",
+         "text": regina_caeli,
+         "anchor_start": "laetare", "anchor_end": "nostrum", "window_pad": 4},
+        {"id": "BRV-1954-H08-120.e", "hour": "Compline", "name": "Salve Regina & Oratio Omnipotens sempiterne (Pars Aestiva p. 28)",
+         "text": salve_regina,
+         "anchor_start": "lacrimarum", "anchor_end": "nostrum", "occurrence": 0, "window_pad": 28},
 
-        # --- COMPLINE SUNDAY PSALMS (Psalterium/Dominica.json) ---
-        {"id": "BRV-1954-P01-H08.Ps4", "hour": "Psalter_Compline_Dom", "name": "Psalmus 4: Cum invocarem",
+        # --- ALL 7 WEEKDAY COMPLINE PSALTERS (16 DISTINCT PSALMS) ---
+        {"id": "BRV-1954-P01-H08.Ps4", "hour": "Psalter_Compline_Dominica", "name": "Dominica · Psalmus 4: Cum invocarem",
          "text": load_psalm_do(4),
          "anchor_start": "invocarem", "anchor_end": "constituisti", "window_pad": 2},
-        {"id": "BRV-1954-P01-H08.Ps90", "hour": "Psalter_Compline_Dom", "name": "Psalmus 90: Qui habitat",
+        {"id": "BRV-1954-P01-H08.Ps90", "hour": "Psalter_Compline_Dominica", "name": "Dominica · Psalmus 90: Qui habitat",
          "text": load_psalm_do(90),
          "anchor_start": "habitat", "anchor_end": "meum", "window_pad": 2, "take_last_end": True},
-        {"id": "BRV-1954-P01-H08.Ps133", "hour": "Psalter_Compline_Dom", "name": "Psalmus 133: Ecce nunc",
+        {"id": "BRV-1954-P01-H08.Ps133", "hour": "Psalter_Compline_Dominica", "name": "Dominica · Psalmus 133: Ecce nunc",
          "text": load_psalm_do(133),
          "anchor_start": "benedicite", "anchor_end": "terram", "window_pad": 3},
+        {"id": "BRV-1954-P02-H08.Ps6", "hour": "Psalter_Compline_Feria_II", "name": "Feria II · Psalmus 6: Domine ne in furore",
+         "text": load_psalm_do(6),
+         "anchor_start": "furore", "anchor_end": "velociter", "window_pad": 4},
+        {"id": "BRV-1954-P02-H08.Ps7", "hour": "Psalter_Compline_Feria_II", "name": "Feria II · Psalmus 7: Domine Deus meus in te speravi",
+         "text": load_psalm_do(7),
+         "anchor_start": "speravi", "anchor_end": "altissimi", "window_pad": 6},
+        {"id": "BRV-1954-P03-H08.Ps11", "hour": "Psalter_Compline_Feria_III", "name": "Feria III · Psalmus 11: Salvum me fac",
+         "text": load_psalm_do(11),
+         "anchor_start": "defecit", "anchor_end": "hominum", "window_pad": 6, "take_last_end": True},
+        {"id": "BRV-1954-P03-H08.Ps12", "hour": "Psalter_Compline_Feria_III", "name": "Feria III · Psalmus 12: Usquequo Domine",
+         "text": load_psalm_do(12),
+         "anchor_start": "oblivisceris", "anchor_end": "altissimi", "window_pad": 4},
+        {"id": "BRV-1954-P03-H08.Ps15", "hour": "Psalter_Compline_Feria_III", "name": "Feria III · Psalmus 15: Conserva me",
+         "text": load_psalm_do(15),
+         "anchor_start": "conserva", "anchor_end": "finem", "window_pad": 2},
+        {"id": "BRV-1954-P04-H08.Ps33", "hour": "Psalter_Compline_Feria_IV", "name": "Feria IV · Psalmus 33: Benedicam Dominum",
+         "text": load_psalm_do(33),
+         "anchor_start": "benedicam", "anchor_end": "eum", "window_pad": 2, "take_last_end": True},
+        {"id": "BRV-1954-P04-H08.Ps60", "hour": "Psalter_Compline_Feria_IV", "name": "Feria IV · Psalmus 60: Exaudi Deus",
+         "text": load_psalm_do(60),
+         "anchor_start": "deprecationem", "anchor_end": "diem", "window_pad": 4},
+        {"id": "BRV-1954-P05-H08.Ps69", "hour": "Psalter_Compline_Feria_V", "name": "Feria V · Psalmus 69: Deus in adjutorium",
+         "text": load_psalm_do(69),
+         "anchor_start": "intende", "anchor_end": "tardaveris", "window_pad": 5},
+        {"id": "BRV-1954-P05-H08.Ps70", "hour": "Psalter_Compline_Feria_V", "name": "Feria V · Psalmus 70: In te Domine speravi",
+         "text": load_psalm_do(70),
+         "anchor_start": "confundar", "anchor_end": "mihi", "window_pad": 7, "take_last_end": True},
+        {"id": "BRV-1954-P06-H08.Ps76", "hour": "Psalter_Compline_Feria_VI", "name": "Feria VI · Psalmus 76: Voce mea ad Dominum",
+         "text": load_psalm_do(76),
+         "anchor_start": "clamavi", "anchor_end": "aaron", "window_pad": 6},
+        {"id": "BRV-1954-P06-H08.Ps85", "hour": "Psalter_Compline_Feria_VI", "name": "Feria VI · Psalmus 85: Inclina Domine",
+         "text": load_psalm_do(85),
+         "anchor_start": "inclina", "anchor_end": "me", "window_pad": 2, "take_last_end": True},
+        {"id": "BRV-1954-P07-H08.Ps87", "hour": "Psalter_Compline_Sabbato", "name": "Sabbato · Psalmus 87: Domine Deus salutis",
+         "text": load_psalm_do(87),
+         "anchor_start": "salutis", "anchor_end": "miseria", "window_pad": 5},
+        {"id": "BRV-1954-P07-H08.Ps102", "hour": "Psalter_Compline_Sabbato", "name": "Sabbato · Psalmus 102: Benedic anima mea",
+         "text": load_psalm_do(102),
+         "anchor_start": "oblivisci", "anchor_end": "domino", "window_pad": 18, "take_last_end": True},
 
         # --- ANTE & POST OFFICIUM (BRV-1954-H00, Pars Hiemalis pp. 2 & 35) ---
         {"id": "BRV-1954-H00-010.a", "hour": "Ante_Post", "name": "Pater noster (p. 2)",
@@ -412,8 +469,9 @@ def build_1954_reference_prayers() -> list[dict]:
 def extract_surface_text(layer: str, hour: str, office_dec: dict | None = None) -> tuple[str, list[dict]]:
     """Return (full_text, line_metadata) for a given layer and hour."""
     if layer == "corpus_1942":
-        if hour == "Psalter_Compline_Dom":
-            p = CORPUS_PSALT / "Dominica.json"
+        if hour.startswith("Psalter_Compline_"):
+            wd = hour.replace("Psalter_Compline_", "")
+            p = CORPUS_PSALT / f"{wd}.json"
             data = json.loads(p.read_text(encoding="utf-8"))
             pages = data.get("hours", {}).get("Compline", [])
         else:
@@ -429,7 +487,7 @@ def extract_surface_text(layer: str, hour: str, office_dec: dict | None = None) 
         return " ".join(parts), meta
 
     if layer == "docs_hours":
-        if hour in ("Ante_Post", "Psalter_Compline_Dom"):
+        if hour == "Ante_Post" or hour.startswith("Psalter_Compline_"):
             return "", []
         p = DOCS_HOURS / hour / "ordinary" / "ordinary-texts.json"
         if not p.exists():
@@ -444,9 +502,23 @@ def extract_surface_text(layer: str, hour: str, office_dec: dict | None = None) 
     if layer == "office_1942":
         if hour == "Ante_Post" or office_dec is None:
             return "", []
-        target_hour = "Compline" if hour == "Psalter_Compline_Dom" else hour
+        # Map each weekday Compline Psalter to a real date in 2026-12.json using that weekday's Compline!
+        wd_date_map = {
+            "Psalter_Compline_Dominica": "2026-12-20",   # Sunday
+            "Psalter_Compline_Feria_III": "2026-12-01",  # Tuesday (Feria III)
+            "Psalter_Compline_Feria_IV": "2026-12-02",   # Wednesday (Feria IV)
+            "Psalter_Compline_Feria_V": "2026-12-03",    # Thursday (Feria V)
+            "Psalter_Compline_Feria_VI": "2026-12-04",   # Friday (Feria VI)
+        }
+        if hour.startswith("Psalter_Compline_") and hour not in wd_date_map:
+            return "", []
+        if hour in wd_date_map:
+            target_hour = "Compline"
+            day = office_dec["days"].get(wd_date_map[hour]) or next(iter(office_dec["days"].values()))
+        else:
+            target_hour = hour
+            day = office_dec["days"].get("2026-12-29") or next(iter(office_dec["days"].values()))
         S = office_dec["strings"]
-        day = office_dec["days"].get("2026-12-29") or next(iter(office_dec["days"].values()))
         blocks = day.get(target_hour, [])
         parts = []
         for b in blocks:
@@ -708,7 +780,7 @@ def main():
         "summary_by_layer": summary_by_layer,
         "ordinarium_raw_anomalies_count": len(raw_anomalies),
         "compline_audit": {
-            layer: [r for r in rows if r["hour"] in ("Compline", "Psalter_Compline_Dom")]
+            layer: [r for r in rows if r["hour"] == "Compline" or r["hour"].startswith("Psalter_Compline_")]
             for layer, rows in results_by_layer.items()
         },
     }, ensure_ascii=False, indent=2), encoding="utf-8")
@@ -756,7 +828,7 @@ def main():
     print(f"  Raw Ordinarium line anomalies: {len(raw_anomalies)}")
     print("\n--- Compline OCR Corruptions (all 3 layers) ---")
     for layer in ("corpus_1942", "docs_hours", "office_1942"):
-        comp_bad = [r for r in results_by_layer[layer] if r["hour"] in ("Compline", "Psalter_Compline_Dom") and (r["ocr_corruptions"] > 0 or r["accent_diffs"] > 0)]
+        comp_bad = [r for r in results_by_layer[layer] if (r["hour"] == "Compline" or r["hour"].startswith("Psalter_Compline_")) and (r["ocr_corruptions"] > 0 or r["accent_diffs"] > 0)]
         print(f"\n[{layer}] ({len(comp_bad)} Compline passages with diffs):")
         for r in comp_bad:
             print(f"  {r['id']} {r['name']}: OCR={r['ocr_corruptions']}, Acc={r['accent_diffs']}")

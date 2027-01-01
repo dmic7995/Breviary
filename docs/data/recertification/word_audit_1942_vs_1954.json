@@ -1,29 +1,29 @@
 {
-  "generated_at": "2026-12-31T16:36:53Z",
+  "generated_at": "2027-01-01T04:27:08Z",
   "summary_by_layer": {
     "corpus_1942": {
-      "prayers_audited": 45,
-      "prayers_zero_ocr_corruptions": 45,
-      "total_reference_words": 2198,
-      "ocr_corruptions": 0,
-      "accent_diffs": 1,
-      "valid_1942_diffs": 30
+      "prayers_audited": 60,
+      "prayers_zero_ocr_corruptions": 47,
+      "total_reference_words": 4715,
+      "ocr_corruptions": 64,
+      "accent_diffs": 9,
+      "valid_1942_diffs": 40
     },
     "docs_hours": {
-      "prayers_audited": 38,
-      "prayers_zero_ocr_corruptions": 38,
-      "total_reference_words": 1655,
+      "prayers_audited": 40,
+      "prayers_zero_ocr_corruptions": 40,
+      "total_reference_words": 1827,
       "ocr_corruptions": 0,
-      "accent_diffs": 0,
-      "valid_1942_diffs": 23
+      "accent_diffs": 1,
+      "valid_1942_diffs": 25
     },
     "office_1942": {
-      "prayers_audited": 41,
-      "prayers_zero_ocr_corruptions": 41,
-      "total_reference_words": 1984,
-      "ocr_corruptions": 0,
-      "accent_diffs": 0,
-      "valid_1942_diffs": 24
+      "prayers_audited": 52,
+      "prayers_zero_ocr_corruptions": 43,
+      "total_reference_words": 3692,
+      "ocr_corruptions": 38,
+      "accent_diffs": 5,
+      "valid_1942_diffs": 33
     }
   },
   "ordinarium_raw_anomalies_count": 4,
@@ -352,9 +352,51 @@
         ]
       },
       {
+        "id": "BRV-1954-H08-120.d",
+        "hour": "Compline",
+        "name": "Regina caeli & Oratio Deus qui per resurrectionem (Pars Verna p. 39)",
+        "status": "CLEAN",
+        "ref_words": 61,
+        "ocr_corruptions": 0,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "María",
+            "got": "Maria"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Genetrícem",
+            "got": "Genitrícem"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.e",
+        "hour": "Compline",
+        "name": "Salve Regina & Oratio Omnipotens sempiterne (Pars Aestiva p. 28)",
+        "status": "CLEAN",
+        "ref_words": 111,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Génetrix",
+            "got": "Génitrix"
+          }
+        ]
+      },
+      {
         "id": "BRV-1954-P01-H08.Ps4",
-        "hour": "Psalter_Compline_Dom",
-        "name": "Psalmus 4: Cum invocarem",
+        "hour": "Psalter_Compline_Dominica",
+        "name": "Dominica · Psalmus 4: Cum invocarem",
         "status": "CLEAN",
         "ref_words": 106,
         "ocr_corruptions": 0,
@@ -364,8 +406,8 @@
       },
       {
         "id": "BRV-1954-P01-H08.Ps90",
-        "hour": "Psalter_Compline_Dom",
-        "name": "Psalmus 90: Qui habitat",
+        "hour": "Psalter_Compline_Dominica",
+        "name": "Dominica · Psalmus 90: Qui habitat",
         "status": "CLEAN",
         "ref_words": 186,
         "ocr_corruptions": 0,
@@ -382,14 +424,644 @@
       },
       {
         "id": "BRV-1954-P01-H08.Ps133",
-        "hour": "Psalter_Compline_Dom",
-        "name": "Psalmus 133: Ecce nunc",
+        "hour": "Psalter_Compline_Dominica",
+        "name": "Dominica · Psalmus 133: Ecce nunc",
         "status": "CLEAN",
         "ref_words": 37,
         "ocr_corruptions": 0,
         "accent_diffs": 0,
         "valid_1942_diffs": 0,
         "diffs": []
+      },
+      {
+        "id": "BRV-1954-P02-H08.Ps6",
+        "hour": "Psalter_Compline_Feria_II",
+        "name": "Feria II · Psalmus 6: Domine ne in furore",
+        "status": "DEFECTS",
+        "ref_words": 123,
+        "ocr_corruptions": 3,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dómine",
+            "got": "Es"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "Ks]"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "KS"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Turbátus",
+            "got": "'Turbátus"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P02-H08.Ps7",
+        "hour": "Psalter_Compline_Feria_II",
+        "name": "Feria II · Psalmus 7: Domine Deus meus in te speravi",
+        "status": "DEFECTS",
+        "ref_words": 213,
+        "ocr_corruptions": 5,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dómine",
+            "got": "sw"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "synagóga",
+            "got": "syna óga"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Justum",
+            "got": "Psalmus ii een"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "a"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "numquid",
+            "got": "num quid"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P03-H08.Ps11",
+        "hour": "Psalter_Compline_Feria_III",
+        "name": "Feria III · Psalmus 11: Salvum me fac",
+        "status": "DEFECTS",
+        "ref_words": 101,
+        "ocr_corruptions": 5,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "Salvum",
+            "got": ""
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dómine",
+            "got": "Dó M) mine"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "diminútæ",
+            "got": "diminútze"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "veritátes",
+            "got": "veritates"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "hóminum",
+            "got": "Hóminum"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "quísque"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "terræ",
+            "got": "terre"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P03-H08.Ps12",
+        "hour": "Psalter_Compline_Feria_III",
+        "name": "Feria III · Psalmus 12: Usquequo Domine",
+        "status": "DEFECTS",
+        "ref_words": 82,
+        "ocr_corruptions": 1,
+        "accent_diffs": 2,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Úsquequo",
+            "got": "iæ"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Úsquequo",
+            "got": "Usquequo"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Úsquequo",
+            "got": "Usquequo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P03-H08.Ps15",
+        "hour": "Psalter_Compline_Feria_III",
+        "name": "Feria III · Psalmus 15: Conserva me",
+        "status": "NOT_FOUND",
+        "ref_words": 151,
+        "ocr_corruptions": 1,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_passage",
+            "ref": "Consérva me Dómine quóniam sperávi in te Dixi",
+            "got": "<NOT FOUND>"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P04-H08.Ps33",
+        "hour": "Psalter_Compline_Feria_IV",
+        "name": "Feria IV · Psalmus 33: Benedicam Dominum",
+        "status": "DEFECTS",
+        "ref_words": 238,
+        "ocr_corruptions": 5,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Benedícam",
+            "got": "benedícam"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "(x1"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "vestræ",
+            "got": "vestre"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Iste",
+            "got": "Ipse"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelus",
+            "got": "Angelus"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dóminus",
+            "got": "Dómi nus"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Dóminum",
+            "got": "Dominum"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "esuriérunt inquiréntes autem Dóminum non minuéntur omni bono Veníte fílii audíte me timórem Dómini docébo vos Quis est homo qui vult vitam díligit dies vidére bonos Próhibe linguam tuam a malo et lábia tua ne loquántur dolum Divérte a malo et fac bonum inquíre pacem et perséquere eam Óculi Dómini super justos et aures ejus in preces eórum Vultus autem Dómini super faciéntes mala ut perdat de terra memóriam eórum Clamavérunt justi et Dóminus exaudívit eos et ex ómnibus tribulatiónibus eórum liberávit eos Juxta est Dóminus iis qui tribuláto sunt corde et húmiles spíritu salvábit Multæ tribulatiónes justórum et de ómnibus his liberábit eos Dóminus Custódit Dóminus ómnia ossa eórum unum ex his non conterétur Mors peccatórum péssima et qui odérunt justum delínquent Rédimet Dóminus ánimas servórum suórum et non delínquent omnes qui sperant in eo",
+            "got": ""
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P04-H08.Ps60",
+        "hour": "Psalter_Compline_Feria_IV",
+        "name": "Feria IV · Psalmus 60: Exaudi Deus",
+        "status": "DEFECTS",
+        "ref_words": 97,
+        "ocr_corruptions": 4,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Exáudi",
+            "got": "(ew"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "terræ",
+            "got": "terra"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "adícies",
+            "got": "adjícies"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "Pérmanet in ætérnum in conspéctu Dei misericórdiam et veritátem ejus quis requíret Sic psalmum dicam nómini tuo in sǽculum sǽculi ut reddam vota mea de die in diem",
+            "got": ""
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P05-H08.Ps69",
+        "hour": "Psalter_Compline_Feria_V",
+        "name": "Feria V · Psalmus 69: Deus in adjutorium",
+        "status": "DEFECTS",
+        "ref_words": 70,
+        "ocr_corruptions": 2,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "quærunt",
+            "got": "querunt"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Adjútor",
+            "got": "Adiutor"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P05-H08.Ps70",
+        "hour": "Psalter_Compline_Feria_V",
+        "name": "Feria V · Psalmus 70: In te Domine speravi",
+        "status": "DEFECTS",
+        "ref_words": 328,
+        "ocr_corruptions": 10,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 3,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "In",
+            "got": "D"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "d Completorium"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "adjútor",
+            "got": "adiutor"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "proícias",
+            "got": "projícias"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Confundántur",
+            "got": "Psalmus ii (osten"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "ánimæ",
+            "got": "ánima"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "meæ",
+            "got": "mee"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "tuæ",
+            "got": "tue"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "brácchium",
+            "got": "bráchium"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "quæ",
+            "got": "que"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "terræ",
+            "got": "terra"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "ánima mea quam redemísti",
+            "got": "místi"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P06-H08.Ps76",
+        "hour": "Psalter_Compline_Feria_VI",
+        "name": "Feria VI · Psalmus 76: Voce mea ad Dominum",
+        "status": "DEFECTS",
+        "ref_words": 235,
+        "ocr_corruptions": 10,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Voce",
+            "got": "ni"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dóminum",
+            "got": "Dó DA minum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "proíciet",
+            "got": "projiciet"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "hæc",
+            "got": "hac"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Deus",
+            "got": "Psalmus ii D"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "aquæ",
+            "got": "aqua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "aquæ",
+            "got": "aqua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "turbátæ",
+            "got": "turbáta"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Étenim",
+            "got": "Etenim"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "sagíttæ",
+            "got": "sagítte"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "tuæ",
+            "got": "tua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "tuæ",
+            "got": "tua"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P06-H08.Ps85",
+        "hour": "Psalter_Compline_Feria_VI",
+        "name": "Feria VI · Psalmus 85: Inclina Domine",
+        "status": "NOT_FOUND",
+        "ref_words": 234,
+        "ocr_corruptions": 1,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_passage",
+            "ref": "Inclína Dómine aurem tuam et exáudi me quóniam",
+            "got": "<NOT FOUND>"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P07-H08.Ps87",
+        "hour": "Psalter_Compline_Sabbato",
+        "name": "Sabbato · Psalmus 87: Domine Deus salutis",
+        "status": "DEFECTS",
+        "ref_words": 223,
+        "ocr_corruptions": 9,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "Hey"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "clamávi",
+            "got": "claSS mávi"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Æstimátus",
+            "got": "JEstimátus"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "tes"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Tráditus",
+            "got": "'tráditus"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "A j"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "præ",
+            "got": "pre"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "prævéniet",
+            "got": "pravéniet"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "labóribus a",
+            "got": "latuae"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "tuæ",
+            "got": ""
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P07-H08.Ps102",
+        "hour": "Psalter_Compline_Sabbato",
+        "name": "Sabbato · Psalmus 102: Benedic anima mea",
+        "status": "DEFECTS",
+        "ref_words": 250,
+        "ocr_corruptions": 8,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "Bénedic",
+            "got": ""
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "quæ",
+            "got": "qua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "accent_or_case",
+            "ref": "áquilæ",
+            "got": "aquilae"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "cæli",
+            "got": "celi"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "Psalmus ii"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "pater",
+            "got": "paQ ter"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "fænum",
+            "got": "senum"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "cælo",
+            "got": "czelo"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángeli",
+            "got": "Angeli"
+          }
+        ]
       }
     ],
     "docs_hours": [
@@ -712,6 +1384,48 @@
             "op": "replace",
             "ref": "Genetrícis",
             "got": "Genitrícis"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.d",
+        "hour": "Compline",
+        "name": "Regina caeli & Oratio Deus qui per resurrectionem (Pars Verna p. 39)",
+        "status": "CLEAN",
+        "ref_words": 61,
+        "ocr_corruptions": 0,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "María",
+            "got": "Maria"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Genetrícem",
+            "got": "Genitrícem"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.e",
+        "hour": "Compline",
+        "name": "Salve Regina & Oratio Omnipotens sempiterne (Pars Aestiva p. 28)",
+        "status": "CLEAN",
+        "ref_words": 111,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Génetrix",
+            "got": "Génitrix"
           }
         ]
       }
@@ -1040,9 +1754,45 @@
         ]
       },
       {
+        "id": "BRV-1954-H08-120.d",
+        "hour": "Compline",
+        "name": "Regina caeli & Oratio Deus qui per resurrectionem (Pars Verna p. 39)",
+        "status": "CLEAN",
+        "ref_words": 61,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Genetrícem",
+            "got": "Genitrícem"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-H08-120.e",
+        "hour": "Compline",
+        "name": "Salve Regina & Oratio Omnipotens sempiterne (Pars Aestiva p. 28)",
+        "status": "CLEAN",
+        "ref_words": 111,
+        "ocr_corruptions": 0,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "Génetrix",
+            "got": "Génitrix"
+          }
+        ]
+      },
+      {
         "id": "BRV-1954-P01-H08.Ps4",
-        "hour": "Psalter_Compline_Dom",
-        "name": "Psalmus 4: Cum invocarem",
+        "hour": "Psalter_Compline_Dominica",
+        "name": "Dominica · Psalmus 4: Cum invocarem",
         "status": "CLEAN",
         "ref_words": 106,
         "ocr_corruptions": 0,
@@ -1052,8 +1802,8 @@
       },
       {
         "id": "BRV-1954-P01-H08.Ps90",
-        "hour": "Psalter_Compline_Dom",
-        "name": "Psalmus 90: Qui habitat",
+        "hour": "Psalter_Compline_Dominica",
+        "name": "Dominica · Psalmus 90: Qui habitat",
         "status": "CLEAN",
         "ref_words": 186,
         "ocr_corruptions": 0,
@@ -1070,14 +1820,422 @@
       },
       {
         "id": "BRV-1954-P01-H08.Ps133",
-        "hour": "Psalter_Compline_Dom",
-        "name": "Psalmus 133: Ecce nunc",
+        "hour": "Psalter_Compline_Dominica",
+        "name": "Dominica · Psalmus 133: Ecce nunc",
         "status": "CLEAN",
         "ref_words": 37,
         "ocr_corruptions": 0,
         "accent_diffs": 0,
         "valid_1942_diffs": 0,
         "diffs": []
+      },
+      {
+        "id": "BRV-1954-P03-H08.Ps11",
+        "hour": "Psalter_Compline_Feria_III",
+        "name": "Feria III · Psalmus 11: Salvum me fac",
+        "status": "DEFECTS",
+        "ref_words": 101,
+        "ocr_corruptions": 5,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "Salvum",
+            "got": ""
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dómine",
+            "got": "Dó M) mine"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "diminútæ",
+            "got": "diminútze"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "veritátes",
+            "got": "veritates"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "hóminum",
+            "got": "Hóminum"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "quísque"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "terræ",
+            "got": "terre"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P03-H08.Ps12",
+        "hour": "Psalter_Compline_Feria_III",
+        "name": "Feria III · Psalmus 12: Usquequo Domine",
+        "status": "DEFECTS",
+        "ref_words": 82,
+        "ocr_corruptions": 1,
+        "accent_diffs": 2,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Úsquequo",
+            "got": "iæ"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Úsquequo",
+            "got": "Usquequo"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Úsquequo",
+            "got": "Usquequo"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P03-H08.Ps15",
+        "hour": "Psalter_Compline_Feria_III",
+        "name": "Feria III · Psalmus 15: Conserva me",
+        "status": "NOT_FOUND",
+        "ref_words": 151,
+        "ocr_corruptions": 1,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_passage",
+            "ref": "Consérva me Dómine quóniam sperávi in te Dixi",
+            "got": "<NOT FOUND>"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P04-H08.Ps33",
+        "hour": "Psalter_Compline_Feria_IV",
+        "name": "Feria IV · Psalmus 33: Benedicam Dominum",
+        "status": "DEFECTS",
+        "ref_words": 238,
+        "ocr_corruptions": 4,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 2,
+        "diffs": [
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Benedícam",
+            "got": "benedícam"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "(x1"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "vestræ",
+            "got": "vestre"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Iste",
+            "got": "Ipse"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Ángelus",
+            "got": "Angelus"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Dóminum",
+            "got": "Dominum"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "esuriérunt inquiréntes autem Dóminum non minuéntur omni bono Veníte fílii audíte me timórem Dómini docébo vos Quis est homo qui vult vitam díligit dies vidére bonos Próhibe linguam tuam a malo et lábia tua ne loquántur dolum Divérte a malo et fac bonum inquíre pacem et perséquere eam Óculi Dómini super justos et aures ejus in preces eórum Vultus autem Dómini super faciéntes mala ut perdat de terra memóriam eórum Clamavérunt justi et Dóminus exaudívit eos et ex ómnibus tribulatiónibus eórum liberávit eos Juxta est Dóminus iis qui tribuláto sunt corde et húmiles spíritu salvábit Multæ tribulatiónes justórum et de ómnibus his liberábit eos Dóminus Custódit Dóminus ómnia ossa eórum unum ex his non conterétur Mors peccatórum péssima et qui odérunt justum delínquent Rédimet Dóminus ánimas servórum suórum et non delínquent omnes qui sperant in eo",
+            "got": ""
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P04-H08.Ps60",
+        "hour": "Psalter_Compline_Feria_IV",
+        "name": "Feria IV · Psalmus 60: Exaudi Deus",
+        "status": "DEFECTS",
+        "ref_words": 97,
+        "ocr_corruptions": 4,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Exáudi",
+            "got": "(ew"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "terræ",
+            "got": "terra"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "adícies",
+            "got": "adjícies"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_in_1942",
+            "ref": "Pérmanet in ætérnum in conspéctu Dei misericórdiam et veritátem ejus quis requíret Sic psalmum dicam nómini tuo in sǽculum sǽculi ut reddam vota mea de die in diem",
+            "got": ""
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P05-H08.Ps69",
+        "hour": "Psalter_Compline_Feria_V",
+        "name": "Feria V · Psalmus 69: Deus in adjutorium",
+        "status": "DEFECTS",
+        "ref_words": 70,
+        "ocr_corruptions": 2,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "quærunt",
+            "got": "querunt"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Adjútor",
+            "got": "Adiutor"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P05-H08.Ps70",
+        "hour": "Psalter_Compline_Feria_V",
+        "name": "Feria V · Psalmus 70: In te Domine speravi",
+        "status": "DEFECTS",
+        "ref_words": 328,
+        "ocr_corruptions": 10,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 3,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "In",
+            "got": "quot"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "extra_in_1942",
+            "ref": "",
+            "got": "d Completorium"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "adjútor",
+            "got": "adiutor"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "proícias",
+            "got": "projícias"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Confundántur",
+            "got": "Psalmus ii (osten"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "ánimæ",
+            "got": "ánima"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "meæ",
+            "got": "mee"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "tuæ",
+            "got": "tue"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "brácchium",
+            "got": "bráchium"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "quæ",
+            "got": "que"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "terræ",
+            "got": "terra"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "accent_or_case",
+            "ref": "Israël",
+            "got": "Israél"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "ánima mea quam redemísti",
+            "got": "místi"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P06-H08.Ps76",
+        "hour": "Psalter_Compline_Feria_VI",
+        "name": "Feria VI · Psalmus 76: Voce mea ad Dominum",
+        "status": "DEFECTS",
+        "ref_words": 235,
+        "ocr_corruptions": 10,
+        "accent_diffs": 1,
+        "valid_1942_diffs": 1,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Voce",
+            "got": "ni"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Dóminum",
+            "got": "Dó DA minum"
+          },
+          {
+            "kind": "VALID_1942_DIFF",
+            "op": "replace",
+            "ref": "proíciet",
+            "got": "projiciet"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "hæc",
+            "got": "hac"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "Deus",
+            "got": "Psalmus ii D"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "aquæ",
+            "got": "aqua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "aquæ",
+            "got": "aqua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "turbátæ",
+            "got": "turbáta"
+          },
+          {
+            "kind": "ACCENT_ORTHOGRAPHY",
+            "op": "accent_or_case",
+            "ref": "Étenim",
+            "got": "Etenim"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "sagíttæ",
+            "got": "sagítte"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "tuæ",
+            "got": "tua"
+          },
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "replace",
+            "ref": "tuæ",
+            "got": "tua"
+          }
+        ]
+      },
+      {
+        "id": "BRV-1954-P06-H08.Ps85",
+        "hour": "Psalter_Compline_Feria_VI",
+        "name": "Feria VI · Psalmus 85: Inclina Domine",
+        "status": "NOT_FOUND",
+        "ref_words": 234,
+        "ocr_corruptions": 1,
+        "accent_diffs": 0,
+        "valid_1942_diffs": 0,
+        "diffs": [
+          {
+            "kind": "OCR_CORRUPTION",
+            "op": "missing_passage",
+            "ref": "Inclína Dómine aurem tuam et exáudi me quóniam",
+            "got": "<NOT FOUND>"
+          }
+        ]
       }
     ]
   }

@@ -1,6 +1,6 @@
 # Breviarium Romanum (1954 Divino Afflatu) — Systematized Serial ID Skeleton & 1942 Comparative Registry
 
-- **Generated:** `2026-12-31T15:18:46Z`
+- **Generated:** `2027-01-01T04:21:35Z`
 - **Source:** Divinum Officium (`sources/divinum-officium/web/www/horas/`, Divino Afflatu 1954 rubrics, MIT)
 - **Total Unique `BRV-1954` Serial IDs:** `1,164` (`0` duplicates)
 
@@ -11,7 +11,7 @@
 | Hours & Ordinarium Slots | `BRV-1954-H<00..08>-<NNN>` | 9 Hours · 68 sections | 9 / 9 Hours (100%) | `hours_skeleton_1954.json` |
 | Common Prayers (Reference Text) | `BRV-1954-PRY-<NNN>` | 100 prayers | Word-audit gold standard | `prayers_1954.json` |
 | Temporal Propers | `BRV-1954-T<01..07>-<WWD>` | 537 files | 351 linked | `tempora_propers_1954.json` |
-| Sanctoral Propers | `BRV-1954-S<01..12>-<DD><N>` | 390 files | 374 linked | `sancti_propers_1954.json` |
+| Sanctoral Propers | `BRV-1954-S<01..12>-<DD><N>` | 390 files | 373 linked | `sancti_propers_1954.json` |
 | Commune Sanctorum | `BRV-1954-C<01..12>` | 60 files | All 12 classes linked | `commune_propers_1954.json` |
 
 ## 2. Per-Hour Comparative Skeleton Alignment (`BRV-1954-H00..H08` ↔ `BRV-1942-H00..H08`)

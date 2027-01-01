@@ -80,14 +80,14 @@ WEEKDAY_MAP = [
 ]
 
 HOUR_MAP = [
-    ("Matins", re.compile(r"ad\s+Matut|Nocturn", re.I)),
-    ("Lauds", re.compile(r"ad\s+Laud|ad\s+Land", re.I)),
-    ("Prime", re.compile(r"ad\s+Prim", re.I)),
-    ("Terce", re.compile(r"ad\s+Tert", re.I)),
-    ("Sext", re.compile(r"ad\s+Sext", re.I)),
-    ("None", re.compile(r"ad\s+Non|ad\s+NOll", re.I)),
-    ("Vespers", re.compile(r"ad\s+Vesp", re.I)),
-    ("Compline", re.compile(r"ad\s+Complet", re.I)),
+    ("Matins", re.compile(r"ad[\s/]+Matut|Nocturn", re.I)),
+    ("Lauds", re.compile(r"ad[\s/]+Laud|ad[\s/]+Land", re.I)),
+    ("Prime", re.compile(r"ad[\s/]+Prim", re.I)),
+    ("Terce", re.compile(r"ad[\s/]+Tert", re.I)),
+    ("Sext", re.compile(r"ad[\s/]+S(?:ext|ex\s*lam|rxtam)", re.I)),
+    ("None", re.compile(r"ad[\s/]+Non|ad[\s/]+NOll", re.I)),
+    ("Vespers", re.compile(r"ad[\s/]+Vesp", re.I)),
+    ("Compline", re.compile(r"ad[\s/]+Compl[ec][tli]ori|ad[\s/]+Complet", re.I)),
 ]
 
 COMMUNE_CLASSES = [
@@ -215,13 +215,27 @@ def load_best_pages() -> tuple[list[dict], dict]:
             for line in f:
                 rec = json.loads(line)
                 key = (vol, rec["pdf_page"])
-                if key in overrides:
+                # Keep clean Acrobat layer for the 2 Marian Antiphon pages (Verna p. 73 & Aestiva p. 62)
+                if key in overrides and key not in (("pars-verna", 73), ("pars-aestiva", 62)):
                     ov = overrides[key]
                     old_oov = rec.get("oov") if rec.get("oov") is not None else 1.0
                     new_oov = ov.get("oov") if ov.get("oov") is not None else 1.0
-                    # Accept Phase 3 if it improves OOV, recovers an empty/1-col page, or is Ordinarium/Supplement with reasonable OOV
-                    is_priority = (vol == "pars-hiemalis" and 94 <= rec["pdf_page"] <= 126) or rec.get("source") == "supplement"
-                    if (new_oov <= old_oov + 0.015) or (rec.get("cols_count", 2) == 1) or (rec.get("grade") == "empty") or (is_priority and new_oov <= 0.14):
+                    # Accept Phase 3 if it improves OOV, reduces OCR symbol/digit garbage, recovers an empty/1-col page,
+                    # or is Ordinarium / Weekly Psalter / Supplement / Marian Antiphons with clean OOV
+                    is_priority = (
+                        (vol == "pars-hiemalis" and 94 <= rec["pdf_page"] <= 411)
+                        or (vol, rec["pdf_page"]) in (("pars-verna", 73), ("pars-aestiva", 62))
+                        or rec.get("source") == "supplement"
+                    )
+                    acr_junk = sum(len(re.findall(r"[~€£\\|^]|(?<=[A-Za-z])[0-9]", l.get("text", ""))) for l in (rec.get("lines") or []))
+                    tess_junk = sum(len(re.findall(r"[~€£\\|^]|(?<=[A-Za-z])[0-9]", l.get("text", ""))) for l in (ov.get("lines") or []))
+                    if (
+                        (new_oov <= old_oov + 0.015)
+                        or (tess_junk < acr_junk and new_oov <= old_oov + 0.045)
+                        or (rec.get("cols_count", 2) == 1)
+                        or (rec.get("grade") == "empty")
+                        or (is_priority and new_oov <= 0.14)
+                    ):
                         recovered_lines, clean_rh = recover_swallowed_running_head_lines(rec, ov)
                         if len(recovered_lines) > len(ov.get("lines") or []):
                             stats["swallowed_headers_recovered"] += 1
@@ -294,11 +308,19 @@ CROSSLINE_PAIR_FIXES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\bqua&?-?\s*ritis\b"), "quǽritis"),
     (re.compile(r"\bvel-?\s*ritas\b"), "véritas"),
     (re.compile(r"\bvini,\s*et\s+lei\s+sui\b"), "vini, et ólei sui"),
-    (re.compile(r"\bin\s+reDei\s+peccatórum\b"), "in remissiónem peccatórum"),
+    (re.compile(r"\bin\s+re\s*Dei\s+peccatórum\b"), "in remissiónem peccatórum"),
+    (re.compile(r"\bdeprecaU-?\s*tiónem\b"), "deprecatiónem"),
+    (re.compile(r"\bOmine,\s*D\s+Deus\s+meus\b"), "Dómine, Deus meus"),
+    (re.compile(r"\bN\s+I\s+te,\s*Dómine,\s*sperávi\b"), "In te, Dómine, sperávi"),
+    (re.compile(r"\bSalvum\s+me\s+fac,\s*Dó\s+M\)\s+mine\b"), "Salvum me fac, Dómine"),
     (re.compile(r"\bin\s+reDei\s+nostri\b"), "in remissiónem peccatórum eórum : * Per víscera misericórdiæ Dei nostri"),
     (re.compile(r"\bPer\s+víscera\s+misericórdiæ\s+nostri\b"), "Per víscera misericórdiæ Dei nostri"),
     (re.compile(r"\bpsit\s+T\s+Dóminus\b"), "Benedíctus Dóminus"),
     (re.compile(r"\bflammárum\s+ni«\^\s*gros\b"), "flammárum nigros"),
+    (re.compile(r"\bRegina\s+cæli,\s*læt[aá]re,\s*al-?\s*leluja\b"), "Regína cæli, lætáre, allelúja"),
+    (re.compile(r"\bDeus,\s*qui\s+per\s+resurre-?\s*cti[óo6]nem\b"), "Deus, qui per resurrectiónem"),
+    (re.compile(r"\bSalve,\s*Regína,\s*mater\s+mi-?\s*sericórdiæ\b"), "Salve, Regína, mater misericórdiæ"),
+    (re.compile(r"\bOmnípotens\s+sempitérne\s+O?\s*Deus\b"), "Omnípotens sempitérne Deus"),
     (re.compile(r"\bDómini\.\s*℣\.\s*Mors\b"), "Dómini. ℟. Mors"),
     (re.compile(r"\bcaptívis\.\s*℣\.\s*Líbera\b"), "captívis. ℟. Líbera"),
     (re.compile(r"\btentatiónem\.\s*℣\.\s*Sed\b"), "tentatiónem. ℟. Sed"),
@@ -543,6 +565,8 @@ def main():
     print(f"Loaded {len(pages)} pages: {merge_stats}")
 
     ordinarium_raw = []
+    marian_verna_p73 = None
+    marian_aestiva_p62 = None
     psalterium = collections.defaultdict(lambda: collections.defaultdict(list))
     tempora = collections.defaultdict(list)
     sancti = collections.defaultdict(lambda: collections.defaultdict(list))
@@ -580,8 +604,15 @@ def main():
             ordinarium_raw.append(compact_page(rec))
             continue
 
-        # 3. Weekly Psalter (canonical Pars Hiemalis printed pp. 36-320)
-        if vol == "pars-hiemalis" and prt is not None and 36 <= prt <= 320 and rec["division"] in ("Ordinary & Psalter", "Proprium de Tempore"):
+        # 2b. Seasonal Marian Antiphons #3 (Regina caeli — Pars Verna p. 39, PDF p. 73)
+        #     and #4 (Salve Regina — Pars Aestiva p. 28, PDF p. 62) for Compline BRV-1942-H08-120
+        if vol == "pars-verna" and pdf_p == 73:
+            marian_verna_p73 = compact_page(rec)
+        if vol == "pars-aestiva" and pdf_p == 62:
+            marian_aestiva_p62 = compact_page(rec)
+
+        # 3. Weekly Psalter (canonical Pars Hiemalis printed pp. 36-319, PDF pp. 128-411; p. 320 begins Advent Tempora)
+        if vol == "pars-hiemalis" and prt is not None and 36 <= prt <= 319 and pdf_p <= 411 and rec["division"] in ("Ordinary & Psalter", "Proprium de Tempore"):
             for wd, pat in WEEKDAY_MAP:
                 if pat.search(rh) or pat.search(body_head[:100]):
                     cur_psalt_day = wd
@@ -627,17 +658,83 @@ def main():
             season = infer_season(vol, rh, body_head)
             tempora[season].append(compact_page(rec))
 
-    # Slice Ordinarium at exact Hour headings and write
+    # Slice Ordinarium at exact Hour headings and append Seasonal Marian Antiphons #3 & #4 to Compline
     ordinarium = slice_ordinarium_pages(ordinarium_raw)
+
+    # Fix cross-page hyphen 'et in Choro Monia-' (p. 30) + 'lium, semel' (p. 31) in Compline
+    if len(ordinarium.get("Compline", [])) >= 2:
+        p30_lines = ordinarium["Compline"][0]["lines"]
+        p31_lines = ordinarium["Compline"][1]["lines"]
+        if p30_lines and p31_lines and p30_lines[-1]["t"].endswith("Monia-") and p31_lines[0]["t"].startswith("lium,"):
+            p30_lines[-1]["t"] = p30_lines[-1]["t"][:-6] + "Monialium,"
+            p31_lines[0]["t"] = p31_lines[0]["t"][len("lium,"):].strip()
+
+    # Append #3 Regina caeli (Pars Verna, p. 39, col b:04..34) & #4 Salve Regina (Pars Aestiva, p. 28, col a:09..26 + b:02..20)
+    if marian_verna_p73:
+        regina_lines = []
+        in_regina = False
+        for ln in marian_verna_p73["lines"]:
+            if ln["c"] != "b":
+                continue
+            t = ln["t"].strip()
+            if re.match(r"^2\.?\s*A\s+Completorio\s+Sábbati", t, re.I):
+                in_regina = True
+                t = re.sub(r"^2\.?\s*", "3. ", t)
+            if in_regina:
+                if re.match(r"^Absolúta\s+vero", t, re.I):
+                    break
+                is_rub = bool(re.match(r"^(?:3\.|sancti\s+usque|infra\s+Octavam|inclusive|Antiphona$|Orémus\.\s*Oratio$)", t, re.I))
+                regina_lines.append({**ln, "r": is_rub, "t": t})
+        if regina_lines:
+            ordinarium["Compline"].append({
+                **marian_verna_p73,
+                "citation": "Pars Verna, p. 39 (Regina caeli)",
+                "lines": regina_lines,
+            })
+
+    if marian_aestiva_p62:
+        salve_lines = []
+        in_salve_a = False
+        in_salve_b = False
+        for ln in marian_aestiva_p62["lines"]:
+            t = ln["t"].strip()
+            if ln["c"] == "a":
+                if re.match(r"^A\s+I\s+Vesperis\s+Festi\s+sanctíssim", t, re.I):
+                    in_salve_a = True
+                    t = "4. " + t
+                if in_salve_a:
+                    if re.match(r"^Post\s+divinum", t, re.I):
+                        in_salve_a = False
+                        continue
+                    is_rub = bool(re.match(r"^(?:4\.|Trinitátis\s+et\s+deinceps|Antiphona$)", t, re.I))
+                    salve_lines.append({**ln, "r": is_rub, "t": t})
+            elif ln["c"] == "b":
+                if re.match(r"^(?:℣\.\s*)?Ora\s+pro\s+nobis,\s*sancta", t, re.I):
+                    in_salve_b = True
+                    if not t.startswith("℣."):
+                        t = "℣. " + t
+                if in_salve_b:
+                    if re.match(r"^Absolúta\s+vero", t, re.I):
+                        break
+                    is_rub = bool(re.match(r"^Orémus\.\s*Oratio$", t, re.I))
+                    salve_lines.append({**ln, "r": is_rub, "t": t})
+        if salve_lines:
+            ordinarium["Compline"].append({
+                **marian_aestiva_p62,
+                "citation": "Pars Aestiva, p. 28 (Salve Regina)",
+                "lines": salve_lines,
+            })
+
     for h_name, plist in ordinarium.items():
         (CORPUS_DIR / "Ordinarium" / f"{h_name}.json").write_text(
             json.dumps({"hour": h_name, "source": "1942", "pages": plist}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
         # Synchronize clean Ordinarium into BOTH docs/data/hours/<Hour>/ordinary/ordinary-texts.json
-        # AND hours/<Hour>/ordinary/ordinary-texts.json so Browse/Sections mode has zero stale pre-repair OCR
+        # AND hours/<Hour>/ordinary/ordinary-texts.{json,md} so zero stale pre-repair OCR remains anywhere
         if h_name != "Ante_Post":
             ord_pages_out = []
+            md_lines = [f"# {h_name} — 1942 Breviarium Romanum Ordinarium (Cleaned Scan Extraction)", ""]
             for pg in plist:
                 ord_pages_out.append({
                     "volume": pg["volume"],
@@ -652,6 +749,11 @@ def main():
                         for ln in (pg.get("lines") or [])
                     ],
                 })
+                md_lines.append(f"## {pg.get('citation', 'Page ' + str(pg['pdf_page']))} (PDF p. {pg['pdf_page']})")
+                md_lines.append("")
+                for ln in pg.get("lines") or []:
+                    md_lines.append(f"*{ln['t']}*" if ln.get("r") else ln["t"])
+                md_lines.append("")
             for dst_root in (ROOT / "docs" / "data" / "hours", ROOT / "hours"):
                 ord_dst = dst_root / h_name / "ordinary" / "ordinary-texts.json"
                 ord_dst.parent.mkdir(parents=True, exist_ok=True)
@@ -659,6 +761,8 @@ def main():
                     json.dumps(ord_pages_out, ensure_ascii=False, separators=(",", ":")),
                     encoding="utf-8",
                 )
+            md_dst = ROOT / "hours" / h_name / "ordinary" / "ordinary-texts.md"
+            md_dst.write_text("\n".join(md_lines) + "\n", encoding="utf-8")
 
     # Write Psalterium
     for wd, hours_dict in psalterium.items():

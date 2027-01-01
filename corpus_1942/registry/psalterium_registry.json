@@ -159,20 +159,20 @@
           "hour_serial_id": "BRV-1942-H07",
           "hour": "Vespers",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 70–320",
-            "total_pages": 22,
+            "citation": "Pars Hiemalis, pp. 70–74",
+            "total_pages": 5,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 22,
+                "page_count": 5,
                 "printed_pages": [
                   70,
-                  320
+                  74
                 ],
                 "pdf_pages": [
                   162,
-                  1210
+                  166
                 ]
               }
             ]
@@ -417,19 +417,19 @@
           "hour_serial_id": "BRV-1942-H01",
           "hour": "Matins",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 118–124",
-            "total_pages": 7,
+            "citation": "Pars Hiemalis, pp. 117–124",
+            "total_pages": 8,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 7,
+                "page_count": 8,
                 "printed_pages": [
-                  118,
+                  117,
                   124
                 ],
                 "pdf_pages": [
-                  210,
+                  209,
                   216
                 ]
               }
@@ -585,19 +585,19 @@
           "hour_serial_id": "BRV-1942-H08",
           "hour": "Compline",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 117–154",
-            "total_pages": 4,
+            "citation": "Pars Hiemalis, pp. 152–154",
+            "total_pages": 3,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 4,
+                "page_count": 3,
                 "printed_pages": [
-                  117,
+                  152,
                   154
                 ],
                 "pdf_pages": [
-                  209,
+                  244,
                   246
                 ]
               }
@@ -762,20 +762,20 @@
           "hour_serial_id": "BRV-1942-H07",
           "hour": "Vespers",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 189–195",
-            "total_pages": 7,
+            "citation": "Pars Hiemalis, pp. 189–192",
+            "total_pages": 4,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 7,
+                "page_count": 4,
                 "printed_pages": [
                   189,
-                  195
+                  192
                 ],
                 "pdf_pages": [
                   281,
-                  287
+                  284
                 ]
               }
             ]
@@ -785,7 +785,25 @@
           "serial_id": "BRV-1942-P04-H08",
           "hour_serial_id": "BRV-1942-H08",
           "hour": "Compline",
-          "scan_1942": null
+          "scan_1942": {
+            "citation": "Pars Hiemalis, pp. 193–195",
+            "total_pages": 3,
+            "spans": [
+              {
+                "volume": "pars-hiemalis",
+                "source": "1942",
+                "page_count": 3,
+                "printed_pages": [
+                  193,
+                  195
+                ],
+                "pdf_pages": [
+                  285,
+                  287
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -945,20 +963,20 @@
           "hour_serial_id": "BRV-1942-H07",
           "hour": "Vespers",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 227–235",
-            "total_pages": 9,
+            "citation": "Pars Hiemalis, pp. 227–231",
+            "total_pages": 5,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 9,
+                "page_count": 5,
                 "printed_pages": [
                   227,
-                  235
+                  231
                 ],
                 "pdf_pages": [
                   319,
-                  327
+                  323
                 ]
               }
             ]
@@ -968,7 +986,25 @@
           "serial_id": "BRV-1942-P05-H08",
           "hour_serial_id": "BRV-1942-H08",
           "hour": "Compline",
-          "scan_1942": null
+          "scan_1942": {
+            "citation": "Pars Hiemalis, pp. 232–235",
+            "total_pages": 4,
+            "spans": [
+              {
+                "volume": "pars-hiemalis",
+                "source": "1942",
+                "page_count": 4,
+                "printed_pages": [
+                  232,
+                  235
+                ],
+                "pdf_pages": [
+                  324,
+                  327
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -1128,20 +1164,20 @@
           "hour_serial_id": "BRV-1942-H07",
           "hour": "Vespers",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 269–277",
-            "total_pages": 9,
+            "citation": "Pars Hiemalis, pp. 269–273",
+            "total_pages": 5,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 9,
+                "page_count": 5,
                 "printed_pages": [
                   269,
-                  277
+                  273
                 ],
                 "pdf_pages": [
                   361,
-                  369
+                  365
                 ]
               }
             ]
@@ -1151,7 +1187,25 @@
           "serial_id": "BRV-1942-P06-H08",
           "hour_serial_id": "BRV-1942-H08",
           "hour": "Compline",
-          "scan_1942": null
+          "scan_1942": {
+            "citation": "Pars Hiemalis, pp. 274–277",
+            "total_pages": 4,
+            "spans": [
+              {
+                "volume": "pars-hiemalis",
+                "source": "1942",
+                "page_count": 4,
+                "printed_pages": [
+                  274,
+                  277
+                ],
+                "pdf_pages": [
+                  366,
+                  369
+                ]
+              }
+            ]
+          }
         }
       ]
     },
@@ -1167,20 +1221,20 @@
           "hour_serial_id": "BRV-1942-H01",
           "hour": "Matins",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 278–288",
-            "total_pages": 11,
+            "citation": "Pars Hiemalis, pp. 278–285",
+            "total_pages": 8,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 11,
+                "page_count": 8,
                 "printed_pages": [
                   278,
-                  288
+                  285
                 ],
                 "pdf_pages": [
                   370,
-                  380
+                  377
                 ]
               }
             ]
@@ -1191,19 +1245,19 @@
           "hour_serial_id": "BRV-1942-H02",
           "hour": "Lauds",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 289–296",
-            "total_pages": 8,
+            "citation": "Pars Hiemalis, pp. 286–296",
+            "total_pages": 11,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 8,
+                "page_count": 11,
                 "printed_pages": [
-                  289,
+                  286,
                   296
                 ],
                 "pdf_pages": [
-                  381,
+                  378,
                   388
                 ]
               }
@@ -1215,20 +1269,20 @@
           "hour_serial_id": "BRV-1942-H03",
           "hour": "Prime",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 297–304",
-            "total_pages": 8,
+            "citation": "Pars Hiemalis, pp. 297–303",
+            "total_pages": 7,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 8,
+                "page_count": 7,
                 "printed_pages": [
                   297,
-                  304
+                  303
                 ],
                 "pdf_pages": [
                   389,
-                  396
+                  395
                 ]
               }
             ]
@@ -1239,19 +1293,19 @@
           "hour_serial_id": "BRV-1942-H04",
           "hour": "Terce",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 305–306",
-            "total_pages": 2,
+            "citation": "Pars Hiemalis, pp. 304–306",
+            "total_pages": 3,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 2,
+                "page_count": 3,
                 "printed_pages": [
-                  305,
+                  304,
                   306
                 ],
                 "pdf_pages": [
-                  397,
+                  396,
                   398
                 ]
               }
@@ -1287,20 +1341,20 @@
           "hour_serial_id": "BRV-1942-H06",
           "hour": "None",
           "scan_1942": {
-            "citation": "Pars Hiemalis, pp. 309–318",
-            "total_pages": 10,
+            "citation": "Pars Hiemalis, pp. 309–311",
+            "total_pages": 3,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 10,
+                "page_count": 3,
                 "printed_pages": [
                   309,
-                  318
+                  311
                 ],
                 "pdf_pages": [
                   401,
-                  410
+                  403
                 ]
               }
             ]
@@ -1311,19 +1365,19 @@
           "hour_serial_id": "BRV-1942-H07",
           "hour": "Vespers",
           "scan_1942": {
-            "citation": "Pars Hiemalis, p. 319",
-            "total_pages": 1,
+            "citation": "Pars Hiemalis, pp. 312–319",
+            "total_pages": 4,
             "spans": [
               {
                 "volume": "pars-hiemalis",
                 "source": "1942",
-                "page_count": 1,
+                "page_count": 4,
                 "printed_pages": [
-                  319,
+                  312,
                   319
                 ],
                 "pdf_pages": [
-                  411,
+                  404,
                   411
                 ]
               }
@@ -1334,7 +1388,25 @@
           "serial_id": "BRV-1942-P07-H08",
           "hour_serial_id": "BRV-1942-H08",
           "hour": "Compline",
-          "scan_1942": null
+          "scan_1942": {
+            "citation": "Pars Hiemalis, pp. 315–318",
+            "total_pages": 4,
+            "spans": [
+              {
+                "volume": "pars-hiemalis",
+                "source": "1942",
+                "page_count": 4,
+                "printed_pages": [
+                  315,
+                  318
+                ],
+                "pdf_pages": [
+                  407,
+                  410
+                ]
+              }
+            ]
+          }
         }
       ]
     }

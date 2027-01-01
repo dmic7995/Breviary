@@ -21,11 +21,11 @@
     "commune_classes": 12,
     "supplements": 3,
     "tempora_canonical_entries": 487,
-    "sancti_entries": 296,
+    "sancti_entries": 295,
     "ordotools_ids_mapped": 1285
   },
   "verification": {
-    "total_unique_serial_ids": 1018,
+    "total_unique_serial_ids": 1017,
     "duplicate_serial_ids": 0,
     "calendar_days_total": 2191,
     "calendar_days_resolved": 2191,

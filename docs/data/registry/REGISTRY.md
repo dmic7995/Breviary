@@ -12,7 +12,7 @@ Divinum Officium (1954) section keys and filenames are recorded strictly as side
 | Modular Office Profiles | `BRV-1942-PRF-<000..014>[E|P]` | 17 profiles | Baseline + seasonal/feast/Triduum/All Souls slot-ID combinations per Hour |
 | Weekly Psalter | `BRV-1942-P<01..07>-H<01..08>` | 56 blocks | Dominica–Sabbato × 8 Hours (`corpus_1942/Psalterium/`) |
 | Proprium de Tempore | `BRV-1942-T<01..07>-<NNN>` | 487 canonical days | All liturgical seasons, Sundays, ferias, vigils, octaves, Ember Days, resumed weeks |
-| Proprium Sanctorum | `BRV-1942-S<01..12>-<DD><N>` | 296 entries | Complete fixed-date Sanctoral cycle (`01-01`–`12-31`), self-sorting by calendar date |
+| Proprium Sanctorum | `BRV-1942-S<01..12>-<DD><N>` | 295 entries | Complete fixed-date Sanctoral cycle (`01-01`–`12-31`), self-sorting by calendar date |
 | Commune Sanctorum | `BRV-1942-C<01..12>` | 12 classes | Common of Apostles, Martyrs, Confessors, Virgins, Dedication, B.M.V. |
 | Supplements & Bound Inserts | `BRV-1942-SUP-<001..003>` | 3 offices | Assumption 1950, Immaculate Heart, Queenship of B.M.V. 1954 |
 
@@ -202,7 +202,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-H07-095` | `defunctorum_finale` | Pater (secreto) · Psalmus 145 (Lauda ánima mea) · Oratio Fidélium · ℣. Réquiem ætérnam · ℣. Requiéscant in pace | `override_only` | `profile==BRV-1942-PRF-014` | `Commune/C9:Vespera Finale` |
 | `BRV-1942-H07-100` | `conclusion` | Dóminus vobíscum · Benedicámus Dómino · Fidélium ánimæ | `fixed_ordinary` | `always` | `Ordinarium/Vespera` |
 
-### `BRV-1942-H08` — Compline (*Ad Completorium*) · Pars Hiemalis, pp. 30–35
+### `BRV-1942-H08` — Compline (*Ad Completorium*) · Pars Hiemalis, pp. 30–35 · Pars Verna, p. 39 · Pars Aestiva, p. 28
 
 | Serial ID | Slot | Liturgical Part | Mutability | `ordotools` / Rule | DO Side Ref |
 |---|---|---|---|---|---|
@@ -248,7 +248,7 @@ alter the macroscopic Hour skeleton.
 | `S09` | September | 25 | BRV-1942-S09-010 S. Ægidii Abb · BRV-1942-S09-020 S. Stephani R Confessoris |
 | `S10` | October | 26 | BRV-1942-S10-010 S. Remigii Episcopi et Confessoris · BRV-1942-S10-020 SS. Angelorum Custodum |
 | `S11` | November | 28 | BRV-1942-S11-010 In Festo Omnium Sanctorum · BRV-1942-S11-020 In Commemoratione Omnium Fidelium Defunctorum |
-| `S12` | December | 25 | BRV-1942-S12-020 S. Bibianæ Virginis et Martyris · BRV-1942-S12-030 S. Francisci Xaverii Confessoris |
+| `S12` | December | 24 | BRV-1942-S12-020 S. Bibianæ Virginis et Martyris · BRV-1942-S12-030 S. Francisci Xaverii Confessoris |
 
 ## 5. Commune & Supplements (`C01`–`C12`, `SUP-001`–`SUP-003`)
 
@@ -272,6 +272,6 @@ alter the macroscopic Hour skeleton.
 
 ## 6. Verification Integrity
 
-- **Unique Serial IDs validated:** `1018` (0 collisions)
+- **Unique Serial IDs validated:** `1017` (0 collisions)
 - **Calendar 2025–2030 coverage:** `2191 / 2191` days (`100.0%`)
 - **Machine-readable registries:** `corpus_1942/registry/` & `docs/data/registry/`

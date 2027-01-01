@@ -1,0 +1,4908 @@
+{
+  "summary": {
+    "generated_at": "2027-01-01T04:22:24Z",
+    "slots_populated": 56,
+    "slots_total": 56,
+    "empty_slots": [],
+    "slot_matrix": {
+      "Dominica": {
+        "Matins": 8,
+        "Lauds": 8,
+        "Prime": 11,
+        "Terce": 2,
+        "Sext": 3,
+        "None": 2,
+        "Vespers": 5,
+        "Compline": 3
+      },
+      "Feria_II": {
+        "Matins": 8,
+        "Lauds": 9,
+        "Prime": 7,
+        "Terce": 2,
+        "Sext": 3,
+        "None": 3,
+        "Vespers": 4,
+        "Compline": 3
+      },
+      "Feria_III": {
+        "Matins": 8,
+        "Lauds": 9,
+        "Prime": 7,
+        "Terce": 2,
+        "Sext": 3,
+        "None": 2,
+        "Vespers": 4,
+        "Compline": 3
+      },
+      "Feria_IV": {
+        "Matins": 9,
+        "Lauds": 10,
+        "Prime": 6,
+        "Terce": 3,
+        "Sext": 3,
+        "None": 3,
+        "Vespers": 4,
+        "Compline": 3
+      },
+      "Feria_V": {
+        "Matins": 7,
+        "Lauds": 11,
+        "Prime": 7,
+        "Terce": 2,
+        "Sext": 2,
+        "None": 2,
+        "Vespers": 5,
+        "Compline": 4
+      },
+      "Feria_VI": {
+        "Matins": 8,
+        "Lauds": 10,
+        "Prime": 7,
+        "Terce": 2,
+        "Sext": 2,
+        "None": 4,
+        "Vespers": 5,
+        "Compline": 4
+      },
+      "Sabbato": {
+        "Matins": 8,
+        "Lauds": 11,
+        "Prime": 7,
+        "Terce": 3,
+        "Sext": 2,
+        "None": 3,
+        "Vespers": 4,
+        "Compline": 4
+      }
+    },
+    "psalms_located": 146,
+    "psalms_total": 150,
+    "psalms_ge_95pct_word_match": 93,
+    "total_ref_words": 29125,
+    "total_matched_words": 25548,
+    "overall_word_accuracy_pct": 87.72,
+    "total_word_replacements": 722,
+    "top_ocr_word_confusions": [
+      {
+        "got": "terra",
+        "ref": "terræ",
+        "count": 10
+      },
+      {
+        "got": "bráchium",
+        "ref": "brácchium",
+        "count": 7
+      },
+      {
+        "got": "mea",
+        "ref": "meæ",
+        "count": 6
+      },
+      {
+        "got": "qua",
+        "ref": "quæ",
+        "count": 5
+      },
+      {
+        "got": "mel",
+        "ref": "mei",
+        "count": 5
+      },
+      {
+        "got": "tua",
+        "ref": "tuæ",
+        "count": 4
+      },
+      {
+        "got": "frenum",
+        "ref": "fænum",
+        "count": 4
+      },
+      {
+        "got": "terre",
+        "ref": "terræ",
+        "count": 3
+      },
+      {
+        "got": "adiutor",
+        "ref": "adjútor",
+        "count": 3
+      },
+      {
+        "got": "intelligit",
+        "ref": "intéllegit",
+        "count": 3
+      },
+      {
+        "got": "Omine",
+        "ref": "Dómine",
+        "count": 3
+      },
+      {
+        "got": "Uam",
+        "ref": "Quam",
+        "count": 3
+      },
+      {
+        "got": "fœnum",
+        "ref": "fænum",
+        "count": 3
+      },
+      {
+        "got": "aqua",
+        "ref": "aquæ",
+        "count": 3
+      },
+      {
+        "got": "mee",
+        "ref": "meæ",
+        "count": 2
+      },
+      {
+        "got": "justítia",
+        "ref": "justítiæ",
+        "count": 2
+      },
+      {
+        "got": "reternciles",
+        "ref": "æternáles",
+        "count": 2
+      },
+      {
+        "got": "ei us",
+        "ref": "ejus",
+        "count": 2
+      },
+      {
+        "got": "quotidie",
+        "ref": "cotídie",
+        "count": 2
+      },
+      {
+        "got": "D",
+        "ref": "Ad",
+        "count": 2
+      },
+      {
+        "got": "mea",
+        "ref": "meo",
+        "count": 2
+      },
+      {
+        "got": "vestra",
+        "ref": "vestræ",
+        "count": 2
+      },
+      {
+        "got": "Idumáam",
+        "ref": "Idumǽam",
+        "count": 2
+      },
+      {
+        "got": "tmhum",
+        "ref": "tuárum",
+        "count": 2
+      },
+      {
+        "got": "terrææ",
+        "ref": "terræ",
+        "count": 2
+      },
+      {
+        "got": "tue",
+        "ref": "tuæ",
+        "count": 2
+      },
+      {
+        "got": "salátem",
+        "ref": "salútem",
+        "count": 2
+      },
+      {
+        "got": "ZEthíopum",
+        "ref": "Æthíopum",
+        "count": 2
+      },
+      {
+        "got": "u",
+        "ref": "Tu",
+        "count": 2
+      },
+      {
+        "got": "ancílla tua",
+        "ref": "ancíllæ tuæ",
+        "count": 2
+      },
+      {
+        "got": "hec",
+        "ref": "hæc",
+        "count": 2
+      },
+      {
+        "got": "misericórdi re",
+        "ref": "misericórdiæ",
+        "count": 2
+      },
+      {
+        "got": "zetérnum",
+        "ref": "ætérnum",
+        "count": 2
+      },
+      {
+        "got": "locátum",
+        "ref": "locútum",
+        "count": 2
+      },
+      {
+        "got": "imi piórum",
+        "ref": "impiórum",
+        "count": 1
+      },
+      {
+        "got": "dCfiut t",
+        "ref": "défluet",
+        "count": 1
+      },
+      {
+        "got": "genQ tes",
+        "ref": "gentes",
+        "count": 1
+      },
+      {
+        "got": "Ubi",
+        "ref": "tibi",
+        "count": 1
+      },
+      {
+        "got": "intelligite",
+        "ref": "intellégite",
+        "count": 1
+      },
+      {
+        "got": "AppreMndite",
+        "ref": "Apprehéndite",
+        "count": 1
+      },
+      {
+        "got": "allimre",
+        "ref": "ánimæ",
+        "count": 1
+      },
+      {
+        "got": "percussisU",
+        "ref": "percussísti",
+        "count": 1
+      },
+      {
+        "got": "Erba",
+        "ref": "Verba",
+        "count": 1
+      },
+      {
+        "got": "perV eipe",
+        "ref": "pércipe",
+        "count": 1
+      },
+      {
+        "got": "intéllige",
+        "ref": "intéllege",
+        "count": 1
+      },
+      {
+        "got": "loquuntllr",
+        "ref": "loquúntur",
+        "count": 1
+      },
+      {
+        "got": "lingllis",
+        "ref": "linguis",
+        "count": 1
+      },
+      {
+        "got": "Es",
+        "ref": "Dómine",
+        "count": 1
+      },
+      {
+        "got": "Do sw",
+        "ref": "Dómine",
+        "count": 1
+      },
+      {
+        "got": "syna óga",
+        "ref": "synagóga",
+        "count": 1
+      },
+      {
+        "got": "een",
+        "ref": "Justum",
+        "count": 1
+      },
+      {
+        "got": "FIS Ser",
+        "ref": "Dómine Dóminus noster",
+        "count": 1
+      },
+      {
+        "got": "Letábor",
+        "ref": "Lætábor",
+        "count": 1
+      },
+      {
+        "got": "fnimere",
+        "ref": "frámeæ",
+        "count": 1
+      },
+      {
+        "got": "mire",
+        "ref": "fíliæ",
+        "count": 1
+      },
+      {
+        "got": "absconMrunt",
+        "ref": "abscondérunt",
+        "count": 1
+      },
+      {
+        "got": "ctespicis",
+        "ref": "déspicis",
+        "count": 1
+      },
+      {
+        "got": "inquincitce",
+        "ref": "inquinátæ",
+        "count": 1
+      },
+      {
+        "got": "vice",
+        "ref": "viæ",
+        "count": 1
+      },
+      {
+        "got": "sceeuli",
+        "ref": "sǽculi",
+        "count": 1
+      }
+    ]
+  },
+  "psalms": [
+    {
+      "psalm": 1,
+      "slot": "Dominica:Matins",
+      "status": "OK",
+      "ref_words": 95,
+      "got_words": 162,
+      "match_ratio": 0.9684,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "impiórum",
+          "got": "imi piórum"
+        },
+        {
+          "ref": "défluet",
+          "got": "dCfiut t"
+        }
+      ]
+    },
+    {
+      "psalm": 2,
+      "slot": "Dominica:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 145,
+      "got_words": 179,
+      "match_ratio": 0.9517,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "gentes",
+          "got": "genQ tes"
+        },
+        {
+          "ref": "tibi",
+          "got": "Ubi"
+        },
+        {
+          "ref": "intellégite",
+          "got": "intelligite"
+        },
+        {
+          "ref": "Apprehéndite",
+          "got": "AppreMndite"
+        }
+      ]
+    },
+    {
+      "psalm": 3,
+      "slot": "Dominica:Matins",
+      "status": "OK",
+      "ref_words": 90,
+      "got_words": 165,
+      "match_ratio": 0.9222,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "ánimæ",
+          "got": "allimre"
+        },
+        {
+          "ref": "percussísti",
+          "got": "percussisU"
+        }
+      ]
+    },
+    {
+      "psalm": 4,
+      "slot": "Dominica:Compline",
+      "status": "OK",
+      "ref_words": 106,
+      "got_words": 105,
+      "match_ratio": 0.9906,
+      "ocr_diff_count": 0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 5,
+      "slot": "Feria_II:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 170,
+      "got_words": 423,
+      "match_ratio": 0.9588,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Verba",
+          "got": "Erba"
+        },
+        {
+          "ref": "pércipe",
+          "got": "perV eipe"
+        },
+        {
+          "ref": "intéllege",
+          "got": "intéllige"
+        },
+        {
+          "ref": "loquúntur",
+          "got": "loquuntllr"
+        },
+        {
+          "ref": "linguis",
+          "got": "lingllis"
+        }
+      ]
+    },
+    {
+      "psalm": 6,
+      "slot": "Feria_II:Compline",
+      "status": "OK",
+      "ref_words": 123,
+      "got_words": 123,
+      "match_ratio": 0.9756,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Es"
+        }
+      ]
+    },
+    {
+      "psalm": 7,
+      "slot": "Feria_II:Compline",
+      "status": "OK",
+      "ref_words": 213,
+      "got_words": 224,
+      "match_ratio": 0.9812,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Do sw"
+        },
+        {
+          "ref": "synagóga",
+          "got": "syna óga"
+        },
+        {
+          "ref": "Justum",
+          "got": "een"
+        }
+      ]
+    },
+    {
+      "psalm": 8,
+      "slot": "Dominica:Matins",
+      "status": "OK",
+      "ref_words": 110,
+      "got_words": 156,
+      "match_ratio": 0.9455,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine Dóminus noster",
+          "got": "FIS Ser"
+        },
+        {
+          "ref": "quæ",
+          "got": "qua"
+        }
+      ]
+    },
+    {
+      "psalm": 9,
+      "slot": "Dominica:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 477,
+      "got_words": 787,
+      "match_ratio": 0.9686,
+      "ocr_diff_count": 10,
+      "ocr_diffs": [
+        {
+          "ref": "Lætábor",
+          "got": "Letábor"
+        },
+        {
+          "ref": "frámeæ",
+          "got": "fnimere"
+        },
+        {
+          "ref": "fíliæ",
+          "got": "mire"
+        },
+        {
+          "ref": "abscondérunt",
+          "got": "absconMrunt"
+        },
+        {
+          "ref": "déspicis",
+          "got": "ctespicis"
+        },
+        {
+          "ref": "inquinátæ",
+          "got": "inquincitce"
+        },
+        {
+          "ref": "viæ",
+          "got": "vice"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        },
+        {
+          "ref": "sǽculi",
+          "got": "sceeuli"
+        },
+        {
+          "ref": "húmili",
+          "got": "MmiIi"
+        }
+      ]
+    },
+    {
+      "psalm": 10,
+      "status": "NOT_LOCATED",
+      "ref_words": 91,
+      "match_ratio": 0.0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 11,
+      "slot": "Feria_III:Compline",
+      "status": "OK",
+      "ref_words": 101,
+      "got_words": 102,
+      "match_ratio": 0.9406,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Dó M mine"
+        },
+        {
+          "ref": "diminútæ",
+          "got": "diminútze"
+        },
+        {
+          "ref": "terræ",
+          "got": "terre"
+        }
+      ]
+    },
+    {
+      "psalm": 12,
+      "slot": "Feria_III:Compline",
+      "status": "OK",
+      "ref_words": 82,
+      "got_words": 81,
+      "match_ratio": 0.9756,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "Úsquequo",
+          "got": "iæ"
+        }
+      ]
+    },
+    {
+      "psalm": 13,
+      "slot": "Feria_II:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 159,
+      "got_words": 167,
+      "match_ratio": 0.8553,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Dixit",
+          "got": "FO je"
+        },
+        {
+          "ref": "intéllegens",
+          "got": "intélligens"
+        },
+        {
+          "ref": "inútiles",
+          "got": "inátiles"
+        },
+        {
+          "ref": "ínopis",
+          "got": "fnopis"
+        },
+        {
+          "ref": "suæ",
+          "got": "sue"
+        },
+        {
+          "ref": "lætábitur",
+          "got": "lzetábitur"
+        }
+      ]
+    },
+    {
+      "psalm": 14,
+      "slot": "Feria_II:Matins",
+      "status": "OK",
+      "ref_words": 84,
+      "got_words": 117,
+      "match_ratio": 0.9643,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Do"
+        },
+        {
+          "ref": "gloríficat",
+          "got": "egloríficat"
+        }
+      ]
+    },
+    {
+      "psalm": 15,
+      "slot": "Feria_III:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 151,
+      "got_words": 162,
+      "match_ratio": 0.9338,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "Consérva",
+          "got": "ea"
+        },
+        {
+          "ref": "Multiplicátæ",
+          "got": "Multiplicáta"
+        },
+        {
+          "ref": "hereditátem",
+          "got": "heréditas tem"
+        },
+        {
+          "ref": "præcláris",
+          "got": "pracláris"
+        },
+        {
+          "ref": "lætátum",
+          "got": "lzetátum"
+        },
+        {
+          "ref": "et",
+          "got": "es"
+        },
+        {
+          "ref": "vitæ",
+          "got": "vita"
+        },
+        {
+          "ref": "lætítia",
+          "got": "lzetítia"
+        }
+      ]
+    },
+    {
+      "psalm": 16,
+      "slot": "Feria_II:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 206,
+      "got_words": 237,
+      "match_ratio": 0.9223,
+      "ocr_diff_count": 9,
+      "ocr_diffs": [
+        {
+          "ref": "Exáudi",
+          "got": "av"
+        },
+        {
+          "ref": "æquitátes",
+          "got": "zequitátes"
+        },
+        {
+          "ref": "déxteræ tuæ",
+          "got": "déxtera tug"
+        },
+        {
+          "ref": "afflixérunt",
+          "got": "affiixérunt"
+        },
+        {
+          "ref": "prædam",
+          "got": "predam"
+        },
+        {
+          "ref": "prǽveni",
+          "got": "préveni"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tua"
+        },
+        {
+          "ref": "satiábor",
+          "got": "Ssatiábor"
+        },
+        {
+          "ref": "apparúerit",
+          "got": "appardúerit"
+        }
+      ]
+    },
+    {
+      "psalm": 17,
+      "slot": "Feria_II:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 639,
+      "got_words": 726,
+      "match_ratio": 0.7606,
+      "ocr_diff_count": 18,
+      "ocr_diffs": [
+        {
+          "ref": "Díligam",
+          "got": "Tee"
+        },
+        {
+          "ref": "adjútor",
+          "got": "adiutor"
+        },
+        {
+          "ref": "ignis a",
+          "got": "ienis"
+        },
+        {
+          "ref": "núbibus",
+          "got": "nábibus"
+        },
+        {
+          "ref": "Præ",
+          "got": "Pra"
+        },
+        {
+          "ref": "grando",
+          "got": "erando"
+        },
+        {
+          "ref": "assúmpsit",
+          "got": "assámpsit"
+        },
+        {
+          "ref": "meis",
+          "got": "ineis"
+        },
+        {
+          "ref": "Prævenérunt",
+          "got": "Prevenérunt"
+        },
+        {
+          "ref": "meæ",
+          "got": "mee"
+        },
+        {
+          "ref": "edúxit",
+          "got": "edáxit"
+        },
+        {
+          "ref": "Quia",
+          "got": "Ouia"
+        },
+        {
+          "ref": "Quóniam",
+          "got": "Ouóniam"
+        },
+        {
+          "ref": "Et",
+          "got": "Ant"
+        },
+        {
+          "ref": "eléctus",
+          "got": "eiéctus me"
+        },
+        {
+          "ref": "ante",
+          "got": "antc"
+        },
+        {
+          "ref": "salútis",
+          "got": "salátis"
+        },
+        {
+          "ref": "salútes",
+          "got": "salátes"
+        }
+      ]
+    },
+    {
+      "psalm": 18,
+      "slot": "Feria_II:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 186,
+      "got_words": 202,
+      "match_ratio": 0.9516,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Cæli",
+          "got": "iEli"
+        },
+        {
+          "ref": "Lex",
+          "got": "EX"
+        },
+        {
+          "ref": "immaculáta",
+          "got": "immacuL lata"
+        },
+        {
+          "ref": "retribútio",
+          "got": "retriMtio"
+        },
+        {
+          "ref": "intéllegit",
+          "got": "intelligit"
+        },
+        {
+          "ref": "redémptor",
+          "got": "reMmptor"
+        }
+      ]
+    },
+    {
+      "psalm": 19,
+      "slot": "Feria_II:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 113,
+      "got_words": 129,
+      "match_ratio": 0.9292,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Exáudiat",
+          "got": "S3 Xáudiat"
+        },
+        {
+          "ref": "Dóminus",
+          "got": "DómimS j] nus"
+        },
+        {
+          "ref": "Lætábimur",
+          "got": "Latábimur"
+        },
+        {
+          "ref": "Ímpleat",
+          "got": "Imnpleat"
+        },
+        {
+          "ref": "cælo",
+          "got": "celo"
+        }
+      ]
+    },
+    {
+      "psalm": 20,
+      "slot": "Feria_II:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 167,
+      "got_words": 180,
+      "match_ratio": 0.9641,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Omine"
+        },
+        {
+          "ref": "et",
+          "got": "iet"
+        },
+        {
+          "ref": "lætificábis",
+          "got": "lztificábis"
+        },
+        {
+          "ref": "præparábis",
+          "got": "praparábis"
+        }
+      ]
+    },
+    {
+      "psalm": 21,
+      "slot": "Feria_VI:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 402,
+      "got_words": 423,
+      "match_ratio": 0.9677,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "Deus",
+          "got": "FE"
+        },
+        {
+          "ref": "réspice",
+          "got": "ré Hey Spice"
+        },
+        {
+          "ref": "Circumdedérunt",
+          "got": "Viren caenn"
+        },
+        {
+          "ref": "effúsus",
+          "got": "effásus"
+        },
+        {
+          "ref": "púlverem",
+          "got": "pálverem"
+        },
+        {
+          "ref": "frátribus",
+          "got": "fráiribus"
+        },
+        {
+          "ref": "Qui",
+          "got": "ur"
+        }
+      ]
+    },
+    {
+      "psalm": 22,
+      "slot": "Feria_V:Prime",
+      "status": "OK",
+      "ref_words": 93,
+      "got_words": 179,
+      "match_ratio": 0.9677,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "páscuæ",
+          "got": "páscua"
+        },
+        {
+          "ref": "justítiæ",
+          "got": "justítia"
+        },
+        {
+          "ref": "umbræ",
+          "got": "umbra"
+        }
+      ]
+    },
+    {
+      "psalm": 23,
+      "slot": "Feria_II:Prime",
+      "status": "OK",
+      "ref_words": 121,
+      "got_words": 121,
+      "match_ratio": 0.9752,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dómini",
+          "got": "nómini"
+        },
+        {
+          "ref": "æternáles",
+          "got": "reternciles"
+        },
+        {
+          "ref": "æternáles",
+          "got": "reternciles"
+        }
+      ]
+    },
+    {
+      "psalm": 24,
+      "slot": "Feria_III:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 246,
+      "got_words": 265,
+      "match_ratio": 0.9593,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "Ad",
+          "got": "UoY e"
+        },
+        {
+          "ref": "quæ a",
+          "got": "qua"
+        },
+        {
+          "ref": "Dulcis",
+          "got": "LI"
+        },
+        {
+          "ref": "Univérsæ viæ",
+          "got": "Univérse vie"
+        },
+        {
+          "ref": "peccáto",
+          "got": "peccátq"
+        },
+        {
+          "ref": "homo",
+          "got": "bomo"
+        },
+        {
+          "ref": "Óculi",
+          "got": "d ees"
+        },
+        {
+          "ref": "multiplicátæ",
+          "got": "multiplicátee"
+        }
+      ]
+    },
+    {
+      "psalm": 25,
+      "slot": "Feria_IV:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 133,
+      "got_words": 133,
+      "match_ratio": 0.9549,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Júdica me",
+          "got": "RIS asónan"
+        },
+        {
+          "ref": "mea",
+          "got": "ES"
+        },
+        {
+          "ref": "circúmdabo",
+          "got": "circámdabo"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tus"
+        },
+        {
+          "ref": "benedícam",
+          "got": "bénediceam"
+        }
+      ]
+    },
+    {
+      "psalm": 26,
+      "slot": "Feria_II:Terce",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 228,
+      "got_words": 305,
+      "match_ratio": 0.9035,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "vitæ meæ a",
+          "got": "vita mea"
+        },
+        {
+          "ref": "pétii",
+          "got": "petti"
+        },
+        {
+          "ref": "vitæ meæ",
+          "got": "vita mea"
+        },
+        {
+          "ref": "Adjútor",
+          "got": "' AdjtHor"
+        },
+        {
+          "ref": "salutáris",
+          "got": "saluta ipsórum ris"
+        },
+        {
+          "ref": "me",
+          "got": "redde retributiónem eome"
+        },
+        {
+          "ref": "Legem",
+          "got": "Quóniam non intellexeLegem"
+        }
+      ]
+    },
+    {
+      "psalm": 27,
+      "slot": "Feria_II:Terce",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 155,
+      "got_words": 124,
+      "match_ratio": 0.3742,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "extóllo",
+          "got": "extolio Dóminus"
+        }
+      ]
+    },
+    {
+      "psalm": 28,
+      "slot": "Feria_II:Lauds",
+      "status": "OK",
+      "ref_words": 112,
+      "got_words": 184,
+      "match_ratio": 0.9821,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Afférte",
+          "got": "FfCrte"
+        },
+        {
+          "ref": "flammam",
+          "got": "fiammam"
+        }
+      ]
+    },
+    {
+      "psalm": 29,
+      "slot": "Feria_II:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 152,
+      "got_words": 70,
+      "match_ratio": 0.4342,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "eduxísti",
+          "got": "eduxísii"
+        },
+        {
+          "ref": "voluntáte",
+          "got": "volunitáte"
+        },
+        {
+          "ref": "lætítia",
+          "got": "lztítia"
+        }
+      ]
+    },
+    {
+      "psalm": 30,
+      "slot": "Feria_II:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 361,
+      "got_words": 432,
+      "match_ratio": 0.9474,
+      "ocr_diff_count": 13,
+      "ocr_diffs": [
+        {
+          "ref": "In",
+          "got": "N"
+        },
+        {
+          "ref": "sperávi",
+          "got": "spenlvi"
+        },
+        {
+          "ref": "confúndar",
+          "got": "conftindar"
+        },
+        {
+          "ref": "refúgii",
+          "got": "reftigii"
+        },
+        {
+          "ref": "dedúces",
+          "got": "dedtices"
+        },
+        {
+          "ref": "enútries",
+          "got": "entitries"
+        },
+        {
+          "ref": "lætábor",
+          "got": "Iretabor"
+        },
+        {
+          "ref": "foras",
+          "got": "foms"
+        },
+        {
+          "ref": "fiant",
+          "got": "tiant"
+        },
+        {
+          "ref": "Quam",
+          "got": "Uam"
+        },
+        {
+          "ref": "filiórum",
+          "got": "tiliórum"
+        },
+        {
+          "ref": "linguárum",
+          "got": "linguclr um"
+        },
+        {
+          "ref": "abundánter",
+          "got": "abundanteI"
+        }
+      ]
+    },
+    {
+      "psalm": 31,
+      "slot": "Feria_II:None",
+      "status": "OK",
+      "ref_words": 166,
+      "got_words": 171,
+      "match_ratio": 0.9639,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Beáti",
+          "got": "exi Fáti"
+        },
+        {
+          "ref": "remíssæ",
+          "got": "remísisl se"
+        },
+        {
+          "ref": "ærúmna",
+          "got": "erámna"
+        }
+      ]
+    },
+    {
+      "psalm": 32,
+      "slot": "Feria_II:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 238,
+      "got_words": 297,
+      "match_ratio": 0.9454,
+      "ocr_diff_count": 9,
+      "ocr_diffs": [
+        {
+          "ref": "Exsultáte",
+          "got": "CE"
+        },
+        {
+          "ref": "cíthara",
+          "got": "eithara"
+        },
+        {
+          "ref": "decem",
+          "got": "deeem"
+        },
+        {
+          "ref": "cæli",
+          "got": "czeli"
+        },
+        {
+          "ref": "Beáta",
+          "got": "Bu"
+        },
+        {
+          "ref": "intéllegit",
+          "got": "intelligit"
+        },
+        {
+          "ref": "salvátur",
+          "got": "salvábitur"
+        },
+        {
+          "ref": "multitúdine virtútis",
+          "got": "multittidine virttitis"
+        },
+        {
+          "ref": "virtútis",
+          "got": "virttitis"
+        }
+      ]
+    },
+    {
+      "psalm": 33,
+      "slot": "Feria_IV:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 238,
+      "got_words": 240,
+      "match_ratio": 0.9664,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "vestræ",
+          "got": "vestre"
+        },
+        {
+          "ref": "Iste",
+          "got": "Ipse"
+        },
+        {
+          "ref": "Veníte",
+          "got": "ME"
+        },
+        {
+          "ref": "lábia",
+          "got": "Jábia"
+        },
+        {
+          "ref": "Multæ",
+          "got": "Multe"
+        }
+      ]
+    },
+    {
+      "psalm": 34,
+      "slot": "Feria_III:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 355,
+      "got_words": 296,
+      "match_ratio": 0.6845,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "impugnántes",
+          "got": "impugncintes"
+        },
+        {
+          "ref": "dic",
+          "got": "die"
+        },
+        {
+          "ref": "iníqui",
+          "got": "infD qui"
+        },
+        {
+          "ref": "Erubéscant",
+          "got": "ErubCscant"
+        }
+      ]
+    },
+    {
+      "psalm": 35,
+      "slot": "Feria_V:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 146,
+      "got_words": 340,
+      "match_ratio": 0.9726,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "delínquat",
+          "got": "delinD quat"
+        },
+        {
+          "ref": "ejus",
+          "got": "ei us"
+        },
+        {
+          "ref": "intellégere",
+          "got": "intellígere"
+        },
+        {
+          "ref": "supérbiæ",
+          "got": "superbíre"
+        }
+      ]
+    },
+    {
+      "psalm": 36,
+      "slot": "Feria_III:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 451,
+      "got_words": 517,
+      "match_ratio": 0.9667,
+      "ocr_diff_count": 11,
+      "ocr_diffs": [
+        {
+          "ref": "fænum",
+          "got": "fœnum"
+        },
+        {
+          "ref": "malignántur",
+          "got": "malignantm"
+        },
+        {
+          "ref": "deíciant",
+          "got": "dejiciant"
+        },
+        {
+          "ref": "justo",
+          "got": "juffi sto"
+        },
+        {
+          "ref": "brácchia",
+          "got": "bráchia"
+        },
+        {
+          "ref": "hereditábunt",
+          "got": "hereditabullt"
+        },
+        {
+          "ref": "períerint",
+          "got": "perferint"
+        },
+        {
+          "ref": "æquitátem",
+          "got": "equitátem"
+        },
+        {
+          "ref": "relíquiæ",
+          "got": "relíquia"
+        },
+        {
+          "ref": "Injústi",
+          "got": "Injásti"
+        },
+        {
+          "ref": "relíquiæ",
+          "got": "relíquie"
+        }
+      ]
+    },
+    {
+      "psalm": 37,
+      "slot": "Feria_III:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 296,
+      "got_words": 326,
+      "match_ratio": 0.9426,
+      "ocr_diff_count": 10,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "doy"
+        },
+        {
+          "ref": "furóre",
+          "got": "faróte Ne7"
+        },
+        {
+          "ref": "sagíttæ",
+          "got": "sagítte"
+        },
+        {
+          "ref": "infíxæ",
+          "got": "infíxe"
+        },
+        {
+          "ref": "supergréssæ",
+          "got": "supergrésse"
+        },
+        {
+          "ref": "insipiéntiæ",
+          "got": "insipiéntiee"
+        },
+        {
+          "ref": "Afflíctus",
+          "got": "Affllctus"
+        },
+        {
+          "ref": "mei",
+          "got": "meL"
+        },
+        {
+          "ref": "meditabántur",
+          "got": "meditaMntur"
+        },
+        {
+          "ref": "locúti",
+          "got": "10cMi"
+        }
+      ]
+    },
+    {
+      "psalm": 38,
+      "slot": "Feria_III:Matins",
+      "status": "OK",
+      "ref_words": 195,
+      "got_words": 292,
+      "match_ratio": 0.9692,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "conturbátur",
+          "got": "conturMtur"
+        },
+        {
+          "ref": "exspectátio",
+          "got": "l 'xspectatio"
+        },
+        {
+          "ref": "mei",
+          "got": "mel"
+        }
+      ]
+    },
+    {
+      "psalm": 39,
+      "slot": "Feria_III:Terce",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 288,
+      "got_words": 128,
+      "match_ratio": 0.4375,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Exspéctans",
+          "got": "Xspectans"
+        },
+        {
+          "ref": "misériæ",
+          "got": "miscrire"
+        }
+      ]
+    },
+    {
+      "psalm": 40,
+      "slot": "Feria_III:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 175,
+      "got_words": 174,
+      "match_ratio": 0.9429,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "intéllegit",
+          "got": "intelligit"
+        },
+        {
+          "ref": "loquebátur",
+          "got": "loquétur"
+        },
+        {
+          "ref": "Tu autem",
+          "got": "Te auteI '"
+        },
+        {
+          "ref": "mei",
+          "got": "mel"
+        },
+        {
+          "ref": "retríbuam eis",
+          "got": "retrlbuam els"
+        }
+      ]
+    },
+    {
+      "psalm": 41,
+      "slot": "Feria_III:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 201,
+      "got_words": 258,
+      "match_ratio": 0.9602,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "desíderat",
+          "got": "desideQ rat"
+        },
+        {
+          "ref": "cotídie",
+          "got": "quotidie"
+        },
+        {
+          "ref": "tabernáculi",
+          "got": "tabemaculi"
+        },
+        {
+          "ref": "Ad",
+          "got": "D"
+        },
+        {
+          "ref": "Hermóniim a",
+          "got": "HermonHm"
+        },
+        {
+          "ref": "tui",
+          "got": "t"
+        },
+        {
+          "ref": "confringúntur",
+          "got": "confringtintur"
+        }
+      ]
+    },
+    {
+      "psalm": 42,
+      "slot": "Feria_III:Lauds",
+      "status": "OK",
+      "ref_words": 94,
+      "got_words": 238,
+      "match_ratio": 0.9681,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Júdica",
+          "got": "'TU~ica"
+        },
+        {
+          "ref": "discérne",
+          "got": "disa cerne"
+        },
+        {
+          "ref": "hómine",
+          "got": "horriine"
+        }
+      ]
+    },
+    {
+      "psalm": 43,
+      "slot": "Feria_III:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 328,
+      "got_words": 356,
+      "match_ratio": 0.9512,
+      "ocr_diff_count": 12,
+      "ocr_diffs": [
+        {
+          "ref": "afflixísti",
+          "got": "afflixlsti"
+        },
+        {
+          "ref": "gládio",
+          "got": "gl<idio"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        },
+        {
+          "ref": "Nunc",
+          "got": "Une"
+        },
+        {
+          "ref": "meæ",
+          "got": "mea"
+        },
+        {
+          "ref": "afflictiónis",
+          "got": "afllictionis"
+        },
+        {
+          "ref": "Si",
+          "got": "jii"
+        },
+        {
+          "ref": "æstimáti",
+          "got": "stimati"
+        },
+        {
+          "ref": "in",
+          "got": "fn"
+        },
+        {
+          "ref": "inópiæ nostræ",
+          "got": "inópia nostra"
+        },
+        {
+          "ref": "nostræ",
+          "got": "nostra"
+        }
+      ]
+    },
+    {
+      "psalm": 44,
+      "slot": "Feria_IV:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 233,
+      "got_words": 264,
+      "match_ratio": 0.9657,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Eructávit",
+          "got": "Ructavit"
+        },
+        {
+          "ref": "acútæ",
+          "got": "actitre"
+        },
+        {
+          "ref": "circúmdata",
+          "got": "circtimdata"
+        },
+        {
+          "ref": "deprecabúntur",
+          "got": "deprecabtintur"
+        },
+        {
+          "ref": "confitebúntur",
+          "got": "confitebtintur"
+        }
+      ]
+    },
+    {
+      "psalm": 45,
+      "slot": "Feria_IV:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 122,
+      "got_words": 153,
+      "match_ratio": 0.9672,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "adjútor",
+          "got": "adiutor"
+        },
+        {
+          "ref": "turbábitur",
+          "got": "turMbitur"
+        },
+        {
+          "ref": "áuferens",
+          "got": "ciuferens"
+        },
+        {
+          "ref": "quóniam",
+          "got": "quoviam"
+        }
+      ]
+    },
+    {
+      "psalm": 46,
+      "slot": "Feria_II:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 82,
+      "got_words": 164,
+      "match_ratio": 0.9268,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "pláudite",
+          "got": "pl<iudite O"
+        },
+        {
+          "ref": "tubæ",
+          "got": "tuba"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "eleváti",
+          "got": "elevaU"
+        }
+      ]
+    },
+    {
+      "psalm": 47,
+      "slot": "Feria_IV:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 156,
+      "got_words": 177,
+      "match_ratio": 0.9679,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Magnus",
+          "got": "Agnus"
+        },
+        {
+          "ref": "Lætétur",
+          "got": "Latétur"
+        },
+        {
+          "ref": "Judæ",
+          "got": "Juda"
+        },
+        {
+          "ref": "Circúmdate",
+          "got": "Circúámdate"
+        },
+        {
+          "ref": "sǽculi",
+          "got": "seculi"
+        }
+      ]
+    },
+    {
+      "psalm": 48,
+      "slot": "Feria_IV:Matins",
+      "status": "OK",
+      "ref_words": 251,
+      "got_words": 309,
+      "match_ratio": 0.9801,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Audíte hæc",
+          "got": "Hus hac"
+        },
+        {
+          "ref": "eórum",
+          "got": "córum"
+        }
+      ]
+    },
+    {
+      "psalm": 49,
+      "slot": "Feria_IV:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 264,
+      "got_words": 473,
+      "match_ratio": 0.6061,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "loquar",
+          "got": "IlIoquar"
+        },
+        {
+          "ref": "meo",
+          "got": "mea"
+        },
+        {
+          "ref": "meæ",
+          "got": "mea"
+        },
+        {
+          "ref": "feræ",
+          "got": "ferre"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        }
+      ]
+    },
+    {
+      "psalm": 50,
+      "slot": "Feria_IV:Matins",
+      "status": "OK",
+      "ref_words": 227,
+      "got_words": 349,
+      "match_ratio": 0.9692,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Miserére",
+          "got": "st"
+        },
+        {
+          "ref": "proícias",
+          "got": "projicias"
+        },
+        {
+          "ref": "justítiæ",
+          "got": "justítiaæ"
+        }
+      ]
+    },
+    {
+      "psalm": 51,
+      "slot": "Feria_IV:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 119,
+      "got_words": 122,
+      "match_ratio": 0.9496,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Quid",
+          "got": "QU"
+        },
+        {
+          "ref": "acúta",
+          "got": "actita"
+        },
+        {
+          "ref": "déstruet",
+          "got": "ctestruet"
+        },
+        {
+          "ref": "sǽculum",
+          "got": "s eculum"
+        }
+      ]
+    },
+    {
+      "psalm": 52,
+      "slot": "Feria_IV:Prime",
+      "status": "OK",
+      "ref_words": 106,
+      "got_words": 126,
+      "match_ratio": 0.9717,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "vídeat",
+          "got": "vídeas"
+        },
+        {
+          "ref": "intéllegens",
+          "got": "intelligens"
+        }
+      ]
+    },
+    {
+      "psalm": 53,
+      "slot": "Dominica:Prime",
+      "status": "OK",
+      "ref_words": 84,
+      "got_words": 84,
+      "match_ratio": 0.9762,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Deus",
+          "got": "Ds"
+        },
+        {
+          "ref": "meæ",
+          "got": "mea"
+        }
+      ]
+    },
+    {
+      "psalm": 54,
+      "slot": "Feria_IV:Terce",
+      "status": "OK",
+      "ref_words": 310,
+      "got_words": 352,
+      "match_ratio": 0.971,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "nequítiæ",
+          "got": "nequítia"
+        },
+        {
+          "ref": "Ego",
+          "got": "if DGO"
+        },
+        {
+          "ref": "appropinquávit",
+          "got": "appropinqmlvit"
+        }
+      ]
+    },
+    {
+      "psalm": 55,
+      "slot": "Feria_IV:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 155,
+      "got_words": 158,
+      "match_ratio": 0.9742,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Miserére",
+          "got": "RNUIserére"
+        },
+        {
+          "ref": "conculcávit",
+          "got": "conculcá Se59 vit"
+        },
+        {
+          "ref": "quacúmque",
+          "got": "quactimque"
+        },
+        {
+          "ref": "lúmine",
+          "got": "ltimine"
+        }
+      ]
+    },
+    {
+      "psalm": 56,
+      "slot": "Feria_IV:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 150,
+      "got_words": 150,
+      "match_ratio": 0.9267,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "miserére",
+          "got": "miffi serere"
+        },
+        {
+          "ref": "sagíttæ",
+          "got": "saglttre"
+        },
+        {
+          "ref": "acútus",
+          "got": "actibus"
+        },
+        {
+          "ref": "Parátum cor meum",
+          "got": "Parcitum cormeum"
+        },
+        {
+          "ref": "parátum",
+          "got": "parcitum"
+        },
+        {
+          "ref": "cíthara exsúrgam dilúculo",
+          "got": "cUhara exstirgam dilticulo"
+        },
+        {
+          "ref": "magnificáta",
+          "got": "magnificc'ita"
+        }
+      ]
+    },
+    {
+      "psalm": 57,
+      "slot": "Feria_IV:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 123,
+      "got_words": 174,
+      "match_ratio": 0.8943,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "vestræ",
+          "got": "vestra"
+        },
+        {
+          "ref": "surdæ",
+          "got": "surda"
+        },
+        {
+          "ref": "Quæ",
+          "got": "Qua"
+        },
+        {
+          "ref": "venéfici",
+          "got": "venetici"
+        },
+        {
+          "ref": "infirméntur",
+          "got": "intirmentur"
+        },
+        {
+          "ref": "quæ fluit",
+          "got": "qua siuit"
+        },
+        {
+          "ref": "intellégerent spinæ vestræ",
+          "got": "intelligerent spina vestra"
+        },
+        {
+          "ref": "útique",
+          "got": "uLque"
+        }
+      ]
+    },
+    {
+      "psalm": 58,
+      "slot": "Feria_IV:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 235,
+      "got_words": 238,
+      "match_ratio": 0.9745,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Éripe",
+          "got": "[jas] Ripe"
+        },
+        {
+          "ref": "osténdet",
+          "got": "sedet"
+        },
+        {
+          "ref": "super inimícos",
+          "got": "suD per ImmlCOS"
+        },
+        {
+          "ref": "mei",
+          "got": "mel"
+        },
+        {
+          "ref": "fínium",
+          "got": "flnium"
+        }
+      ]
+    },
+    {
+      "psalm": 59,
+      "slot": "Feria_IV:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 138,
+      "got_words": 182,
+      "match_ratio": 0.942,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "repulísti",
+          "got": "repu isti"
+        },
+        {
+          "ref": "convállem",
+          "got": "convaUem"
+        },
+        {
+          "ref": "mei",
+          "got": "mel"
+        },
+        {
+          "ref": "olla",
+          "got": "oUa"
+        },
+        {
+          "ref": "calceaméntum",
+          "got": "caleeaméntum"
+        },
+        {
+          "ref": "Idumǽam",
+          "got": "Idumáam"
+        },
+        {
+          "ref": "virtútibus",
+          "got": "virtátibus"
+        }
+      ]
+    },
+    {
+      "psalm": 60,
+      "slot": "Feria_IV:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 97,
+      "got_words": 106,
+      "match_ratio": 0.9381,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Exáudi",
+          "got": "ew"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "adícies",
+          "got": "adjícies"
+        },
+        {
+          "ref": "sǽculi",
+          "got": "séóculi"
+        }
+      ]
+    },
+    {
+      "psalm": 61,
+      "slot": "Feria_V:Matins",
+      "status": "OK",
+      "ref_words": 158,
+      "got_words": 184,
+      "match_ratio": 0.9747,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "irrúitis",
+          "got": "irnlitis"
+        },
+        {
+          "ref": "macériæ depúlsæ",
+          "got": "maceria depúlsa"
+        },
+        {
+          "ref": "benedicébant",
+          "got": "Bénedic eo Ant"
+        }
+      ]
+    },
+    {
+      "psalm": 62,
+      "slot": "Dominica:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 140,
+      "got_words": 307,
+      "match_ratio": 0.95,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "pinguédine repleátur",
+          "got": "pinguectine reple<itur"
+        },
+        {
+          "ref": "tuárum",
+          "got": "tmhum"
+        },
+        {
+          "ref": "adhǽsit",
+          "got": "adha sit"
+        },
+        {
+          "ref": "quæsiérunt",
+          "got": "qUæxiérunt"
+        },
+        {
+          "ref": "terræ",
+          "got": "terrææ"
+        }
+      ]
+    },
+    {
+      "psalm": 63,
+      "slot": "Sabbato:Lauds",
+      "status": "OK",
+      "ref_words": 112,
+      "got_words": 268,
+      "match_ratio": 0.9375,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Exáudi",
+          "got": "ilXaudi"
+        },
+        {
+          "ref": "Conturbáti",
+          "got": "Conturbclti"
+        },
+        {
+          "ref": "laudabúntur",
+          "got": "laudabtintur"
+        }
+      ]
+    },
+    {
+      "psalm": 64,
+      "slot": "Feria_IV:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 154,
+      "got_words": 355,
+      "match_ratio": 0.9416,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "prævaluérunt",
+          "got": "pra valuérunt"
+        },
+        {
+          "ref": "Prǽparans",
+          "got": "Préparans"
+        },
+        {
+          "ref": "poténtia",
+          "got": "poténctuum"
+        },
+        {
+          "ref": "stillicídiis",
+          "got": "stilicídiis"
+        },
+        {
+          "ref": "corónæ",
+          "got": "coróne"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tue"
+        },
+        {
+          "ref": "Indúti",
+          "got": "Indáti"
+        },
+        {
+          "ref": "aríetes",
+          "got": "arfetes"
+        }
+      ]
+    },
+    {
+      "psalm": 65,
+      "slot": "Feria_V:Matins",
+      "status": "OK",
+      "ref_words": 223,
+      "got_words": 278,
+      "match_ratio": 0.9776,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "terra",
+          "got": "tera ra"
+        },
+        {
+          "ref": "ánimæ meæ",
+          "got": "ánima mea"
+        }
+      ]
+    },
+    {
+      "psalm": 66,
+      "slot": "Feria_III:Lauds",
+      "status": "OK",
+      "ref_words": 73,
+      "got_words": 198,
+      "match_ratio": 1.0,
+      "ocr_diff_count": 0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 67,
+      "slot": "Feria_V:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 439,
+      "got_words": 502,
+      "match_ratio": 0.9522,
+      "ocr_diff_count": 10,
+      "ocr_diffs": [
+        {
+          "ref": "Exsúrgat",
+          "got": "d Xsargat"
+        },
+        {
+          "ref": "fúgiant",
+          "got": "fágiant"
+        },
+        {
+          "ref": "suo",
+          "got": "sto"
+        },
+        {
+          "ref": "edúcit",
+          "got": "edácit"
+        },
+        {
+          "ref": "Plúviam",
+          "got": "Pláviam"
+        },
+        {
+          "ref": "beneplácitum",
+          "got": "benephicitum"
+        },
+        {
+          "ref": "cotídie",
+          "got": "quotidie"
+        },
+        {
+          "ref": "juvenculárum",
+          "got": "juvencuhirum"
+        },
+        {
+          "ref": "Néphtali",
+          "got": "Néphthali"
+        },
+        {
+          "ref": "virtútis",
+          "got": "virtlitis"
+        }
+      ]
+    },
+    {
+      "psalm": 68,
+      "slot": "Feria_V:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 480,
+      "got_words": 424,
+      "match_ratio": 0.8063,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "Salvum",
+          "got": "Alvum"
+        },
+        {
+          "ref": "spero",
+          "got": "sRero"
+        },
+        {
+          "ref": "sustínui",
+          "got": "susUnui"
+        },
+        {
+          "ref": "peregrínus",
+          "got": "peregrínum"
+        },
+        {
+          "ref": "misericórdiæ",
+          "got": "miseri cordire"
+        },
+        {
+          "ref": "inhábitet",
+          "got": "iuMbitet"
+        },
+        {
+          "ref": "Deum",
+          "got": "Dominum"
+        }
+      ]
+    },
+    {
+      "psalm": 69,
+      "slot": "Feria_V:Compline",
+      "status": "OK",
+      "ref_words": 70,
+      "got_words": 70,
+      "match_ratio": 0.9714,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "quærunt",
+          "got": "querunt"
+        },
+        {
+          "ref": "Adjútor",
+          "got": "Adiutor"
+        }
+      ]
+    },
+    {
+      "psalm": 70,
+      "slot": "Feria_V:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 328,
+      "got_words": 332,
+      "match_ratio": 0.9482,
+      "ocr_diff_count": 9,
+      "ocr_diffs": [
+        {
+          "ref": "In",
+          "got": "D"
+        },
+        {
+          "ref": "adjútor",
+          "got": "adiutor"
+        },
+        {
+          "ref": "proícias",
+          "got": "projícias"
+        },
+        {
+          "ref": "Confundántur",
+          "got": "osten"
+        },
+        {
+          "ref": "ánimæ meæ",
+          "got": "ánima mee"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tue"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        },
+        {
+          "ref": "quæ",
+          "got": "que"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        }
+      ]
+    },
+    {
+      "psalm": 71,
+      "slot": "Feria_V:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 232,
+      "got_words": 164,
+      "match_ratio": 0.6034,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Æthíopes",
+          "got": "C A< thiopes"
+        },
+        {
+          "ref": "et ínopi",
+          "got": "eUnopi"
+        },
+        {
+          "ref": "fænum",
+          "got": "frenum"
+        }
+      ]
+    },
+    {
+      "psalm": 72,
+      "slot": "Feria_V:Terce",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 309,
+      "got_words": 354,
+      "match_ratio": 0.9644,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "Quam",
+          "got": "Uam"
+        },
+        {
+          "ref": "mei",
+          "got": "mel"
+        },
+        {
+          "ref": "flagellabúntur",
+          "got": "fiagellabUntur"
+        },
+        {
+          "ref": "Ídeo",
+          "got": "Deo"
+        },
+        {
+          "ref": "pópulus",
+          "got": "popuI lus"
+        },
+        {
+          "ref": "reprobávi",
+          "got": "reproMvi"
+        },
+        {
+          "ref": "rédiges",
+          "got": "rectiges"
+        },
+        {
+          "ref": "inflammátum",
+          "got": "infiammatum"
+        }
+      ]
+    },
+    {
+      "psalm": 73,
+      "slot": "Feria_V:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 290,
+      "got_words": 342,
+      "match_ratio": 0.9517,
+      "ocr_diff_count": 12,
+      "ocr_diffs": [
+        {
+          "ref": "Ut",
+          "got": "T"
+        },
+        {
+          "ref": "congregatiónis",
+          "got": "congregátio vis"
+        },
+        {
+          "ref": "jánuas",
+          "got": "ja uvas"
+        },
+        {
+          "ref": "prophéta",
+          "got": "propeta"
+        },
+        {
+          "ref": "Úsquequo",
+          "got": "dde RR"
+        },
+        {
+          "ref": "salútem",
+          "got": "salátem"
+        },
+        {
+          "ref": "confirmásti",
+          "got": "conáirmásti"
+        },
+        {
+          "ref": "Æthíopum",
+          "got": "ZEthíopum"
+        },
+        {
+          "ref": "flúvios",
+          "got": "fiávios"
+        },
+        {
+          "ref": "terræ æstátem",
+          "got": "terre zestátem"
+        },
+        {
+          "ref": "Memor",
+          "got": "yer"
+        },
+        {
+          "ref": "terræ",
+          "got": "terre"
+        }
+      ]
+    },
+    {
+      "psalm": 74,
+      "status": "NOT_LOCATED",
+      "ref_words": 113,
+      "match_ratio": 0.0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 75,
+      "slot": "Feria_V:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 128,
+      "got_words": 113,
+      "match_ratio": 0.8203,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Notus",
+          "got": "Otus"
+        },
+        {
+          "ref": "turbáti",
+          "got": "turbcl ti"
+        },
+        {
+          "ref": "Tu",
+          "got": "u"
+        },
+        {
+          "ref": "mansuétos",
+          "got": "mansuelos"
+        },
+        {
+          "ref": "Vovéte",
+          "got": "VovHe"
+        }
+      ]
+    },
+    {
+      "psalm": 76,
+      "slot": "Feria_VI:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 235,
+      "got_words": 96,
+      "match_ratio": 0.3787,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "aquæ",
+          "got": "aqua"
+        },
+        {
+          "ref": "aquæ",
+          "got": "aqua"
+        },
+        {
+          "ref": "turbátæ",
+          "got": "turbáta"
+        },
+        {
+          "ref": "sagíttæ tuæ",
+          "got": "sagítte tua"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tua"
+        }
+      ]
+    },
+    {
+      "psalm": 77,
+      "slot": "Feria_VI:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 892,
+      "got_words": 1031,
+      "match_ratio": 0.9664,
+      "ocr_diff_count": 19,
+      "ocr_diffs": [
+        {
+          "ref": "suscitávit",
+          "got": "suscihivit"
+        },
+        {
+          "ref": "créditus",
+          "got": "crectitus"
+        },
+        {
+          "ref": "intendéntes",
+          "got": "intendenF tes"
+        },
+        {
+          "ref": "Ægýpti",
+          "got": "h gypti"
+        },
+        {
+          "ref": "Angelórum manducávit",
+          "got": "AngelorummalTducavit"
+        },
+        {
+          "ref": "virtúte",
+          "got": "virtllte"
+        },
+        {
+          "ref": "defecérunt",
+          "got": "det'fecérunt"
+        },
+        {
+          "ref": "revertebántur",
+          "got": "reverteMntur"
+        },
+        {
+          "ref": "dilúculo",
+          "got": "diltlculo"
+        },
+        {
+          "ref": "ore",
+          "got": "are"
+        },
+        {
+          "ref": "caro",
+          "got": "eam"
+        },
+        {
+          "ref": "manus",
+          "got": "man nus"
+        },
+        {
+          "ref": "ærúgini",
+          "got": "rerugini"
+        },
+        {
+          "ref": "indignatiónem",
+          "got": "indignatióne Ro"
+        },
+        {
+          "ref": "sprevit",
+          "got": "spreI l vit"
+        },
+        {
+          "ref": "tabernáculum",
+          "got": "taberm'iculum"
+        },
+        {
+          "ref": "virtútem",
+          "got": "virtiltem"
+        },
+        {
+          "ref": "comédit",
+          "got": "comMit"
+        },
+        {
+          "ref": "intelléctibus",
+          "got": "mtel lectibus"
+        }
+      ]
+    },
+    {
+      "psalm": 78,
+      "slot": "Feria_VI:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 193,
+      "got_words": 217,
+      "match_ratio": 0.9793,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "volatílibus",
+          "got": "volaUlibus"
+        },
+        {
+          "ref": "accendétur",
+          "got": "accenctetur"
+        },
+        {
+          "ref": "líbera",
+          "got": "Ubera"
+        },
+        {
+          "ref": "brácchii",
+          "got": "bráchii"
+        }
+      ]
+    },
+    {
+      "psalm": 79,
+      "slot": "Feria_VI:Terce",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 218,
+      "got_words": 216,
+      "match_ratio": 0.9404,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "lácrimis",
+          "got": "hkrimis"
+        },
+        {
+          "ref": "Víneam",
+          "got": "Ineam"
+        },
+        {
+          "ref": "destruxísti",
+          "got": "destruxfsti"
+        },
+        {
+          "ref": "prætergrediúntur",
+          "got": "pnetergrediuntur"
+        },
+        {
+          "ref": "singuláris",
+          "got": "singuhhis"
+        },
+        {
+          "ref": "fílium",
+          "got": "fmum"
+        }
+      ]
+    },
+    {
+      "psalm": 80,
+      "slot": "Feria_VI:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 184,
+      "got_words": 207,
+      "match_ratio": 0.9565,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Exsultáte",
+          "got": "Couste"
+        },
+        {
+          "ref": "týmpanum",
+          "got": "t manum"
+        },
+        {
+          "ref": "jucúndum",
+          "got": "jucándum"
+        },
+        {
+          "ref": "vestræ",
+          "got": "vestra"
+        },
+        {
+          "ref": "præcéptum",
+          "got": "prz céptum"
+        },
+        {
+          "ref": "audíeris",
+          "got": "audferis"
+        }
+      ]
+    },
+    {
+      "psalm": 81,
+      "slot": "Feria_VI:Terce",
+      "status": "OK",
+      "ref_words": 72,
+      "got_words": 102,
+      "match_ratio": 0.9722,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Úsquequo",
+          "got": "Vsquequo"
+        },
+        {
+          "ref": "justificáte",
+          "got": "justific<ite"
+        }
+      ]
+    },
+    {
+      "psalm": 82,
+      "slot": "Feria_VI:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 183,
+      "got_words": 309,
+      "match_ratio": 0.9617,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Deus",
+          "got": "YS"
+        },
+        {
+          "ref": "Idumæórum",
+          "got": "Idumaórum"
+        },
+        {
+          "ref": "Ismahelítæ",
+          "got": "Ismahelite"
+        },
+        {
+          "ref": "alienígenæ",
+          "got": "alienígenge"
+        },
+        {
+          "ref": "Sísaræ",
+          "got": "Sísare"
+        },
+        {
+          "ref": "quærent",
+          "got": "quarent"
+        }
+      ]
+    },
+    {
+      "psalm": 83,
+      "slot": "Feria_VI:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 160,
+      "got_words": 163,
+      "match_ratio": 0.975,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Quam",
+          "got": "PIS Uam"
+        },
+        {
+          "ref": "tabernácula",
+          "got": "taberAe mácula"
+        },
+        {
+          "ref": "Dómine",
+          "got": "Des"
+        },
+        {
+          "ref": "virtútum",
+          "got": "virtátum"
+        }
+      ]
+    },
+    {
+      "psalm": 84,
+      "slot": "Feria_VI:Lauds",
+      "status": "OK",
+      "ref_words": 145,
+      "got_words": 342,
+      "match_ratio": 0.9655,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Benedixísti",
+          "got": "Enedixisti t"
+        },
+        {
+          "ref": "Verúmtamen",
+          "got": "Vertimtamen"
+        },
+        {
+          "ref": "ambulábit",
+          "got": "ambulabU"
+        }
+      ]
+    },
+    {
+      "psalm": 85,
+      "slot": "Feria_VI:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 234,
+      "got_words": 242,
+      "match_ratio": 0.9444,
+      "ocr_diff_count": 9,
+      "ocr_diffs": [
+        {
+          "ref": "Inclína",
+          "got": "Nn"
+        },
+        {
+          "ref": "lætífica",
+          "got": "lztífica"
+        },
+        {
+          "ref": "multæ",
+          "got": "multe"
+        },
+        {
+          "ref": "meæ",
+          "got": "mea"
+        },
+        {
+          "ref": "lætétur",
+          "got": "letétur"
+        },
+        {
+          "ref": "quæsiérunt",
+          "got": "quzsiérunt"
+        },
+        {
+          "ref": "te",
+          "got": "je"
+        },
+        {
+          "ref": "multæ misericórdiæ",
+          "got": "multa misericórdia"
+        },
+        {
+          "ref": "ancíllæ tuæ",
+          "got": "ancílla tua"
+        }
+      ]
+    },
+    {
+      "psalm": 86,
+      "slot": "Feria_VI:Sext",
+      "status": "OK",
+      "ref_words": 71,
+      "got_words": 72,
+      "match_ratio": 0.9577,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Fundaménta",
+          "got": "per s"
+        },
+        {
+          "ref": "Æthíopum",
+          "got": "ZEthíopum"
+        },
+        {
+          "ref": "fuérunt",
+          "got": "suerunt"
+        }
+      ]
+    },
+    {
+      "psalm": 87,
+      "slot": "Sabbato:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 223,
+      "got_words": 222,
+      "match_ratio": 0.9507,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "clamávi",
+          "got": "claSS mávi"
+        },
+        {
+          "ref": "Æstimátus",
+          "got": "JEstimátus"
+        },
+        {
+          "ref": "præ",
+          "got": "pre"
+        },
+        {
+          "ref": "prævéniet",
+          "got": "pravéniet"
+        },
+        {
+          "ref": "labóribus a",
+          "got": "latuae"
+        }
+      ]
+    },
+    {
+      "psalm": 88,
+      "slot": "Feria_VI:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 593,
+      "got_words": 642,
+      "match_ratio": 0.9595,
+      "ocr_diff_count": 21,
+      "ocr_diffs": [
+        {
+          "ref": "véritas",
+          "got": "verita"
+        },
+        {
+          "ref": "æquábitur",
+          "got": "reqml bitur"
+        },
+        {
+          "ref": "símilis",
+          "got": "slmiUs"
+        },
+        {
+          "ref": "virtútis",
+          "got": "virhltis"
+        },
+        {
+          "ref": "dispersísti",
+          "got": "disperslsti"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        },
+        {
+          "ref": "præparátio",
+          "got": "prreparcltio"
+        },
+        {
+          "ref": "præcédent",
+          "got": "prrecMent"
+        },
+        {
+          "ref": "assúmptio",
+          "got": "asstimptio"
+        },
+        {
+          "ref": "Tunc",
+          "got": "Une"
+        },
+        {
+          "ref": "visióne",
+          "got": "viT sione"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        },
+        {
+          "ref": "meæ",
+          "got": "mea"
+        },
+        {
+          "ref": "præ",
+          "got": "pra"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "quæ procédunt",
+          "got": "qua procectunt"
+        },
+        {
+          "ref": "Tu",
+          "got": "u"
+        },
+        {
+          "ref": "despexísti",
+          "got": "deT spexisti"
+        },
+        {
+          "ref": "transeúntes",
+          "got": "transetintes"
+        },
+        {
+          "ref": "Avertísti",
+          "got": "Avertlsti"
+        },
+        {
+          "ref": "perfudísti",
+          "got": "perfudlsti"
+        }
+      ]
+    },
+    {
+      "psalm": 89,
+      "slot": "Feria_V:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 220,
+      "got_words": 483,
+      "match_ratio": 0.9636,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Omine"
+        },
+        {
+          "ref": "factus",
+          "got": "faD ctus"
+        },
+        {
+          "ref": "sǽculum",
+          "got": "sculum"
+        },
+        {
+          "ref": "quæ prætériit",
+          "got": "que pretériit"
+        },
+        {
+          "ref": "quæ",
+          "got": "qua"
+        }
+      ]
+    },
+    {
+      "psalm": 90,
+      "slot": "Dominica:Compline",
+      "status": "OK",
+      "ref_words": 186,
+      "got_words": 180,
+      "match_ratio": 0.9677,
+      "ocr_diff_count": 0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 91,
+      "slot": "Sabbato:Lauds",
+      "status": "OK",
+      "ref_words": 166,
+      "got_words": 385,
+      "match_ratio": 0.9759,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Bonum",
+          "got": "Onum"
+        },
+        {
+          "ref": "Dómino",
+          "got": "DoB mino"
+        },
+        {
+          "ref": "Altíssime",
+          "got": "AIUssime"
+        }
+      ]
+    },
+    {
+      "psalm": 92,
+      "slot": "Dominica:Lauds",
+      "status": "OK",
+      "ref_words": 64,
+      "got_words": 73,
+      "match_ratio": 0.9375,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "credibília",
+          "got": "credibllia"
+        }
+      ]
+    },
+    {
+      "psalm": 93,
+      "slot": "Sabbato:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 230,
+      "got_words": 237,
+      "match_ratio": 0.9565,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "Dóminus",
+          "got": "Dómis nus"
+        },
+        {
+          "ref": "ultiónum",
+          "got": "ultió BaS7 num"
+        },
+        {
+          "ref": "Intellégite",
+          "got": "Intellígite"
+        },
+        {
+          "ref": "Beátus",
+          "got": "Ds"
+        },
+        {
+          "ref": "lætificavérunt",
+          "got": "Izetificavérunt"
+        },
+        {
+          "ref": "adhǽret",
+          "got": "adhzret"
+        },
+        {
+          "ref": "præcépto",
+          "got": "precépto"
+        },
+        {
+          "ref": "meæ",
+          "got": "meg"
+        }
+      ]
+    },
+    {
+      "psalm": 94,
+      "status": "NOT_LOCATED",
+      "ref_words": 123,
+      "match_ratio": 0.0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 95,
+      "slot": "Feria_III:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 155,
+      "got_words": 215,
+      "match_ratio": 0.9484,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Cantáte",
+          "got": "tue"
+        },
+        {
+          "ref": "terræ",
+          "got": "terre"
+        },
+        {
+          "ref": "Læténtur cæli",
+          "got": "Laténtur czeli"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "æquitáte",
+          "got": "zquitáte"
+        }
+      ]
+    },
+    {
+      "psalm": 96,
+      "slot": "Feria_IV:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 135,
+      "got_words": 146,
+      "match_ratio": 0.9407,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "inflammábit",
+          "got": "in lammabit"
+        },
+        {
+          "ref": "fúlgura",
+          "got": "ftilgura"
+        },
+        {
+          "ref": "fluxérunt a",
+          "got": "luxérunt"
+        },
+        {
+          "ref": "cæli",
+          "got": "c eli"
+        },
+        {
+          "ref": "simulácris",
+          "got": "simularris"
+        },
+        {
+          "ref": "lætáta",
+          "got": "l etata"
+        }
+      ]
+    },
+    {
+      "psalm": 97,
+      "slot": "Feria_V:Prime",
+      "status": "OK",
+      "ref_words": 106,
+      "got_words": 166,
+      "match_ratio": 0.9717,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "cánticum",
+          "got": "cantiC cum"
+        },
+        {
+          "ref": "brácchium",
+          "got": "bráchium"
+        }
+      ]
+    },
+    {
+      "psalm": 98,
+      "slot": "Feria_VI:Prime",
+      "status": "OK",
+      "ref_words": 121,
+      "got_words": 182,
+      "match_ratio": 0.9835,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "irascántur",
+          "got": "iraD scantur"
+        },
+        {
+          "ref": "sacerdótibus",
+          "got": "saserdótibus"
+        }
+      ]
+    },
+    {
+      "psalm": 99,
+      "slot": "Dominica:Prime",
+      "status": "OK",
+      "ref_words": 63,
+      "got_words": 137,
+      "match_ratio": 0.9683,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "terra",
+          "got": "terc ra"
+        }
+      ]
+    },
+    {
+      "psalm": 100,
+      "slot": "Feria_IV:Lauds",
+      "status": "OK",
+      "ref_words": 108,
+      "got_words": 274,
+      "match_ratio": 0.9722,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "judícium",
+          "got": "judim cium"
+        },
+        {
+          "ref": "injústam",
+          "got": "iniustam"
+        }
+      ]
+    },
+    {
+      "psalm": 101,
+      "slot": "Sabbato:Terce",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 320,
+      "got_words": 365,
+      "match_ratio": 0.9563,
+      "ocr_diff_count": 10,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Ée omine"
+        },
+        {
+          "ref": "oratiónem",
+          "got": "oraPA tiónem"
+        },
+        {
+          "ref": "quacúmque",
+          "got": "quacámque"
+        },
+        {
+          "ref": "fænum",
+          "got": "fœnum"
+        },
+        {
+          "ref": "fænum",
+          "got": "feenum"
+        },
+        {
+          "ref": "Tu",
+          "got": "qu"
+        },
+        {
+          "ref": "hæc",
+          "got": "hec"
+        },
+        {
+          "ref": "cælo",
+          "got": "ezelo"
+        },
+        {
+          "ref": "Respóndit",
+          "got": "Dre"
+        },
+        {
+          "ref": "Fílii",
+          "got": "Fíli"
+        }
+      ]
+    },
+    {
+      "psalm": 102,
+      "slot": "Sabbato:Compline",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 250,
+      "got_words": 257,
+      "match_ratio": 0.968,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Bénedic",
+          "got": "D"
+        },
+        {
+          "ref": "quæ",
+          "got": "qua"
+        },
+        {
+          "ref": "cæli a",
+          "got": "celi"
+        },
+        {
+          "ref": "pater",
+          "got": "paQ ter"
+        },
+        {
+          "ref": "fænum",
+          "got": "senum"
+        },
+        {
+          "ref": "cælo",
+          "got": "czelo"
+        }
+      ]
+    },
+    {
+      "psalm": 103,
+      "slot": "Sabbato:Sext",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 379,
+      "got_words": 403,
+      "match_ratio": 0.9604,
+      "ocr_diff_count": 9,
+      "ocr_diffs": [
+        {
+          "ref": "sǽculum",
+          "got": "scecuIurn"
+        },
+        {
+          "ref": "fúgient a",
+          "got": "fligient"
+        },
+        {
+          "ref": "Rigans",
+          "got": "Igans"
+        },
+        {
+          "ref": "superióribus",
+          "got": "supeR rioribus"
+        },
+        {
+          "ref": "Prodúcens fænum",
+          "got": "Prodlicens frenum"
+        },
+        {
+          "ref": "servitúti",
+          "got": "servitliti"
+        },
+        {
+          "ref": "collocabúntur",
+          "got": "collocablllltur"
+        },
+        {
+          "ref": "Quam",
+          "got": "Uam"
+        },
+        {
+          "ref": "sǽculum lætábitur",
+          "got": "sa óculum Iretabitur"
+        }
+      ]
+    },
+    {
+      "psalm": 104,
+      "slot": "Sabbato:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 454,
+      "got_words": 542,
+      "match_ratio": 0.9758,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "lætétur",
+          "got": "lzetétur"
+        },
+        {
+          "ref": "quæréntium",
+          "got": "quaréntium"
+        },
+        {
+          "ref": "pertránsiit",
+          "got": "pertninsiit"
+        },
+        {
+          "ref": "inflammávit",
+          "got": "infiammavit"
+        },
+        {
+          "ref": "obscurávit",
+          "got": "obm curávit"
+        },
+        {
+          "ref": "fænum",
+          "got": "frenum"
+        },
+        {
+          "ref": "illis",
+          "got": "ibis"
+        }
+      ]
+    },
+    {
+      "psalm": 105,
+      "slot": "Sabbato:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 552,
+      "got_words": 610,
+      "match_ratio": 0.9511,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "vísita",
+          "got": "uisita"
+        },
+        {
+          "ref": "lætándum",
+          "got": "latandum"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tua"
+        },
+        {
+          "ref": "misericórdiæ tuæ",
+          "got": "misericórdia tua"
+        },
+        {
+          "ref": "fænum",
+          "got": "frenum"
+        },
+        {
+          "ref": "deíceret",
+          "got": "dejíceret"
+        },
+        {
+          "ref": "sacrificavérunt",
+          "got": "sacrificárerunt"
+        },
+        {
+          "ref": "pœnítuit",
+          "got": "peenítuit"
+        }
+      ]
+    },
+    {
+      "psalm": 106,
+      "slot": "Sabbato:Matins",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 459,
+      "got_words": 585,
+      "match_ratio": 0.9673,
+      "ocr_diff_count": 10,
+      "ocr_diffs": [
+        {
+          "ref": "Confitémini",
+          "got": "VejOnftémini"
+        },
+        {
+          "ref": "misericórdiæ",
+          "got": "misericórdi re"
+        },
+        {
+          "ref": "elóquia",
+          "got": "e16 quia"
+        },
+        {
+          "ref": "misericórdiæ",
+          "got": "miC sericórdiæ"
+        },
+        {
+          "ref": "ǽreas",
+          "got": "beas"
+        },
+        {
+          "ref": "injustítias",
+          "got": "injust tias"
+        },
+        {
+          "ref": "misericórdiæ",
+          "got": "misericórdi re"
+        },
+        {
+          "ref": "moti",
+          "got": "mot"
+        },
+        {
+          "ref": "erráre",
+          "got": "emire"
+        },
+        {
+          "ref": "lætabúntur",
+          "got": "IretabUntur"
+        }
+      ]
+    },
+    {
+      "psalm": 107,
+      "slot": "Sabbato:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 154,
+      "got_words": 172,
+      "match_ratio": 0.974,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Parátum",
+          "got": "DA"
+        },
+        {
+          "ref": "meæ",
+          "got": "mee"
+        },
+        {
+          "ref": "alienígenæ",
+          "got": "alienígenz"
+        },
+        {
+          "ref": "Idumǽam",
+          "got": "Idumáam"
+        }
+      ]
+    },
+    {
+      "psalm": 108,
+      "slot": "Sabbato:None",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 369,
+      "got_words": 413,
+      "match_ratio": 0.9621,
+      "ocr_diff_count": 9,
+      "ocr_diffs": [
+        {
+          "ref": "Deus",
+          "got": "oy"
+        },
+        {
+          "ref": "Locúti",
+          "got": "Locáti"
+        },
+        {
+          "ref": "gratis",
+          "got": "erátis"
+        },
+        {
+          "ref": "fænerátor",
+          "got": "fenerátor"
+        },
+        {
+          "ref": "In",
+          "got": "j"
+        },
+        {
+          "ref": "persecútus",
+          "got": "persecátus"
+        },
+        {
+          "ref": "præcíngitur",
+          "got": "precíngitur"
+        },
+        {
+          "ref": "détrahunt",
+          "got": "détrabunt"
+        },
+        {
+          "ref": "fáceret a",
+          "got": "fa ceret"
+        }
+      ]
+    },
+    {
+      "psalm": 109,
+      "slot": "Dominica:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 84,
+      "got_words": 96,
+      "match_ratio": 0.869,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Dixit",
+          "got": "Foy"
+        },
+        {
+          "ref": "virtútis tuæ",
+          "got": "virtátis tug"
+        },
+        {
+          "ref": "pœnitébit",
+          "got": "panitébit"
+        },
+        {
+          "ref": "ætérnum",
+          "got": "zetérnum"
+        },
+        {
+          "ref": "iræ suæ",
+          "got": "ire sue"
+        },
+        {
+          "ref": "Judicábit",
+          "got": "jJudicábit"
+        }
+      ]
+    },
+    {
+      "psalm": 110,
+      "slot": "Dominica:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 109,
+      "got_words": 122,
+      "match_ratio": 0.9358,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Confitébor",
+          "got": "Yon"
+        },
+        {
+          "ref": "virtútem",
+          "got": "virtátem"
+        },
+        {
+          "ref": "sǽculum sǽculi",
+          "got": "sécuJum æóculi"
+        },
+        {
+          "ref": "æquitáte",
+          "got": "zequitáte"
+        }
+      ]
+    },
+    {
+      "psalm": 111,
+      "slot": "Dominica:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 111,
+      "got_words": 125,
+      "match_ratio": 0.9459,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Beátus",
+          "got": "D"
+        },
+        {
+          "ref": "divítiæ",
+          "got": "divítizee"
+        },
+        {
+          "ref": "sǽculi",
+          "got": "sá óculi"
+        },
+        {
+          "ref": "Jucúndus",
+          "got": "Jucándus"
+        },
+        {
+          "ref": "ætérnum",
+          "got": "zetérnum"
+        },
+        {
+          "ref": "ætérna",
+          "got": "zsetérna"
+        }
+      ]
+    },
+    {
+      "psalm": 112,
+      "slot": "Dominica:Vespers",
+      "status": "OK",
+      "ref_words": 80,
+      "got_words": 89,
+      "match_ratio": 0.9375,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Laudáte",
+          "got": "Ll"
+        },
+        {
+          "ref": "laudábile",
+          "got": "Jaudábile"
+        }
+      ]
+    },
+    {
+      "psalm": 113,
+      "slot": "Dominica:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 270,
+      "got_words": 283,
+      "match_ratio": 0.9444,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "In",
+          "got": "Hs"
+        },
+        {
+          "ref": "Ægýpto",
+          "got": "Egypto"
+        },
+        {
+          "ref": "aríetes",
+          "got": "arífetes"
+        },
+        {
+          "ref": "quæcúmque",
+          "got": "quacúmque"
+        },
+        {
+          "ref": "Israël",
+          "got": "Isra l"
+        },
+        {
+          "ref": "Adíciat",
+          "got": "Adjíciat"
+        },
+        {
+          "ref": "Cælum",
+          "got": "Calum"
+        }
+      ]
+    },
+    {
+      "psalm": 114,
+      "slot": "Feria_II:Vespers",
+      "status": "OK",
+      "ref_words": 84,
+      "got_words": 100,
+      "match_ratio": 0.9405,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Diléxi",
+          "got": "FA Lexi"
+        },
+        {
+          "ref": "exáudiet",
+          "got": "exHO áudiet"
+        },
+        {
+          "ref": "meæ",
+          "got": "mea"
+        }
+      ]
+    },
+    {
+      "psalm": 115,
+      "slot": "Feria_II:Vespers",
+      "status": "OK",
+      "ref_words": 89,
+      "got_words": 104,
+      "match_ratio": 0.9551,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Crédidi",
+          "got": "Rene"
+        },
+        {
+          "ref": "quæ",
+          "got": "qua"
+        },
+        {
+          "ref": "ancíllæ tuæ",
+          "got": "ancílla tua"
+        }
+      ]
+    },
+    {
+      "psalm": 116,
+      "slot": "Feria_II:Lauds",
+      "status": "OK",
+      "ref_words": 21,
+      "got_words": 83,
+      "match_ratio": 0.9524,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "Laudáte",
+          "got": "T t"
+        }
+      ]
+    },
+    {
+      "psalm": 117,
+      "slot": "Dominica:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 311,
+      "got_words": 343,
+      "match_ratio": 0.9743,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "speráre",
+          "got": "spen'lre"
+        },
+        {
+          "ref": "circuiérunt",
+          "got": "circlllerunt"
+        },
+        {
+          "ref": "justítiæ",
+          "got": "justítia"
+        },
+        {
+          "ref": "ædificántes",
+          "got": "dificantes"
+        },
+        {
+          "ref": "confitébor",
+          "got": "contHebor"
+        },
+        {
+          "ref": "exaudísti",
+          "got": "exauuisti"
+        }
+      ]
+    },
+    {
+      "psalm": 118,
+      "slot": "Dominica:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 1778,
+      "got_words": 845,
+      "match_ratio": 0.1676,
+      "ocr_diff_count": 8,
+      "ocr_diffs": [
+        {
+          "ref": "Beáti",
+          "got": "Drs"
+        },
+        {
+          "ref": "viæ meæ",
+          "got": "viz mea"
+        },
+        {
+          "ref": "Retríbue",
+          "got": "oot"
+        },
+        {
+          "ref": "tuæ Adhǽsit",
+          "got": "tug Adhésit"
+        },
+        {
+          "ref": "tǽdio",
+          "got": "tédio"
+        },
+        {
+          "ref": "et",
+          "got": "eL"
+        },
+        {
+          "ref": "Adhǽsi",
+          "got": "Adhási"
+        },
+        {
+          "ref": "scrutábor legem tuam",
+          "got": "Fílii"
+        }
+      ]
+    },
+    {
+      "psalm": 119,
+      "slot": "Feria_II:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 64,
+      "got_words": 78,
+      "match_ratio": 0.9062,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Ad",
+          "got": "D"
+        },
+        {
+          "ref": "tribulárer",
+          "got": "tribuH larer"
+        },
+        {
+          "ref": "Sagíttæ",
+          "got": "Sagítta"
+        },
+        {
+          "ref": "acútæ",
+          "got": "adita"
+        }
+      ]
+    },
+    {
+      "psalm": 120,
+      "slot": "Feria_II:Vespers",
+      "status": "OK",
+      "ref_words": 80,
+      "got_words": 100,
+      "match_ratio": 0.9875,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "Levávi",
+          "got": "Evavi"
+        }
+      ]
+    },
+    {
+      "psalm": 121,
+      "slot": "Feria_II:Vespers",
+      "status": "OK",
+      "ref_words": 90,
+      "got_words": 106,
+      "match_ratio": 0.9667,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Lætátus",
+          "got": "lEtatus"
+        },
+        {
+          "ref": "quæ",
+          "got": "L qua"
+        },
+        {
+          "ref": "Jerúsalem",
+          "got": "Jentsalem"
+        }
+      ]
+    },
+    {
+      "psalm": 122,
+      "slot": "Feria_III:Vespers",
+      "status": "OK",
+      "ref_words": 55,
+      "got_words": 70,
+      "match_ratio": 0.9818,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "Ad",
+          "got": "f ' D"
+        }
+      ]
+    },
+    {
+      "psalm": 123,
+      "slot": "Feria_III:Vespers",
+      "status": "OK",
+      "ref_words": 80,
+      "got_words": 101,
+      "match_ratio": 0.9875,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "nunc",
+          "got": "ilunc"
+        }
+      ]
+    },
+    {
+      "psalm": 124,
+      "slot": "Feria_III:Vespers",
+      "status": "OK",
+      "ref_words": 67,
+      "got_words": 90,
+      "match_ratio": 0.9403,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dómino",
+          "got": "DomiQ no"
+        },
+        {
+          "ref": "circúitu",
+          "got": "cirdlitu"
+        },
+        {
+          "ref": "sǽculum",
+          "got": "sc eculum"
+        }
+      ]
+    },
+    {
+      "psalm": 125,
+      "slot": "Feria_III:Vespers",
+      "status": "OK",
+      "ref_words": 65,
+      "got_words": 80,
+      "match_ratio": 0.9538,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "pomine"
+        },
+        {
+          "ref": "flebant",
+          "got": "fiébant"
+        }
+      ]
+    },
+    {
+      "psalm": 126,
+      "status": "NOT_LOCATED",
+      "ref_words": 68,
+      "match_ratio": 0.0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 127,
+      "slot": "Feria_IV:Vespers",
+      "status": "OK",
+      "ref_words": 67,
+      "got_words": 81,
+      "match_ratio": 1.0,
+      "ocr_diff_count": 0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 128,
+      "slot": "Feria_IV:Vespers",
+      "status": "OK",
+      "ref_words": 76,
+      "got_words": 91,
+      "match_ratio": 0.9211,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Sæpe",
+          "got": "Q'Æpe"
+        },
+        {
+          "ref": "concídit",
+          "got": "cóndidit"
+        },
+        {
+          "ref": "fænum",
+          "got": "fœnum"
+        }
+      ]
+    },
+    {
+      "psalm": 129,
+      "slot": "Feria_IV:Vespers",
+      "status": "OK",
+      "ref_words": 75,
+      "got_words": 93,
+      "match_ratio": 0.96,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "De",
+          "got": "E"
+        },
+        {
+          "ref": "exáudi",
+          "got": "exau<1i"
+        }
+      ]
+    },
+    {
+      "psalm": 130,
+      "slot": "Feria_IV:Vespers",
+      "status": "OK",
+      "ref_words": 50,
+      "got_words": 67,
+      "match_ratio": 0.92,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "omine t"
+        },
+        {
+          "ref": "exaltátum",
+          "got": "exalD totum"
+        },
+        {
+          "ref": "retribútio",
+          "got": "retribtitio"
+        }
+      ]
+    },
+    {
+      "psalm": 131,
+      "slot": "Feria_IV:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 188,
+      "got_words": 202,
+      "match_ratio": 0.9681,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "David",
+          "got": "Adam quid"
+        },
+        {
+          "ref": "Introíbimus",
+          "got": "Introfbimus"
+        },
+        {
+          "ref": "custodíerint",
+          "got": "custodferint"
+        },
+        {
+          "ref": "sǽculum",
+          "got": "s<cculum"
+        },
+        {
+          "ref": "sǽculum",
+          "got": "æóculum"
+        },
+        {
+          "ref": "prodúcam",
+          "got": "prodácam"
+        }
+      ]
+    },
+    {
+      "psalm": 132,
+      "slot": "Feria_V:Vespers",
+      "status": "OK",
+      "ref_words": 44,
+      "got_words": 67,
+      "match_ratio": 0.9318,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Ecce",
+          "got": "Cce"
+        },
+        {
+          "ref": "illic",
+          "got": "HUc"
+        }
+      ]
+    },
+    {
+      "psalm": 133,
+      "slot": "Dominica:Compline",
+      "status": "OK",
+      "ref_words": 37,
+      "got_words": 45,
+      "match_ratio": 1.0,
+      "ocr_diff_count": 0,
+      "ocr_diffs": []
+    },
+    {
+      "psalm": 134,
+      "slot": "Feria_III:Lauds",
+      "status": "OK",
+      "ref_words": 221,
+      "got_words": 511,
+      "match_ratio": 0.9864,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Ægýpti",
+          "got": "JEgy pti"
+        },
+        {
+          "ref": "Ægýpte",
+          "got": "JEgy pte"
+        }
+      ]
+    },
+    {
+      "psalm": 135,
+      "slot": "Feria_V:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 267,
+      "got_words": 313,
+      "match_ratio": 0.9738,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "intelléctu",
+          "got": "inteltectu"
+        },
+        {
+          "ref": "edúxit",
+          "got": "edtixit"
+        },
+        {
+          "ref": "ætérnum",
+          "got": "elernum"
+        },
+        {
+          "ref": "ejus",
+          "got": "ei us"
+        },
+        {
+          "ref": "ætérnum",
+          "got": "retern um"
+        }
+      ]
+    },
+    {
+      "psalm": 136,
+      "slot": "Feria_V:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 109,
+      "got_words": 133,
+      "match_ratio": 0.9633,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Babylónis",
+          "got": "BabyloS vis"
+        },
+        {
+          "ref": "sédimus",
+          "got": "séptimus"
+        },
+        {
+          "ref": "Adhǽreat",
+          "got": "Adh creat"
+        },
+        {
+          "ref": "ea",
+          "got": "eel"
+        }
+      ]
+    },
+    {
+      "psalm": 137,
+      "slot": "Feria_V:Vespers",
+      "status": "OK",
+      "ref_words": 119,
+      "got_words": 135,
+      "match_ratio": 0.9664,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "DoC mine"
+        },
+        {
+          "ref": "meo",
+          "got": "mea"
+        }
+      ]
+    },
+    {
+      "psalm": 138,
+      "slot": "Feria_VI:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 290,
+      "got_words": 323,
+      "match_ratio": 0.9621,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine probásti",
+          "got": "Omine t proMsti"
+        },
+        {
+          "ref": "investigásti",
+          "got": "investigastL"
+        },
+        {
+          "ref": "terribíliter",
+          "got": "terC ribiliter"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        }
+      ]
+    },
+    {
+      "psalm": 139,
+      "slot": "Feria_VI:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 153,
+      "got_words": 173,
+      "match_ratio": 0.9412,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Éripe",
+          "got": "[1 Ripe"
+        },
+        {
+          "ref": "prǽlia",
+          "got": "prelia"
+        },
+        {
+          "ref": "deprecatiónis meæ",
+          "got": "deprecátio vis mea"
+        },
+        {
+          "ref": "labor",
+          "got": "Jabor"
+        },
+        {
+          "ref": "deícies",
+          "got": "dejici es"
+        },
+        {
+          "ref": "injústum",
+          "got": "injá sturn"
+        }
+      ]
+    },
+    {
+      "psalm": 140,
+      "slot": "Feria_VI:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 141,
+      "got_words": 162,
+      "match_ratio": 0.9362,
+      "ocr_diff_count": 7,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Omine t"
+        },
+        {
+          "ref": "vespertínum",
+          "got": "vc pertinum"
+        },
+        {
+          "ref": "juncti",
+          "got": "junctf"
+        },
+        {
+          "ref": "júdices",
+          "got": "jtidices"
+        },
+        {
+          "ref": "crassitúdo",
+          "got": "crassittido"
+        },
+        {
+          "ref": "erúpta",
+          "got": "ertipta"
+        },
+        {
+          "ref": "retiáculo",
+          "got": "rethiculo"
+        }
+      ]
+    },
+    {
+      "psalm": 141,
+      "slot": "Feria_VI:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 111,
+      "got_words": 127,
+      "match_ratio": 0.9279,
+      "ocr_diff_count": 5,
+      "ocr_diffs": [
+        {
+          "ref": "Voce",
+          "got": "Oce"
+        },
+        {
+          "ref": "Effúndo",
+          "got": "Efftindo"
+        },
+        {
+          "ref": "pronúntio",
+          "got": "prontintio"
+        },
+        {
+          "ref": "requírat",
+          "got": "requlrat"
+        },
+        {
+          "ref": "retríbuas",
+          "got": "retrlbuas"
+        }
+      ]
+    },
+    {
+      "psalm": 142,
+      "slot": "Feria_VI:Lauds",
+      "status": "OK",
+      "ref_words": 192,
+      "got_words": 442,
+      "match_ratio": 0.9792,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dómine",
+          "got": "Omine"
+        },
+        {
+          "ref": "oratiónem",
+          "got": "oratio D nem"
+        },
+        {
+          "ref": "tuárum",
+          "got": "tmhum"
+        }
+      ]
+    },
+    {
+      "psalm": 143,
+      "slot": "Sabbato:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 205,
+      "got_words": 234,
+      "match_ratio": 0.9073,
+      "ocr_diff_count": 16,
+      "ocr_diffs": [
+        {
+          "ref": "prǽlium",
+          "got": "prcHium"
+        },
+        {
+          "ref": "prætéreunt",
+          "got": "pnetereunt"
+        },
+        {
+          "ref": "Fúlgura",
+          "got": "Ftilgura"
+        },
+        {
+          "ref": "locútum",
+          "got": "locátum"
+        },
+        {
+          "ref": "psaltério",
+          "got": "psaitério"
+        },
+        {
+          "ref": "salútem",
+          "got": "salátem"
+        },
+        {
+          "ref": "locútum",
+          "got": "locátum"
+        },
+        {
+          "ref": "novéllæ",
+          "got": "novélle"
+        },
+        {
+          "ref": "Fíliæ",
+          "got": "Fília"
+        },
+        {
+          "ref": "compósitæ circumornátæ",
+          "got": "compósite circum ornáte"
+        },
+        {
+          "ref": "similitúdo",
+          "got": "similitádo"
+        },
+        {
+          "ref": "in",
+          "got": "im"
+        },
+        {
+          "ref": "fœtósæ",
+          "got": "fetósae"
+        },
+        {
+          "ref": "egréssibus",
+          "got": "RP"
+        },
+        {
+          "ref": "crassæ",
+          "got": "cras se"
+        },
+        {
+          "ref": "hæc",
+          "got": "hzc"
+        }
+      ]
+    },
+    {
+      "psalm": 144,
+      "slot": "Sabbato:Vespers",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 246,
+      "got_words": 294,
+      "match_ratio": 0.9675,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "Exaltábo",
+          "got": "Go"
+        },
+        {
+          "ref": "sǽculum",
+          "got": "seculum"
+        },
+        {
+          "ref": "glóriæ",
+          "got": "glória"
+        },
+        {
+          "ref": "magnitúdinem",
+          "got": "magnitádinem"
+        },
+        {
+          "ref": "abundántiæ",
+          "got": "abundántia"
+        },
+        {
+          "ref": "tuæ",
+          "got": "tua"
+        }
+      ]
+    },
+    {
+      "psalm": 145,
+      "slot": "Feria_IV:Lauds",
+      "status": "OK",
+      "ref_words": 111,
+      "got_words": 285,
+      "match_ratio": 0.982,
+      "ocr_diff_count": 2,
+      "ocr_diffs": [
+        {
+          "ref": "Lauda",
+          "got": "T^"
+        },
+        {
+          "ref": "quæ",
+          "got": "qua"
+        }
+      ]
+    },
+    {
+      "psalm": 146,
+      "slot": "Feria_V:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 120,
+      "got_words": 153,
+      "match_ratio": 0.9667,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Præcínite",
+          "got": "Prrecfnite"
+        },
+        {
+          "ref": "fænum",
+          "got": "frenum"
+        },
+        {
+          "ref": "pullis",
+          "got": "pu Bis"
+        },
+        {
+          "ref": "tíbiis",
+          "got": "tlbiis"
+        }
+      ]
+    },
+    {
+      "psalm": 147,
+      "slot": "Feria_VI:Lauds",
+      "status": "OK",
+      "ref_words": 89,
+      "got_words": 240,
+      "match_ratio": 0.9663,
+      "ocr_diff_count": 3,
+      "ocr_diffs": [
+        {
+          "ref": "Dóminum",
+          "got": "DoL minum t"
+        },
+        {
+          "ref": "terræ",
+          "got": "terra"
+        },
+        {
+          "ref": "aquæ",
+          "got": "aqua"
+        }
+      ]
+    },
+    {
+      "psalm": 148,
+      "slot": "Dominica:Lauds",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 147,
+      "got_words": 171,
+      "match_ratio": 0.8912,
+      "ocr_diff_count": 6,
+      "ocr_diffs": [
+        {
+          "ref": "eum",
+          "got": "ellm"
+        },
+        {
+          "ref": "cælórum",
+          "got": "cæórum"
+        },
+        {
+          "ref": "aquæ",
+          "got": "aquææ"
+        },
+        {
+          "ref": "terræ",
+          "got": "terrææ"
+        },
+        {
+          "ref": "júdices terræ",
+          "got": "jtidices terrææ"
+        },
+        {
+          "ref": "cælum",
+          "got": "calum"
+        }
+      ]
+    },
+    {
+      "psalm": 149,
+      "slot": "Sabbato:Prime",
+      "status": "NEEDS_REVIEW",
+      "ref_words": 97,
+      "got_words": 166,
+      "match_ratio": 0.9588,
+      "ocr_diff_count": 4,
+      "ocr_diffs": [
+        {
+          "ref": "Cantáte",
+          "got": "MER"
+        },
+        {
+          "ref": "týmpano",
+          "got": "t mpano"
+        },
+        {
+          "ref": "lætabúntur",
+          "got": "letabúntur"
+        },
+        {
+          "ref": "hæc",
+          "got": "hec"
+        }
+      ]
+    },
+    {
+      "psalm": 150,
+      "slot": "Sabbato:Lauds",
+      "status": "OK",
+      "ref_words": 59,
+      "got_words": 179,
+      "match_ratio": 0.9831,
+      "ocr_diff_count": 1,
+      "ocr_diffs": [
+        {
+          "ref": "Laudáte",
+          "got": "Ts"
+        }
+      ]
+    }
+  ]
+}

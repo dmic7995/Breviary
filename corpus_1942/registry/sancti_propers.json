@@ -49,18 +49,18 @@
     },
     "S12": {
       "month_la": "December",
-      "count": 25
+      "count": 24
     }
   },
   "edition_status_counts": {
-    "confirmed_1942": 272,
-    "commune_or_inline": 20,
+    "confirmed_1942": 267,
+    "commune_or_inline": 24,
     "bound_insert": 1,
     "confirmed_1942_plus_supplement": 1,
     "supplement_only": 1,
     "post_1942_absent": 1
   },
-  "total_sanctoral_entries": 296,
+  "total_sanctoral_entries": 295,
   "total_ordotools_ids_mapped": 539,
   "entries": [
     {
@@ -18487,20 +18487,20 @@
         "BRV-1942-H07-080"
       ],
       "scan_1942": {
-        "citation": "Pars Autumnalis, pp. 393–731",
-        "total_pages": 4,
+        "citation": "Pars Autumnalis, p. 762",
+        "total_pages": 1,
         "spans": [
           {
             "volume": "pars-autumnalis",
             "source": "1942",
-            "page_count": 4,
+            "page_count": 1,
             "printed_pages": [
-              393,
-              731
+              762,
+              762
             ],
             "pdf_pages": [
-              427,
-              765
+              796,
+              796
             ]
           }
         ]
@@ -20855,7 +20855,7 @@
       "color": "white",
       "commune_serial_id": "BRV-1942-C09",
       "supplement_serial_id": null,
-      "edition_1942_status": "confirmed_1942",
+      "edition_1942_status": "commune_or_inline",
       "proper_hour_slots": [
         "BRV-1942-H01-040",
         "BRV-1942-H01-050",
@@ -20892,25 +20892,7 @@
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
-      "scan_1942": {
-        "citation": "Pars Hiemalis, p. 426",
-        "total_pages": 1,
-        "spans": [
-          {
-            "volume": "pars-hiemalis",
-            "source": "1942",
-            "page_count": 1,
-            "printed_pages": [
-              426,
-              426
-            ],
-            "pdf_pages": [
-              518,
-              518
-            ]
-          }
-        ]
-      },
+      "scan_1942": null,
       "supplement_1942": null,
       "do_ref": null,
       "office_profile_id": "BRV-1942-PRF-013"
@@ -21138,7 +21120,7 @@
       "color": "white",
       "commune_serial_id": "BRV-1942-C09",
       "supplement_serial_id": null,
-      "edition_1942_status": "confirmed_1942",
+      "edition_1942_status": "commune_or_inline",
       "proper_hour_slots": [
         "BRV-1942-H01-040",
         "BRV-1942-H01-050",
@@ -21175,25 +21157,7 @@
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
-      "scan_1942": {
-        "citation": "Pars Hiemalis, p. 426",
-        "total_pages": 1,
-        "spans": [
-          {
-            "volume": "pars-hiemalis",
-            "source": "1942",
-            "page_count": 1,
-            "printed_pages": [
-              426,
-              426
-            ],
-            "pdf_pages": [
-              518,
-              518
-            ]
-          }
-        ]
-      },
+      "scan_1942": null,
       "supplement_1942": null,
       "do_ref": null,
       "office_profile_id": "BRV-1942-PRF-013"
@@ -21294,7 +21258,7 @@
       "color": "white",
       "commune_serial_id": "BRV-1942-C09",
       "supplement_serial_id": null,
-      "edition_1942_status": "confirmed_1942",
+      "edition_1942_status": "commune_or_inline",
       "proper_hour_slots": [
         "BRV-1942-H01-040",
         "BRV-1942-H01-050",
@@ -21331,25 +21295,7 @@
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
-      "scan_1942": {
-        "citation": "Pars Hiemalis, p. 426",
-        "total_pages": 1,
-        "spans": [
-          {
-            "volume": "pars-hiemalis",
-            "source": "1942",
-            "page_count": 1,
-            "printed_pages": [
-              426,
-              426
-            ],
-            "pdf_pages": [
-              518,
-              518
-            ]
-          }
-        ]
-      },
+      "scan_1942": null,
       "supplement_1942": null,
       "do_ref": null,
       "office_profile_id": "BRV-1942-PRF-013"
@@ -21371,7 +21317,7 @@
       "color": "white",
       "commune_serial_id": "BRV-1942-C09",
       "supplement_serial_id": null,
-      "edition_1942_status": "confirmed_1942",
+      "edition_1942_status": "commune_or_inline",
       "proper_hour_slots": [
         "BRV-1942-H01-040",
         "BRV-1942-H01-050",
@@ -21408,25 +21354,7 @@
         "BRV-1942-H07-060",
         "BRV-1942-H07-080"
       ],
-      "scan_1942": {
-        "citation": "Pars Hiemalis, p. 426",
-        "total_pages": 1,
-        "spans": [
-          {
-            "volume": "pars-hiemalis",
-            "source": "1942",
-            "page_count": 1,
-            "printed_pages": [
-              426,
-              426
-            ],
-            "pdf_pages": [
-              518,
-              518
-            ]
-          }
-        ]
-      },
+      "scan_1942": null,
       "supplement_1942": null,
       "do_ref": "Sancti/12-15.txt",
       "office_profile_id": "BRV-1942-PRF-013"
@@ -21925,54 +21853,6 @@
       },
       "supplement_1942": null,
       "do_ref": "Sancti/12-29.txt",
-      "office_profile_id": "BRV-1942-PRF-000"
-    },
-    {
-      "serial_id": "BRV-1942-S12-310",
-      "month_code": "S12",
-      "month_la": "December",
-      "mm_dd": "12-31",
-      "ordotools_ids": [],
-      "roman_yaml_ids": [],
-      "day_kind": "feast",
-      "title_la": "426 Dominica infra / Octavam Nativitatis",
-      "title_en": "",
-      "rank": "",
-      "rank_code": "",
-      "color": "",
-      "commune_serial_id": null,
-      "supplement_serial_id": null,
-      "edition_1942_status": "confirmed_1942",
-      "proper_hour_slots": [
-        "BRV-1942-H01-060.05",
-        "BRV-1942-H01-060.06",
-        "BRV-1942-H01-060.07",
-        "BRV-1942-H02-060",
-        "BRV-1942-H02-080",
-        "BRV-1942-H07-060",
-        "BRV-1942-H07-080"
-      ],
-      "scan_1942": {
-        "citation": "Pars Hiemalis, p. 426",
-        "total_pages": 1,
-        "spans": [
-          {
-            "volume": "pars-hiemalis",
-            "source": "1942",
-            "page_count": 1,
-            "printed_pages": [
-              426,
-              426
-            ],
-            "pdf_pages": [
-              518,
-              518
-            ]
-          }
-        ]
-      },
-      "supplement_1942": null,
-      "do_ref": "Sancti/12-31.txt",
       "office_profile_id": "BRV-1942-PRF-000"
     }
   ]
