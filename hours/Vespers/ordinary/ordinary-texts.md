@@ -43,7 +43,7 @@ Témpore Adventus
 *Dómini, Capitulum ut*
 *in Proprio de Témpore.*
 In Officio feriali, usque ad
-ultimam Fériam ante VigiHam
+ultimam Fériam ante Vigiliam
 Nativitatis Dómini inclusive,
 dicitur quotidie sequens
 *loquens*
@@ -138,7 +138,7 @@ Versus Dóminus vobíscum
 *et in Feriis Quadragesimæ*
 *a die Cinerum, si fiat*
 *Officium de Feria currenti, et*
-*quamvis in eo peragenda sit*
+*quamvis in eo per agénda sit*
 *Commemoratio Dúplicis aut*
 *Semiduplicis ad instar Simplicis*
 *redacti, post repetitam*
@@ -162,7 +162,7 @@ meam, quia peccávi tibi.
 esto super servos
 tuos. ℣. Fiat misericórdia
 tua, Dómine, super nos.
-℟. Quemádmodum sperávimus
+℟. Quemádmodum sperámeus
 in te. ℣. Sacerdótes
 tui induántur justítiam.
 
@@ -209,10 +209,10 @@ dignáre, Dómine,
 propter nomen
 tuum, vitam ætérnam.
 Amen. ℣. Orémus pro
-fidélibus defúnctis. ℟. Réquiem
-ætérnam dona eis,
+fidélibus defúnctis. ℟. Ré-
+Réquiem ætérnam dona eis,
 Dómine, et lux perpétua
-lúceat eis. "IiJ. Requieseant
+lúceat eis. ℣. Requiéscant
 in pace. ℟. Amen. ℣. Pro
 frátribus nostris abséntibus.
 ℟. Salvos fac servos
@@ -223,8 +223,8 @@ eos, Deus Israél, ex ómnibus
 tribulatiónibus suis.
 ℣. Mitte eis, Dómine, auxílium
 de sancto. X. Et
-de Sion tuére eos. ℣. Dómine,
-Deus virtútum, convérte
+de Sion tuére eos. ℣. Dó-
+Dómine, Deus virtútum, convérte
 nos. ℟. Et osténde
 fáciem tuam, et salvi érimus.
 ℣. Exsúrge, Christe,

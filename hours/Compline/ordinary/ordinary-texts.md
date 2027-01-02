@@ -8,7 +8,7 @@ Pater noster et Ave
 *María, sicut in áliis Horis*
 *sed absolute Lector incipit :*
 ℣. Jube, domne, benedícere.
-Bened. Noctem quiétam,
+Benedictio. Noctem quiétam,
 et finem perféctum
 concédat nobis Dóminus
 omnípotens. ℟. Amen.
@@ -44,8 +44,8 @@ mea máxima culpa. Ideo
 precor beátam Maríam
 semper Vírginem, beátum
 Michaélem Archángelum,
-beátum Joánnem Baptístam,
-sanctos Apóstolos
+beátum Joánnem Baptí-
+Baptístam, sanctos Apóstolos
 Petrum et Paulum, omnes
 Sanctos, et vos, fratres,
 oráre pro me ad Dóminum,
@@ -157,8 +157,8 @@ nos, Dómine, Deus
 veritátis. Comméndo spíritum
 meum. Glória Patri,
 et Fílio, et Spirítui Sancto.
-In manus tuas, Dómine,
-comméndo spíritum
+In manus tuas, Dó-
+Dómine, comméndo spíritum
 meum.
 
 ## Pars Hiemalis, p. 32 (PDF p. 124)
@@ -224,8 +224,8 @@ Credo in Deum secreto
 *usque ad ℣. Carnis resurrectiónem.*
 ℟. Vitam ætérnam.
 Amen.
-℣. Benedíctus es, Dómine,
-Deus patrum nostrórum.
+℣. Benedíctus es, Dó-
+Dómine, Deus patrum nostrórum.
 ℟. Et laudábilis
 et gloriósus in sǽcula.
 ℣. Benedicámus Patrem
@@ -246,7 +246,7 @@ Dómine, nocte ista.
 Dómine. ℟. Miserére nostri.
 ℣. Fiat misericórdia
 tua, Dómine, super nos.
-℟. Quemádmodum sperávimus
+℟. Quemádmodum sperámeus
 in te. ℣. Dómine,
 exáudi oratiónem meam.
 
@@ -324,7 +324,7 @@ Sumens illud Ave, peccatórum
 miserére.
 *in Adventu*
 ℣. Angelus Dómini nuntiávit
-Maríæ. ℟. Et concépit
+Maríæ. ℟. Et concl concépit
 de Spíritu Sancto.
 *Orémus. Oratio*
 Grátiam tuam, quǽsumus,
@@ -348,8 +348,8 @@ pro nobis.
 Deus, qui salútis ætérnæ,
 beátæ Maríæ virginitáte
 fecúnda, humáno
-géneri prǽmia præstitísti
-: tríbue, quǽsumus; ut
+géneri prǽmia præstití-
+Effecísti : tríbue, quǽsumus; ut
 ipsam pro nobis intercédere
 sentiámus, per quam
 merúimus auctórem vitæ

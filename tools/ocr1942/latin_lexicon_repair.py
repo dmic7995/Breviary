@@ -268,9 +268,11 @@ CHAR_SUBS: list[tuple[str, list[str]]] = [
     ("f1", ["fl", "fi"]),
     ("o1f", ["óff", "off"]),
     ("H", ["li", "lí", "il", "íl", "ile", "ilé", "ti", "tí", "tu", "tú", "ll", "et", "ét", "ha", "h"]),
-    ("M", ["át", "áte", "á", "at", "a", "m"]),
+    ("M", ["hé", "hú", "dé", "bá", "tá", "lú", "át", "áte", "á", "at", "a", "m"]),
     ("C", ["e", "é", "c"]),
-    ("U", ["u", "ú"]),
+    ("GC", ["ǽ", "æ"]),
+    ("U", ["ti", "tí", "u", "ú"]),
+    ("J", ["l", "i"]),
     ("V", ["v", "u"]),
     ("I", ["i", "í", "l"]),
     ("0", ["o", "ó"]),
@@ -303,6 +305,18 @@ CHAR_SUBS: list[tuple[str, list[str]]] = [
 OOV_PHONOTACTIC_SUBS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"(?<=[bcdfglmnprstqu])f(?=[bcdfglmnprstv])"), "i"),
     (re.compile(r"(?<=[aeiouà-ÿ])ct(?=[eé])"), "d"),
+    (re.compile(r"ecti"), "edi"),
+    (re.compile(r"bll"), "bil"),
+    (re.compile(r"lti"), "lu"),
+    (re.compile(r"ifs"), "iis"),
+    (re.compile(r"clit"), "cut"),
+    (re.compile(r"bib(?=u)"), "hib"),
+    (re.compile(r"leet"), "laet"),
+    (re.compile(r"panit"), "poenit"),
+    (re.compile(r"^y(?=[aeiou])"), "v"),
+    (re.compile(r"(?<=[aeiou])y(?=[aeiou])"), "v"),
+    (re.compile(r"^j(?=[aeiou])"), "l"),
+    (re.compile(r"g$"), "ae"),
     (re.compile(r"(?<=[a-zà-ÿ])lrn(?=[a-z])"), "im"),
     (re.compile(r"(?<=[a-zà-ÿ])rn(?=[a-z]|$)"), "m"),
     (re.compile(r"(?<=[a-zà-ÿ])rr(?=[eé]i)"), "m"),
@@ -321,6 +335,10 @@ OOV_PHONOTACTIC_SUBS: list[tuple[re.Pattern, str]] = [
     (re.compile(r"ee(?=t)"), "ec"),
     (re.compile(r"^iuu"), "juv"),
     (re.compile(r"^emb"), "erub"),
+    # Pre-1955 OCR acute accent swap: 'á' misread for 'ú' (altitádines->altitúdines, virtátis->virtútis, jucánda->jucúnda, etc.)
+    (re.compile(r"a"), "u"),
+    # Pre-1955 OCR 'e'/'a' misread for 'ae' (Adhésit->Adhǽsit, tédio->tǽdio, Prevaricántes->Prævaricántes)
+    (re.compile(r"e"), "ae"),
 ]
 
 
@@ -424,9 +442,22 @@ def decode_oov_phonotactic(word: str) -> str | None:
     # Try single phonotactic OCR substitution on folded lowercase
     for pat, repl in OOV_PHONOTACTIC_SUBS:
         if pat.search(fk):
-            cand = pat.sub(repl, fk)
-            if cand != fk and cand in lex:
-                return _match_case(word, lex[cand])
+            # For broad vowel swaps ('a'->'u' or 'e'->'ae'), only substitute ONE occurrence at a time (e.g. 'á'->'ú')!
+            if pat.pattern in ("a", "e"):
+                for m_v in pat.finditer(fk):
+                    # Require original character at that position to be accented (á->ú, é->ǽ) or start-of-word 'Pre'->'Prae'
+                    orig_ch = word[m_v.start()] if m_v.start() < len(word) else ""
+                    if pat.pattern == "a" and orig_ch not in ("á", "Á"):
+                        continue
+                    if pat.pattern == "e" and orig_ch not in ("é", "É") and not fk.startswith("pre"):
+                        continue
+                    cand = fk[:m_v.start()] + repl + fk[m_v.end():]
+                    if cand != fk and cand in lex:
+                        return _match_case(word, lex[cand])
+            else:
+                cand = pat.sub(repl, fk)
+                if cand != fk and cand in lex:
+                    return _match_case(word, lex[cand])
     # Try DP glued-word segmentation if long
     if len(word) >= 12:
         seg = segment_glued_latin(word)

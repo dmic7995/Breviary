@@ -9,8 +9,8 @@
 ℟. Et os meum
 annuntiábit laudem tuam.
 ℣. Deus, in adjutórium
-meum inténde. X. Dómine,
-ad adjuvándum me
+meum inténde. X. Dó-
+Dómine, ad adjuvándum me
 festína.
 Glória Patri, et Fílio, et
 Spirítui Sancto. Sicut erat
@@ -45,7 +45,7 @@ super omnes deos : quóniam
 non repéllet Dóminus
 plebem suam : quia
 in manu ejus sunt omnes
-fines terræ, et altitádines
+fines terræ, et altitúdines
 móntium ipse cónspicit.
 *Repetitur áltera pars Invitatorii.*
 *T In sequénti Psalmi versu,*
@@ -129,10 +129,10 @@ Dóminus : * Veníte, adorémus.
 *Hymnus*
 Verbum supérnum, pródiens
 E Patris ætérni sinu,
-: Qui natus orbi sábvenis,
+: Qui natus orbi súbvenis,
 Labénte cursu témporis :
 Illúmina nunc péctora,
-'Tuóque amóre cóncrema;
+Tuóque amóre cóncrema;
 Ut cor cadúca déserens
 Cæli volúptas ímpleat.
 Ut, cum tribúnal Júdicis
@@ -153,7 +153,7 @@ Amen.
 *idem metrum habéntibus,*
 *semper omittitur, quando*
 *specialis in ómnibus Horis*
-*adhibénda pre scríbitur; et,*
+*adhibénda præscríbitur; et,*
 
 ## Pars Hiemalis, p. 5 (PDF p. 97)
 
@@ -232,8 +232,8 @@ regnas in sǽcula sæculórum.
 *congruens Benedictio. Ab*
 *Episcopo autem, ultimam*
 *Matutíni Lectiónem cantaturo,*
-*item dicitur: Jube, Dómine,*
-*benedícere; et respondétur*
+*item dicitur: Jube, Dó-*
+*Dómine, benedícere; et respondétur*
 *a Choro : Amen.*
 *Pro i Lectióne*
 Bened. Benedictióne perpétua
@@ -256,8 +256,8 @@ grátias.
 *congruens dicitur Responsorium,*
 *et in fine ultimi*
 *Responsorii cujusque Nocturni*
-*additur Versus : Glória*
-Patri, et Fílio, et Spirítui
+*additur Versus : Gló-*
+Glória Patri, et Fílio, et Spirítui
 *Sancto, et Responsorium ab*
 *Asterisco *, et quidem a secúndo,*
 *si duo fúerint, repetitur.*
@@ -343,7 +343,7 @@ ipsi vel ipsa) intercédat
 (vel intercédant) pro nobis
 ad Dóminum. ? ℟. Amen.
 *Pro ix Lectióne*
-Bened. Ad societátem ávium
+Bened. Ad societátem cívium
 supernórum perdúcat
 nos Rex Angelórum.
 *℟. Amen.*
@@ -427,7 +427,7 @@ i, Amen.
 qui sine fine vivit et
 regnat. ℟. Amen.
 *Bened. Cujus (vel Quorum*
-aut Ouarum) festum
+aut Quarum) festum
 cólimus, ipse (vel ipsa aut
 ipsi vc! ipsa) intercédat
 (vel intercédant) pro nobis
@@ -569,7 +569,7 @@ misericórdiam Dei requiéscant
 in pace. ℟. Amen.
 *Deinde dicitur Pater noster*
 *totum secreto.*
-In pública vero receitatione
+In pública vero recitatióne
 *Matutinum in Choro a*
 *Laudibus separári non potest.*
 

@@ -100,8 +100,8 @@ sæculórum. Amen.
 In ómnibus autem Feriis et
 in Vigiliis communibus :
 Capitulum Zach. 8, 19
-Pacem et veritátem dilígite,
-ait Dóminus
+Pacem et veritátem diP
+dilígite, ait Dóminus
 omnípotens.
 Dicto Capitulo, subjungitur
 Responsorium breve, ut sequitur.
@@ -171,26 +171,26 @@ Credo in Deum secreto
 Amen.
 ℣. Et ego ad te, Dómine,
 clamávi. ℟. Et mane orátio
-mea prevéniet te.
+mea prævéniet te.
 ℣. Repleátur os meum
 laude. ℟. Ut cantem glóriam
 tuam, tota die magnitúdinem
-tuam. ℣. Dómine,
-avérte fáciem tuam
+tuam. ℣. Dó-
+Dómine, avérte fáciem tuam
 a peccátis meis. ℟. Et
 omnes iniquitátes meas
 dele. ℣. Cor mundum crea
 in me, Deus. ℟. Et spíritum
 rectum ínnova in viscéribus
-meis. ''. Ne projícias
+meis. ℣. Ne projícias
 me a fácie tua. ℟. Et
 Spíritum sanctum tuum ne
 áuferas a me. ℣. Redde
 mihi lætítiam salutáris
 tui. ℟. Et spíritu principáli
 confírma me. ℣. Adjutórium
-nostrum in nómine
-Dómini. 2X. Qui fecit
+nostrum in non ómine
+Dómini. ℟. Qui fecit
 cælum et terram.
 *Deinde Hebdomadarius facit*
 *Confessiónem cum Absolutione,*
@@ -217,7 +217,7 @@ Credo in Deum secreto
 Amen.
 ℣. Et ego ad te, Dómine,
 clamávi. ℣. Et mane
-orátio mea pravéniet te.
+orátio mea prævéniet te.
 ℣. Repleátur os meum
 laude. ℟. Ut cantem glóriam
 tuam, tota die ma-
@@ -248,7 +248,7 @@ in me líbera me.
 iniquitátem. ℣. Et de
 viris sánguinum salva me.
 ℣. Sic psalmum dicam nómini
-tuo in sǽculum æóculi.
+tuo in sǽculum sǽculi.
 ℟. Ut reddam vota
 mea de die in diem.
 ℣. Exáudi nos, Deus, salutáris
@@ -260,13 +260,13 @@ adjutórium meum inténde.
 me festína. ℣. Sanctus
 Deus, Sanctus fortis,
 Sanctus immortális.
-℟. Miserére nobis. ℣. Bénedic,
-ánima mea, Dómino.
-℟. Et ómnia, quæ
+℟. Miserére nobis. ℣. Béne
+dic, ánima mea, Dó-
+Dómino. ℟. Et ómnia, quæ
 intra me sunt, nómini
 sancto ejus. . Bénedic,
 ánima mea, Dómino. ℟. Et
-noli oblivísci omnes retritibus
+noli oblivísci omnes retributiónes
 ejus. ℣. Qui propitiátur
 ómnibus iniquitátibus
 tuis. ℣. Qui sanat
@@ -346,13 +346,13 @@ verbo et ópere : mea culpa,
 mea culpa, mea máxima
 culpa. Ideo precor
 beátam Maríam semper
-Vírginem, beátum Michaélem
-Archángelum, beátum
+Vírginem, beátum Michael-
+Michaélem Archángelum, beátum
 Joánnem Baptístam, sanctos
 Apóstolos Petrum et
 Paulum, et omnes Sanctos,
-oráre pro me ad Dóminum,
-Deum nostrum.
+oráre pro me ad Dó-
+Dóminum, Deum nostrum.
 *Deinde dicitur :*
 Misereátur nostri omnípotens
 Deus, et, dimíssis
@@ -373,8 +373,8 @@ Dómine. ℟. Miserére
 nostri. ℣. Fiat misericórdia
 tua, Dómine, super
 nos. X. Quemádmodum
-sperávimus in te. X. Dómine,
-exáudi oratiónem
+sperávimus in te. X. Dó-
+Dómine, exáudi oratiónem
 meam. ℟. Et clamor meus
 ad te véniat.
 *Absolutis Précibus, vel, si*
@@ -419,10 +419,10 @@ nobis ad Dóminum, ut nos
 mereámur ab eo adjuvári
 et salvári, qui vivit et regnat
 in sǽcula sæculórum.
-2X, Amen.
+℟. Amen.
 ℣. Deus, in adjutórium
-meum inténde. X. Dómine,
-ad adjuvándum me
+meum inténde. X. Dó-
+Dómine, ad adjuvándum me
 *festína. Et dicitur ter;*
 *ultimo additur : Glória*
 Patri, et Fílio, et Spirítui
@@ -466,7 +466,7 @@ sæculórum. ℟. Amen.
 *prouti Officium occurrens*
 *requirit.*
 ℣. Jube, domne, benedícere.
-Bened. Dies et actus
+Benedictio. Dies et actus
 nostros in sua pace dispónat
 Dóminus omnípotens.
 *℟. Amen.*
@@ -517,8 +517,8 @@ Tu autem.
 ℣. Adjutórium nostrum
 in nómine Dómini. ℟. Qui
 fecit cælum et terram.
-*℣. Benedícite. ?*X. Deus.*
-Bened. Dóminus nos benedícat,
+*℣. Benedícite. ℟. Deus.*
+Benedictio. Dóminus nos benedícat,
 et ab omni malo
 deféndat, et ad vitam perdúcat
 ætérnam. Et fidélium

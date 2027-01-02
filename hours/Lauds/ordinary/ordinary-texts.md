@@ -23,7 +23,7 @@ Per Annum
 *Domínicis Septuagesimæ, Sexagesimæ*
 *et Quinquagesimæ,*
 *Capitulum ut in Proprio de*
-*Témpore, Hymnus TORIO ER*
+*Témpore, Hymnus et Versus*
 *ut in Psalterio.*
 *In Domínicis per Annum*
 *minóribus, extra Octavam*
@@ -85,7 +85,7 @@ Amen.
 
 ## Pars Hiemalis, p. 11 (PDF p. 103)
 
-/ll. Vox clamántis in desérto
+℣. Vox clamántis in desérto
 : Parate viam Dómini.
 ℟. Rectas fácite sémitas
 tas ejus.
@@ -122,8 +122,8 @@ coram ipso, * ómnibus
 diébus nostris.
 Et tu, puer, Prophéta Altíssimi
 vocáberis : * præíbis
-enim ante fáciem Dómini
-paráre vias ejus :
+enim ante fáciem Dó-
+Dómini paráre vias ejus :
 Ad dandam sciéntiam salútis
 plebi ejus : * in remissiónem
 peccatórum eórum
@@ -157,7 +157,7 @@ Versus Dóminus vobíscum
 *Dómini et Epiphaniæ, si fiat*
 *Officium de Feria aut Vigilia*
 *currenti; et quamvis in eo*
-*peragenda sit Commemoratio*
+*per agénda sit Commemoratio*
 *Dúplicis aut Semiduplicis ad*
 *instar Simplicis redacti, post*
 *repetitam ad Benedictus Antiphonam*
@@ -178,8 +178,8 @@ nos a malo.
 ℣. Ego dixi : Dómine,
 miserére mei. ℟. Sana ánimam
 meam, quia peccávi
-tibi. ℣. Convértere, Dómine,
-úsquequo? ℟. Et
+tibi. ℣. Convértere, Dó-
+Dómine, úsquequo? ℟. Et
 deprecábilis esto super
 servos tuos. ℣. Fiat misericórdia
 tua, Dómine, super
@@ -213,8 +213,8 @@ nóminis tui.
 regem. ℟. Et exáudi nos
 in die, qua invocavérimus
 te. ℣. Salvum fac pópulum
-tuum, Dómine, et bénedic
-hereditáti tuæ. ℟. Et
+tuum, Dómine, et béne
+dic hereditáti tuæ. ℟. Et
 rege eos, et extólle illos
 usque in ætérnum. ℣. Meménto
 Congregatiónis
@@ -229,20 +229,20 @@ dignáre, Dómine,
 propter nomen
 tuum, vitam ætérnam.
 Amen. ℣. Orémus pro fidélibus
-defúnctis. ℣. Réquiem
-ætérnam dona eis,
+defúnctis. ℣. Ré-
+Réquiem ætérnam dona eis,
 Dómine, et lux perpétua
-lúceat eis. ℣. Requiéscant
-in pace. ℟. Amen.
+lúceat eis. ℣. Requié-
+Sunt in pace. ℟. Amen.
 ℣. Pro frátribus nostris
 abséntibus. ℟. Salvos fac
 servos tuos, Deus meus,
 sperántes in te. ℣. Pro
-afflíctis et captívis. ℟. Líbera
-eos, Deus Israél, ex
+afflíctis et captívis. ℣. Lí-
+Líbera eos, Deus Israél, ex
 ómnibus tribulatiónibus
-suis. ℣. Mitte eis, Dómine,
-auxílium de sancto.
+suis. ℣. Mitte eis, Dó-
+Dómine, auxílium de sancto.
 ℟. Et de Sion tuére eos.
 ℣. Dómine, Deus virtútum,
 convérte nos. ℟. Et
@@ -363,8 +363,8 @@ sérviat libertáte. Per Dóminum.
 ℣. Benedicámus Dómino.
 ℟. Deo grátias.
 ℣. Fidélium ánimæ per
-misericórdiam Dei requiéscant
-in pace. ℟. Amen.
+misericórdiam Dei requié-
+Sunt in pace. ℟. Amen.
 *Deinde, in pública Offici*
 *recitatione, si discedendum*
 *sit a Choro, itémque in recitatione*

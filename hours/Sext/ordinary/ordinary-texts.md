@@ -42,8 +42,8 @@ et sic adimplébitis
 legem Christi.
 *In ómnibus vero Domínicis*
 *superius indicátis, dicitur sequens*
-℟. br. In ætérnum, Dómine,
-* Pérmanet verbum
+℟. br. In ætérnum, Dó-
+Dómine, * Pérmanet verbum
 tuum. In ætérnum. ℣. In
 Sǽculum sǽculi véritas
 tua. Pérmanet. Glória Patri.
@@ -52,7 +52,7 @@ regit me, et nihil
 
 ## Pars Hiemalis, p. 23 (PDF p. 115)
 
-mihi déerit. ℟. In loco páseu
+mihi déerit. ℟. In loco páscuæ
 ibi me collocávit.
 *In Officio feriali : In ómnibus*
 *per Annum Feriis, et a*
@@ -121,12 +121,12 @@ eléison. Kýrie, eléison.
 *Pater noster secreto usque*
 ad ℣. Et ne nos indúcas
 in tentatiónem. ℟. Sed
-líbera nos a malo. ℣. Dómine,
-Deus virtútum, convérte
+líbera nos a malo. ℣. Dó-
+Dómine, Deus virtútum, convérte
 nos. ℟. Et osténde
 fáciem tuam, et salvi érimus.
 ℣. Exsúrge, Christe,
-ádjuva nos. /., Et líbera
+ádjuva nos. ℟. Et líbera
 nos propter nomen tuum.
 ℣. Dómine, exáudi oratiónem
 meam. ℟. Et clamor

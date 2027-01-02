@@ -60,7 +60,7 @@ Servo tuo.
 *quotidie sequens*
 *Capit. I Petr. 1, 17-19*
 In timóre incolátus vestri
-témpore conversámini
+témpore convérsa conversámini
 : sciéntes quod non
 corruptibílibus auro vel
 
@@ -69,8 +69,8 @@ corruptibílibus auro vel
 argénto redémpti estis, sed
 pretióso sánguine quasi
 Agni immaculáti Christi.
-℟. br. Rédime me, Dómine,
-* Et miserére mei.
+℟. br. Rédime me, Dó-
+Dómine, * Et miserére mei.
 Rédime. : ℣. Pes enim meus
 stetit in via recta. Et.
 Glória Patri. Rédime.
@@ -91,7 +91,7 @@ Témpore Adventus
 *de Témpore; et dicitur*
 *quotidie sequens*
 *Capitulum Is. 14, 1*
-phe est ut véniat
+Prope est ut véniat
 . tempus ejus, et dies
 ejus non elongabúntur :
 miserébitur enim Dóminus
@@ -122,8 +122,8 @@ eléison. Kýrie, eléison.
 *Pater noster secreto usque*
 ad ℣. Et ne nos indúcas
 in tentatiónem. ℟. Sed
-líbera nos a malo. ℣. Dómine,
-Deus virtútum, convérte
+líbera nos a malo. ℣. Dó-
+Dómine, Deus virtútum, convérte
 nos. t, Et osténde
 fáciem tuam, et salvi érimus.
 Exsúrge, Christe,
@@ -137,7 +137,7 @@ meus ad te véniat.
 *post Responsorium breve statim*
 *dicitur :*
 ℣. Dóminus vobíscum.
-5. Et cum spíritu tuo.
+℟. Et cum spíritu tuo.
 Orémus.
 *Et dicitur Oratio conveniens.*
 *Post Oratiónem additur :*

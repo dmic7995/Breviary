@@ -16,6 +16,7 @@ from functools import lru_cache
 import html as H
 import re
 from latin_lexicon_repair import repair_corrupted_tokens_in_text
+from vulgate_ocr_tuner import repair_text_with_vulgate_context
 
 # ---------------------------------------------------------------------------
 # 1. Versicle / Response Disambiguation Lexicons
@@ -820,6 +821,65 @@ UNIVERSAL_FIXES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"(?:^|(?<=\s))Ile\s+nos\s+benedícat"), "Ille nos benedícat"),
     (re.compile(r"(?<!\w)€t\b"), "et"),
     (re.compile(r"\bDirigMur,\s*Dómine,"), "Dirigátur, Dómine,"),
+    # Systemic pre-1955 Gallican Psalter & Ordinarium OCR polish (verified against Clementine Vulgate)
+    (re.compile(r"\bPsalmus\s+34,\s*1\b"), "Psalmus 34, i"),
+    (re.compile(r"\bPsalmus\s+34,\s*if\b"), "Psalmus 34, ii"),
+    (re.compile(r"\bPsalmus\s+389,\s*ii\b"), "Psalmus 38, ii"),
+    (re.compile(r"\bPsalmus\s+43,\s*jii\b"), "Psalmus 43, iii"),
+    (re.compile(r"\bPsalmus\s+44,\s*if\b"), "Psalmus 44, ii"),
+    (re.compile(r"\bPsalmus\s+54,\s*if\b"), "Psalmus 54, ii"),
+    (re.compile(r"\bsGCcul(um|i|o|a)\b"), r"sǽcul\1"),
+    (re.compile(r"\bæócul(um|i|o|a)\b"), r"sǽcul\1"),
+    (re.compile(r"\bæcul(um|i|o|a)\b"), r"sǽcul\1"),
+    (re.compile(r"\bDÓómin([a-zà-ÿ]+)\b"), r"Dómin\1"),
+    (re.compile(r"\bjJudic([a-zà-ÿ]+)\b"), r"Judic\1"),
+    (re.compile(r"\bPer\s+Dóminum\.\s*minum\."), "Per Dóminum."),
+    (re.compile(r"\bAd\s+societátem\s+ávium\b"), "Ad societátem cívium"),
+    (re.compile(r"\bin\s+Do\.\s*mínimis\s*:"), "in Domínicis :"),
+    (re.compile(r"\baut\s+Ouarum\b"), "aut Quarum"),
+    (re.compile(r"\breceitatione\b"), "recitatióne"),
+    (re.compile(r"\bdiymmas\s+ei\s+Versus\b"), "Hymnus et Versus"),
+    (re.compile(r"\bHymnus\s+TORIO\s+ER\b"), "Hymnus et Versus"),
+    (re.compile(r"\bPater\s+noster\s+ei\s+Ave\b"), "Pater noster et Ave"),
+    (re.compile(r"/ll\.\s+Vox\s+clamántis\b"), "℣. Vox clamántis"),
+    (re.compile(r"\bsémitas\s+tas\s+ejus\."), "sémitas ejus."),
+    (re.compile(r"\bTantistate\s+nostro\b"), "Antístite nostro"),
+    (re.compile(r"\b2X,\s*(?=Sed\s+líbera|Amen\b)"), "℟. "),
+    (re.compile(r"\b2X\.\s*(?=Qui\s+fecit)"), "℟. "),
+    (re.compile(r"''\.\s+(?=Ne\s+projícias)"), "℣. "),
+    (re.compile(r"\bretritibus\s+ejus\."), "retributiónes ejus."),
+    (re.compile(r"\?\*X\.\s+Deus\."), "℟. Deus."),
+    (re.compile(r"\bin\s+loco\s+páseu\b"), "in loco páscuæ"),
+    (re.compile(r"\bSm\s+me,\s*Dómine\b"), "Sana me, Dómine"),
+    (re.compile(r"\bphe\s+est\s+ut\s+véniat\b"), "Prope est ut véniat"),
+    (re.compile(r"\bconvérte\s+vérte\s+nos\.\s*et,\s*Et\b"), "convérte nos. ℟. Et"),
+    (re.compile(r"/\.,\s+Et\s+líbera\b"), "℟. Et líbera"),
+    (re.compile(r"\b5\.\s+Et\s+cum\s+spíritu\b"), "℟. Et cum spíritu"),
+    (re.compile(r"\"IiJ\.\s+Requieseant\b"), "℣. Requiéscant"),
+    (re.compile(r"\bVigiHam\b"), "Vigiliam"),
+    (re.compile(r"\bcælos;sedet\b"), "cælos; sedet"),
+    (re.compile(r"\bindútus\s+est\s+indútus\s+est\b"), "indútus est"),
+    (re.compile(r"\bterra\.\s*ra\s*:\s*\*"), "terra : *"),
+    (re.compile(r"\bterrææ\b"), "terræ"),
+    (re.compile(r"\bobliví\s+Scar\b"), "oblivíscar"),
+    (re.compile(r"\bpræestití-"), "præstití-"),
+    (re.compile(r"\buniver~a\b"), "univérsa"),
+    (re.compile(r"~erminanti\.?a?\b"), "germinántia"),
+    (re.compile(r"\bjtidices\b"), "júdices"),
+    (re.compile(r"\bformlcem\b"), "fórnicem"),
+    (re.compile(r"\bDonuno\b"), "Dómino"),
+    (re.compile(r"\bptieri\b"), "púeri"),
+    (re.compile(r"\bDÓó-"), "Dó-"),
+    (re.compile(r"\bDómi-\s*ne\b"), "Dómine"),
+    (re.compile(r"\bAppreMndite\b"), "Apprehéndite"),
+    (re.compile(r"\bdissolMas\b"), "dissolútas"),
+    (re.compile(r"\bpercussisU\b"), "percussísti"),
+    (re.compile(r"\babsconMrunt\b"), "abscondérunt"),
+    (re.compile(r"\bMmiIi\b"), "húmili"),
+    (re.compile(r"\bsuppIkes\b"), "súpplices"),
+    (re.compile(r"\bOmIn1\b"), "Dómini"),
+    (re.compile(r"\bgItur\b"), "ígitur"),
+    (re.compile(r"'Túnica\s+me,\s*Deus,\s*et\s+díscite:A"), "Júdica me, Deus, et discérne"),
 
     # 6. Fix missing space after comma (done last after word fixes)
     (re.compile(r",([A-Za-zÀ-ÿæœÆŒ])"), r", \1"),
@@ -909,10 +969,13 @@ COLON_EXACT_FIXES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\.I:Ioras\b|\bI:Ioras\b"), "Horas"),
     (re.compile(r"\bccl:tui\b"), "cœ́tui"),
     (re.compile(r"\bren:i~te\b"), "renítet"),
+    (re.compile(r"\bdíscite:A\b"), "discérne"),
 ]
 
 # Gated O(1)-triggered exact repairs — ONLY executed when 'z' or 'Z' is present in the line (<0.6% of lines!)
 Z_EXACT_FIXES: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"\bquzsiéquæsiérunt\b"), "quæsiérunt"),
+    (re.compile(r"\bCzsá-"), "Cæsá-"),
     (re.compile(r"(?:^|(?<=\s))-z\.\.\s*"), "℟. "),
     (re.compile(r"^Z\s+(?=Sevéro\b)"), "A "),
     (re.compile(r"^Z-\s+(?=christiána\b)"), "A "),
@@ -1207,7 +1270,9 @@ def clean_1942_text(txt: str) -> str:
             txt = pat.sub(repl, txt)
     txt = normalize_vr_markers(txt)
     txt = repair_corrupted_tokens_in_text(txt)
-    # Re-run VR normalization once after lexicon decoding (catches newly exposed markers)
+    # Pre-1955 Gallican Vulgate context-anchored OCR repair (O(1) fast path on clean lines)
+    txt = repair_text_with_vulgate_context(txt)
+    # Re-run VR normalization once after lexicon + Vulgate decoding (catches newly exposed markers)
     txt = normalize_vr_markers(txt)
     # Final guaranteed zero-defect sweeps (umlauts + comma spacing + orphan junk)
     txt = txt.translate(str.maketrans("äöüÄÖÜ", "áóúÁÓÚ"))

@@ -64,7 +64,7 @@ meam, quia peccávi tibi.
 *ut in Psalterio; et dicitur*
 *quotidie sequens*
 *Capitulum Jer. 17,14*
-Sm me, Dómine, et
+Sana me, Dómine, et
 sanábor : salvum me
 fac, et salvus ero : quóniam
 laus mea tu es.
@@ -105,9 +105,9 @@ virtútum. Veni. ℣. Osténde
 fáciem tuam, et salvi
 érimus. Dómine. Glória
 Patri. Veni. ℣. Timébunt
-gentes nomen tuum, Dómine.
-℟. Et omnes reges
-terre glóriam tuam.
+gentes nomen tuum, Dó-
+Dómine. ℟. Et omnes reges
+terræ glóriam tuam.
 *Expléto Responsorio brevi,*
 *si Preces non fúerint recitándæ,*
 *statim dicitur Versus*
@@ -151,8 +151,8 @@ Orémus.
 ℣. Benedicámus Dómino.
 ℟. Deo grátias.
 ℣. Fidélium ánimæ per
-misericórdiam Dei requiéscant
-in pace. ℟. Amen.
+misericórdiam Dei requié-
+Sunt in pace. ℟. Amen.
 *Deinde dicitur tantum Pater*
 *noster secreto, nisi sequatur*
 *alia Hora.*
