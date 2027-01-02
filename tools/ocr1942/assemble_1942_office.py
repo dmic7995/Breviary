@@ -34,12 +34,11 @@ def push_scriptorium_progress(pct: float, stage: str, done_months: int, total_mo
     if not stage_dir.exists():
         return
     try:
-        # Map assembler progress onto 0.62 -> 0.86 of the overall zero-defect sweep
-        overall_pct = 0.62 + 0.24 * max(0.0, min(1.0, (done_months / max(1, total_months))))
+        overall_pct = 0.55 + 0.33 * max(0.0, min(1.0, (done_months / max(1, total_months))))
         payload = {
-            "id": "breviary-1942-zero-defects",
+            "id": "breviary-1942-seasonal-filter",
             "kind": "progress",
-            "title": "1942 Breviarium Romanum · Zero-Defect Sweep (0/0/0/0/0/0)",
+            "title": "1942 Breviarium Romanum · Seasonal & Liber Usualis Hour Assembly",
             "subtitle": "dmic7995/Breviary · main",
             "source": "agy",
             "updated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
@@ -49,16 +48,16 @@ def push_scriptorium_progress(pct: float, stage: str, done_months: int, total_mo
             "stage": stage,
             "state": "running",
             "steps": [
-                {"status": "done", "title": "Resolve skills & audit all 6 defect classes", "detail": None},
-                {"status": "done", "title": "Classify every residual hit across corpus & office", "detail": None},
-                {"status": "done", "title": "Extend clean_1942_text.py, lexicon & reflow engine", "detail": None},
-                {"status": "done" if done_months >= total_months else "in_progress", "title": f"Rebuild corpus_1942/ & all 396 assembled days ({done_months}/{total_months})", "detail": stage},
-                {"status": "pending", "title": "Verify 0/0/0/0/0/0 across corpus & docs/data", "detail": None},
+                {"status": "done", "title": "Inspect all 8 Ordinarium hours & Marian antiphons", "detail": None},
+                {"status": "done", "title": "Map seasonal & feast-specific variants per hour", "detail": None},
+                {"status": "done", "title": "Build 1942 liturgical season/feast & Psalm selector", "detail": None},
+                {"status": "done" if done_months >= total_months else "in_progress", "title": f"Assemble 396 days with inline Psalms & 1 Marian Antiphon ({done_months}/{total_months})", "detail": stage},
+                {"status": "pending", "title": "Verify Marian antiphons, Prime Psalms & all 8 hours", "detail": None},
                 {"status": "pending", "title": "Commit, push to origin/main & log session note", "detail": None},
             ],
             "metrics": [
                 {"label": "Shards", "value": f"{done_months}/{total_months}", "tone": "ok" if done_months >= total_months else "info", "detail": None},
-                {"label": "Target", "value": "0 on all 6 classes", "tone": "accent", "detail": None},
+                {"label": "Mode", "value": "Liber Usualis Inline", "tone": "accent", "detail": "8 Hours · 1 Marian Ant."},
             ],
         }
         tmp = stage_dir / f".current.{os.getpid()}.tmp"
@@ -74,6 +73,13 @@ from clean_1942_text import (
     split_liturgical_segments,
 )
 from office_profiles import resolve_profile_for_calendar_day
+from ordinarium_selector import (
+    compute_liturgical_context,
+    filter_compline_ordinarium,
+    filter_ordinarium_for_hour,
+    select_psalter_pages_for_hour,
+    split_ordinarium_for_psalms,
+)
 
 ROOT = Path(__file__).resolve().parent.parent.parent
 CORPUS_DIR = ROOT / "corpus_1942"
@@ -85,6 +91,7 @@ DOCS_REC = ROOT / "docs" / "data" / "recertification"
 HOURS = ["Matins", "Lauds", "Prime", "Terce", "Sext", "None", "Vespers", "Compline"]
 PSALTER_KEY_MAP = {
     "Dominica": "Dominica",
+    "festum": "Dominica",
     "Feria II": "Feria_II",
     "Feria III": "Feria_III",
     "Feria IV": "Feria_IV",
@@ -518,15 +525,14 @@ def main():
         "Confessoris_non_Pontificis": "BRV-1942-C05", "Virginum": "BRV-1942-C06",
         "nec_Virginum": "BRV-1942-C07", "Dedicationis": "BRV-1942-C08", "BMV": "BRV-1942-C09",
     }
-    # Load ordotools calendar days for Dec 2026 - Dec 2027 (matching docs/data/office/*.json)
-    cal_days = {}
-    for yr in ("2026", "2027"):
+    # Load ordotools calendar days (load 2026..2028 so next-day lookahead works on 2027-12-31 too)
+    all_cal_days = {}
+    for yr in ("2026", "2027", "2028"):
         p = CAL_DIR / f"{yr}.json"
         if p.exists():
             d = json.loads(p.read_text(encoding="utf-8"))
-            for iso, rec in d.items():
-                if "2026-12-01" <= iso <= "2027-12-31":
-                    cal_days[iso] = rec
+            all_cal_days.update(d)
+    cal_days = {iso: rec for iso, rec in all_cal_days.items() if "2026-12-01" <= iso <= "2027-12-31"}
 
     by_month = collections.defaultdict(list)
     for iso in sorted(cal_days.keys()):
@@ -582,6 +588,9 @@ def main():
             comm_serial = comm_serial_map.get(val["commune_class"]) if val["commune_class"] else None
             prof_id = resolve_profile_for_calendar_day(day)
             prof_obj = profiles_by_id.get(prof_id) or {}
+            next_iso = (dt.date.fromisoformat(iso) + dt.timedelta(days=1)).isoformat()
+            next_day = all_cal_days.get(next_iso)
+            ctx = compute_liturgical_context(iso, day, prof_id, next_day)
             hour_slot_seqs = {
                 h: (prof_obj.get("hours", {}).get(h, {}).get("slots") or [])
                 for h in HOURS
@@ -592,6 +601,8 @@ def main():
                 "office_profile_id": prof_id,
                 "macroscopic_override": bool(prof_obj.get("macroscopic_change", False)),
                 "commune_serial_id": comm_serial,
+                "marian_antiphon_lauds": ctx["marian_lauds"],
+                "marian_antiphon_compline": ctx["marian_compline"],
                 "hour_slot_sequences": hour_slot_seqs,
                 "validation": {
                     "status": val["status"],
@@ -616,10 +627,9 @@ def main():
                     }])
                     blocks.append(["r", intern(f'<i class="rb">{H.escape(val["note"])}</i>')])
 
-                # 2 & 3. Ordinarium + Weekly Psalter
-                # For Compline (BRV-1942-H08 / BRV-1954-H08), interleave Psalterium (H08-050) directly
-                # after Deus in adjutorium (H08-040) and before Hymnus / Te lucis (H08-060), matching both
-                # the 1942 p. 31 rubric and the 1954 Divino Afflatu Completorium skeleton!
+                # 2 & 3. Seasonal/Feast-Filtered Ordinarium + Liber-Usualis In-Order Psalter Interleaving
+                # Every single Hour (Matins, Lauds, Prime, Terce, Sext, None, Vespers, Compline) now places
+                # today's exact, complete, un-truncated Psalms right in their liturgical slot — zero page-flipping!
                 ord_pages = corpus["Ordinarium"].get(hour, {}).get("pages", [])
                 h_sid = hour_serial_map.get(hour, "")
                 active_slots = hour_slot_seqs.get(hour) or []
@@ -628,9 +638,10 @@ def main():
                 p_key = PSALTER_KEY_MAP.get(p_raw, wk_fallback)
                 ps_pages = corpus["Psalterium"].get(p_key, {}).get("hours", {}).get(hour, [])
                 ps_sid = f"BRV-1942-{psalt_serial_map.get(p_key, 'P01')}-{h_sid.split('-')[-1]}" if h_sid else ""
+                mode_tag = "Macroscopic Override" if prof_obj.get("macroscopic_change") else "Modular Baseline/Cycle"
 
                 if hour == "Compline" and ord_pages:
-                    mode_tag = "Macroscopic Override" if prof_obj.get("macroscopic_change") else "Modular Baseline/Cycle"
+                    pars1_pages, pars2_pages, marian_pages, marian_cit = filter_compline_ordinarium(ord_pages, ctx)
                     # Pars I: Incipit, Lectio brevis, Adjutorium, Confiteor (Choral & Private), Converte nos, Deus in adjutorium
                     blocks.append(["h", "Ordinarium · Compline (Incipit & Confiteor)", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
                         "status": "verified",
@@ -641,11 +652,10 @@ def main():
                         "cite": cite_span(ord_pages[:2]),
                     }])
                     blocks.extend(format_lines_to_blocks(
-                        ord_pages, str_idx, str_list, max_paras=80,
+                        pars1_pages, str_idx, str_list, max_paras=80,
                         start_pat=HOUR_START_PAT.get("Compline"),
-                        stop_pat=COMPLINE_HYMN_SPLIT_PAT,
                     ))
-                    # Interleaved Slot H08-050: Weekly Psalter Compline Psalms (e.g. Ps. 4, 90, 133)
+                    # Interleaved Slot H08-050: Weekly Psalter Compline Psalms (complete, un-truncated!)
                     if ps_pages:
                         blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"{ps_sid} · BRV-1942-H08-050 · 1942 Scanned Psalter (Compline)", {
                             "status": "verified",
@@ -654,25 +664,34 @@ def main():
                             "cite": cite_span(ps_pages),
                         }])
                         blocks.extend(format_lines_to_blocks(
-                            ps_pages[:4], str_idx, str_list, max_paras=36,
+                            ps_pages, str_idx, str_list, max_paras=120,
                             start_pat=PSALTER_COMPLINE_START, stop_pat=PSALTER_COMPLINE_STOP,
                         ))
-                    # Pars II: Hymnus (Te lucis), Capitulum, In manus tuas, Nunc dimittis, Preces, Visita, Conclusio & Antiphona finalis
-                    blocks.append(["h", "Ordinarium · Compline (Hymnus, Canticum & Conclusio)", f"{h_sid} · H08-060..120 · {prof_short}", {
+                    # Pars II: Hymnus (Te lucis w/ proper evening doxology), Capitulum, In manus tuas, Nunc dimittis, Preces (gated), Visita & Conclusio
+                    blocks.append(["h", "Ordinarium · Compline (Hymnus, Canticum & Conclusio)", f"{h_sid} · H08-060..110 · {prof_short}", {
                         "status": "verified",
                         "source": "1942",
                         "serial_id": h_sid,
                         "office_profile_id": prof_id,
-                        "cite": cite_span(ord_pages[1:]),
+                        "cite": "Pars Hiemalis, pp. 31–33",
                     }])
-                    blocks.extend(format_lines_to_blocks(
-                        ord_pages, str_idx, str_list, max_paras=200,
-                        start_pat=COMPLINE_HYMN_SPLIT_PAT,
-                    ))
+                    blocks.extend(format_lines_to_blocks(pars2_pages, str_idx, str_list, max_paras=160))
+                    # Slot H08-120: ONLY the single seasonal Marian Antiphon (omitted on Sacrum Triduum)
+                    if marian_pages:
+                        m_lbl = (ctx["marian_compline"] or "").replace("_", " ").title()
+                        blocks.append(["h", f"Antiphona finalis B. M. V. ({m_lbl})", f"{h_sid}-120 · Seasonal Marian Antiphon · {prof_short}", {
+                            "status": "verified",
+                            "source": "1942",
+                            "serial_id": f"{h_sid}-120",
+                            "office_profile_id": prof_id,
+                            "cite": marian_cit,
+                        }])
+                        blocks.extend(format_lines_to_blocks(marian_pages, str_idx, str_list, max_paras=40))
                 else:
                     if ord_pages:
-                        mode_tag = "Macroscopic Override" if prof_obj.get("macroscopic_change") else "Modular Baseline/Cycle"
-                        blocks.append(["h", f"Ordinarium · {hour}", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
+                        filtered_ord = filter_ordinarium_for_hour(hour, ord_pages, corpus["Ordinarium"], ctx)
+                        ord_pre, ord_post = split_ordinarium_for_psalms(hour, filtered_ord)
+                        blocks.append(["h", f"Ordinarium · {hour} (Incipit)" if ord_post else f"Ordinarium · {hour}", f"{h_sid} · {prof_short} ({len(active_slots)} slots · {mode_tag})", {
                             "status": "verified",
                             "source": "1942",
                             "serial_id": h_sid,
@@ -680,16 +699,38 @@ def main():
                             "slot_sequence": active_slots,
                             "cite": cite_span(ord_pages),
                         }])
-                        blocks.extend(format_lines_to_blocks(ord_pages, str_idx, str_list, max_paras=260, start_pat=HOUR_START_PAT.get(hour)))
+                        blocks.extend(format_lines_to_blocks(ord_pre, str_idx, str_list, max_paras=200, start_pat=HOUR_START_PAT.get(hour)))
 
-                    if ps_pages:
-                        blocks.append(["h", f"Psalterium · {p_key.replace('_', ' ')}", f"{ps_sid} · 1942 Scanned Psalter ({hour})", {
+                        # Interleave today's EXACT, complete, un-truncated Psalms right in their liturgical slot!
+                        if ps_pages:
+                            sel_ps, ps_lbl = select_psalter_pages_for_hour(hour, p_key, ps_pages, ctx)
+                            blocks.append(["h", f"Psalterium · {ps_lbl}", f"{ps_sid} · 1942 Scanned Psalter ({hour})", {
+                                "status": "verified",
+                                "source": "1942",
+                                "serial_id": ps_sid,
+                                "cite": cite_span(ps_pages),
+                            }])
+                            blocks.extend(format_lines_to_blocks(sel_ps, str_idx, str_list, max_paras=220))
+
+                        # Remainder of the Hour's Ordinarium (Capitulum, R.br., Canticle, Preces [gated], Oratio, Suffragium [gated], Conclusio)
+                        if ord_post:
+                            blocks.append(["h", f"Ordinarium · {hour} (Capitulum & Conclusio)", f"{h_sid} · {prof_short} · Seasonal/Feast Filtered", {
+                                "status": "verified",
+                                "source": "1942",
+                                "serial_id": h_sid,
+                                "office_profile_id": prof_id,
+                                "cite": cite_span(ord_pages),
+                            }])
+                            blocks.extend(format_lines_to_blocks(ord_post, str_idx, str_list, max_paras=240))
+                    elif ps_pages:
+                        sel_ps, ps_lbl = select_psalter_pages_for_hour(hour, p_key, ps_pages, ctx)
+                        blocks.append(["h", f"Psalterium · {ps_lbl}", f"{ps_sid} · 1942 Scanned Psalter ({hour})", {
                             "status": "verified",
                             "source": "1942",
                             "serial_id": ps_sid,
                             "cite": cite_span(ps_pages),
                         }])
-                        blocks.extend(format_lines_to_blocks(ps_pages[:4], str_idx, str_list, max_paras=36))
+                        blocks.extend(format_lines_to_blocks(sel_ps, str_idx, str_list, max_paras=220))
 
                 # 4. Proper of the Day (1942 scanned Sancti / Tempora)
                 # Per BRV-1942-H08, Compline never loads Proprium/Commune except on macroscopic overrides
