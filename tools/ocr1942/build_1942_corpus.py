@@ -387,8 +387,15 @@ def repair_crossline_splits(lines: list[dict]) -> list[dict]:
     return cleaned
 
 
+_COMPACT_CACHE: dict[tuple[str, int], dict] = {}
+
+
 def compact_page(rec: dict) -> dict:
     """Compact citable page representation for the modular corpus (cleaned via clean_1942_text + cross-line repair)."""
+    ckey = (rec["volume"], rec["pdf_page"])
+    cached = _COMPACT_CACHE.get(ckey)
+    if cached is not None:
+        return cached
     vol = rec["volume"]
     vt = VOL_TITLE.get(vol, vol)
     prt = rec.get("printed_page")
@@ -405,7 +412,7 @@ def compact_page(rec: dict) -> dict:
             "t": txt,
         })
     lines = repair_crossline_splits(lines)
-    return {
+    res = {
         "volume": vol,
         "vol_title": vt,
         "pdf_page": rec["pdf_page"],
@@ -418,6 +425,8 @@ def compact_page(rec: dict) -> dict:
         "citation": f"{vt}, {pg_str}",
         "lines": lines,
     }
+    _COMPACT_CACHE[ckey] = res
+    return res
 
 
 ORD_BOUNDARY_RE = [
@@ -788,12 +797,19 @@ def main():
             encoding="utf-8",
         )
 
-    # Write Commune
+    # Write Commune (and prune stale unreferenced files such as legacy Other.json)
+    commune_dir = CORPUS_DIR / "Commune"
+    written_commune = set()
     for cname, plist in commune.items():
-        (CORPUS_DIR / "Commune" / f"{cname}.json").write_text(
+        fname = f"{cname}.json"
+        written_commune.add(fname)
+        (commune_dir / fname).write_text(
             json.dumps({"commune": cname, "source": "1942", "pages": plist}, ensure_ascii=False, separators=(",", ":")),
             encoding="utf-8",
         )
+    for existing in commune_dir.glob("*.json"):
+        if existing.name not in written_commune:
+            existing.unlink()
 
     # Write Supplements
     for sname, plist in supplements.items():

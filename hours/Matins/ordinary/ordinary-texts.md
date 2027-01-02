@@ -33,7 +33,7 @@ Laus tibi, Dómine, Rex
 *Psalmus 94*
 Veníte, exsultémus
 S Dómino, jubilémus
-ZA Deo, salutári nostro
+Ae Deo, salutári nostro
 : præoccupémus fáciem
 ejus in confessióne,
 et in psalmis jubilémus ei.
@@ -157,7 +157,7 @@ Amen.
 
 ## Pars Hiemalis, p. 5 (PDF p. 97)
 
-*si plures Conclusion es proprize*
+*si plures Conclusion es propriæ*
 *occurrant, súmitur Conclusio*
 *Officii currentis, aut secus*
 *Officii ipsa die et primo*
@@ -186,7 +186,7 @@ In Festis
 *pro illis Officii partibus,*
 *que juxta Rubrica ex*
 *Ordinario vel Psalterio non*
-*fúerint in Festis desumendz.*
+*fúerint in Festis desumendæ.*
 In Officio novem
 Lectionum
 *Expléto Hymno, dicuntur*

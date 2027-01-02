@@ -34,30 +34,31 @@ def push_scriptorium_progress(pct: float, stage: str, done_months: int, total_mo
     if not stage_dir.exists():
         return
     try:
+        # Map assembler progress onto 0.62 -> 0.86 of the overall zero-defect sweep
+        overall_pct = 0.62 + 0.24 * max(0.0, min(1.0, (done_months / max(1, total_months))))
         payload = {
-            "id": "breviary-1942-repair",
+            "id": "breviary-1942-zero-defects",
             "kind": "progress",
-            "title": "1942 Breviarium Romanum · Compline & Full-Corpus Proofing",
+            "title": "1942 Breviarium Romanum · Zero-Defect Sweep (0/0/0/0/0/0)",
             "subtitle": "dmic7995/Breviary · main",
             "source": "agy",
             "updated_at": dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
             "reveal": True,
             "focus": False,
-            "progress": max(0.0, min(1.0, pct)),
+            "progress": max(0.0, min(1.0, overall_pct)),
             "stage": stage,
-            "state": state,
+            "state": "running",
             "steps": [
-                {"status": "done", "title": "Inspect 2026-12-29 Compline & scan pp. 30–32", "detail": None},
-                {"status": "done", "title": "Audit 263,201 corpus lines & 8,278 split versicles", "detail": None},
-                {"status": "done", "title": "Build clean_1942_text.py & exact Hour slicer", "detail": None},
-                {"status": "done", "title": "Rebuild corpus_1942/ & 1,018 BRV-1942 IDs", "detail": None},
-                {"status": "done" if done_months >= total_months else "in_progress", "title": f"Assemble 13 cleaned 1942 Office shards ({done_months}/{total_months})", "detail": stage},
-                {"status": "pending" if state == "running" else "done", "title": "Verify Compline & corpus audit, commit & push", "detail": None},
+                {"status": "done", "title": "Resolve skills & audit all 6 defect classes", "detail": None},
+                {"status": "done", "title": "Classify every residual hit across corpus & office", "detail": None},
+                {"status": "done", "title": "Extend clean_1942_text.py, lexicon & reflow engine", "detail": None},
+                {"status": "done" if done_months >= total_months else "in_progress", "title": f"Rebuild corpus_1942/ & all 396 assembled days ({done_months}/{total_months})", "detail": stage},
+                {"status": "pending", "title": "Verify 0/0/0/0/0/0 across corpus & docs/data", "detail": None},
+                {"status": "pending", "title": "Commit, push to origin/main & log session note", "detail": None},
             ],
             "metrics": [
                 {"label": "Shards", "value": f"{done_months}/{total_months}", "tone": "ok" if done_months >= total_months else "info", "detail": None},
-                {"label": "Split Versicles", "value": "8,278 → 14", "tone": "ok", "detail": "99.8% fixed"},
-                {"label": "BRV-1942 IDs", "value": "1,018", "tone": "accent", "detail": "0 duplicates"},
+                {"label": "Target", "value": "0 on all 6 classes", "tone": "accent", "detail": None},
             ],
         }
         tmp = stage_dir / f".current.{os.getpid()}.tmp"
@@ -273,13 +274,26 @@ def format_lines_to_blocks(pages: list[dict], str_idx: dict[str, int], str_list:
         m_vr = VR_START_RE.match(txt)
         is_head = bool(NEW_BLOCK_RE.match(txt))
 
-        # Key fix: a non-red continuation line immediately after a ℣./℟. line belongs to that SAME versicle,
-        # UNLESS the previous versicle already ended a complete canonical response (Amen. / Deo grátias. / tuo. / a malo.)
-        # and the new line starts a brand-new prayer (Capital letter like Indulgéntiam / Credo / A I Vesperis).
+        # Key fix 1: a lowercase continuation line immediately after a ℣./℟. line ALWAYS belongs to that SAME versicle
+        # (never split mid-sentence into a separate lowercase <p> block!).
+        if buf_kind == "v" and not m_vr and re.match(r"^[a-zà-öø-ÿæœǽ]", txt):
+            buf_parts.append(txt)
+            continue
+
+        # Key fix 2: a non-red continuation line after a ℣./℟. line belongs to that SAME versicle UNLESS:
+        #   - it starts a new liturgical block/heading (`is_head`), OR
+        #   - the previous versicle already ended a complete sentence (`.` / `?` / `!`) AND the new line starts a new Capitalized rubric/sentence
         if buf_kind == "v" and not is_red and not m_vr and not is_head:
             prev_end = buf_parts[-1] if buf_parts else ""
             ends_complete_resp = bool(re.search(r"(?:Amen\.|Deo\s+grátias\.|spíritu\s+tuo\.|a\s+malo\.)$", prev_end))
-            if not (ends_complete_resp and txt[:1].isupper()):
+            ends_sentence_before_rubric = bool(
+                re.search(r"[.?!]$", prev_end)
+                and re.match(
+                    r"^(?:Post\s+|Réliqua\b|Pro\s+|Ad\s+|Vespera\b|IN\s+|AD\s+|Homilia\b|Sermo\b|Ex\s+libro\b|De\s+Epístola\b|Sabbato\b|Feria\b|Pater\s+noster|Oratio\b|Lectio\b|Ant\.|Hymnus\b|Capitulum\b|Cap\.|In\s+I)",
+                    txt,
+                )
+            )
+            if not ((ends_complete_resp and txt[:1].isupper()) or ends_sentence_before_rubric):
                 buf_parts.append(txt)
                 continue
 

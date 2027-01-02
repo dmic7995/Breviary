@@ -129,7 +129,7 @@ ad ℣. Et ne nos juda-
 eas in tentatiónem. ℟. Sed
 líbera nos a malo. ℣. Dómine,
 Deus virtútum, convérte
-vérte nos. ℟. Et osténde
+vérte nos. et, Et osténde
 fáciem tuam, et salvi érimus.
 ℣. Exsúrge, Christe,
 ádjuva nos. ℟. Et líbera

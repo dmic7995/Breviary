@@ -123,7 +123,7 @@ repetitur : Christe, Fili
 Dei vivi, miserére nobis.
 ℣. Qui sedes ad déxteram
 Patris. ℟. Miserére nobis.
-IV. Gloria Patri, et Fílio, et
+℣. Gloria Patri, et Fílio, et
 Spiritui Sancto. ℟. Christe,
 Fili Dei vivi, miserére
 nobis. ℣. Exsúrge, Christe,

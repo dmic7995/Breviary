@@ -55,6 +55,28 @@ EXTRA_RUBRIC_WORDS = [
     "indicátis", "præscríbitur", "exprimatur", "exprimitur", "intercédant", "persolvitur",
     "exhibétur", "Génitrix", "Genitrícis", "Genitríce", "Genitrícem", "Chrysólogi",
     "Apronianus", "Bibiana", "Hilario", "Hilarii", "Matthæum", "Joánnem", "Joánni",
+    # Rubric gerundives, ordinal feminines, and valid ecclesiastical Z proper names
+    "dicendæ", "resumendæ", "desumendæ", "anticipatæ", "assignatæ", "repetendæ",
+    "omittendæ", "transferendæ", "faciendæ", "commemorandæ", "recitandæ", "hebdomadæ",
+    "Quadragesimæ", "Septuagesimæ", "Sexagesimæ", "Quinquagesimæ", "Dominicæ",
+    "Nazario", "Nazárii", "Nazárium", "Nazárius", "Nazarǽi", "Nazarǽus", "Nazarǽum",
+    "Nazarénus", "Nazarénam", "Nazareth", "Nazarethána", "Azarias", "Azarius", "Azaríæ", "Azaríam",
+    "Zebedǽi", "Zebedǽus", "Ezechíel", "Ezechíele", "Ezechíelem", "Ezechíelis",
+    "Ezechías", "Ezechíæ", "Ezechíam", "Ezech", "Jezrahel", "Pherezǽus", "Pherezǽi",
+    "Ochozías", "Ochozíæ", "Joachaz", "Achaz", "Ozías", "Ozíæ", "Buzi", "Booz",
+    "Zacharíæ", "Zacharías", "Zacharíam", "Zacchǽus", "Zacchǽe", "Zorobábel",
+    "Zabulon", "Zabulón", "Elizábeth", "Elisábeth", "Lázarus", "Lázari", "Lázarum",
+    "aromatízans", "baptizátus", "baptizáto", "baptizáta", "baptizátæ", "baptizáti",
+    "baptizarétur", "baptizét", "baptizet", "evangelizavérunt", "thesaurízas",
+    "thesaurízat", "Borromǽo", "Borromǽi", "Borromǽus", "Gonzága", "Calasánz",
+    "Elzeárius", "Zénonis", "Zeno", "Zephyrínus", "Zósimus", "Zóticus", "Zita",
+    "Zelus", "zelo", "zelus", "zelum", "zeli", "zizánia", "ázimos", "ázymos", "ázymis",
+    "topázion", "gazophylácium", "Cyzícum", "Trapezúntis", "Byzántii", "Sarepta",
+    "Jezábel", "Baltházar", "Nabuchodónosor", "Eliezer", "Eleázar", "Barzillái",
+    "Præparáte", "præparávit", "præparáte", "præcedéntis", "æmulándæ", "hæréditas",
+    "impœ́nitens", "collætémur", "diœcesáni", "Ægyptíaca", "Æthíopum", "Ægýpti", "Ægýptum",
+    "Galilǽæ", "Galilǽi", "Galilǽa", "Judǽis", "Judǽi", "Judǽos", "Judǽorum", "Matthǽum",
+    "Matthǽi", "Hebrǽo", "Hebrǽi", "Hebrǽos", "Chaldæórum", "Philisthǽum", "Philisthǽis",
 ]
 
 ROMAN_NUM_RE = re.compile(r"^[IVXLCDM]+$")
@@ -79,6 +101,10 @@ def build_lexicon() -> dict[str, str]:
                 k, _, v = line.rstrip("\n").partition("\t")
                 if k:
                     lex[k] = v
+        for w in EXTRA_RUBRIC_WORDS:
+            k = fold_key(w)
+            if k not in lex:
+                lex[k] = w
         return lex
 
     freq_by_key: dict[str, collections.Counter] = collections.defaultdict(collections.Counter)
@@ -122,6 +148,8 @@ def build_lexicon() -> dict[str, str]:
 
 
 _LEXICON: dict[str, str] | None = None
+_LEX_PREFIX: dict[tuple[int, str], list[str]] | None = None
+_LEX_SUFFIX: dict[tuple[int, str], list[str]] | None = None
 
 
 def get_lexicon() -> dict[str, str]:
@@ -129,6 +157,20 @@ def get_lexicon() -> dict[str, str]:
     if _LEXICON is None:
         _LEXICON = build_lexicon()
     return _LEXICON
+
+
+def get_lex_indexes() -> tuple[dict[tuple[int, str], list[str]], dict[tuple[int, str], list[str]]]:
+    global _LEX_PREFIX, _LEX_SUFFIX
+    if _LEX_PREFIX is None or _LEX_SUFFIX is None:
+        pre: dict[tuple[int, str], list[str]] = collections.defaultdict(list)
+        suf: dict[tuple[int, str], list[str]] = collections.defaultdict(list)
+        for k in get_lexicon():
+            L = len(k)
+            if L >= 4:
+                pre[(L, k[:2])].append(k)
+                suf[(L, k[-3:])].append(k)
+        _LEX_PREFIX, _LEX_SUFFIX = pre, suf
+    return _LEX_PREFIX, _LEX_SUFFIX
 
 
 # Tokens that genuinely look OCR-corrupted (never clean Latin)
@@ -150,24 +192,66 @@ CORRUPT_TOKEN_RE = re.compile(
 # Careful: exclude valid words ending in 're' from triggering CORRUPT_TOKEN_RE
 STRICT_CORRUPT_RE = re.compile(
     r"(?:"
-    r"[A-Za-zÀ-ÿæœǽ]+[0-9][A-Za-zÀ-ÿæœǽ0-9]*|"           # mid/trailing digit
-    r"[0-9]{1,2}[a-zà-ÿæœǽ]{2,}|"                        # 1-2 leading digits on lowercase word
-    r"[A-Za-zÀ-ÿæœǽ]*[~€£^«»][A-Za-zÀ-ÿæœǽ~€£^«»]*|"     # stray symbol on word
-    r"[A-Za-zÀ-ÿæœǽ]+::?[a-zà-ÿæœǽ]+|"                   # internal colon ligature
-    r"[A-Za-zÀ-ÿæœǽ]+'[a-zà-ÿæœǽ]+|"                     # internal apostrophe
-    r"[\[\]<>][A-Za-zÀ-ÿæœǽ0-9<>]+|"                     # leading stray bracket/angle
-    r"[a-zà-ÿæœǽ]+[A-ZÀ-Ý][a-zà-ÿæœǽ]+|"                 # mid-word uppercase
-    r"[A-Za-zÀ-ÿæœǽ]+lss[a-zà-ÿ]+"                       # beatlssimo / altlssimo
+    r"[A-Za-zÀ-ÿæœÆŒǽ]+[0-9][A-Za-zÀ-ÿæœÆŒǽ0-9]*|"              # mid/trailing digit
+    r"[0-9]{1,2}[a-zà-ÿæœǽ]{2,}|"                              # 1-2 leading digits on lowercase word
+    r"[A-Za-zÀ-ÿæœÆŒǽ]*[~€£^«»][A-Za-zÀ-ÿæœÆŒǽ~€£^«»]*|"       # stray symbol on word
+    r"[A-Za-zÀ-ÿæœÆŒǽ<']+::?[A-Za-zÀ-ÿæœÆŒǽ0-9~']+|[A-Za-zÀ-ÿæœÆŒǽ]+::?|"  # internal/trailing colon ligature
+    r"[A-Za-zÀ-ÿæœÆŒǽ]+'[A-Za-zÀ-ÿæœÆŒǽ]+|"                    # internal apostrophe
+    r"[\[\]<>][A-Za-zÀ-ÿæœÆŒǽ0-9<>:]+|"                        # leading stray bracket/angle
+    r"[A-Za-zÀ-ÿæœÆŒǽ]+[<][A-Za-zÀ-ÿæœÆŒǽ:]+|"                 # internal angle bracket (Galil<i:i, Matth<i:um)
+    r"[a-zà-ÿæœǽ]+[A-ZÀ-Ý][a-zà-ÿæœǽ]+|"                       # mid-word uppercase
+    r"[A-Za-zÀ-ÿæœǽ]+lss[a-zà-ÿ]+"                             # beatlssimo / altlssimo
     r")"
 )
 
 # Character-level OCR substitution rules for generating exact dictionary candidates
 CHAR_SUBS: list[tuple[str, list[str]]] = [
-    ("c::e", ["cæ"]),
-    ("::e", ["æ"]),
-    (":e", ["æ"]),
-    ("::", ["æ"]),
-    ("e:", ["æ"]),
+    ("c::e", ["cæ", "cœ"]),
+    ("c:oe", ["cœ", "cæ"]),
+    ("pr:oe", ["præ", "prœ"]),
+    ("ex:oe", ["exæ"]),
+    ("sc:e", ["sæ"]),
+    ("quc:e", ["quæ"]),
+    ("prc:e", ["præ"]),
+    ("dc:e", ["dæ"]),
+    ("c:e", ["æ", "cæ", "cœ"]),
+    ("e:e", ["æ", "ǽ"]),
+    ("Matthc:e", ["Matthæ"]),
+    ("Matthci:", ["Matthæ"]),
+    ("MattM:", ["Matthæ"]),
+    ("Pn:e", ["Præ"]),
+    ("pn:e", ["præ"]),
+    ("pni:", ["præ"]),
+    ("ni:", ["ræ"]),
+    ("Gi:", ["ǽ", "æ"]),
+    ("l<i:", ["læ", "lǽ"]),
+    ("<i:", ["æ", "ǽ"]),
+    ("<f:", ["æ", "ǽ"]),
+    ("ci:", ["æ", "ǽ"]),
+    ("z:", ["æ", "ǽ"]),
+    ("::e", ["æ", "ǽ"]),
+    (":e", ["æ", "ǽ", "œ", "e", "é"]),
+    (":E", ["æ", "ǽ", "e"]),
+    ("::", ["æ", "ǽ"]),
+    ("a:", ["æ", "ǽ", "á", "a"]),
+    ("A:", ["Æ", "A"]),
+    ("e:", ["æ", "ǽ", "e", "é"]),
+    ("h:", ["Æ", "æ", "hæ", "há", "ha", "cæ"]),
+    ("H:", ["Hæ", "Æ"]),
+    (":i", ["á", "a", "ǽ", "æ", "í", "i"]),
+    (":I", ["á", "æ", "í", "i"]),
+    (":h", ["át", "ár", "á", "at", "ar"]),
+    (":H", ["ál", "át", "al"]),
+    (":m", ["an", "am", "im"]),
+    (":k", ["ác", "ac"]),
+    (":K", ["x", "k"]),
+    (":g:", ["x"]),
+    ("J:l", ["p", "up"]),
+    ("t:", ["é", "e", "u", "ti", "tá", "d", ""]),
+    ("l:", ["c", "a", "é", "li", ""]),
+    (":l", ["a", "i", "l", "r"]),
+    ("n:", ["r", "n", "m", "næ"]),
+    (":", ["æ", "ǽ", "œ", "á", "a", "é", "e", "í", "i", "ó", "o", "ú", "u", "", "m", "n", "r", "p", "t", "s", "c", "x", "v"]),
     ("[<i", ["fá", "fa"]),
     ("[<", ["fá", "fa"]),
     ("l'", ["r", "i"]),
@@ -275,14 +359,67 @@ def segment_glued_latin(word: str) -> str | None:
 
 @lru_cache(maxsize=65536)
 def decode_oov_phonotactic(word: str) -> str | None:
-    """Decode pure-letter OOV Acrobat OCR words (e.g., dfriges, exquisfvi, regrectere, pesslrna, probcitum) via lexicon."""
-    if len(word) < 4 or len(word) > 30 or not re.fullmatch(r"[A-Za-zÀ-ÿæœÆŒǽǼ]+", word):
+    """Decode pure-letter OOV Acrobat OCR words (e.g., dfriges, exquisfvi, czléstia, dicendz, vitze) via lexicon."""
+    if len(word) < 2 or len(word) > 32 or not re.fullmatch(r"[A-Za-zÀ-ÿæœÆŒǽǼ]+", word):
         return None
     if ROMAN_NUM_RE.fullmatch(word):
         return None
     lex = get_lexicon()
     fk = fold_key(word)
     if fk in lex:
+        return None
+    # Priority 0: Lexicon-verified z -> ae / oe OCR confusion (catches dicendz, hzc, vitze, czléstia, zetérnum, ZEther, etc.)
+    if "z" in fk:
+        z_cands = []
+        for src_z, dst_z in (
+            ("zse", "ae"), ("zae", "ae"), ("zee", "ae"), ("za", "ae"),
+            ("ze", "ae"), ("ze", "oe"), ("zs", "ae"), ("az", "ae"),
+            ("ez", "ae"), ("dz", "ae"), ("z", "ae"), ("z", "oe"),
+            ("z", "a"), ("z", "e"), ("z", ""),
+        ):
+            if src_z in fk:
+                z_cands.append(fk.replace(src_z, dst_z))
+                if fk.startswith("ez"):
+                    z_cands.append("c" + fk[1:].replace(src_z, dst_z))
+                if fk.startswith("sz"):
+                    z_cands.append(fk[1:].replace(src_z, dst_z))
+                if fk.startswith("ou"):
+                    z_cands.append("q" + fk[1:].replace(src_z, dst_z))
+                if fk.startswith("oq"):
+                    z_cands.append(fk[1:].replace(src_z, dst_z))
+        seen_z = set()
+        uniq_z = []
+        for c in z_cands:
+            if c and c != fk and c not in seen_z:
+                seen_z.add(c)
+                uniq_z.append(c)
+        for cand in uniq_z:
+            if cand in lex:
+                return _match_case(word, lex[cand])
+        sec_subs = (
+            ("a", "u"), ("f", "i"), ("k", "l"), ("re", "ae"), ("ll", "u"),
+            ("rn", "m"), ("ll", "li"), ("c", "e"), ("e", "c"), ("i", "l"),
+            ("l", "i"), ("d", "r"), ("ee", "ae"), ("ei", "a"), ("ii", "u"),
+            ("ff", "ri"), ("n", "r"), ("u", "i"), ("o", "e"),
+        )
+        for cand in uniq_z:
+            for p2, r2 in sec_subs:
+                if p2 in cand:
+                    c2 = cand.replace(p2, r2, 1)
+                    if c2 in lex:
+                        return _match_case(word, lex[c2])
+                    c2_all = cand.replace(p2, r2)
+                    if c2_all in lex:
+                        return _match_case(word, lex[c2_all])
+        for p2, r2 in (
+            ("ll", "li"), ("llr", "ur"), ("f", "i"), ("ei", "a"), ("u", "i"),
+            ("re", "ae"), ("ee", "ae"), ("ie", "iae"), ("ffre", "riae"), ("w", "ie"),
+        ):
+            if p2 in fk:
+                c2 = fk.replace(p2, r2)
+                if c2 in lex:
+                    return _match_case(word, lex[c2])
+    if len(word) < 4:
         return None
     # Try single phonotactic OCR substitution on folded lowercase
     for pat, repl in OOV_PHONOTACTIC_SUBS:
@@ -325,6 +462,15 @@ def decode_corrupt_word(core: str) -> str | None:
     if core == "reDei":
         return None
     lex = get_lexicon()
+    # Check glued colon-separated pair of valid words (e.g. Jesu:quod -> Jesu : quod, rubicúndus:comre -> rubicúndus : comæ)
+    if ":" in core and "::" not in core and core.count(":") == 1:
+        left_c, right_c = core.split(":", 1)
+        if len(left_c) >= 2 and len(right_c) >= 2:
+            l_res = lex[fold_key(left_c)] if fold_key(left_c) in lex else (decode_corrupt_word(left_c) or decode_oov_phonotactic(left_c))
+            r_res = lex[fold_key(right_c)] if fold_key(right_c) in lex else (decode_corrupt_word(right_c) or decode_oov_phonotactic(right_c))
+            if l_res and r_res:
+                return f"{_match_case(left_c, l_res)} : {_match_case(right_c, r_res)}"
+
     # Check glued CamelCase compound (e.g. eloquentiamChrys610gi, etCredo, QuemadmoFERIA)
     m_cc = re.match(r"^([a-zà-ÿæœǽ]{2,})([A-ZÀ-Ý][A-Za-zÀ-ÿæœǽ0-9~']+)$", core)
     if m_cc:
@@ -339,7 +485,7 @@ def decode_corrupt_word(core: str) -> str | None:
     beam: list[str] = [core]
     seen: set[str] = {core}
 
-    for _depth in range(4):
+    for _depth in range(3):
         next_beam: list[str] = []
         for cand in beam:
             # Find the first OCR-anomalous substring in cand
@@ -348,7 +494,7 @@ def decode_corrupt_word(core: str) -> str | None:
                 # Only expand letters like 'l'/'d'/'c'/'I'/'H'/'M'/'C'/'U'/'V' when they are ACTUALLY suspicious in cand
                 if src in ("C", "U", "V", "I", "H", "M"):
                     # Only inside lowercase context (not word-initial capital!)
-                    m = re.search(rf"(?<=[a-zà-ÿæœǽ]){re.escape(src)}", cand)
+                    m = re.search(rf"(?<=[a-zà-ÿæœǽ:]){re.escape(src)}", cand)
                     if not m:
                         continue
                     pos = m.start()
@@ -370,11 +516,16 @@ def decode_corrupt_word(core: str) -> str | None:
                         fk = fold_key(nc)
                         if fk in lex:
                             return _match_case(core, lex[fk])
-                    if len(next_beam) < 48:
+                        # Also try lowering internal capitals
+                        low_nc = nc[0] + nc[1:].lower()
+                        fk_low = fold_key(low_nc)
+                        if fk_low in lex:
+                            return _match_case(core, lex[fk_low])
+                    if len(next_beam) < 40:
                         next_beam.append(nc)
                 expanded = True
                 break  # Expand leftmost anomalous site first
-            if not expanded and len(next_beam) < 48:
+            if not expanded and len(next_beam) < 40:
                 # Try one last fallback: lowercase internal capitals (e.g. jUbar -> jubar, serVllm -> servum)
                 low = cand[0] + cand[1:].lower()
                 fk = fold_key(low)
@@ -383,10 +534,52 @@ def decode_corrupt_word(core: str) -> str | None:
         beam = next_beam
         if not beam:
             break
+
+    # Final fallback ONLY for tokens with internal ':' — O(1) prefix/suffix bucket lookup + high-precision lexicon match
+    if ":" in core:
+        import difflib
+        pre_idx, suf_idx = get_lex_indexes()
+        base_variants = []
+        seen_v = set()
+        for rep_col in ("ae", "a", "e", "i", "o", "u", "r", "n", "m", "x", ""):
+            v = core.replace("::", "ae").replace(":", rep_col)
+            v = re.sub(r"[~<>'0-9]", "", v)
+            v = fold_key(v)
+            if len(v) >= 4 and v not in seen_v:
+                seen_v.add(v)
+                base_variants.append(v)
+                if v in lex:
+                    return _match_case(core, lex[v])
+                for a, b in (("ll", "u"), ("m", "rn"), ("f", "i"), ("ni", "ra"), ("cr", "er"), ("re", "ae"), ("ce", "ae"), ("wll", "um"), ("tcr", "ter"), ("cl", "d")):
+                    if a in v:
+                        v2 = v.replace(a, b)
+                        if v2 in lex:
+                            return _match_case(core, lex[v2])
+        best_score = 0.0
+        best_hit = None
+        for v in base_variants[:5]:
+            L = len(v)
+            if L < 5:
+                continue
+            pool_set: set[str] = set()
+            for dL in (-1, 0, 1):
+                pool_set.update(pre_idx.get((L + dL, v[:2]), ()))
+                pool_set.update(suf_idx.get((L + dL, v[-3:]), ()))
+            if not pool_set:
+                continue
+            matches = difflib.get_close_matches(v, pool_set, n=1, cutoff=0.84)
+            if matches:
+                sc = difflib.SequenceMatcher(None, v, matches[0]).ratio()
+                if sc > best_score:
+                    best_score = sc
+                    best_hit = matches[0]
+        if best_hit:
+            return _match_case(core, lex[best_hit])
     return None
 
 
-TOKEN_SPAN_RE = re.compile(r"[^\s,;:.?!]+")
+# Keep internal colons inside tokens so colon-ligatures (a:ternales, c:eli, pr:esint) reach the lexicon decoder!
+TOKEN_SPAN_RE = re.compile(r"[^\s,;.?!]+")
 
 
 def repair_corrupted_tokens_in_text(text: str) -> str:
@@ -396,8 +589,8 @@ def repair_corrupted_tokens_in_text(text: str) -> str:
 
     def _repl(m: re.Match) -> str:
         tok = m.group(0)
-        # Preserve valid Commune page refs like [94] or Scripture refs like 5, 8-9
-        if re.fullmatch(r"\[\d+\]|\d+[a-z]?|\d+-\d+", tok):
+        # Preserve valid Commune page refs like [94] or Scripture refs like 5, 8-9 or 3:74
+        if re.fullmatch(r"\[\d+\]|\d+[a-z]?|\d+-\d+|\d+:\d+", tok):
             return tok
         trail = ""
         core = tok
@@ -412,8 +605,8 @@ def repair_corrupted_tokens_in_text(text: str) -> str:
             if decoded:
                 return f"{decoded}{trail}"
             return tok
-        # Pure-letter OOV check (phonotactic Acrobat confusions & glued multi-word strings)
-        if len(core) >= 4:
+        # Pure-letter OOV check (phonotactic Acrobat confusions, z->ae, & glued multi-word strings)
+        if len(core) >= 2 and ("z" in core.lower() or len(core) >= 4):
             oov_fix = decode_oov_phonotactic(core)
             if oov_fix:
                 return f"{oov_fix}{trail}"

@@ -284,29 +284,11 @@
     {
       "serial_id": "BRV-1942-C12",
       "commune_code": "C12",
-      "corpus_key": "Other",
+      "corpus_key": null,
       "title_la": "Commune Summorum Pontificum & Alia Communia",
       "title_en": "Common of Sovereign Pontiffs & Miscellaneous",
       "do_ref": "Commune/C4b/C9",
-      "scan_1942": {
-        "citation": "Pars Hiemalis, pp. 48–209",
-        "total_pages": 56,
-        "spans": [
-          {
-            "volume": "pars-hiemalis",
-            "source": "1942",
-            "page_count": 56,
-            "printed_pages": [
-              48,
-              209
-            ],
-            "pdf_pages": [
-              1088,
-              1249
-            ]
-          }
-        ]
-      }
+      "scan_1942": null
     }
   ],
   "supplements": [

@@ -265,7 +265,7 @@ alter the macroscopic Hour skeleton.
 | `BRV-1942-C09` | Commune Festorum B. Mariæ Virginis | Pars Hiemalis, pp. 175–186 | `Commune/C11` |
 | `BRV-1942-C10` | Officium Sanctæ Mariæ in Sabbato | Pars Hiemalis, pp. 175–186 | `Commune/C10` |
 | `BRV-1942-C11` | Commune Apostolorum et Martyrum Tempore Paschali | Pars Hiemalis, pp. 50–69 | `Commune/C1p/C2p/C3p` |
-| `BRV-1942-C12` | Commune Summorum Pontificum & Alia Communia | Pars Hiemalis, pp. 48–209 | `Commune/C4b/C9` |
+| `BRV-1942-C12` | Commune Summorum Pontificum & Alia Communia | — | `Commune/C4b/C9` |
 | `BRV-1942-SUP-001` | In Assumptione B. M. V. (Supplementum 1950) | Supplement · Pars Aestiva, pp. 2–24 | `supplement` |
 | `BRV-1942-SUP-002` | Immaculati Cordis B. M. V. (Supplementum post-1942) | Supplement · Pars Aestiva, pp. 2–920 | `supplement` |
 | `BRV-1942-SUP-003` | B. Mariæ Virginis Reginæ (Insertum 1954) | Bound Insert · Pars Verna, PDF pp. 1051–1104 · Bound Insert · Pars Aestiva, PDF pp. 623–666 | `bound_insert` |

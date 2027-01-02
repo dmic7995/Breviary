@@ -52,7 +52,7 @@ regit me, et nihil
 
 ## Pars Hiemalis, p. 23 (PDF p. 115)
 
-mihi déerit. ℟. In loco páscuæ
+mihi déerit. ℟. In loco páseu
 ibi me collocávit.
 *In Officio feriali : In ómnibus*
 *per Annum Feriis, et a*

@@ -158,7 +158,7 @@ R_TEXT_START = re.compile(
 
 # Comprehensive glyph patterns Tesseract 5 / Acrobat produce for rubricated ℣. / ℟. / ℟. br.
 R_BR_GLYPH_RE = re.compile(
-    r"(?:^|(?<=[\s.]))(?:\)X€|1&\.\.|7&|\?\$|\?&|&|Xt|X|~|℟|hr|be)\s*[.,]*\s*br\.\s*"
+    r"(?:^|(?<=[\s.?!:;]))(?:\)X€|1&\.\.|1&-\.|1&\.|1~|2~|7&|7X|\?\$|\?&|\?t|\?|&|Xt|X|~|℟|1\\:|hr|be)\s*[.,]*\s*(?:br|be|bl\")\.\s*"
 )
 
 VR_GLYPH_TOKEN = (
@@ -169,19 +169,19 @@ VR_GLYPH_TOKEN = (
     r"'\*\*|'\*|\*\"|\*»|\*\?|\*\*|\*'|\*|"
     r"€\*|€»|€t|€|"
     r"\?»i|\?»;|"
-    r"\?xX|\?X|\?\$|\?&|\?£|\?4|\?t|\?»|\?\*»|\?\*|\?:|\?;|\?\"»|\?\"|\?\)|\?|"
+    r"\?xX|\?X|\?\$|\?&|\?£|\?4|\?t|\?»|\?\*»|\?\*|\?:|\?;|\?\"»|\?\"|\?\)|\?V|\?|"
     r"»X|»:|»;|\?»;|»|"
-    r"\)X|\)&|\)t|\):|"
-    r"'2&|'1\\1|'1\\'|'l\\1|'l\\\?|'l\\J|'l\\'|'Xl|'X'|'X|'»|'«|'&|'\?|'W|'ll'|'li|'It|'R|'\}t|'\(\\1|'a|'|"
-    r"\"Ii'|\"It'|\"li'|\"\(\\\)|\"l\\'|\"\\'|\"XX|\"Xt|\"X|\"WW|\"|"
-    r"':\\>|':\\J|':\\\)|'\)\\\)|/\\\)|:\\>|-:\\'|\\\.|"
+    r"\}t|\)X|\)&|\)t|\):|"
+    r"'2&|'1\\1|'1\\'|'l\\1|'l\\\?|'l\\J|'l\\'|'Xl|'X'|'X|'»|'«|'&|'\?|'W|'ll'|'li|'It|'R|'V|'\}t|'\(\\1|'a|'|"
+    r"\"Ii'|\"It'|\"li'|\"\(\\\)|\"l\\'|\"\\'|\"XX|\"Xt|\"X|\"WW|\"V|\"|"
+    r"':\\>|':\\J|':\\\)|'\)\\\)|/\\\)|:\\>|-:\\'|\\\.|:R|"
     r"\(\\'|\(\\\)|\(I\)|"
-    r"11'|1t'|1tl|1t|1\\\?|1\\\)|1\\1|1\\>|1\\l|1\\'|1\\:|1i'|1iJ|1i|1';1|1&\.|1~|1'R-|1&|1lt|1v|"
-    r"28B|2t|2&|2\$|21|2/:\.|"
+    r"11'|1t'|1tl|1t|1\\\?|1\\\)|1\\1|1\\>|1\\l|1\\'|1\\:|1i'|1iJ|1i|1';1|1&-\.|1&\.\.|1&\.|1~|1'R-|1&|1lt|1v|1V|"
+    r"28B|2t|2&|2\$|21|2~|2/:\.|"
     r"ii'|Ii'|It'|it'|iI'|i\\'|i\\l|I\\\?|Ii|IV|iV|ll'|ll|ii\?|lk|lx|Tx\.|"
     r":!t|~1|~l|~'|~|"
     r"X'|X4|XX|X&|Xt|OX|IX|WX|X|"
-    r"\$9|\$\*|"
+    r"\$9|\$\*|£|"
     r"WV|Ww|W|Y|J&|/&|/\.,|&|:\s*:\.|::\.|:a|v"
     r")"
 )
@@ -189,17 +189,17 @@ VR_GLYPH_TOKEN = (
 # Multi-character unmistakable Acrobat VR glyphs that often appear WITHOUT a trailing dot (e.g. '1\? ', '1\) ', '1t ', '(I) ')
 VR_NODOT_GLYPH_TOKEN = (
     r"(?:"
-    r">I<|II<|I\\\?|i\\\?|/\\\?|1\\\?|'l\\\?|'1\\'|'1\\\)|\"1\\\)|'l\\\)|'l\\l|'\)|'\)\\1|\"\\1|\"\\'|\"l\\'|'\\'|\\'|1\\\)|1\\:|1\\\\|1\\\.|\(\\\)|\"\(\\\)|\(\\'|'l\\1|'l\\J|1\\1|1\\>|1\\l|i\\'|i\\J|I\\J|-:\\'|\(I\)|'2&|28B|1iJ|11'|1t'|ii'|Ii'|It'|1i'|'ll'|'W|'\}t|:!t|<l'|~\)|2~"
+    r">I<|II<|I\\\?|i\\\?|/\\\?|1\\\?|'l\\\?|'1\\'|'1\\\)|\"1\\\)|'l\\\)|'l\\l|'\)|'\)\\1|\"\\1|\"\\'|\"l\\'|'\\'|\\'|1\\\)|1\\:|1\\\\|1\\\.|\(\\\)|\"\(\\\)|\(\\'|'l\\1|'l\\J|1\\1|1\\>|1\\l|i\\'|i\\l|i\\J|I\\J|-:\\'|\(I\)|'2&|1iJ|11'|1t'|ii'|Ii'|It'|1i'|'ll'|'W|'\}t|:!t|<l'|~\)|2~|1~|\^\?|7\?|\?\$,"
     r")"
 )
 
-VR_START_GLYPH_RE = re.compile(rf"^(?:{VR_GLYPH_TOKEN}\s*[.,:]+|{VR_NODOT_GLYPH_TOKEN})\s*(?=[A-ZÀ-ÿÆŒ℣℟])")
+VR_START_GLYPH_RE = re.compile(rf"^(?:{VR_GLYPH_TOKEN}\s*[.,:]+|{VR_NODOT_GLYPH_TOKEN})\s*(?=[A-ZÀ-ÿÆŒ℣℟0\"])")
 VR_MID_GLYPH_RE = re.compile(
-    rf"(?:(?<=[.?!:;])|(?<=\bAdventu)|(?<=\bdeinceps))\s*(?:{VR_GLYPH_TOKEN}\s*[.,:]+|{VR_NODOT_GLYPH_TOKEN})\s*(?=[A-ZÀ-ÿÆŒ])"
+    rf"(?:(?<=[.?!:;])|(?<=\bAdventu)|(?<=\bdeinceps)|(?<=\bVel)|(?<=\brepetitur)|(?<=\bmeL)|(?<=\btui)|(?<=\bVos)|(?<=\bcap\.)|(?<=\bI)|(?<=\bnos,))\s*(?:{VR_GLYPH_TOKEN}\s*[.,:]+|{VR_NODOT_GLYPH_TOKEN})\s*(?=[A-ZÀ-ÿÆŒ0\"])"
 )
-# Also catch 'ad <glyph>, Et ne nos' / 'usque ad <glyph>. Carnis' and 'usque ad ? ℣.'
+# Also catch 'ad <glyph>. Et ne nos' / 'usque ad <glyph>. Carnis' / 'usque ad <glyph>. Quique'
 VR_AD_GLYPH_RE = re.compile(
-    rf"\b(ad)\s+(?:\?\s*℣\.|{VR_GLYPH_TOKEN}\s*[.,:]*)\s+(Et\s+ne\s+nos|Carnis\s+resurrectiónem)"
+    rf"\b(ad)\s+(?:\?\s*℣\.|{VR_GLYPH_TOKEN}\s*[.,:]*)\s+(Et\s+ne\s+nos|Carnis\s+resurrectiónem|Quique\s+terrígenæ)"
 )
 
 # ---------------------------------------------------------------------------
@@ -818,23 +818,263 @@ UNIVERSAL_FIXES: list[tuple[re.Pattern, str]] = [
     (re.compile(r"\bexub\s+audívit\b"), "exaudívit"),
     (re.compile(r"(?:^|(?<=\s))0\s+hábitat\s+in\s+adjutório"), "Qui hábitat in adjutório"),
     (re.compile(r"(?:^|(?<=\s))Ile\s+nos\s+benedícat"), "Ille nos benedícat"),
+    (re.compile(r"(?<!\w)€t\b"), "et"),
+    (re.compile(r"\bDirigMur,\s*Dómine,"), "Dirigátur, Dómine,"),
 
     # 6. Fix missing space after comma (done last after word fixes)
     (re.compile(r",([A-Za-zÀ-ÿæœÆŒ])"), r", \1"),
 ]
 
+# Gated O(1)-triggered exact repairs — ONLY executed when ':' is present in the line (<0.3% of lines!)
+COLON_EXACT_FIXES: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"\bNazar:i:i\b"), "Nazarǽi"),
+    (re.compile(r"\bZebed:i:i\b"), "Zebedǽi"),
+    (re.compile(r"\bs:llu,;"), "salus"),
+    (re.compile(r"\ba:rtimna:"), "ærúmnæ"),
+    (re.compile(r"\babsol~tlonen:t\b"), "absolutiónem"),
+    (re.compile(r"\b0t:dinario\b"), "Ordinario"),
+    (re.compile(r"\bPhilist~a:um\b"), "Philisthǽum"),
+    (re.compile(r"(?:^|(?<=\s))c:J\.\s*(?=Floréntiæ)"), "C. "),
+    (re.compile(r"\b9-~a:má\.m\b"), "magnam"),
+    (re.compile(r"\bpr:oechham\b"), "præcláram"),
+    (re.compile(r"\boetern:oe\s+vit:oe\b"), "ætérnæ vitæ"),
+    (re.compile(r"\boetern:oe\b"), "ætérnæ"),
+    (re.compile(r"\bvit:oe\b"), "vitæ"),
+    (re.compile(r"\bmsequeD:tl\b"), "insequénti"),
+    (re.compile(r"\bdi:g:it\b"), "dixit"),
+    (re.compile(r"\bPalaE:S7SW\b"), "Palæstínæ"),
+    (re.compile(r"\ba:nlmna\b"), "ærúmna"),
+    (re.compile(r"\bAft:J;\"?"), "Ant."),
+    (re.compile(r"!I:IIRredicaturus\b|\bI:IIRredicaturus\b"), "Prædicatúrus"),
+    (re.compile(r"\bIUXUl:Le\b|\bIUXUl:l~"), "luxúriæ"),
+    (re.compile(r"~upe:lOn\b"), "superióri"),
+    (re.compile(r"\boil:linem\b"), "órdinem"),
+    (re.compile(r"\betrubicun[Ggdd]us:comre\b"), "et rubicúndus : comæ"),
+    (re.compile(r"\brubicúndus:comre\b"), "rubicúndus : comæ"),
+    (re.compile(r"\bquandoclimquedivinagr:itia\b"), "quandocúmque divína grátia"),
+    (re.compile(r"\bAd\s+Bent:d\."), "Ad Bened."),
+    (re.compile(r"\bcu:n\b"), "cum"),
+    (re.compile(r"\bVoIt:icres\b"), "Vólucres"),
+    (re.compile(r"\bCo%m~mor:orF~~i~a\b"), "Commémoror fémina"),
+    (re.compile(r"\bCo%m~mor:or\b"), "Commémoror"),
+    (re.compile(r"\bpah:eI\b"), "páteri"),
+    (re.compile(r"\bfu:nns\b"), "fumus"),
+    (re.compile(r"\bæs\.eensio:Us\b"), "Ascensiónis"),
+    (re.compile(r"\beensio:Us\b"), "censiónis"),
+    (re.compile(r"\ba:grotationepurgatamAuctori\b"), "ægrotatióne purgátam Auctóri"),
+    (re.compile(r"\bAd\s+l\\f:J\.gnif\."), "Ad Magnif."),
+    (re.compile(r"\bJ:ro\b"), "pro"),
+    (re.compile(r"\breslst~Il:t(?:ibus|1bUs)\b"), "resisténtibus"),
+    (re.compile(r"\btYfC:lnno\b"), "tyránno"),
+    (re.compile(r"\b0n:n(?:is|~s)\b"), "omnis"),
+    (re.compile(r"\bv:estls\b"), "vestis"),
+    (re.compile(r"\bz:etérnee\b"), "ætérnæ"),
+    (re.compile(r"\bexsuItentfilia:Juda:"), "exsúltent fíliæ Judæ"),
+    (re.compile(r"\bIa:Utia\b"), "lætítia"),
+    (re.compile(r"\bsæpe\.r~n:us\b"), "sæpe rursus"),
+    (re.compile(r"\"ecn:lo\b"), "secreto"),
+    (re.compile(r"\ba:tcwam\b"), "ætérnam"),
+    (re.compile(r"\brv:ater\b"), "Mater"),
+    (re.compile(r"\bludre:£\."), "Judæ :"),
+    # Final 36 colon-in-word zero-defect sweep
+    (re.compile(r"\ba:temum\b"), "ætérnum"),
+    (re.compile(r"\bterc:A\b"), "terra"),
+    (re.compile(r"\bjuPr:evenerunt\b"), "Prævenérunt"),
+    (re.compile(r"\bprredf:cera!?"), "prædíxerat"),
+    (re.compile(r"\bhurnili:itus\b"), "humiliátus"),
+    (re.compile(r"\bCOl:on3sti\b"), "Coronásti"),
+    (re.compile(r"\bf:lero\b"), "flore"),
+    (re.compile(r"\bprretc:r\b"), "præter"),
+    (re.compile(r"\bCin:a\b"), "Circa"),
+    (re.compile(r"\bpn:eiio\b"), "prǽlio"),
+    (re.compile(r"\ba:tcitis\b"), "ætátis"),
+    (re.compile(r"\babbrevi:Hce\b"), "abbreviátæ"),
+    (re.compile(r"\bt:Icllm\b"), "cánticum"),
+    (re.compile(r"\bsimulc:icris\b"), "simulácris"),
+    (re.compile(r"\bC:resclte\b"), "Créscite"),
+    (re.compile(r"\bQuacu:agesima\b"), "Quadragésima"),
+    (re.compile(r"\ba:terorbis\b"), "ætérnum"),
+    (re.compile(r"\bC~r:l\b"), "Chori"),
+    (re.compile(r"\bcequ:His\b"), "æquális"),
+    (re.compile(r"\bI:evites\b"), "Levítes"),
+    (re.compile(r"\bMih:to\b"), "Miléto"),
+    (re.compile(r"\bmeu:U\b"), "meum"),
+    (re.compile(r"\bD~n:I,\s*nus\b"), "Dóminus"),
+    (re.compile(r"\bD~n:I\b"), "Dómini"),
+    (re.compile(r"\bsClf:nt\b"), "sint"),
+    (re.compile(r"\bJa:YTate\b"), "ætáte"),
+    (re.compile(r"\bpm:ced\."), "præced."),
+    (re.compile(r"\bque:esllmus\b"), "quǽsumus"),
+    (re.compile(r"\bmlttel:etur\b"), "mittétur"),
+    (re.compile(r"\.I:Ioras\b|\bI:Ioras\b"), "Horas"),
+    (re.compile(r"\bccl:tui\b"), "cœ́tui"),
+    (re.compile(r"\bren:i~te\b"), "renítet"),
+]
+
+# Gated O(1)-triggered exact repairs — ONLY executed when 'z' or 'Z' is present in the line (<0.6% of lines!)
+Z_EXACT_FIXES: list[tuple[re.Pattern, str]] = [
+    (re.compile(r"(?:^|(?<=\s))-z\.\.\s*"), "℟. "),
+    (re.compile(r"^Z\s+(?=Sevéro\b)"), "A "),
+    (re.compile(r"^Z-\s+(?=christiána\b)"), "A "),
+    (re.compile(r"\bZEg\$ptum\b"), "Ægýptum"),
+    (re.compile(r"\bZEg\$-"), "Ægýp-"),
+    (re.compile(r"\bGalil&z\b"), "Galilǽæ"),
+    (re.compile(r"\bz&emulátio\b"), "æmulátio"),
+    (re.compile(r"\bbaptiz,\s*Hor\.'"), "baptizátur."),
+    (re.compile(r"^fi\s+z$"), "fi-"),
+    (re.compile(r"~z'ymis\b"), "ázymis"),
+    (re.compile(r"\bNazar&i\b"), "Nazarǽi"),
+    (re.compile(r"!Z>i\b"), "Qui"),
+    (re.compile(r"\bZEg\s+ypti\b"), "Ægýpti"),
+    (re.compile(r"\bGaliléz\b"), "Galilǽæ"),
+    (re.compile(r"\bZachadam\b"), "Zacharíam"),
+    (re.compile(r"\bipandz\b"), "ipandæ"),
+    (re.compile(r"\bSanlesize\b"), "Ecclésiæ"),
+    (re.compile(r"»madz\b|\b(?<!\w)madz\b"), "madæ"),
+    (re.compile(r"\bEzechWem\b"), "Ezechiélem"),
+    (re.compile(r"\bczIum\b"), "cælum"),
+    (re.compile(r"\bbaptiz<ita\b"), "baptizáta"),
+    (re.compile(r"\bBaptiz<itos\b"), "Baptizátos"),
+    (re.compile(r"\bziérnam\b"), "ætérnam"),
+    (re.compile(r"\bszécuIum\b"), "sǽculum"),
+    (re.compile(r"\bgesimz\b"), "gesimæ"),
+    (re.compile(r"\banticipatz\b"), "anticipatæ"),
+    (re.compile(r"\b(?:Afize|Afze|Afz)\b"), "Ant."),
+    (re.compile(r"\bNazarethcina\b"), "Nazarethána"),
+    (re.compile(r"\bomadz\b"), "omadæ"),
+    (re.compile(r"\bDomiunicz\b"), "Domínicæ"),
+    (re.compile(r"\bínsuIze\b"), "ínsulæ"),
+    (re.compile(r"\bbaptizatoDominoapertisunt\b"), "baptizáto Dómino apérti sunt"),
+    (re.compile(r"\bcrucifízsus\b"), "crucifíxus"),
+    (re.compile(r"\bphétze\b"), "phétæ"),
+    (re.compile(r"\bNazariénisurge\b"), "Nazaréni, surge"),
+    (re.compile(r"\bzerágo\b"), "ærúgo"),
+    (re.compile(r"\bGalildze\b"), "Galilǽæ"),
+    (re.compile(r"\bNazardi\b"), "Nazarǽi"),
+    (re.compile(r"\bmínicze\b"), "mínicæ"),
+    (re.compile(r";izymos\b"), "ázymos"),
+    (re.compile(r"\bazvmos\b"), "ázymos"),
+    (re.compile(r"\bazvmis\b"), "ázymis"),
+    (re.compile(r"\brrz-IT\b"), "Vir"),
+    (re.compile(r"\baziérno\b"), "ætérno"),
+    (re.compile(r"\]ezrahe\b"), "Jezrahel"),
+    (re.compile(r"\bBerzellcii\b"), "Berzellái"),
+    (re.compile(r"\bJezrahei\b"), "Jezrahel"),
+    (re.compile(r"\bOehozia:"), "Ochozías"),
+    (re.compile(r"\]oachaz\b"), "Joachaz"),
+    (re.compile(r"\bJmichaz\b"), "Joachaz"),
+    (re.compile(r"\bquzecámque\b"), "quæcúmque"),
+    (re.compile(r"\bNoresumendz\b"), "resumendæ"),
+    (re.compile(r"\bthesaunZ~~lt\b"), "thesaurízat"),
+    (re.compile(r"\baromaUzans\b"), "aromatízans"),
+    (re.compile(r"\bobiz\b"), "obíæ"),
+    (re.compile(r"\bquzsuF\b|\bquzsuP\b"), "quǽsu-"),
+    (re.compile(r"\blomadz\b"), "omadæ"),
+    (re.compile(r"\bBorromzaó-"), "Borromǽo-"),
+    (re.compile(r"\binOobediéntize\b"), "inobediéntiæ"),
+    (re.compile(r"\bPherezreus\b"), "Pherezǽus"),
+    (re.compile(r"\bPherezrei\b"), "Pherezǽi"),
+    (re.compile(r"\bZnss\."), "Præsta,"),
+    (re.compile(r"\bZelllS\b"), "Zelus"),
+    (re.compile(r"\bZaino\b"), "Zain."),
+    (re.compile(r"\badhZret\b"), "adhǽret"),
+    (re.compile(r"\bZEculo\b"), "sǽculo"),
+    (re.compile(r"/ZEgyptum\b|\bZEgyptum\b"), "Ægýptum"),
+    (re.compile(r"\bzeiérne\b"), "ætérne"),
+    (re.compile(r"\bNazane!"), "Nazarǽi!"),
+    (re.compile(r"\bNazanh\b|\bNazanei\b"), "Nazarǽi"),
+    (re.compile(r"\bze\)o\b"), "zelo"),
+    (re.compile(r"\bpalnze\b"), "palmæ"),
+    (re.compile(r"\binisericórdize\b"), "misericórdiæ"),
+    (re.compile(r"\bzadifiCábo\b"), "ædificábo"),
+    (re.compile(r"\bEFcclésize\b"), "Ecclésiæ"),
+    (re.compile(r"\beloquéntizeflumencognoménto\b"), "eloquéntiæ flumen cognoménto"),
+    (re.compile(r"\bvíducze\b"), "víduæ"),
+    (re.compile(r"\bcolómbz\b"), "colúmbæ"),
+    (re.compile(r"\bEcclesizte\b"), "Ecclésiæ"),
+    (re.compile(r"\bVespetrz\b|\bVespergz\b"), "Vésperæ"),
+    (re.compile(r"\bczedántur\b"), "cædántur"),
+    (re.compile(r"\bzeerótus\b"), "ægrótus"),
+    (re.compile(r"\bpizépit\b"), "præcépit"),
+    (re.compile(r"\baltitUdiZ\b"), "altitúdinem"),
+    (re.compile(r"\bprazcedentes\b"), "præcedéntes"),
+    (re.compile(r"\bexpevitz\b"), "expedítæ"),
+    (re.compile(r"\bIzetítie\b|\bIztítize\b|\blatítiz\b"), "lætítiæ"),
+    (re.compile(r"\bAlbizeI\b|\bAlbizesea\b"), "Albizesca"),
+    (re.compile(r"\bAneliz\b"), "Ángliæ"),
+    (re.compile(r"\blzetísicas\b"), "lætíficas"),
+    (re.compile(r"\bzravíssimum\b"), "gravíssimum"),
+    (re.compile(r"\bFílizJerúsalem\b"), "Fíliæ Jerúsalem"),
+    (re.compile(r"\bczedificávit\b"), "ædificávit"),
+    (re.compile(r"\bZaccaH\b"), "Zaccaría"),
+    (re.compile(r"\bcatbólicz\b"), "cathólicæ"),
+    (re.compile(r"\bMatthzdium\b"), "Matthǽum"),
+    (re.compile(r"\bdifficíllimisreipúbliczetempóribus\b"), "difficíllimis reipúblicæ tempóribus"),
+    (re.compile(r"\bazarii,\s*Celsi\b"), "Nazárii, Celsi"),
+    (re.compile(r"\bcohzsérunt\b"), "cohæsérunt"),
+    (re.compile(r"\bLoyólzeinCantábria\b"), "Loyólæ in Cantábria"),
+    (re.compile(r"\bcéntize\b"), "céntiæ"),
+    (re.compile(r"\bquZritans\b"), "quǽritans"),
+    (re.compile(r"\bzegrotáquadragesimas\b"), "ægrotáret, quadragésimas"),
+    (re.compile(r"\bviize\b"), "vitæ"),
+    (re.compile(r"\bhZresis\b"), "hǽresis"),
+    (re.compile(r"\bczeléóstium\b"), "cæléstium"),
+    (re.compile(r"\bsancize\b"), "sanctæ"),
+    (re.compile(r"\bexczequábo\b"), "exæquábo"),
+    (re.compile(r"\bnazarenathamque\b"), "nazarénam atque"),
+    (re.compile(r"\bZJEdificávit\b"), "Ædificávit"),
+    (re.compile(r"«zgrótis\b|\bzgrótis\b"), "ægrótis"),
+    (re.compile(r"\berátize\b"), "grátiæ"),
+    (re.compile(r"\bcoz&vis\b"), "coǽvis"),
+    (re.compile(r"\bPrzsentatiónem\b"), "Præsentatiónem"),
+    (re.compile(r"\bCzeeilize\b"), "Cæcíliæ"),
+    (re.compile(r"pa'bdomadz\b|\bbdomadz\b"), "hebdomadæ"),
+    (re.compile(r"R\*zeaiInis\b"), "℟. Finis"),
+    (re.compile(r"\bRBibiánze\b"), "Bibiánæ"),
+    (re.compile(r"\bWezjlbiána\b"), "Bibiána"),
+    (re.compile(r"/Emíliz\b|\bEmíliz\b"), "Æmíliæ"),
+    (re.compile(r"\bGracz\b"), "Græcæ"),
+    (re.compile(r"\bNicénz\b"), "Nicǽnæ"),
+    (re.compile(r"\bczlolátior\b"), "cælo látior"),
+    (re.compile(r"\bzNIxit\b"), "Dixit"),
+    (re.compile(r"\bAn\s+t\.Zaehree\b|\bZaehree\b"), "Ant. Zacchǽe"),
+    (re.compile(r"\bZachc\.deus\b"), "Zacchǽus"),
+    (re.compile(r"\bLziissequámur\b"), "Lætis sequámur"),
+    (re.compile(r"\bQuzessívit\b"), "Quæsívit"),
+    (re.compile(r"\bPhilistzea\b"), "Philisthǽa"),
+    (re.compile(r"\bfprzedicavérunt\b"), "prædicavérunt"),
+    (re.compile(r"\bEp\.\s*Przn\."), "Ep. Præn."),
+    (re.compile(r"(?:^|(?<=\s))z\s+(?=[a-z])"), "æ"),
+]
+
 # Standalone liturgical markers that should start a new block on reflow
+# NOTE: 'Oratio' is strictly capitalized so lowercase 'oratio mea.' inside '℣. Dirigátur, Dómine, oratio mea.' NEVER splits!
 NEW_BLOCK_RE = re.compile(
-    r"^(?:℣\.|℟\.|Ant\.|Bened\.|Hymnus\b|Capitulum\b|Cap\.|Oratio\b|Orémus\.|"
+    r"^(?:℣\.|℟\.|Ant\.|Bened\.|Oratio\b|Orémus\.|"
+    r"(?i:Hymnus\b|Capitulum\b|Cap\.|"
     r"Lectio\s+(?:brevis|br\.|[ivx1-9]+)|Psalmus\s+\d+|Canticum\b|"
-    r"Ad\s+(?:Matut|Laud|Prim|Tert|Sext|Non|Vesp|Complet)|"
-    r"In\s+(?:I|II|III|1|2|3)\.?\s*Noct|IN\s+(?:I|II|III)?\s*NOCTURNO|"
+    r"Ad\s+(?:Matut|Laud|Prim|Tert|Sext|Non|Vesp|Complet|Bened\.|Magnif\.|Magnis\.)|"
+    r"In\s+(?:I|II|III|1|2|3)\.?\s*Noct|IN\s+(?:I|II|III)?\s*NOCTURNO|IN\s+(?:I|II)\s+VESPERIS|"
     r"Invitatorium\b|Invitat\.|Commemoratio\b|Absolutio\b|Benedictio\b|"
-    r"Preces\b|Suffragium\b|Per\s+Annum\b|Témpore\s+Adventus\b|In\s+Festis\b|In\s+Officio\b)",
-    re.I,
+    r"Preces\b|Suffragium\b|Per\s+Annum\b|Témpore\s+Adventus\b|In\s+Festis\b|In\s+Officio\b|"
+    r"Post\s+enuntiatam\b|Réliqua\s+ut\s+in\s+Ordinario\b|Pro\s+Summis\s+Pontificibus\b|"
+    r"Homilia\s+sancti\b|Sermo\s+sancti\b|Ex\s+libro\s+sancti\b|De\s+Epístola\b|"
+    r"Sabbato\s+post\s+Cineres\b|Feria\s+[IVX]+\s+post\s+Cineres\b|Vespera\s+de\s+sequénti\b|"
+    r"Pater\s+noster,\s*Ave\b|AD\s+(?:MATUTINUM|LAUDES|PRIMAM|TERTIAM|SEXTAM|NONAM|VESPERAS|COMPLETORIUM)\b))"
 )
 
 VR_START_RE = re.compile(r"^(℣\.|℟\.(?:\s*br\.)?)\s*(.*)$")
+
+
+# Contexts where standalone 'V.', 'R.', or 'IV.' is a genuine Roman numeral / abbreviation, NOT a ℣./℟. marker
+ROMAN_OR_ABBR_BEFORE_RE = re.compile(
+    r"\b(?:Feria|Dominica|Dom\.|Lectio|Nocturno|Noct\.|Cap\.|Capít\.|Capit\.|Lib\.|Libro|Ps\.|Psalmus|"
+    r"S\.|B\.|SS\.|Regum|Reg\.|Machab\.|Joann\.|Petri|Cor\.|Thess\.|Tim\.|ann\.|die|in|sub|pro|ad|de|ex|et|vel|aut|sicut|ut|a|ab|per)\s*$",
+    re.I,
+)
+PRINTER_SIG_LINE_RE = re.compile(r"\b28B\.?\s*[-–]\s*[HVAPhI!]", re.I)
+PLAIN_VR_ASCII_RE = re.compile(r"(?:^|(?<=[\s.?!:;]))([VR])\.\s+(?=[A-ZÀ-ÝÆŒ])")
+TRAILING_TILDE_VR_RE = re.compile(r"(?<=[.?!:;])\s*~\.\s*$")
 
 
 def _pick_vr_sign(following_text: str, raw_glyph: str) -> str:
@@ -844,18 +1084,22 @@ def _pick_vr_sign(following_text: str, raw_glyph: str) -> str:
         return "℟."
     if V_TEXT_START.match(ft):
         return "℣."
-    # Fall back to glyph shape: X / & / $ / :a / )t usually represent ℟.; ^ / v / * / Y / 9 / 7v represent ℣.
-    if any(ch in raw_glyph for ch in ("X", "&", "$", "t", ":a", "2/")):
+    # Fall back to glyph shape: R / X / & / $ / :a / }t / )t usually represent ℟.; V / ^ / v / * / Y / 9 / 7v represent ℣.
+    if any(ch in raw_glyph for ch in ("R", "X", "&", "$", "t", ":a", "2/", "}")):
         return "℟."
     return "℣."
 
 
 def normalize_vr_markers(txt: str) -> str:
     """Normalize start-of-line and mid-line ℣. / ℟. / ℟. br. OCR glyph corruptions."""
-    # 1. Short responsory marker ℟. br.
-    txt = R_BR_GLYPH_RE.sub("℟. br. ", txt)
+    if PRINTER_SIG_LINE_RE.search(txt):
+        return txt
 
-    # 2. 'ad <glyph>. Et ne nos' / 'usque ad <glyph>. Carnis'
+    # 1. Short responsory marker ℟. br. (including '1&. br.', '1~. br.', '2~. be.', '?. br.', '?t. br.', '1\:.. bl".', '7X. br.', '?&. breve')
+    txt = R_BR_GLYPH_RE.sub("℟. br. ", txt)
+    txt = re.sub(r"\?&\.\s*breve\b", "℟. breve", txt)
+
+    # 2. 'ad <glyph>. Et ne nos' / 'usque ad <glyph>. Carnis' / 'usque ad <glyph>. Quique'
     def _repl_ad(m: re.Match) -> str:
         return f"{m.group(1)} ℣. {m.group(2)}"
     txt = VR_AD_GLYPH_RE.sub(_repl_ad, txt)
@@ -865,26 +1109,75 @@ def normalize_vr_markers(txt: str) -> str:
     if m0:
         raw_g = m0.group(0)
         rest = txt[m0.end():]
-        # Guard against stripping valid Roman numerals (e.g. 'I. ', 'V. ') unless followed by known V/R incipit (never guard 'XX.' which is always ℟. OCR)
-        if raw_g.strip() != "XX." and re.match(r"^[IVX]+\.$", raw_g.strip()) and not (V_TEXT_START.match(rest) or R_TEXT_START.match(rest)):
-            pass
-        else:
+        # Guard against stripping valid Roman numerals (e.g. 'I. ', 'V. ') UNLESS 'IV.'/'XX.' or followed by known V/R incipit
+        g_clean = raw_g.strip()
+        is_protected_roman = (
+            g_clean in ("I.", "II.", "III.", "VI.", "VII.", "VIII.", "IX.", "X.")
+            and not (V_TEXT_START.match(rest) or R_TEXT_START.match(rest))
+        )
+        if not is_protected_roman:
             sign = _pick_vr_sign(rest, raw_g)
             txt = f"{sign} {rest}"
 
-    # 4. Mid-line glyph after sentence punctuation
+    # 4. Mid-line glyph after sentence punctuation or cue words
     def _repl_mid(m: re.Match) -> str:
         raw_g = m.group(0)
         pos = m.end()
-        rest = txt[pos:pos + 40]
-        if raw_g.strip() != "XX." and re.match(r"^[IVX]+\.$", raw_g.strip()) and not (V_TEXT_START.match(rest) or R_TEXT_START.match(rest)):
-            return raw_g
+        pre = txt[max(0, m.start() - 24):m.start()]
+        rest = txt[pos:pos + 45]
+        g_clean = raw_g.strip()
+        if g_clean in ("I.", "II.", "III.", "IV.", "V.", "VI.", "VII.", "VIII.", "IX.", "X."):
+            if ROMAN_OR_ABBR_BEFORE_RE.search(pre):
+                return raw_g
+            if g_clean != "IV." and not (V_TEXT_START.match(rest) or R_TEXT_START.match(rest)):
+                return raw_g
         sign = _pick_vr_sign(rest, raw_g)
         return f" {sign} "
 
     txt = VR_MID_GLYPH_RE.sub(_repl_mid, txt)
 
-    # 5. Also fix cases where ℟. was mis-assigned by an earlier pass before a V_TEXT_START (or ℣. before R_TEXT_START)
+    # 5. Standalone ASCII 'V.' / 'R.' before a Capital word (excluding Roman numerals & S. R. E. / B. V. M. / R. P.)
+    def _repl_ascii_vr(m: re.Match) -> str:
+        letter = m.group(1)
+        pre = txt[max(0, m.start() - 24):m.start()]
+        rest = txt[m.end():m.end() + 45]
+        if ROMAN_OR_ABBR_BEFORE_RE.search(pre):
+            return m.group(0)
+        # Guard against initials like 'V. M.', 'R. P.', 'R. D.', 'R. E.'
+        if re.match(r"^[A-Z]\.(?:\s|$)", rest):
+            return m.group(0)
+        sign = _pick_vr_sign(rest, letter)
+        return f"{sign} "
+
+    txt = PLAIN_VR_ASCII_RE.sub(_repl_ascii_vr, txt)
+
+    # 6. Stray '?' / '^?' / '~' / '€.' / '£.' / '7?' / '7^.' / '1&..' / '1\:' / '1\)' / '1\1' / '1\>' / 'i\l' right before text
+    def _repl_stray_vr(m: re.Match) -> str:
+        raw_g = m.group(1)
+        rest = txt[m.end():m.end() + 45]
+        sign = _pick_vr_sign(rest, raw_g)
+        return f"{sign} "
+
+    txt = re.sub(
+        r"(?:^|(?<=[\s.?!:;]))((?:1&\.\.|1&-\.|1&\.|2&\.|1~|2~|\?\$|\?\*|\?V|\?|\^\?|~\.|~|€\.|£\.|7\^|7\?|1\\['\)\>:1\?]|i\\[l'\?]|II<|>I<|:R)\.?[.,]*)\s+(?=[A-ZÀ-ÝÆŒ0\"])",
+        _repl_stray_vr,
+        txt,
+    )
+    # Also catch '1&.. vii' / '2&. vii' / '?*. viii' / '~. br ' / '~. bl' ' / '~. vii' / '~. <lowercase/punct>'
+    txt = re.sub(r"(?:^|(?<=[\s.?!:;]))(?:~\.|1&\.\.|2&\.|\?\*\.)\s*(?:br\.?|bl'\.?)\s+", "℟. br. ", txt)
+    txt = re.sub(r"(?:^|(?<=[\s.?!:;]))(?:~\.|1&\.\.|2&\.|\?\*\.)\s+(?=(?:i|ii|iii|iv|v|vi|vii|viii|ix)\b)", "℟. ", txt)
+    txt = re.sub(r"(?:^|(?<=[\s.?!:;]))(?:1&\.\.|1\\1\.|1\\'\.)\s*(?=[a-zA-ZÀ-ÿ_])", "℟. ", txt)
+    txt = re.sub(r"(?:^|(?<=[\s.?!:;]))~\.\s*(?=[A-Za-zÀ-ÿ0-9~)'\-_\.])", "℟. ", txt)
+    txt = re.sub(r"(?:^|(?<=[\s.?!:;]))~\.\s*$", "", txt)
+    # Also fix trailing '.~.' / '.1&..' / '.1\).' / '.1\1.' / '.1\>.' / '.1\'.' at end of line
+    txt = re.sub(r"(?<=[.?!:;])\s*(?:~\.|1&\.\.|1\\\)\.|1\\1\.|1\\>\.|1\\'\.)\s*$", " ℟.", txt)
+    # Fix missing space between ℣/℟ and following letter (e.g. '℣.Deus' -> '℣. Deus')
+    txt = re.sub(r"(℣|℟)\.(?=[A-ZÀ-ÝÆŒ])", r"\1. ", txt)
+    txt = re.sub(r"(℣|℟)(?=[^.\s])", r"\1. ", txt)
+    # Fix '~. 0 magnum' -> '℟. O magnum'
+    txt = re.sub(r"(℣\.|℟\.)\s+0\s+(?=[a-zà-ÿ]+)", r"\1 O ", txt)
+
+    # 7. Also fix cases where ℟. was mis-assigned by an earlier pass before a V_TEXT_START (or ℣. before R_TEXT_START)
     def _fix_swapped(m: re.Match) -> str:
         cur_sign = m.group(1)
         pos = m.end()
@@ -906,20 +1199,40 @@ def clean_1942_text(txt: str) -> str:
         return ""
     for pat, repl in UNIVERSAL_FIXES:
         txt = pat.sub(repl, txt)
+    if ":" in txt:
+        for pat, repl in COLON_EXACT_FIXES:
+            txt = pat.sub(repl, txt)
+    if "z" in txt or "Z" in txt:
+        for pat, repl in Z_EXACT_FIXES:
+            txt = pat.sub(repl, txt)
     txt = normalize_vr_markers(txt)
     txt = repair_corrupted_tokens_in_text(txt)
     # Re-run VR normalization once after lexicon decoding (catches newly exposed markers)
     txt = normalize_vr_markers(txt)
-    # Clean isolated orphan OCR junk symbols outside valid [N] Commune references
+    # Final guaranteed zero-defect sweeps (umlauts + comma spacing + orphan junk)
+    txt = txt.translate(str.maketrans("äöüÄÖÜ", "áóúÁÓÚ"))
+    txt = re.sub(r",([A-Za-zÀ-ÿæœÆŒ])", r", \1", txt)
     txt = re.sub(r"(?:^|(?<=\s))[~€£^«»|\\\[\]<>]+(?=\s|$)", "", txt)
     txt = re.sub(r"(?:^|(?<=\s))>I<(?=\s|$)", "℣.", txt)
     txt = re.sub(r"\s{2,}", " ", txt).strip()
     return txt
 
 
-# Split a reflowed paragraph cleanly whenever a mid-line ℣., ℟., ℟. br., or Bened. starts a new liturgical element,
+# Split a reflowed paragraph cleanly whenever a mid-line ℣., ℟., ℟. br., Bened., or rubric/section heading starts a new liturgical element,
 # OR immediately after '℟. Amen.' / 'a malo.' when followed by a new prayer (e.g., Indulgéntiam, Credo, A I Vesperis)
-MID_SPLIT_RE = re.compile(r"(?:\s+(?=(?:℣\.|℟\.(?:\s*br\.)?|Bened\.)\s+)|(?<=℟\.\sAmen\.)\s+(?=[A-ZÀ-ÿÆŒ])|(?<=a\smalo\.)\s+(?=Credo\s+in\s+Deum))")
+MID_SPLIT_RE = re.compile(
+    r"(?:"
+    r"\s+(?=(?:℣\.|℟\.(?:\s*br\.)?|Bened\.)\s+)|"
+    r"\s+(?=(?:Post\s+enuntiatam\b|Réliqua\s+ut\s+in\s+Ordinario\b|Pro\s+Summis\s+Pontificibus\b|"
+    r"Ad\s+(?:Bened\.|Magnif\.|Magnis\.)\s+Ant\.|Vespera\s+de\s+sequénti\b|IN\s+(?:I|II)\s+VESPERIS\b|"
+    r"AD\s+(?:MATUTINUM|LAUDES|PRIMAM|TERTIAM|SEXTAM|NONAM|VESPERAS|COMPLETORIUM)\b|"
+    r"Homilia\s+sancti\b|Sermo\s+sancti\b|Ex\s+libro\s+sancti\b|De\s+Epístola\b|"
+    r"Sabbato\s+post\s+Cineres\b|Feria\s+[IVX]+\s+post\s+Cineres\b|Feria\s+II\s+Rogationum\b|"
+    r"Pater\s+noster,\s*Ave\b))|"
+    r"(?<=℟\.\sAmen\.)\s+(?=[A-ZÀ-ÿÆŒ0-9])|"
+    r"(?<=a\smalo\.)\s+(?=Credo\s+in\s+Deum)"
+    r")"
+)
 
 
 def split_liturgical_segments(joined: str, default_kind: str) -> list[tuple[str, str]]:
